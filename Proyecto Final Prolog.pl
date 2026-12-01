@@ -405,8 +405,8 @@ saga_darkpictanth_lanzamiento_villano(the_devil_in_me, noviembre_18, 2022, grant
 saga_darkpictanth_lanzamiento_villano(switchback_vr, marzo_16, 2023, belial).
 saga_darkpictanth_lanzamiento_villano(directive_8020, mayo_12, 2026, organismo_alienigena_cambiaformas).
 
-/* 14 Hechos (saga silent hill con su fecha de lanzamiento y personaje antagonista principal)
-    saga_silent_hill_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+/* Hechos (saga silent hill, fecha de lanzamiento y personaje antagonista principal)
+    saga_silent_hill_lanzamiento_villano(nombre, dia y mes, año, antagonista principal)*/
 saga_silent_hill_lanzamiento_villano(silent_hill_1, febrero_23, 1999, dahlia_gillespie).
 saga_silent_hill_lanzamiento_villano(silent_hill_2, septiembre_24, 2001, pyramid_head).
 saga_silent_hill_lanzamiento_villano(silent_hill_3, mayo_23, 2003, claudia_wolf).
@@ -421,6 +421,38 @@ saga_silent_hill_lanzamiento_villano(silent_hill_the_short_message, enero_31, 20
 saga_silent_hill_lanzamiento_villano(silent_hill_f, septiembre_25, 2025, entidad_fungica).
 saga_silent_hill_lanzamiento_villano(silent_hill_townfall, septiembre_24, 2026, entidades_de_st_amelia).
 
+/* 5 Hechos (saga fatal frame con su fecha de lanzamiento y personaje antagonista principal)
+    saga_fatal_frame_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_fatal_frame_lanzamiento_villano(fatal_frame_1, diciembre_13, 2001, kirie_himuro).
+saga_fatal_frame_lanzamiento_villano(fatal_frame_2_crimson_butterfly, noviembre_27, 2003, sae_kurosawa).
+saga_fatal_frame_lanzamiento_villano(fatal_frame_3_the_tormented, julio_28, 2005, reika_kuze).
+saga_fatal_frame_lanzamiento_villano(fatal_frame_mask_of_the_lunar_eclipse, julio_31, 2008, sakuya_haibara).
+saga_fatal_frame_lanzamiento_villano(fatal_frame_maiden_of_black_water, septiembre_27, 2014, ose_kurosawa).
+
+/* 4 Hechos (saga dead space con su fecha de lanzamiento y personaje antagonista principal)
+    saga_dead_space_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_dead_space_lanzamiento_villano(dead_space_1, octubre_14, 2008, la_efigie_roja).
+saga_dead_space_lanzamiento_villano(dead_space_2, enero_25, 2011, hans_tiedemann).
+saga_dead_space_lanzamiento_villano(dead_space_3, febrero_5, 2013, jacob_danik).
+saga_dead_space_lanzamiento_villano(dead_space_remake, enero_27, 2023, la_efigie_roja).
+
+/* 3 Hechos (saga outlast con su fecha de lanzamiento y personaje antagonista principal)
+    saga_outlast_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_outlast_lanzamiento_villano(outlast_1, septiembre_4, 2013, el_walrider).
+saga_outlast_lanzamiento_villano(outlast_2, abril_25, 2017, sullivan_knoth).
+saga_outlast_lanzamiento_villano(the_outlast_trials, marzo_5, 2024, dr_hendrick_easterman).
+
+/* 4 Hechos (saga amnesia con su fecha de lanzamiento y personaje antagonista principal)
+    saga_amnesia_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_amnesia_lanzamiento_villano(amnesia_the_dark_descent, septiembre_8, 2010, alexander_de_brennenburg).
+saga_amnesia_lanzamiento_villano(amnesia_a_machine_for_pigs, septiembre_10, 2013, la_maquina).
+saga_amnesia_lanzamiento_villano(amnesia_rebirth, octubre_20, 2020, emperatriz_tihana).
+saga_amnesia_lanzamiento_villano(amnesia_the_bunker, junio_6, 2023, la_bestia).
+
+/* 2 Hechos (saga the evil within con su fecha de lanzamiento y personaje antagonista principal)
+    saga_the_evil_within_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_the_evil_within_lanzamiento_villano(the_evil_within_1, octubre_14, 2014, ruvik).
+saga_the_evil_within_lanzamiento_villano(the_evil_within_2, octubre_13, 2017, stefano_valentini).
 
 /* Hechos (coleccion de fifa con su año de lanzamiento, cantidad de equipos seleccionables, precio)
     coleccion_fifa_lanzamiento_equipos(nombre juego, año de lanzamiento, cantidad equipos, precio en pesos aproximado de su lanzamiento)*/
