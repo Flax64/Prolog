@@ -1,0 +1,42 @@
+name: Actualizar Argumentos repetidos
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-argumentos-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  actualizar-conteo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Ejecutar contar_prolog.js
+        run: node contar_prolog.js
+
+      - name: Confirmar y subir cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "Argumentos repetidos.txt"
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: actualizar Argumentos repetidos.txt [skip ci]"
+            git push
+          else
+            echo "Sin cambios en Argumentos repetidos.txt"
+          fi
