@@ -1,6 +1,7 @@
-Total de hechos: 280
+Total de hechos: 303
 
 Predicados (25):
+coleccion_fifa_lanzamiento_equipos - 30
 saga_mario_bros_lanzamiento_villano - 22
 saga_zelda_lanzamiento_villano - 21
 rpg_japones_desarrolladora_personaje - 20
@@ -19,7 +20,6 @@ saga_halo_lanzamiento_villano - 9
 saga_gears_of_war_lanzamiento_villano - 8
 saga_god_of_war_lanzamiento_villano - 8
 saga_gta_lanzamiento_villano - 8
-coleccion_fifa_lanzamiento_equipos - 7
 saga_uncharted_lanzamiento_villano - 6
 mundo_abierto_mexicano_desarrolladora_personaje - 5
 saga_batman_arkham_lanzamiento_villano - 5
@@ -29,33 +29,34 @@ saga_horizon_lanzamiento_villano - 2
 
 Argumentos repetidos (82):
 bowser - 16
-2009 - 9
-2013 - 9
-2011 - 8
-2012 - 8
-2007 - 7
-2017 - 7
-2002 - 6
-2010 - 6
-2015 - 6
-2016 - 6
+2009 - 10
+2013 - 10
+2011 - 9
+2012 - 9
+2007 - 8
+2017 - 8
+2002 - 7
+2010 - 7
+2015 - 7
+2016 - 7
+2004 - 6
+2014 - 6
+2020 - 6
+2021 - 6
 2023 - 6
-2004 - 5
-2014 - 5
-2020 - 5
-2021 - 5
-2001 - 4
-2006 - 4
-2008 - 4
-2018 - 4
+2001 - 5
+2006 - 5
+2008 - 5
+2018 - 5
+2005 - 4
+2019 - 4
+2022 - 4
 dr_eggman - 4
 ganondorf - 4
 noviembre_21 - 4
 1996 - 3
 1998 - 3
-2005 - 3
-2019 - 3
-2022 - 3
+2000 - 3
 2024 - 3
 albert_wesker - 3
 febrero_27 - 3
@@ -81,7 +82,6 @@ vaati - 3
 1993 - 2
 1995 - 2
 1999 - 2
-2000 - 2
 2026 - 2
 black_doom - 2
 coronel_volgin - 2
