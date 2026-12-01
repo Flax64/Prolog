@@ -1,6 +1,5 @@
 % Proyecto Final Prolog
-
-% 2300 Hechos
+% 2300 Hechos 
 
 % Primeros 20 Hechos (juegos sin saga japoneses con su desarrolladora y personaje principal)
 % juego_rpg_japones_desarrolladora_personaje(Nombre del juego, desarrolladora, personaje principal)
@@ -25,24 +24,6 @@ rpg_japones_desarrolladora_personaje(lost_dimension, lancarse, sho_kasugai).
 rpg_japones_desarrolladora_personaje(okage_shadow_king, zener_works, ari).
 rpg_japones_desarrolladora_personaje(steambot_chronicles, irem, vanilla_beans).
 
-% 15 Hechos (juegos de mundo abierto japoneses con su desarrolladora y personaje)
-% mundo_abierto_japones_desarrollado_personaje(Nombre del juego, desarrolladora, personaje principal)
-mundo_abierto_japones_desarrollado_personaje(shadow_of_the_colossus, team_ico, wander).
-mundo_abierto_japones_desarrollado_personaje(ghostwire_tokyo, tango_gameworks, akito_izuki).
-mundo_abierto_japones_desarrollado_personaje(forspoken, luminous_productions, frey_holland).
-mundo_abierto_japones_desarrollado_personaje(rise_of_the_ronin, team_ninja, hoja_velada).
-mundo_abierto_japones_desarrollado_personaje(sand_land, ilca, beelzebub).
-mundo_abierto_japones_desarrollado_personaje(steambot_chronicles, irem, vanilla_beans).
-mundo_abierto_japones_desarrollado_personaje(mizzurna_falls, human_entertainment, matthew_williams).
-mundo_abierto_japones_desarrollado_personaje(the_good_life, white_owls, naomi_hayward).
-mundo_abierto_japones_desarrollado_personaje(natsu_mon_20th_century_summer_kid, toybox, satoru).
-mundo_abierto_japones_desarrollado_personaje(doshin_the_giant, param, doshin).
-mundo_abierto_japones_desarrollado_personaje(captain_rainbow, skip_ltd, nick).
-mundo_abierto_japones_desarrollado_personaje(one_piece_world_seeker, ganbarion, monkey_d_luffy).
-mundo_abierto_japones_desarrollado_personaje(fist_of_the_north_star_lost_paradise, ryu_ga_gotoku_studio, kenshiro).
-mundo_abierto_japones_desarrollado_personaje(dragon_ball_z_kakarot, cyberconnect2, son_goku).
-mundo_abierto_japones_desarrollado_personaje(golvellius_valley_of_doom, compile, kelesis).
-
 % 15 Hechos (juegos rpg coreanos con su desarrolladora y personaje principal)
 % rpg_coreano_desarrolladora_personaje(Nombre del juego, desarrolladora, personaje principal)
 rpg_coreano_desarrolladora_personaje(lies_of_p, round8_studio, pinocho).
@@ -61,6 +42,24 @@ rpg_coreano_desarrolladora_personaje(brown_dust_2, gamfsn, lathel).
 rpg_coreano_desarrolladora_personaje(gran_saga, npixel, lars).
 rpg_coreano_desarrolladora_personaje(seven_knights, netmarble_nexus, evan).
 
+% 15 Hechos (juegos de mundo abierto japoneses con su desarrolladora y personaje)
+% mundo_abierto_japones_desarrollado_personaje(Nombre del juego, desarrolladora, personaje principal)
+mundo_abierto_japones_desarrollado_personaje(shadow_of_the_colossus, team_ico, wander).
+mundo_abierto_japones_desarrollado_personaje(ghostwire_tokyo, tango_gameworks, akito_izuki).
+mundo_abierto_japones_desarrollado_personaje(forspoken, luminous_productions, frey_holland).
+mundo_abierto_japones_desarrollado_personaje(rise_of_the_ronin, team_ninja, hoja_velada).
+mundo_abierto_japones_desarrollado_personaje(sand_land, ilca, beelzebub).
+mundo_abierto_japones_desarrollado_personaje(steambot_chronicles, irem, vanilla_beans).
+mundo_abierto_japones_desarrollado_personaje(mizzurna_falls, human_entertainment, matthew_williams).
+mundo_abierto_japones_desarrollado_personaje(the_good_life, white_owls, naomi_hayward).
+mundo_abierto_japones_desarrollado_personaje(natsu_mon_20th_century_summer_kid, toybox, satoru).
+mundo_abierto_japones_desarrollado_personaje(doshin_the_giant, param, doshin).
+mundo_abierto_japones_desarrollado_personaje(captain_rainbow, skip_ltd, nick).
+mundo_abierto_japones_desarrollado_personaje(one_piece_world_seeker, ganbarion, monkey_d_luffy).
+mundo_abierto_japones_desarrollado_personaje(fist_of_the_north_star_lost_paradise, ryu_ga_gotoku_studio, kenshiro).
+mundo_abierto_japones_desarrollado_personaje(dragon_ball_z_kakarot, cyberconnect2, son_goku).
+mundo_abierto_japones_desarrollado_personaje(golvellius_valley_of_doom, compile, kelesis).
+
 % 15 Hechos (juegos de mundo abierto coreanos con su desarrolladora y personaje principal)
 % mundo_abierto_coreano_desarrolladora_personaje(Nombre del juego, desarrolladora, personaje principal)
 mundo_abierto_coreano_desarrolladora_personaje(crimson_desert, pearl_abyss, kliff).
@@ -78,6 +77,14 @@ mundo_abierto_coreano_desarrolladora_personaje(mir4, wemade_next, guerrero_de_mi
 mundo_abierto_coreano_desarrolladora_personaje(night_crows, madngine, cuervo_nocturno).
 mundo_abierto_coreano_desarrolladora_personaje(chrono_odyssey, chrono_studio, portador_del_cronotector).
 mundo_abierto_coreano_desarrolladora_personaje(inzoi, inzoi_studio, pasante_de_ar_company).
+
+% (juegos de mundo abierto mexicanos con su desarrolladora y personaje principal)
+% 5 mundo_abierto_mexicano_desarrolladora_personaje(Nombre juego,, desarrolladora, personaje principal).
+mundo_abierto_mexicano_desarrolladora_personaje(aztech_forgotten_gods, lienzo, achtli).
+mundo_abierto_mexicano_desarrolladora_personaje(mulaka, lienzo, sukuruame_mulaka).
+mundo_abierto_mexicano_desarrolladora_personaje(chilangazo, jontheflame, policia_sin_nombre).
+mundo_abierto_mexicano_desarrolladora_personaje(neo_city_riders, mecha_studios, rick).
+mundo_abierto_mexicano_desarrolladora_personaje(mictlan_an_ancient_mythical_tale, meta_studios_creative_agency, ik).
 
 % 8 Hechos (saga gears of war con su fecha de lanzamiento y personaje antagonista principal)
 % saga_gears_of_war_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)
@@ -338,3 +345,13 @@ saga_mk_lanzamiento_villano(mortal_kombat_2011, abril_19_2011, shao_kahn).
 saga_mk_lanzamiento_villano(mortal_kombat_x, abril_14_2015, shinnok).
 saga_mk_lanzamiento_villano(mortal_kombat_11, abril_23_2019, kronika).
 saga_mk_lanzamiento_villano(mortal_kombat_1, septiembre_19_2023, titan_shang_tsung).
+
+% Hechos (coleccion de fifa con su año de lanzamiento, cantidad de equipos seleccionables, precio)
+% coleccion_fifa_lanzamiento_equipos(nombre juego, año de lanzamiento, cantidad equipos, precio en pesos aproximado de su lanzamiento).
+coleccion_fifa_lanzamiento_equipos(fifa_international_soccer, 1993, equipos_49, 500).
+coleccion_fifa_lanzamiento_equipos(fifa_soccer_95, 1994, equipos_200, 550).
+coleccion_fifa_lanzamiento_equipos(fifa_soccer_96, 1995, equipos_230, 600).
+coleccion_fifa_lanzamiento_equipos(fifa_97, 1996, equipos_250, 650).
+coleccion_fifa_lanzamiento_equipos(fifa_road_to_world_cup_98, 1997, equipos_360, 700).
+coleccion_fifa_lanzamiento_equipos(fifa_99, 1998, equipos_290, 799).
+coleccion_fifa_lanzamiento_equipos(fifa_2000, 1999, equipos_330, 800).
