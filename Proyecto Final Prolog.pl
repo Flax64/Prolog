@@ -454,6 +454,29 @@ saga_amnesia_lanzamiento_villano(amnesia_the_bunker, junio_6, 2023, la_bestia).
 saga_the_evil_within_lanzamiento_villano(the_evil_within_1, octubre_14, 2014, ruvik).
 saga_the_evil_within_lanzamiento_villano(the_evil_within_2, octubre_13, 2017, stefano_valentini).
 
+/* 4 Hechos (saga little nightmares con su fecha de lanzamiento y personaje antagonista principal)
+    saga_little_nightmares_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_little_nightmares_lanzamiento_villano(little_nightmares_1, abril_28, 2017, la_dama).
+saga_little_nightmares_lanzamiento_villano(very_little_nightmares, mayo_30, 2019, la_pretendiente).
+saga_little_nightmares_lanzamiento_villano(little_nightmares_2, febrero_11, 2021, el_hombre_delgado).
+saga_little_nightmares_lanzamiento_villano(little_nightmares_3, octubre_10, 2025, el_hipnotizador).
+
+/* 13 Hechos (saga five nights at freddys con su fecha de lanzamiento y personaje antagonista principal)
+    saga_fnaf_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_fnaf_lanzamiento_villano(five_nights_at_freddys_1, agosto_8, 2014, freddy_fazbear).
+saga_fnaf_lanzamiento_villano(five_nights_at_freddys_2, noviembre_10, 2014, the_puppet).
+saga_fnaf_lanzamiento_villano(five_nights_at_freddys_3, marzo_2, 2015, springtrap).
+saga_fnaf_lanzamiento_villano(five_nights_at_freddys_4, julio_23, 2015, nightmare_fredbear).
+saga_fnaf_lanzamiento_villano(fnaf_sister_location, octubre_7, 2016, circus_baby).
+saga_fnaf_lanzamiento_villano(freddy_fazbears_pizzeria_simulator, diciembre_4, 2017, scraptrap).
+saga_fnaf_lanzamiento_villano(ultimate_custom_night, junio_27, 2018, golden_freddy).
+saga_fnaf_lanzamiento_villano(fnaf_help_wanted, mayo_28, 2019, glitchtrap).
+saga_fnaf_lanzamiento_villano(fnaf_security_breach, diciembre_16, 2021, vanny).
+saga_fnaf_lanzamiento_villano(fnaf_security_breach_ruin, julio_25, 2023, the_mimic).
+saga_fnaf_lanzamiento_villano(fnaf_help_wanted_2, diciembre_14, 2023, glitchtrap).
+saga_fnaf_lanzamiento_villano(fnaf_into_the_pit, agosto_7, 2024, el_conejo_amarillo).
+saga_fnaf_lanzamiento_villano(fnaf_secret_of_the_mimic, junio_13, 2025, the_mimic).
+
 /* Hechos (coleccion de fifa con su año de lanzamiento, cantidad de equipos seleccionables, precio)
     coleccion_fifa_lanzamiento_equipos(nombre juego, año de lanzamiento, cantidad equipos, precio en pesos aproximado de su lanzamiento)*/
 coleccion_fifa_lanzamiento_equipos(fifa_international_soccer, 1993, equipos_49, 500).

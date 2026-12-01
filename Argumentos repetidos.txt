@@ -1,6 +1,6 @@
-Total de hechos: 402
+Total de hechos: 419
 
-Predicados (41):
+Predicados (43):
 coleccion_fifa_lanzamiento_equipos - 30
 saga_mario_bros_lanzamiento_villano - 22
 saga_zelda_lanzamiento_villano - 21
@@ -13,6 +13,7 @@ rpg_coreano_desarrolladora_personaje - 15
 saga_cod_lanzamiento_villano - 15
 saga_resident_evil_lanzamiento_villano - 15
 saga_assassins_creed_lanzamiento_villano - 14
+saga_fnaf_lanzamiento_villano - 13
 saga_metroid_lanzamiento_villano - 13
 saga_silent_hill_lanzamiento_villano - 13
 saga_mk_lanzamiento_villano - 12
@@ -32,6 +33,7 @@ saga_batman_arkham_lanzamiento_villano - 5
 saga_fatal_frame_lanzamiento_villano - 5
 saga_amnesia_lanzamiento_villano - 4
 saga_dead_space_lanzamiento_villano - 4
+saga_little_nightmares_lanzamiento_villano - 4
 terror_survival_chino_desarrolladora_personaje - 4
 terror_survival_colomb_desarrolladora_personaje - 4
 terror_survival_mexicano_desarrolladora_personaje - 4
@@ -43,13 +45,13 @@ terror_survival_eu_desarrolladora_personaje - 3
 saga_horizon_lanzamiento_villano - 2
 saga_the_evil_within_lanzamiento_villano - 2
 
-Argumentos repetidos (124):
+Argumentos repetidos (127):
 2013 - 17
+2017 - 17
 bowser - 16
-2017 - 15
+2023 - 15
 2011 - 14
 2004 - 13
-2023 - 13
 2001 - 12
 2009 - 12
 2012 - 12
@@ -57,21 +59,21 @@ bowser - 16
 2007 - 11
 2008 - 11
 2010 - 11
+2014 - 11
+2015 - 11
 2020 - 11
 2002 - 10
-2014 - 9
-2015 - 9
-2016 - 8
-2021 - 8
-2024 - 8
+2021 - 10
+2016 - 9
+2024 - 9
+2019 - 8
 2005 - 7
+2025 - 7
 1998 - 6
-2019 - 6
+2018 - 6
 2022 - 6
 1996 - 5
 2003 - 5
-2018 - 5
-2025 - 5
 noviembre_15 - 5
 noviembre_18 - 5
 noviembre_21 - 5
@@ -84,6 +86,7 @@ dr_eggman - 4
 ganondorf - 4
 junio_23 - 4
 noviembre_1 - 4
+noviembre_10 - 4
 noviembre_13 - 4
 noviembre_17 - 4
 octubre_25 - 4
@@ -91,11 +94,11 @@ octubre_25 - 4
 1991 - 3
 1992 - 3
 1999 - 3
+abril_28 - 3
 albert_wesker - 3
 febrero_27 - 3
 marzo_22 - 3
 mother_brain - 3
-noviembre_10 - 3
 noviembre_11 - 3
 noviembre_12 - 3
 noviembre_16 - 3
@@ -117,7 +120,6 @@ vaati - 3
 1989 - 2
 1990 - 2
 1997 - 2
-abril_28 - 2
 black_doom - 2
 capcom - 2
 coronel_volgin - 2
@@ -129,6 +131,7 @@ febrero_21 - 2
 febrero_23 - 2
 ganbarion - 2
 ganon - 2
+glitchtrap - 2
 irem - 2
 joker - 2
 julio_28 - 2
@@ -153,6 +156,7 @@ octubre_14 - 2
 octubre_23 - 2
 octubre_30 - 2
 octubre_5 - 2
+octubre_7 - 2
 octubre_9 - 2
 osmund_saddler - 2
 pearl_abyss - 2
@@ -164,6 +168,7 @@ septiembre_25 - 2
 shinnok - 2
 skull_face - 2
 steambot_chronicles - 2
+the_mimic - 2
 vanilla_beans - 2
 vladimir_makarov - 2
 xbox_wireless_controller - 2
