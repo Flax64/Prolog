@@ -380,7 +380,7 @@ coleccion_fifa_lanzamiento_equipos(fifa_22, 2021, equipos_730, 1499).
 coleccion_fifa_lanzamiento_equipos(fifa_23, 2022, equipos_745, 1599).
 
 % 18 Hechos (consolas de Nintendo con su año de lanzamiento y control con el que venia)
-% consola_nintendo_lanzamiento_control(nombre_consola, año, nombre_control)
+% consola_nintendo_lanzamiento_control(nombre de la consola, año, nombre_control)
 consola_nintendo_lanzamiento_control(color_tv_game, 1977, diales_giratorios_integrados).
 consola_nintendo_lanzamiento_control(game_and_watch, 1980, cruceta_y_botones_integrados).
 consola_nintendo_lanzamiento_control(famicom_nes, 1983, nes_controller).
@@ -401,7 +401,7 @@ consola_nintendo_lanzamiento_control(nintendo_switch, 2017, joy_con).
 consola_nintendo_lanzamiento_control(nintendo_switch_2, 2025, joy_con_2).
 
 % 9 Hechos (consolas de PlayStation de Sony con su año de lanzamiento y control con el que venia)
-% consola_playstation_lanzamiento_control(nombre_consola, año, nombre_control)
+% consola_playstation_lanzamiento_control(nombre de la consola, año en que salio, nombre control)
 consola_playstation_lanzamiento_control(playstation_1, 1994, playstation_controller_y_dualshock).
 consola_playstation_lanzamiento_control(playstation_2, 2000, dualshock_2).
 consola_playstation_lanzamiento_control(playstation_portable_psp, 2004, stick_analogico_nub_y_botones_psp).
@@ -413,7 +413,7 @@ consola_playstation_lanzamiento_control(playstation_portal, 2023, controles_dual
 consola_playstation_lanzamiento_control(playstation_5_pro, 2024, dualsense).
 
 % 8 Hechos (consolas de Xbox de Microsoft con su año de lanzamiento y control con el que venia)
-% consola_xbox_lanzamiento_control(nombre_consola, año, nombre_control)
+% consola_xbox_lanzamiento_control(nombre de la consola, año lanzamiento, nombre control)
 consola_xbox_lanzamiento_control(xbox_original, 2001, mando_the_duke_y_controller_s).
 consola_xbox_lanzamiento_control(xbox_360, 2005, xbox_360_wireless_controller).
 consola_xbox_lanzamiento_control(xbox_one, 2013, xbox_one_wireless_controller_y_kinect_2).
