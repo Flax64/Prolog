@@ -4,19 +4,76 @@ const path = require('path');
 const archivoEntrada = path.join(__dirname, 'Proyecto Final Prolog.pl');
 const archivoSalida = path.join(__dirname, 'Argumentos repetidos.txt');
 
+function eliminarComentarios(texto) {
+  let resultado = '';
+  let i = 0;
+  const len = texto.length;
+
+  while (i < len) {
+    const c = texto[i];
+    const sig = texto[i + 1];
+
+    // Comentario de bloque /* ... */
+    if (c === '/' && sig === '*') {
+      i += 2;
+      while (i < len && !(texto[i] === '*' && texto[i + 1] === '/')) {
+        if (texto[i] === '\n') resultado += '\n';
+        i++;
+      }
+      if (i < len) i += 2;
+      continue;
+    }
+
+    // Comentario de línea % ...
+    if (c === '%') {
+      while (i < len && texto[i] !== '\n') {
+        i++;
+      }
+      continue;
+    }
+
+    // Preservar cadenas entre comillas simples o dobles
+    if (c === "'" || c === '"') {
+      const comilla = c;
+      resultado += c;
+      i++;
+      while (i < len) {
+        if (texto[i] === '\\' && i + 1 < len) {
+          resultado += texto[i] + texto[i + 1];
+          i += 2;
+          continue;
+        }
+        resultado += texto[i];
+        if (texto[i] === comilla) {
+          i++;
+          break;
+        }
+        i++;
+      }
+      continue;
+    }
+
+    resultado += c;
+    i++;
+  }
+
+  return resultado;
+}
+
 const contenido = fs.readFileSync(archivoEntrada, 'utf-8');
-const lineas = contenido.split(/\r?\n/);
+const contenidoSinComentarios = eliminarComentarios(contenido);
+const lineas = contenidoSinComentarios.split(/\r?\n/);
 
 let totalHechos = 0;
 const conteoPredicados = new Map();
 const conteoArgumentos = new Map();
 const lineasNoReconocidas = [];
 
-const regexHecho = /^([a-zA-Z0-9_]+)\((.+)\)\.(?:\s*%.*)?$/;
+const regexHecho = /^([a-zA-Z0-9_]+)\((.+)\)\.$/;
 
 lineas.forEach((lineaCruda, indice) => {
   const linea = lineaCruda.trim();
-  if (!linea || linea.startsWith('%')) return;
+  if (!linea) return;
 
   const coincidencia = linea.match(regexHecho);
   if (!coincidencia) {

@@ -88,6 +88,52 @@ mundo_abierto_mexicano_desarrolladora_personaje(chilangazo, jontheflame, policia
 mundo_abierto_mexicano_desarrolladora_personaje(neo_city_riders, mecha_studios, rick).
 mundo_abierto_mexicano_desarrolladora_personaje(mictlan_an_ancient_mythical_tale, meta_studios_creative_agency, ik).
 
+/* JUEGOS TERROR SURVIVAL*/
+/* (juegos de terror survival japoneses)
+    terror_survival_japones_desarrolladora_personaje(nombre, desarrolladora, protagonista o personaje principal)*/
+terror_survival_japones_desarrolladora_personaje(sweet_home, capcom, kazuo_hoshino).
+terror_survival_japones_desarrolladora_personaje(carrier, jaleco, jack_ingles).
+terror_survival_japones_desarrolladora_personaje(illbleed, crazy_games, eriko_christy).
+terror_survival_japones_desarrolladora_personaje(kuon, fromsoftware, utsuki_y_sakuya).
+terror_survival_japones_desarrolladora_personaje(haunting_ground, capcom, fiona_belli).
+terror_survival_japones_desarrolladora_personaje(rule_of_rose, punchline, jennifer).
+terror_survival_japones_desarrolladora_personaje(calling, hudson_soft, rin_kagura).
+terror_survival_japones_desarrolladora_personaje(nightcry, nude_maker, monica_flores).
+terror_survival_japones_desarrolladora_personaje(hollow_cocoon, nayuta_studio, minato_jinba).
+
+/* (juegos de terror survival mexicanos)
+    terror_survival_mexicano_desarrolladora_personaje */
+terror_survival_mexicano_desarrolladora_personaje(dark_tales_from_mexico_prelude, bitall_force, alma_guerrero).
+terror_survival_mexicano_desarrolladora_personaje(the_overlap, octavio_romo, sobreviviente_personalizable).
+terror_survival_mexicano_desarrolladora_personaje(hapervil, brian_camacho, protagonista_anonimo).
+terror_survival_mexicano_desarrolladora_personaje(blacknoise, yamir_rogriguez, protagonista_anonimo).
+
+/* (juegos de terror survival coreanos)
+    terror_survival_coreano_desarrolladora_personaje */
+terror_survival_coreano_desarrolladora_personaje(mystic_nights, n_log_soft, shinji).
+terror_survival_coreano_desarrolladora_personaje(kwaidan, gudako_team, yuka).
+terror_survival_coreano_desarrolladora_personaje(the_bridge_curse_road_to_salvation, malformation_games, seo_yeon).
+
+/* (juegos de terror survival colombianos)
+    terror_survival_colomb_desarrolladora_personaje(nombre juego, desarrollador, protagonista)*/
+terror_survival_colomb_desarrolladora_personaje(vultures_scavangers_of_death, team_vultures, unidad_tactica_vultures).
+terror_survival_colomb_desarrolladora_personaje(the_dinner, goat_studios, dunner).
+terror_survival_colomb_desarrolladora_personaje(dreamers_a_dark_tale, darkest_dream_studio, protagonista_infantil).
+terror_survival_colomb_desarrolladora_personaje(crying_is_not_enough, storyline_team, jacob_helten).
+
+/* (juegos de terror surv estadounidenses (eu))
+    terror_survival_eu_desarrolladora_personaje(nombre, desarr, protagonista) */
+terror_survival_eu_desarrolladora_personaje(sanitarium, dreamforge_intertainment, max_laughton).
+terror_survival_eu_desarrolladora_personaje(extermination, deep_space, dennis_riley).
+terror_survival_eu_desarrolladora_personaje(faith_the_unholy_trinity, airdorf_games, john_ward).
+
+/* (juegos de ts chinos)
+    terror_survival_chino_desarrolladora_personaje(nombre, desarr, prota)*/
+terror_survival_chino_desarrolladora_personaje(sevendays_salvation, dingoo_games, ken).
+terror_survival_chino_desarrolladora_personaje(fireworks, shiying_studio, lin_lixun).
+terror_survival_chino_desarrolladora_personaje(the_killing_antidote, metalhead_games, jodi).
+terror_survival_chino_desarrolladora_personaje(karma_the_dark_world, pollard_studio, daniel_mcgovern).
+
 
 /* SAGAS */
 /* 8 Hechos (saga gears of war con su fecha de lanzamiento y personaje antagonista principal)
@@ -283,72 +329,82 @@ saga_batman_arkham_lanzamiento_villano(batman_arkham_origins, octubre_25, 2013, 
 saga_batman_arkham_lanzamiento_villano(batman_arkham_knight, junio_23, 2015, espantapajaros).
 saga_batman_arkham_lanzamiento_villano(batman_arkham_shadow, octubre_21, 2024, rey_rata).
 
-/* 20 Hechos (saga sonic con fecha unificada y personaje antagonista principal)
-    saga_sonic_lanzamiento_villano(Nombre del juego, mes_dia_anio, personaje antagonista principal)*/
-saga_sonic_lanzamiento_villano(sonic_the_hedgehog_1, junio_23_1991, dr_eggman).
-saga_sonic_lanzamiento_villano(sonic_the_hedgehog_2, noviembre_21_1992, dr_eggman).
-saga_sonic_lanzamiento_villano(sonic_cd, septiembre_23_1993, metal_sonic).
-saga_sonic_lanzamiento_villano(sonic_3_and_knuckles, octubre_18_1994, dr_eggman).
-saga_sonic_lanzamiento_villano(sonic_adventure, diciembre_23_1998, chaos).
-saga_sonic_lanzamiento_villano(sonic_adventure_2, junio_19_2001, biolizard).
-saga_sonic_lanzamiento_villano(sonic_heroes, diciembre_30_2003, metal_overlord).
-saga_sonic_lanzamiento_villano(shadow_the_hedgehog, noviembre_15_2005, black_doom).
-saga_sonic_lanzamiento_villano(sonic_the_hedgehog_2006, noviembre_14_2006, solaris).
-saga_sonic_lanzamiento_villano(sonic_and_the_secret_rings, febrero_20_2007, erazor_djinn).
-saga_sonic_lanzamiento_villano(sonic_unleashed, noviembre_18_2008, dark_gaia).
-saga_sonic_lanzamiento_villano(sonic_and_the_black_knight, marzo_3_2009, merlina).
-saga_sonic_lanzamiento_villano(sonic_colors, noviembre_11_2010, dr_eggman).
-saga_sonic_lanzamiento_villano(sonic_generations, noviembre_1_2011, time_eater).
-saga_sonic_lanzamiento_villano(sonic_lost_world, octubre_18_2013, zavok).
-saga_sonic_lanzamiento_villano(sonic_mania, agosto_15_2017, heavy_king).
-saga_sonic_lanzamiento_villano(sonic_forces, noviembre_7_2017, infinite).
-saga_sonic_lanzamiento_villano(sonic_frontiers, noviembre_8_2022, the_end).
-saga_sonic_lanzamiento_villano(sonic_superstars, octubre_17_2023, fang_the_hunter).
-saga_sonic_lanzamiento_villano(sonic_x_shadow_generations, octubre_25_2024, black_doom).
+/* 20 Hechos (saga sonic con su fecha de lanzamiento y personaje antagonista principal)
+    saga_sonic_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_sonic_lanzamiento_villano(sonic_the_hedgehog_1, junio_23, 1991, dr_eggman).
+saga_sonic_lanzamiento_villano(sonic_the_hedgehog_2, noviembre_21, 1992, dr_eggman).
+saga_sonic_lanzamiento_villano(sonic_cd, septiembre_23, 1993, metal_sonic).
+saga_sonic_lanzamiento_villano(sonic_3_and_knuckles, octubre_18, 1994, dr_eggman).
+saga_sonic_lanzamiento_villano(sonic_adventure, diciembre_23, 1998, chaos).
+saga_sonic_lanzamiento_villano(sonic_adventure_2, junio_19, 2001, biolizard).
+saga_sonic_lanzamiento_villano(sonic_heroes, diciembre_30, 2003, metal_overlord).
+saga_sonic_lanzamiento_villano(shadow_the_hedgehog, noviembre_15, 2005, black_doom).
+saga_sonic_lanzamiento_villano(sonic_the_hedgehog_2006, noviembre_14, 2006, solaris).
+saga_sonic_lanzamiento_villano(sonic_and_the_secret_rings, febrero_20, 2007, erazor_djinn).
+saga_sonic_lanzamiento_villano(sonic_unleashed, noviembre_18, 2008, dark_gaia).
+saga_sonic_lanzamiento_villano(sonic_and_the_black_knight, marzo_3, 2009, merlina).
+saga_sonic_lanzamiento_villano(sonic_colors, noviembre_11, 2010, dr_eggman).
+saga_sonic_lanzamiento_villano(sonic_generations, noviembre_1, 2011, time_eater).
+saga_sonic_lanzamiento_villano(sonic_lost_world, octubre_18, 2013, zavok).
+saga_sonic_lanzamiento_villano(sonic_mania, agosto_15, 2017, heavy_king).
+saga_sonic_lanzamiento_villano(sonic_forces, noviembre_7, 2017, infinite).
+saga_sonic_lanzamiento_villano(sonic_frontiers, noviembre_8, 2022, the_end).
+saga_sonic_lanzamiento_villano(sonic_superstars, octubre_17, 2023, fang_the_hunter).
+saga_sonic_lanzamiento_villano(sonic_x_shadow_generations, octubre_25, 2024, black_doom).
 
-/* 10 Hechos (saga metal gear solid con fecha unificada y personaje antagonista principal)
-    saga_mgs_lanzamiento_villano(Nombre del juego, mes_dia_anio, personaje antagonista principal)*/
-saga_mgs_lanzamiento_villano(metal_gear_solid, septiembre_3_1998, liquid_snake).
-saga_mgs_lanzamiento_villano(metal_gear_solid_2_sons_of_liberty, noviembre_13_2001, solidus_snake).
-saga_mgs_lanzamiento_villano(metal_gear_solid_3_snake_eater, noviembre_17_2004, coronel_volgin).
-saga_mgs_lanzamiento_villano(metal_gear_solid_portable_ops, diciembre_5_2006, gene).
-saga_mgs_lanzamiento_villano(metal_gear_solid_4_guns_of_the_patriots, junio_12_2008, liquid_ocelot).
-saga_mgs_lanzamiento_villano(metal_gear_solid_peace_walker, abril_28_2010, hot_coldman).
-saga_mgs_lanzamiento_villano(metal_gear_rising_revengeance, febrero_19_2013, senador_armstrong).
-saga_mgs_lanzamiento_villano(metal_gear_solid_v_ground_zeroes, marzo_18_2014, skull_face).
-saga_mgs_lanzamiento_villano(metal_gear_solid_v_the_phantom_pain, septiembre_1_2015, skull_face).
-saga_mgs_lanzamiento_villano(metal_gear_solid_delta_snake_eater, agosto_28_2025, coronel_volgin).
+/* 10 Hechos (saga metal gear solid con su fecha de lanzamiento y personaje antagonista principal)
+    saga_mgs_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_mgs_lanzamiento_villano(metal_gear_solid, septiembre_3, 1998, liquid_snake).
+saga_mgs_lanzamiento_villano(metal_gear_solid_2_sons_of_liberty, noviembre_13, 2001, solidus_snake).
+saga_mgs_lanzamiento_villano(metal_gear_solid_3_snake_eater, noviembre_17, 2004, coronel_volgin).
+saga_mgs_lanzamiento_villano(metal_gear_solid_portable_ops, diciembre_5, 2006, gene).
+saga_mgs_lanzamiento_villano(metal_gear_solid_4_guns_of_the_patriots, junio_12, 2008, liquid_ocelot).
+saga_mgs_lanzamiento_villano(metal_gear_solid_peace_walker, abril_28, 2010, hot_coldman).
+saga_mgs_lanzamiento_villano(metal_gear_rising_revengeance, febrero_19, 2013, senador_armstrong).
+saga_mgs_lanzamiento_villano(metal_gear_solid_v_ground_zeroes, marzo_18, 2014, skull_face).
+saga_mgs_lanzamiento_villano(metal_gear_solid_v_the_phantom_pain, septiembre_1, 2015, skull_face).
+saga_mgs_lanzamiento_villano(metal_gear_solid_delta_snake_eater, agosto_28, 2025, coronel_volgin).
 
-/* 13 Hechos (saga metroid con fecha unificada y personaje antagonista principal)
-    saga_metroid_lanzamiento_villano(Nombre del juego, mes_dia_anio, personaje antagonista principal)*/
-saga_metroid_lanzamiento_villano(metroid, agosto_6_1986, mother_brain).
-saga_metroid_lanzamiento_villano(metroid_ii_return_of_samus, noviembre_1_1991, reina_metroid).
-saga_metroid_lanzamiento_villano(super_metroid, marzo_19_1994, mother_brain).
-saga_metroid_lanzamiento_villano(metroid_fusion, noviembre_17_2002, sa_x).
-saga_metroid_lanzamiento_villano(metroid_prime, noviembre_17_2002, meta_ridley).
-saga_metroid_lanzamiento_villano(metroid_zero_mission, febrero_9_2004, mother_brain).
-saga_metroid_lanzamiento_villano(metroid_prime_2_echoes, noviembre_15_2004, emperador_ing).
-saga_metroid_lanzamiento_villano(metroid_prime_hunters, marzo_20_2006, gorea).
-saga_metroid_lanzamiento_villano(metroid_prime_3_corruption, agosto_27_2007, dark_samus).
-saga_metroid_lanzamiento_villano(metroid_other_m, agosto_31_2010, melissa_bergman).
-saga_metroid_lanzamiento_villano(metroid_samus_returns, septiembre_15_2017, proteus_ridley).
-saga_metroid_lanzamiento_villano(metroid_dread, octubre_8_2021, raven_beak).
-saga_metroid_lanzamiento_villano(metroid_prime_remastered, febrero_8_2023, meta_ridley).
+/* 13 Hechos (saga metroid con su fecha de lanzamiento y personaje antagonista principal)
+    saga_metroid_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_metroid_lanzamiento_villano(metroid, agosto_6, 1986, mother_brain).
+saga_metroid_lanzamiento_villano(metroid_ii_return_of_samus, noviembre_1, 1991, reina_metroid).
+saga_metroid_lanzamiento_villano(super_metroid, marzo_19, 1994, mother_brain).
+saga_metroid_lanzamiento_villano(metroid_fusion, noviembre_17, 2002, sa_x).
+saga_metroid_lanzamiento_villano(metroid_prime, noviembre_17, 2002, meta_ridley).
+saga_metroid_lanzamiento_villano(metroid_zero_mission, febrero_9, 2004, mother_brain).
+saga_metroid_lanzamiento_villano(metroid_prime_2_echoes, noviembre_15, 2004, emperador_ing).
+saga_metroid_lanzamiento_villano(metroid_prime_hunters, marzo_20, 2006, gorea).
+saga_metroid_lanzamiento_villano(metroid_prime_3_corruption, agosto_27, 2007, dark_samus).
+saga_metroid_lanzamiento_villano(metroid_other_m, agosto_31, 2010, melissa_bergman).
+saga_metroid_lanzamiento_villano(metroid_samus_returns, septiembre_15, 2017, proteus_ridley).
+saga_metroid_lanzamiento_villano(metroid_dread, octubre_8, 2021, raven_beak).
+saga_metroid_lanzamiento_villano(metroid_prime_remastered, febrero_8, 2023, meta_ridley).
 
-/* 12 Hechos (saga mortal kombat con fecha unificada y personaje antagonista principal)
-    saga_mk_lanzamiento_villano(Nombre del juego, mes_dia_anio, personaje antagonista principal)*/
-saga_mk_lanzamiento_villano(mortal_kombat_1992, octubre_8_1992, shang_tsung).
-saga_mk_lanzamiento_villano(mortal_kombat_ii, junio_25_1993, shao_kahn).
-saga_mk_lanzamiento_villano(mortal_kombat_3, abril_15_1995, shao_kahn).
-saga_mk_lanzamiento_villano(mortal_kombat_4, octubre_15_1997, shinnok).
-saga_mk_lanzamiento_villano(mortal_kombat_deadly_alliance, noviembre_16_2002, quan_chi).
-saga_mk_lanzamiento_villano(mortal_kombat_deception, octubre_4_2004, onaga).
-saga_mk_lanzamiento_villano(mortal_kombat_armageddon, octubre_9_2006, blaze).
-saga_mk_lanzamiento_villano(mortal_kombat_vs_dc_universe, noviembre_16_2008, dark_kahn).
-saga_mk_lanzamiento_villano(mortal_kombat_2011, abril_19_2011, shao_kahn).
-saga_mk_lanzamiento_villano(mortal_kombat_x, abril_14_2015, shinnok).
-saga_mk_lanzamiento_villano(mortal_kombat_11, abril_23_2019, kronika).
-saga_mk_lanzamiento_villano(mortal_kombat_1, septiembre_19_2023, titan_shang_tsung).
+/* 12 Hechos (saga mortal kombat con su fecha de lanzamiento y personaje antagonista principal)
+    saga_mk_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_mk_lanzamiento_villano(mortal_kombat_1992, octubre_8, 1992, shang_tsung).
+saga_mk_lanzamiento_villano(mortal_kombat_ii, junio_25, 1993, shao_kahn).
+saga_mk_lanzamiento_villano(mortal_kombat_3, abril_15, 1995, shao_kahn).
+saga_mk_lanzamiento_villano(mortal_kombat_4, octubre_15, 1997, shinnok).
+saga_mk_lanzamiento_villano(mortal_kombat_deadly_alliance, noviembre_16, 2002, quan_chi).
+saga_mk_lanzamiento_villano(mortal_kombat_deception, octubre_4, 2004, onaga).
+saga_mk_lanzamiento_villano(mortal_kombat_armageddon, octubre_9, 2006, blaze).
+saga_mk_lanzamiento_villano(mortal_kombat_vs_dc_universe, noviembre_16, 2008, dark_kahn).
+saga_mk_lanzamiento_villano(mortal_kombat_2011, abril_19, 2011, shao_kahn).
+saga_mk_lanzamiento_villano(mortal_kombat_x, abril_14, 2015, shinnok).
+saga_mk_lanzamiento_villano(mortal_kombat_11, abril_23, 2019, kronika).
+saga_mk_lanzamiento_villano(mortal_kombat_1, septiembre_19, 2023, titan_shang_tsung).
+
+/* Hechos (saga de the dark pictures anthology - darkpictanth con su fecha de lanzamiento y personaje antagonista principal)
+    saga_darkpictanth_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_darkpictanth_lanzamiento_villano(man_of_medan, agosto_30, 2019, olson).
+saga_darkpictanth_lanzamiento_villano(little_hope, octubre_30, 2020, reverendo_simon_carver).
+saga_darkpictanth_lanzamiento_villano(house_of_ashes, octubre_22, 2021, balathu_y_kurum).
+saga_darkpictanth_lanzamiento_villano(the_devil_in_me, noviembre_18, 2022, granthem_dumet).
+saga_darkpictanth_lanzamiento_villano(switchback_vr, marzo_16, 2023, belial).
+saga_darkpictanth_lanzamiento_villano(directive_8020, mayo_12, 2026, organismo_alienigena_cambiaformas).
+
 
 /* Hechos (coleccion de fifa con su año de lanzamiento, cantidad de equipos seleccionables, precio)
     coleccion_fifa_lanzamiento_equipos(nombre juego, año de lanzamiento, cantidad equipos, precio en pesos aproximado de su lanzamiento)*/
@@ -383,6 +439,8 @@ coleccion_fifa_lanzamiento_equipos(fifa_21, 2020, equipos_725, 1399).
 coleccion_fifa_lanzamiento_equipos(fifa_22, 2021, equipos_730, 1499).
 coleccion_fifa_lanzamiento_equipos(fifa_23, 2022, equipos_745, 1599).
 
+
+/*CONSOLAS*/
 /* 18 Hechos (consolas de Nintendo con su año de lanzamiento y control con el que venia)
     consola_nintendo_lanzamiento_control(nombre de la consola, año, nombre_control)*/
 consola_nintendo_lanzamiento_control(color_tv_game, 1977, diales_giratorios_integrados).
