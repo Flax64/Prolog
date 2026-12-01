@@ -517,6 +517,33 @@ saga_parasite_eve_lanzamiento_villano(parasite_eve_1, marzo_29, 1998, eve).
 saga_parasite_eve_lanzamiento_villano(parasite_eve_2, diciembre_16, 1999, numero_9).
 saga_parasite_eve_lanzamiento_villano(the_3rd_birthday, diciembre_22, 2010, hyde_bohr).
 
+/* 2 Hechos (saga obscure con su fecha de lanzamiento y personaje antagonista principal)
+    saga_obscure_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_obscure_lanzamiento_villano(obscure_1, octubre_1, 2004, leonard_friedman).
+saga_obscure_lanzamiento_villano(obscure_2, septiembre_7, 2007, jedidiah).
+
+/* 2 Hechos (saga the suffering con su fecha de lanzamiento y personaje antagonista principal)
+    saga_the_suffering_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_the_suffering_lanzamiento_villano(the_suffering_1, marzo_9, 2004, dr_killjoy).
+saga_the_suffering_lanzamiento_villano(the_suffering_ties_that_bind, septiembre_26, 2005, blackmore).
+
+/* 2 Hechos (saga condemned con su fecha de lanzamiento y personaje antagonista principal)
+    saga_condemned_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_condemned_lanzamiento_villano(condemned_criminal_origins, noviembre_22, 2005, serial_killer_x).
+saga_condemned_lanzamiento_villano(condemned_2_bloodshot, marzo_11, 2008, la_oro).
+
+/* 3 Hechos (saga fear effect con su fecha de lanzamiento y personaje antagonista principal)
+    saga_fear_effect_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_fear_effect_lanzamiento_villano(fear_effect_1, enero_31, 2000, lam).
+saga_fear_effect_lanzamiento_villano(fear_effect_2_retro_helix, febrero_21, 2001, jin).
+saga_fear_effect_lanzamiento_villano(fear_effect_sedna, marzo_6, 2018, sedna).
+
+/* 3 Hechos (saga echo night con su fecha de lanzamiento y personaje antagonista principal)
+    saga_echo_night_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_echo_night_lanzamiento_villano(echo_night_1, agosto_13, 1998, william_rockwell).
+saga_echo_night_lanzamiento_villano(echo_night_2_the_lord_of_nightmares, agosto_5, 1999, christina).
+saga_echo_night_lanzamiento_villano(echo_night_beyond, enero_22, 2004, espectro_del_anillo_maldito).
+
 /* Hechos (coleccion de fifa con su año de lanzamiento, cantidad de equipos seleccionables, precio)
     coleccion_fifa_lanzamiento_equipos(nombre juego, año de lanzamiento, cantidad equipos, precio en pesos aproximado de su lanzamiento)*/
 coleccion_fifa_lanzamiento_equipos(fifa_international_soccer, 1993, equipos_49, 500).
