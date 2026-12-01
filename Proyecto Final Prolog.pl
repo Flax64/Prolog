@@ -405,6 +405,22 @@ saga_darkpictanth_lanzamiento_villano(the_devil_in_me, noviembre_18, 2022, grant
 saga_darkpictanth_lanzamiento_villano(switchback_vr, marzo_16, 2023, belial).
 saga_darkpictanth_lanzamiento_villano(directive_8020, mayo_12, 2026, organismo_alienigena_cambiaformas).
 
+/* 14 Hechos (saga silent hill con su fecha de lanzamiento y personaje antagonista principal)
+    saga_silent_hill_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_silent_hill_lanzamiento_villano(silent_hill_1, febrero_23, 1999, dahlia_gillespie).
+saga_silent_hill_lanzamiento_villano(silent_hill_2, septiembre_24, 2001, pyramid_head).
+saga_silent_hill_lanzamiento_villano(silent_hill_3, mayo_23, 2003, claudia_wolf).
+saga_silent_hill_lanzamiento_villano(silent_hill_4_the_room, junio_17, 2004, walter_sullivan).
+saga_silent_hill_lanzamiento_villano(silent_hill_origins, noviembre_6, 2007, dahlia_gillespie).
+saga_silent_hill_lanzamiento_villano(silent_hill_homecoming, septiembre_30, 2008, margaret_holloway).
+saga_silent_hill_lanzamiento_villano(silent_hill_shattered_memories, diciembre_8, 2009, raw_shocks).
+saga_silent_hill_lanzamiento_villano(silent_hill_downpour, marzo_13, 2012, hombre_del_saco).
+saga_silent_hill_lanzamiento_villano(silent_hill_2_remake, octubre_8, 2024, pyramid_head).
+saga_silent_hill_lanzamiento_villano(silent_hill_book_of_memories, octubre_16, 2012, valtiel).
+saga_silent_hill_lanzamiento_villano(silent_hill_the_short_message, enero_31, 2024, sakura_head).
+saga_silent_hill_lanzamiento_villano(silent_hill_f, septiembre_25, 2025, entidad_fungica).
+saga_silent_hill_lanzamiento_villano(silent_hill_townfall, septiembre_24, 2026, entidades_de_st_amelia).
+
 
 /* Hechos (coleccion de fifa con su año de lanzamiento, cantidad de equipos seleccionables, precio)
     coleccion_fifa_lanzamiento_equipos(nombre juego, año de lanzamiento, cantidad equipos, precio en pesos aproximado de su lanzamiento)*/
