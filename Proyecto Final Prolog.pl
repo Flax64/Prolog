@@ -378,3 +378,47 @@ coleccion_fifa_lanzamiento_equipos(fifa_20, 2019, equipos_715, 1398).
 coleccion_fifa_lanzamiento_equipos(fifa_21, 2020, equipos_725, 1399).
 coleccion_fifa_lanzamiento_equipos(fifa_22, 2021, equipos_730, 1499).
 coleccion_fifa_lanzamiento_equipos(fifa_23, 2022, equipos_745, 1599).
+
+% 18 Hechos (consolas de Nintendo con su año de lanzamiento y control con el que venia)
+% consola_nintendo_lanzamiento_control(nombre_consola, año, nombre_control)
+consola_nintendo_lanzamiento_control(color_tv_game, 1977, diales_giratorios_integrados).
+consola_nintendo_lanzamiento_control(game_and_watch, 1980, cruceta_y_botones_integrados).
+consola_nintendo_lanzamiento_control(famicom_nes, 1983, nes_controller).
+consola_nintendo_lanzamiento_control(game_boy, 1989, controles_integrados_game_boy).
+consola_nintendo_lanzamiento_control(super_famicom_snes, 1990, snes_controller).
+consola_nintendo_lanzamiento_control(virtual_boy, 1995, virtual_boy_controller).
+consola_nintendo_lanzamiento_control(nintendo_64, 1996, nintendo_64_controller).
+consola_nintendo_lanzamiento_control(game_boy_pocket_light, 1996, controles_integrados_game_boy_pocket).
+consola_nintendo_lanzamiento_control(game_boy_color, 1998, controles_integrados_game_boy_color).
+consola_nintendo_lanzamiento_control(game_boy_advance, 2001, controles_integrados_gba).
+consola_nintendo_lanzamiento_control(nintendo_gamecube, 2001, gamecube_controller).
+consola_nintendo_lanzamiento_control(game_boy_advance_sp_micro, 2003, controles_integrados_gba_sp).
+consola_nintendo_lanzamiento_control(nintendo_ds, 2004, pantalla_tactil_y_stylus_ds).
+consola_nintendo_lanzamiento_control(nintendo_wii, 2006, wii_remote_y_nunchuk).
+consola_nintendo_lanzamiento_control(nintendo_3ds, 2011, circle_pad_y_stylus_3ds).
+consola_nintendo_lanzamiento_control(wii_u, 2012, wii_u_gamepad).
+consola_nintendo_lanzamiento_control(nintendo_switch, 2017, joy_con).
+consola_nintendo_lanzamiento_control(nintendo_switch_2, 2025, joy_con_2).
+
+% 9 Hechos (consolas de PlayStation de Sony con su año de lanzamiento y control con el que venia)
+% consola_playstation_lanzamiento_control(nombre_consola, año, nombre_control)
+consola_playstation_lanzamiento_control(playstation_1, 1994, playstation_controller_y_dualshock).
+consola_playstation_lanzamiento_control(playstation_2, 2000, dualshock_2).
+consola_playstation_lanzamiento_control(playstation_portable_psp, 2004, stick_analogico_nub_y_botones_psp).
+consola_playstation_lanzamiento_control(playstation_3, 2006, sixaxis_y_dualshock_3).
+consola_playstation_lanzamiento_control(playstation_vita, 2011, doble_stick_y_panel_tactil_ps_vita).
+consola_playstation_lanzamiento_control(playstation_4, 2013, dualshock_4).
+consola_playstation_lanzamiento_control(playstation_5, 2020, dualsense).
+consola_playstation_lanzamiento_control(playstation_portal, 2023, controles_dualsense_integrados).
+consola_playstation_lanzamiento_control(playstation_5_pro, 2024, dualsense).
+
+% 8 Hechos (consolas de Xbox de Microsoft con su año de lanzamiento y control con el que venia)
+% consola_xbox_lanzamiento_control(nombre_consola, año, nombre_control)
+consola_xbox_lanzamiento_control(xbox_original, 2001, mando_the_duke_y_controller_s).
+consola_xbox_lanzamiento_control(xbox_360, 2005, xbox_360_wireless_controller).
+consola_xbox_lanzamiento_control(xbox_one, 2013, xbox_one_wireless_controller_y_kinect_2).
+consola_xbox_lanzamiento_control(xbox_one_s, 2016, xbox_one_s_wireless_controller).
+consola_xbox_lanzamiento_control(xbox_one_x, 2017, xbox_one_wireless_controller_bluetooth).
+consola_xbox_lanzamiento_control(xbox_series_s, 2020, xbox_wireless_controller).
+consola_xbox_lanzamiento_control(xbox_series_x, 2020, xbox_wireless_controller).
+consola_xbox_lanzamiento_control(rog_xbox_ally, 2025, controles_estilo_xbox_integrados).
