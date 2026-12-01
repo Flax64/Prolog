@@ -477,6 +477,46 @@ saga_fnaf_lanzamiento_villano(fnaf_help_wanted_2, diciembre_14, 2023, glitchtrap
 saga_fnaf_lanzamiento_villano(fnaf_into_the_pit, agosto_7, 2024, el_conejo_amarillo).
 saga_fnaf_lanzamiento_villano(fnaf_secret_of_the_mimic, junio_13, 2025, the_mimic).
 
+/* 4 Hechos (saga clock tower con su fecha de lanzamiento y personaje antagonista principal)
+    saga_clock_tower_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_clock_tower_lanzamiento_villano(clock_tower_1, septiembre_14, 1995, bobby_barrows).
+saga_clock_tower_lanzamiento_villano(clock_tower_2, diciembre_13, 1996, edward_scissorman).
+saga_clock_tower_lanzamiento_villano(clock_tower_2_the_struggle_within, marzo_12, 1998, george_maxwell).
+saga_clock_tower_lanzamiento_villano(clock_tower_3, diciembre_12, 2002, lord_burroughs).
+
+/* 6 Hechos (saga alone in the dark con su fecha de lanzamiento y personaje antagonista principal)
+    saga_alone_in_the_dark_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_alone_in_the_dark_lanzamiento_villano(alone_in_the_dark_1, julio_1, 1992, ezekiel_pregzt).
+saga_alone_in_the_dark_lanzamiento_villano(alone_in_the_dark_2, diciembre_1, 1993, one_eyed_jack).
+saga_alone_in_the_dark_lanzamiento_villano(alone_in_the_dark_3, diciembre_31, 1994, jed_stone).
+saga_alone_in_the_dark_lanzamiento_villano(alone_in_the_dark_the_new_nightmare, mayo_18, 2001, obed_morton).
+saga_alone_in_the_dark_lanzamiento_villano(alone_in_the_dark_2008, junio_20, 2008, lucifer).
+saga_alone_in_the_dark_lanzamiento_villano(alone_in_the_dark_2024, marzo_20, 2024, el_hombre_oscuro).
+
+/* 3 Hechos (saga siren con su fecha de lanzamiento y personaje antagonista principal)
+    saga_siren_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_siren_lanzamiento_villano(siren_1, noviembre_6, 2003, datatsushi).
+saga_siren_lanzamiento_villano(forbidden_siren_2, febrero_9, 2006, madre).
+saga_siren_lanzamiento_villano(siren_blood_curse, julio_24, 2008, kaiko).
+
+/* 3 Hechos (saga dino crisis con su fecha de lanzamiento y personaje antagonista principal)
+    saga_dino_crisis_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_dino_crisis_lanzamiento_villano(dino_crisis_1, julio_1, 1999, dr_edward_kirk).
+saga_dino_crisis_lanzamiento_villano(dino_crisis_2, septiembre_13, 2000, giganotosaurus).
+saga_dino_crisis_lanzamiento_villano(dino_crisis_3, junio_26, 2003, mthr).
+
+/* 3 Hechos (saga alan wake con su fecha de lanzamiento y personaje antagonista principal)
+    saga_alan_wake_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_alan_wake_lanzamiento_villano(alan_wake_1, mayo_14, 2010, la_presencia_oscura).
+saga_alan_wake_lanzamiento_villano(alan_wakes_american_nightmare, febrero_22, 2012, mr_scratch).
+saga_alan_wake_lanzamiento_villano(alan_wake_2, octubre_27, 2023, scratch).
+
+/* 3 Hechos (saga parasite eve con su fecha de lanzamiento y personaje antagonista principal)
+    saga_parasite_eve_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_parasite_eve_lanzamiento_villano(parasite_eve_1, marzo_29, 1998, eve).
+saga_parasite_eve_lanzamiento_villano(parasite_eve_2, diciembre_16, 1999, numero_9).
+saga_parasite_eve_lanzamiento_villano(the_3rd_birthday, diciembre_22, 2010, hyde_bohr).
+
 /* Hechos (coleccion de fifa con su año de lanzamiento, cantidad de equipos seleccionables, precio)
     coleccion_fifa_lanzamiento_equipos(nombre juego, año de lanzamiento, cantidad equipos, precio en pesos aproximado de su lanzamiento)*/
 coleccion_fifa_lanzamiento_equipos(fifa_international_soccer, 1993, equipos_49, 500).
