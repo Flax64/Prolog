@@ -965,6 +965,7 @@ exclusivo_nintendo(doshin_the_giant).
 exclusivo_nintendo(sweet_home).
 exclusivo_nintendo(nanashi_no_game_1).
 
+
 /* SERVICIOS DE SUSCRIPCION */
 /* Hechos (suscripciones de Xbox)
     es_suscripcion_xbox_cuesta(nombre suscripcion, nivel, precio anual) */
@@ -983,3 +984,18 @@ es_suscripcion_playstation_cuesta(playstation_plus_deluxe, completa, 3348).
     es_suscripcion_nintendo_cuesta(nombre suscripcion, nivel, precio anual) */
 es_suscripcion_nintendo_cuesta(nintendo_switch_online_basico, basica, 409).
 es_suscripcion_nintendo_cuesta(nintendo_switch_online_paquete_expansion, completa, 1029).
+
+
+/* VIDEOJUEGOS INC */
+/* Sucursales */
+tiene_sucursales_en(videojuegos_inc, saltillo).
+
+ubicada_en(videojuegos_inc, centro_saltillo).
+ubicada_en(videojuegos_inc, sendero_sur).
+ubicada_en(videojuegos_inc, mirasierra).
+
+/* tiene_horario_de (sucursal, hora apertura, hora cerrar)*/
+tiene_horario_de(videojuegos_inc_centro, 9, 10).
+tiene_horario_de(videojuegos_inc_sendero_sur, 9, 10).
+tiene_horario_de(videojuegos_inc_mirasierra, 9, 10).
+

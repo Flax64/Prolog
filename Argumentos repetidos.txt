@@ -1,6 +1,6 @@
-Total de hechos: 673
+Total de hechos: 680
 
-Predicados (74):
+Predicados (77):
 madden_lanza_equi_precio - 38
 nhl_lanza_equi_precio - 36
 fifa_lanza_equi_precio - 34
@@ -63,6 +63,8 @@ saga_twilight_syndrome_lanzamiento_villano - 3
 saga_watchdogs_lanzamiento_villano - 3
 terror_survival_coreano_desarrolladora_personaje - 3
 terror_survival_eu_desarrolladora_personaje - 3
+tiene_horario_de - 3
+ubicada_en - 3
 es_suscripcion_nintendo_cuesta - 2
 saga_bloodrayne_lanzamiento_villano - 2
 saga_condemned_lanzamiento_villano - 2
@@ -75,8 +77,9 @@ saga_system_shock_lanzamiento_villano - 2
 saga_the_7th_guest_lanzamiento_villano - 2
 saga_the_evil_within_lanzamiento_villano - 2
 saga_the_suffering_lanzamiento_villano - 2
+tiene_sucursales_en - 1
 
-Argumentos repetidos (289):
+Argumentos repetidos (292):
 2004 - 23
 2013 - 23
 2017 - 23
@@ -148,6 +151,8 @@ noviembre_17 - 4
 noviembre_6 - 4
 octubre_25 - 4
 octubre_27 - 4
+videojuegos_inc - 4
+10 - 3
 1099 - 3
 1986 - 3
 1988 - 3
@@ -155,6 +160,7 @@ octubre_27 - 4
 790 - 3
 855 - 3
 895 - 3
+9 - 3
 955 - 3
 albert_wesker - 3
 basica - 3
