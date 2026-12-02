@@ -43,6 +43,20 @@ rpg_coreano_desarrolladora_personaje(brown_dust_2, gamfsn, lathel).
 rpg_coreano_desarrolladora_personaje(gran_saga, npixel, lars).
 rpg_coreano_desarrolladora_personaje(seven_knights, netmarble_nexus, evan).
 
+/* Hechos (juegos rpg chinos con desarrolladora y personaje principal) 
+    rpg_chino_desarrolladora_personaje(nombre, desarro, personaje principal)*/
+rpg_chino_desarrolladora_personaje(black_myth_wukong, game_science, the_destined_one).
+rpg_chino_desarrolladora_personaje(phantom_blade_zero, s_game, soul).
+rpg_chino_desarrolladora_personaje(wuchang_fallen_feathers, leenzee_games, bai_wuchang).
+rpg_chino_desarrolladora_personaje(lost_soul_aside, ultizero_games, kaser).
+rpg_chino_desarrolladora_personaje(wandering_sword, the_swordman_studio, yuwen_yi).
+rpg_chino_desarrolladora_personaje(tale_of_immortal, guigu_studio, cultivador_personalizable).
+rpg_chino_desarrolladora_personaje(heros_adventure_road_to_passion, half_amateur_studio, protagonista_personalizable).
+rpg_chino_desarrolladora_personaje(genshin_impact, hoyoverse, el_viajero).
+rpg_chino_desarrolladora_personaje(wuthering_waves, kuro_games, errante_rover).
+rpg_chino_desarrolladora_personaje(where_winds_meet, everstone_studio, espadachin_errante_personalizable).
+
+
 /*JUEGOS MUNDO ABIERTO*/
 /* Hechos (juegos de mundo abierto japoneses con su desarrolladora y personaje)
     mundo_abierto_japones_desarrollado_personaje(Nombre juego, desarrolladora, personaje principal)*/
@@ -87,6 +101,28 @@ mundo_abierto_mexicano_desarrolladora_personaje(mulaka, lienzo, sukuruame_mulaka
 mundo_abierto_mexicano_desarrolladora_personaje(chilangazo, jontheflame, policia_sin_nombre).
 mundo_abierto_mexicano_desarrolladora_personaje(neo_city_riders, mecha_studios, rick).
 mundo_abierto_mexicano_desarrolladora_personaje(mictlan_an_ancient_mythical_tale, meta_studios_creative_agency, ik).
+
+/* Hechos (juegos de mundo abierto chinos con su desarrolladora y personaje principal)
+    mundo_abierto_chino_desarrollado_personaje(Nombre juego, desarrolladora, personaje principal)*/
+mundo_abierto_chino_desarrollado_personaje(tower_of_fantasy, hotta_studio, nomada_personalizable).
+mundo_abierto_chino_desarrollado_personaje(infinity_nikki, papergames, nikki).
+mundo_abierto_chino_desarrollado_personaje(the_scroll_of_taiwu, conchship_games, sucesor_de_taiwu_personalizable).
+mundo_abierto_chino_desarrollado_personaje(pathless_woods, aniya_games, explorador_personalizable).
+mundo_abierto_chino_desarrollado_personaje(sands_of_salzaar, han_squirrel_studio, nameless).
+
+/* Hechos (juegos de mundo abierto estadounidenses con su desarrolladora y personaje principal)
+    mundo_abierto_eu_desarrollado_personaje(Nombre juego, desarrolladora, personaje principal)*/
+mundo_abierto_eu_desarrollado_personaje(days_gone, bend_studio, deacon_st_john).
+mundo_abierto_eu_desarrollado_personaje(ghost_of_tsushima, sucker_punch_productions, jin_sakai).
+mundo_abierto_eu_desarrollado_personaje(starfield, bethesda_game_studios, protagonista_personalizable).
+mundo_abierto_eu_desarrollado_personaje(bully, rockstar_vancouver, jimmy_hopkins).
+mundo_abierto_eu_desarrollado_personaje(sunset_overdrive, insomniac_games, protagonista_personalizable).
+mundo_abierto_eu_desarrollado_personaje(kingdoms_of_amalur_reckoning, big_huge_games, el_sin_destino).
+mundo_abierto_eu_desarrollado_personaje(brutal_legend, double_fine_productions, eddie_riggs).
+mundo_abierto_eu_desarrollado_personaje(outer_wilds, mobius_digital, recluta_de_outer_wilds_ventures).
+mundo_abierto_eu_desarrollado_personaje(sable, shedworks, sable).
+mundo_abierto_eu_desarrollado_personaje(the_saboteur, pandemic_studios, sean_devlin).
+
 
 /* JUEGOS TERROR SURVIVAL*/
 /* (juegos de terror survival japoneses)
@@ -1001,6 +1037,9 @@ tiene_horario_de(videojuegos_inc_mirasierra, 10, 21).
 /*Los domingos*/
 tiene_horario_de(videojuegos_inc_centro, 9, 18).
 
-dias_abierto(videojuegos_inc_centro, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
-dias_abierto(videojuegos_inc_sendero_sur, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
-dias_abierto(videojuegos_inc_mirasierra, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
+esta_abierto_los_dias(videojuegos_inc_centro, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
+esta_abierto_los_dias(videojuegos_inc_sendero_sur, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
+esta_abierto_los_dias(videojuegos_inc_mirasierra, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
+
+
+/* HECHOS SOBRE INVENTARIO */

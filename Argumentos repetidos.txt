@@ -1,6 +1,6 @@
-Total de hechos: 684
+Total de hechos: 709
 
-Predicados (78):
+Predicados (81):
 madden_lanza_equi_precio - 38
 nhl_lanza_equi_precio - 36
 fifa_lanza_equi_precio - 34
@@ -23,6 +23,8 @@ saga_fnaf_lanzamiento_villano - 13
 saga_metroid_lanzamiento_villano - 13
 saga_silent_hill_lanzamiento_villano - 13
 saga_mk_lanzamiento_villano - 12
+mundo_abierto_eu_desarrollado_personaje - 10
+rpg_chino_desarrolladora_personaje - 10
 saga_mgs_lanzamiento_villano - 10
 consola_playstation_lanzamiento_control - 9
 saga_farcry_lanzamiento_villano - 9
@@ -35,6 +37,7 @@ saga_gta_lanzamiento_villano - 8
 saga_alone_in_the_dark_lanzamiento_villano - 6
 saga_darkpictanth_lanzamiento_villano - 6
 saga_uncharted_lanzamiento_villano - 6
+mundo_abierto_chino_desarrollado_personaje - 5
 mundo_abierto_mexicano_desarrolladora_personaje - 5
 saga_batman_arkham_lanzamiento_villano - 5
 saga_fatal_frame_lanzamiento_villano - 5
@@ -49,8 +52,8 @@ terror_survival_chino_desarrolladora_personaje - 4
 terror_survival_colomb_desarrolladora_personaje - 4
 terror_survival_mexicano_desarrolladora_personaje - 4
 tiene_horario_de - 4
-dias_abierto - 3
 es_suscripcion_playstation_cuesta - 3
+esta_abierto_los_dias - 3
 saga_alan_wake_lanzamiento_villano - 3
 saga_dino_crisis_lanzamiento_villano - 3
 saga_echo_night_lanzamiento_villano - 3
@@ -80,7 +83,7 @@ saga_the_evil_within_lanzamiento_villano - 2
 saga_the_suffering_lanzamiento_villano - 2
 tiene_sucursales_en - 1
 
-Argumentos repetidos (303):
+Argumentos repetidos (305):
 2004 - 23
 2013 - 23
 2017 - 23
@@ -190,6 +193,7 @@ octubre_21 - 3
 octubre_22 - 3
 octubre_29 - 3
 octubre_8 - 3
+protagonista_personalizable - 3
 sabado - 3
 sachiko_shinozaki - 3
 septiembre_13 - 3
@@ -337,6 +341,7 @@ radiant_historia - 2
 rise_of_the_ronin - 2
 rogue_galaxy - 2
 rule_of_rose - 2
+sable - 2
 septiembre_1 - 2
 septiembre_10 - 2
 septiembre_14 - 2
