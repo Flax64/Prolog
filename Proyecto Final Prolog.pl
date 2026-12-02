@@ -25,7 +25,7 @@ rpg_japones_desarrolladora_personaje(lost_dimension, lancarse, sho_kasugai).
 rpg_japones_desarrolladora_personaje(okage_shadow_king, zener_works, ari).
 rpg_japones_desarrolladora_personaje(steambot_chronicles, irem, vanilla_beans).
 
-/* 15 Hechos (juegos rpg coreanos con su desarrolladora y personaje principal)
+/* Hechos (juegos rpg coreanos con su desarrolladora y personaje principal)
     rpg_coreano_desarrolladora_personaje(Nombre juego, desarrolladora, personaje principal)*/
 rpg_coreano_desarrolladora_personaje(lies_of_p, round8_studio, pinocho).
 rpg_coreano_desarrolladora_personaje(the_first_berserker_khazan, neople, khazan).
@@ -44,7 +44,7 @@ rpg_coreano_desarrolladora_personaje(gran_saga, npixel, lars).
 rpg_coreano_desarrolladora_personaje(seven_knights, netmarble_nexus, evan).
 
 /*JUEGOS MUNDO ABIERTO*/
-/* 15 Hechos (juegos de mundo abierto japoneses con su desarrolladora y personaje)
+/* Hechos (juegos de mundo abierto japoneses con su desarrolladora y personaje)
     mundo_abierto_japones_desarrollado_personaje(Nombre juego, desarrolladora, personaje principal)*/
 mundo_abierto_japones_desarrollado_personaje(shadow_of_the_colossus, team_ico, wander).
 mundo_abierto_japones_desarrollado_personaje(ghostwire_tokyo, tango_gameworks, akito_izuki).
@@ -147,7 +147,7 @@ saga_gears_of_war_lanzamiento_villano(gears_5, septiembre_10, 2019, reina_reyna)
 saga_gears_of_war_lanzamiento_villano(gears_tactics, abril_28, 2020, ukkon).
 saga_gears_of_war_lanzamiento_villano(gears_of_war_e_day, octubre_6, 2026, krav_vraahk).
 
-/* 15 Hechos (saga resident evil con fecha de lanzamiento y antagonista principal)
+/* Hechos (saga resident evil con fecha de lanzamiento y antagonista principal)
     saga_resident_evil_lanzamiento_villano(Nombre juego, mes, año, persona antagonista principal)*/
 saga_resident_evil_lanzamiento_villano(resident_evil_1, marzo_22, 1996, albert_wesker).
 saga_resident_evil_lanzamiento_villano(resident_evil_2, enero_21, 1998, william_birkin).
@@ -182,7 +182,7 @@ saga_spiderman_lanzamiento_villano(marvels_spider_man, septiembre_7, 2018, docto
 saga_spiderman_lanzamiento_villano(marvels_spider_man_miles_morales, noviembre_12, 2020, tinkerer).
 saga_spiderman_lanzamiento_villano(marvels_spider_man_2, octubre_20, 2023, venom).
 
-/*15 Hechos (saga call of duty con su fecha de lanzamiento y personaje antagonista principal)
+/* Hechos (saga call of duty con su fecha de lanzamiento y personaje antagonista principal)
     saga_cod_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_cod_lanzamiento_villano(call_of_duty_4_modern_warfare, noviembre_5, 2007, imran_zakhaev).
 saga_cod_lanzamiento_villano(call_of_duty_modern_warfare_2, noviembre_10, 2009, general_shepherd).
@@ -243,7 +243,7 @@ saga_gta_lanzamiento_villano(gta_4, abril_29, 2008, dimitri_rascalov).
 saga_gta_lanzamiento_villano(gta_chinatown_wars, marzo_17, 2009, kenny_lee).
 saga_gta_lanzamiento_villano(gta_5, septiembre_17, 2013, devin_weston).
 
-/* 21 Hechos (saga the legend of zelda con su fecha de lanzamiento y personaje antagonista principal)
+/* Hechos (saga the legend of zelda con su fecha de lanzamiento y personaje antagonista principal)
     saga_zelda_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_zelda_lanzamiento_villano(the_legend_of_zelda, febrero_21, 1986, ganon).
 saga_zelda_lanzamiento_villano(zelda_ii_the_adventure_of_link, enero_14, 1987, dark_link).
@@ -267,7 +267,7 @@ saga_zelda_lanzamiento_villano(the_legend_of_zelda_breath_of_the_wild, marzo_3, 
 saga_zelda_lanzamiento_villano(the_legend_of_zelda_tears_of_the_kingdom, mayo_12, 2023, ganondorf).
 saga_zelda_lanzamiento_villano(the_legend_of_zelda_echoes_of_wisdom, septiembre_26, 2024, nihil).
 
-/* 22 Hechos (saga principal super mario bros con su fecha de lanzamiento y personaje antagonista principal)
+/* Hechos (saga principal super mario bros con su fecha de lanzamiento y personaje antagonista principal)
     saga_mario_bros_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_mario_bros_lanzamiento_villano(super_mario_bros, septiembre_13, 1985, bowser).
 saga_mario_bros_lanzamiento_villano(super_mario_bros_the_lost_levels, junio_3, 1986, bowser).
@@ -304,7 +304,7 @@ saga_halo_lanzamiento_villano(halo_5_guardians, octubre_27, 2015, cortana).
 saga_halo_lanzamiento_villano(halo_wars_2, febrero_21, 2017, atriox).
 saga_halo_lanzamiento_villano(halo_infinite, diciembre_8, 2021, escharum).
 
-/* 14 Hechos (saga assassins creed con su fecha de lanzamiento y personaje antagonista principal)
+/* Hechos (saga assassins creed con su fecha de lanzamiento y personaje antagonista principal)
     saga_assassins_creed_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_assassins_creed_lanzamiento_villano(assassins_creed_1, noviembre_13, 2007, al_mualim).
 saga_assassins_creed_lanzamiento_villano(assassins_creed_2, noviembre_17, 2009, rodrigo_borgia).
@@ -329,7 +329,7 @@ saga_batman_arkham_lanzamiento_villano(batman_arkham_origins, octubre_25, 2013, 
 saga_batman_arkham_lanzamiento_villano(batman_arkham_knight, junio_23, 2015, espantapajaros).
 saga_batman_arkham_lanzamiento_villano(batman_arkham_shadow, octubre_21, 2024, rey_rata).
 
-/* 20 Hechos (saga sonic con su fecha de lanzamiento y personaje antagonista principal)
+/* Hechos (saga sonic con su fecha de lanzamiento y personaje antagonista principal)
     saga_sonic_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_sonic_lanzamiento_villano(sonic_the_hedgehog_1, junio_23, 1991, dr_eggman).
 saga_sonic_lanzamiento_villano(sonic_the_hedgehog_2, noviembre_21, 1992, dr_eggman).
@@ -352,7 +352,7 @@ saga_sonic_lanzamiento_villano(sonic_frontiers, noviembre_8, 2022, the_end).
 saga_sonic_lanzamiento_villano(sonic_superstars, octubre_17, 2023, fang_the_hunter).
 saga_sonic_lanzamiento_villano(sonic_x_shadow_generations, octubre_25, 2024, black_doom).
 
-/* 10 Hechos (saga metal gear solid con su fecha de lanzamiento y personaje antagonista principal)
+/* Hechos (saga metal gear solid con su fecha de lanzamiento y personaje antagonista principal)
     saga_mgs_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_mgs_lanzamiento_villano(metal_gear_solid, septiembre_3, 1998, liquid_snake).
 saga_mgs_lanzamiento_villano(metal_gear_solid_2_sons_of_liberty, noviembre_13, 2001, solidus_snake).
@@ -365,7 +365,7 @@ saga_mgs_lanzamiento_villano(metal_gear_solid_v_ground_zeroes, marzo_18, 2014, s
 saga_mgs_lanzamiento_villano(metal_gear_solid_v_the_phantom_pain, septiembre_1, 2015, skull_face).
 saga_mgs_lanzamiento_villano(metal_gear_solid_delta_snake_eater, agosto_28, 2025, coronel_volgin).
 
-/* 13 Hechos (saga metroid con su fecha de lanzamiento y personaje antagonista principal)
+/* Hechos (saga metroid con su fecha de lanzamiento y personaje antagonista principal)
     saga_metroid_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_metroid_lanzamiento_villano(metroid, agosto_6, 1986, mother_brain).
 saga_metroid_lanzamiento_villano(metroid_ii_return_of_samus, noviembre_1, 1991, reina_metroid).
@@ -381,7 +381,7 @@ saga_metroid_lanzamiento_villano(metroid_samus_returns, septiembre_15, 2017, pro
 saga_metroid_lanzamiento_villano(metroid_dread, octubre_8, 2021, raven_beak).
 saga_metroid_lanzamiento_villano(metroid_prime_remastered, febrero_8, 2023, meta_ridley).
 
-/* 12 Hechos (saga mortal kombat con su fecha de lanzamiento y personaje antagonista principal)
+/* Hechos (saga mortal kombat con su fecha de lanzamiento y personaje antagonista principal)
     saga_mk_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_mk_lanzamiento_villano(mortal_kombat_1992, octubre_8, 1992, shang_tsung).
 saga_mk_lanzamiento_villano(mortal_kombat_ii, junio_25, 1993, shao_kahn).
@@ -461,7 +461,7 @@ saga_little_nightmares_lanzamiento_villano(very_little_nightmares, mayo_30, 2019
 saga_little_nightmares_lanzamiento_villano(little_nightmares_2, febrero_11, 2021, el_hombre_delgado).
 saga_little_nightmares_lanzamiento_villano(little_nightmares_3, octubre_10, 2025, el_hipnotizador).
 
-/* 13 Hechos (saga five nights at freddys con su fecha de lanzamiento y personaje antagonista principal)
+/* Hechos (saga five nights at freddys con su fecha de lanzamiento y personaje antagonista principal)
     saga_fnaf_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_fnaf_lanzamiento_villano(five_nights_at_freddys_1, agosto_8, 2014, freddy_fazbear).
 saga_fnaf_lanzamiento_villano(five_nights_at_freddys_2, noviembre_10, 2014, the_puppet).
@@ -607,42 +607,244 @@ saga_legacy_of_kain_lanzamiento_villano(soul_reaver_2, octubre_31, 2001, moebius
 saga_legacy_of_kain_lanzamiento_villano(blood_omen_2, marzo_21, 2002, lord_sarafan).
 saga_legacy_of_kain_lanzamiento_villano(legacy_of_kain_defiance, noviembre_11, 2003, el_dios_antiguo).
 
-/* Hechos (coleccion de fifa con su año de lanzamiento, cantidad de equipos seleccionables, precio)
-    coleccion_fifa_lanzamiento_equipos(nombre juego, año de lanzamiento, cantidad equipos, precio en pesos aproximado de su lanzamiento)*/
-coleccion_fifa_lanzamiento_equipos(fifa_international_soccer, 1993, equipos_49, 500).
-coleccion_fifa_lanzamiento_equipos(fifa_soccer_95, 1994, equipos_200, 550).
-coleccion_fifa_lanzamiento_equipos(fifa_soccer_96, 1995, equipos_230, 600).
-coleccion_fifa_lanzamiento_equipos(fifa_97, 1996, equipos_250, 650).
-coleccion_fifa_lanzamiento_equipos(fifa_road_to_world_cup_98, 1997, equipos_360, 700).
-coleccion_fifa_lanzamiento_equipos(fifa_99, 1998, equipos_290, 799).
-coleccion_fifa_lanzamiento_equipos(fifa_2000, 1999, equipos_330, 800).
-coleccion_fifa_lanzamiento_equipos(fifa_2001, 2000, equipos_340, 801).
-coleccion_fifa_lanzamiento_equipos(fifa_football_2002, 2001, equipos_390, 849).
-coleccion_fifa_lanzamiento_equipos(fifa_football_2003, 2002, equipos_490, 850).
-coleccion_fifa_lanzamiento_equipos(fifa_football_2004, 2003, equipos_535, 851).
-coleccion_fifa_lanzamiento_equipos(fifa_football_2005, 2004, equipos_540, 898).
-coleccion_fifa_lanzamiento_equipos(fifa_06, 2005, equipos_550, 899).
-coleccion_fifa_lanzamiento_equipos(fifa_07, 2006, equipos_560, 900).
-coleccion_fifa_lanzamiento_equipos(fifa_08, 2007, equipos_580, 901).
-coleccion_fifa_lanzamiento_equipos(fifa_09, 2008, equipos_590, 949).
-coleccion_fifa_lanzamiento_equipos(fifa_10, 2009, equipos_600, 950).
-coleccion_fifa_lanzamiento_equipos(fifa_11, 2010, equipos_605, 998).
-coleccion_fifa_lanzamiento_equipos(fifa_12, 2011, equipos_565, 999).
-coleccion_fifa_lanzamiento_equipos(fifa_13, 2012, equipos_610, 1000).
-coleccion_fifa_lanzamiento_equipos(fifa_14, 2013, equipos_630, 1001).
-coleccion_fifa_lanzamiento_equipos(fifa_15, 2014, equipos_645, 1099).
-coleccion_fifa_lanzamiento_equipos(fifa_16, 2015, equipos_665, 1198).
-coleccion_fifa_lanzamiento_equipos(fifa_17, 2016, equipos_697, 1199).
-coleccion_fifa_lanzamiento_equipos(fifa_18, 2017, equipos_702, 1200).
-coleccion_fifa_lanzamiento_equipos(fifa_19, 2018, equipos_708, 1299).
-coleccion_fifa_lanzamiento_equipos(fifa_20, 2019, equipos_715, 1398).
-coleccion_fifa_lanzamiento_equipos(fifa_21, 2020, equipos_725, 1399).
-coleccion_fifa_lanzamiento_equipos(fifa_22, 2021, equipos_730, 1499).
-coleccion_fifa_lanzamiento_equipos(fifa_23, 2022, equipos_745, 1599).
+
+/* COLECCIONES DE DEPORTES */
+/* Hechos de Futbol (coleccion de fifa con su año de lanzamiento, cantidad de equipos seleccionables, precio)
+    fifa_lanza_equi_precio(nombre juego, año de lanzamiento, cantidad equipos, precio en pesos aproximado de su lanzamiento)*/
+fifa_lanza_equi_precio(fifa_international_soccer, 1993, equipos_49, 500).
+fifa_lanza_equi_precio(fifa_soccer_95, 1994, equipos_200, 550).
+fifa_lanza_equi_precio(fifa_soccer_96, 1995, equipos_230, 600).
+fifa_lanza_equi_precio(fifa_97, 1996, equipos_250, 650).
+fifa_lanza_equi_precio(fifa_road_to_world_cup_98, 1997, equipos_360, 700).
+fifa_lanza_equi_precio(fifa_99, 1998, equipos_290, 799).
+fifa_lanza_equi_precio(fifa_2000, 1999, equipos_330, 800).
+fifa_lanza_equi_precio(fifa_2001, 2000, equipos_340, 801).
+fifa_lanza_equi_precio(fifa_football_2002, 2001, equipos_390, 849).
+fifa_lanza_equi_precio(fifa_football_2003, 2002, equipos_490, 850).
+fifa_lanza_equi_precio(fifa_football_2004, 2003, equipos_535, 851).
+fifa_lanza_equi_precio(fifa_football_2005, 2004, equipos_540, 898).
+fifa_lanza_equi_precio(fifa_06, 2005, equipos_550, 899).
+fifa_lanza_equi_precio(fifa_07, 2006, equipos_560, 900).
+fifa_lanza_equi_precio(fifa_08, 2007, equipos_580, 901).
+fifa_lanza_equi_precio(fifa_09, 2008, equipos_590, 949).
+fifa_lanza_equi_precio(fifa_10, 2009, equipos_600, 950).
+fifa_lanza_equi_precio(fifa_11, 2010, equipos_605, 998).
+fifa_lanza_equi_precio(fifa_12, 2011, equipos_565, 999).
+fifa_lanza_equi_precio(fifa_13, 2012, equipos_610, 1000).
+fifa_lanza_equi_precio(fifa_14, 2013, equipos_630, 1001).
+fifa_lanza_equi_precio(fifa_15, 2014, equipos_645, 1099).
+fifa_lanza_equi_precio(fifa_16, 2015, equipos_665, 1198).
+fifa_lanza_equi_precio(fifa_17, 2016, equipos_697, 1199).
+fifa_lanza_equi_precio(fifa_18, 2017, equipos_702, 1200).
+fifa_lanza_equi_precio(fifa_19, 2018, equipos_708, 1299).
+fifa_lanza_equi_precio(fifa_20, 2019, equipos_715, 1398).
+fifa_lanza_equi_precio(fifa_21, 2020, equipos_725, 1400).
+fifa_lanza_equi_precio(fifa_22, 2021, equipos_730, 1499).
+fifa_lanza_equi_precio(fifa_23, 2022, equipos_745, 1599).
+fifa_lanza_equi_precio(ea_sports_fc_24, 2023, equipos_748, 1397).
+fifa_lanza_equi_precio(ea_sports_fc_25, 2024, equipos_752, 1395).
+fifa_lanza_equi_precio(ea_sports_fc_26, 2025, equipos_758, 1394).
+fifa_lanza_equi_precio(ea_sports_fc_27, 2026, equipos_765, 1401).
+
+
+/* Hechos (coleccion de nba 2k - basquetbol con su año de lanzamiento, cantidad de equipos seleccionables, precio)
+    nba_2k_lanza_equi_precio(nombre juego, año de lanzamiento, cantidad equipos, precio en pesos aproximado de su lanzamiento)*/
+nba_2k_lanza_equi_precio(nba_2k_1, 1999, equipos_31, 695).
+nba_2k_lanza_equi_precio(nba_2k1, 2000, equipos_31, 725).
+nba_2k_lanza_equi_precio(nba_2k2, 2001, equipos_33, 760).
+nba_2k_lanza_equi_precio(nba_2k3, 2002, equipos_33, 790).
+nba_2k_lanza_equi_precio(espn_nba_basketball, 2003, equipos_33, 810).
+nba_2k_lanza_equi_precio(espn_nba_2k5, 2004, equipos_34, 299).
+nba_2k_lanza_equi_precio(nba_2k6, 2005, equipos_34, 865).
+nba_2k_lanza_equi_precio(nba_2k7, 2006, equipos_34, 895).
+nba_2k_lanza_equi_precio(nba_2k8, 2007, equipos_36, 925).
+nba_2k_lanza_equi_precio(nba_2k9, 2008, equipos_36, 955).
+nba_2k_lanza_equi_precio(nba_2k10, 2009, equipos_38, 985).
+nba_2k_lanza_equi_precio(nba_2k11, 2010, equipos_50, 999).
+nba_2k_lanza_equi_precio(nba_2k12, 2011, equipos_66, 1030).
+nba_2k_lanza_equi_precio(nba_2k13, 2012, equipos_69, 1065).
+nba_2k_lanza_equi_precio(nba_2k14, 2013, equipos_83, 1095).
+nba_2k_lanza_equi_precio(nba_2k15, 2014, equipos_94, 1140).
+nba_2k_lanza_equi_precio(nba_2k16, 2015, equipos_102, 1190).
+nba_2k_lanza_equi_precio(nba_2k17, 2016, equipos_98, 1210).
+nba_2k_lanza_equi_precio(nba_2k18, 2017, equipos_124, 1249).
+nba_2k_lanza_equi_precio(nba_2k19, 2018, equipos_126, 1290).
+nba_2k_lanza_equi_precio(nba_2k20, 2019, equipos_144, 1349).
+nba_2k_lanza_equi_precio(nba_2k21, 2020, equipos_146, 1409).
+nba_2k_lanza_equi_precio(nba_2k22, 2021, equipos_148, 1402).
+nba_2k_lanza_equi_precio(nba_2k23, 2022, equipos_154, 1401).
+nba_2k_lanza_equi_precio(nba_2k24, 2023, equipos_158, 1403).
+nba_2k_lanza_equi_precio(nba_2k25, 2024, equipos_162, 1404).
+nba_2k_lanza_equi_precio(nba_2k26, 2025, equipos_165, 1405).
+nba_2k_lanza_equi_precio(nba_2k27, 2026, equipos_168, 1406).
+
+/* Hechos (coleccion de madden nfl - americano con su año de lanzamiento, cantidad de equipos seleccionables, precio)
+    madden_lanza_equi_precio(nombre juego, año de lanzamiento, cantidad equipos, precio en pesos aproximado de su lanzamiento)*/
+madden_lanza_equi_precio(john_madden_football_1988, 1988, equipos_28, 350).
+madden_lanza_equi_precio(john_madden_football_1990, 1990, equipos_28, 420).
+madden_lanza_equi_precio(john_madden_football_92, 1991, equipos_28, 450).
+madden_lanza_equi_precio(john_madden_football_93, 1992, equipos_36, 480).
+madden_lanza_equi_precio(madden_nfl_94, 1993, equipos_66, 510).
+madden_lanza_equi_precio(madden_nfl_95, 1994, equipos_30, 560).
+madden_lanza_equi_precio(madden_nfl_96, 1995, equipos_30, 610).
+madden_lanza_equi_precio(madden_nfl_97, 1996, equipos_40, 660).
+madden_lanza_equi_precio(madden_nfl_98, 1997, equipos_42, 710).
+madden_lanza_equi_precio(madden_nfl_99, 1998, equipos_45, 760).
+madden_lanza_equi_precio(madden_nfl_2000, 1999, equipos_48, 795).
+madden_lanza_equi_precio(madden_nfl_2001, 2000, equipos_52, 815).
+madden_lanza_equi_precio(madden_nfl_2002, 2001, equipos_56, 835).
+madden_lanza_equi_precio(madden_nfl_2003, 2002, equipos_58, 855).
+madden_lanza_equi_precio(madden_nfl_2004, 2003, equipos_62, 875).
+madden_lanza_equi_precio(madden_nfl_2005, 2004, equipos_64, 895).
+madden_lanza_equi_precio(madden_nfl_06, 2005, equipos_68, 915).
+madden_lanza_equi_precio(madden_nfl_07, 2006, equipos_70, 935).
+madden_lanza_equi_precio(madden_nfl_08, 2007, equipos_72, 955).
+madden_lanza_equi_precio(madden_nfl_09, 2008, equipos_36, 975).
+madden_lanza_equi_precio(madden_nfl_10, 2009, equipos_36, 995).
+madden_lanza_equi_precio(madden_nfl_11, 2010, equipos_35, 1015).
+madden_lanza_equi_precio(madden_nfl_12, 2011, equipos_35, 1035).
+madden_lanza_equi_precio(madden_nfl_13, 2012, equipos_34, 1055).
+madden_lanza_equi_precio(madden_nfl_25_2013, 2013, equipos_35, 1085).
+madden_lanza_equi_precio(madden_nfl_15, 2014, equipos_34, 1130).
+madden_lanza_equi_precio(madden_nfl_16, 2015, equipos_34, 1170).
+madden_lanza_equi_precio(madden_nfl_17, 2016, equipos_34, 1199).
+madden_lanza_equi_precio(madden_nfl_18, 2017, equipos_34, 1230).
+madden_lanza_equi_precio(madden_nfl_19, 2018, equipos_34, 1270).
+madden_lanza_equi_precio(madden_nfl_20, 2019, equipos_34, 1320).
+madden_lanza_equi_precio(madden_nfl_21, 2020, equipos_34, 1407).
+madden_lanza_equi_precio(madden_nfl_22, 2021, equipos_34, 1408).
+madden_lanza_equi_precio(madden_nfl_23, 2022, equipos_35, 1409).
+madden_lanza_equi_precio(madden_nfl_24, 2023, equipos_34, 1410).
+madden_lanza_equi_precio(madden_nfl_25_2024, 2024, equipos_34, 1388).
+madden_lanza_equi_precio(madden_nfl_26, 2025, equipos_34, 1389).
+madden_lanza_equi_precio(madden_nfl_27, 2026, equipos_34, 1391).
+
+/* Hechos (coleccion de mlb the show - baseball con su año de lanzamiento, cantidad de equipos seleccionables, precio)
+    mlb_lanza_equi_precio(nombre juego, año de lanzamiento, cantidad equipos, precio en pesos aproximado de su lanzamiento)*/
+mlb_lanza_equi_precio(mlb_98, 1997, equipos_28, 680).
+mlb_lanza_equi_precio(mlb_99, 1998, equipos_30, 720).
+mlb_lanza_equi_precio(mlb_2000, 1999, equipos_30, 750).
+mlb_lanza_equi_precio(mlb_2001, 2000, equipos_32, 790).
+mlb_lanza_equi_precio(mlb_2002, 2001, equipos_32, 825).
+mlb_lanza_equi_precio(mlb_2003, 2002, equipos_32, 845).
+mlb_lanza_equi_precio(mlb_2004, 2003, equipos_32, 865).
+mlb_lanza_equi_precio(mlb_2005, 2004, equipos_34, 885).
+mlb_lanza_equi_precio(mlb_2006, 2005, equipos_34, 899).
+mlb_lanza_equi_precio(mlb_06_the_show, 2006, equipos_90, 920).
+mlb_lanza_equi_precio(mlb_07_the_show, 2007, equipos_92, 950).
+mlb_lanza_equi_precio(mlb_08_the_show, 2008, equipos_92, 970).
+mlb_lanza_equi_precio(mlb_09_the_show, 2009, equipos_92, 990).
+mlb_lanza_equi_precio(mlb_10_the_show, 2010, equipos_120, 1010).
+mlb_lanza_equi_precio(mlb_11_the_show, 2011, equipos_120, 1030).
+mlb_lanza_equi_precio(mlb_12_the_show, 2012, equipos_120, 1050).
+mlb_lanza_equi_precio(mlb_13_the_show, 2013, equipos_120, 1070).
+mlb_lanza_equi_precio(mlb_14_the_show, 2014, equipos_120, 1110).
+mlb_lanza_equi_precio(mlb_15_the_show, 2015, equipos_120, 1150).
+mlb_lanza_equi_precio(mlb_the_show_16, 2016, equipos_122, 1190).
+mlb_lanza_equi_precio(mlb_the_show_17, 2017, equipos_122, 1199).
+mlb_lanza_equi_precio(mlb_the_show_18, 2018, equipos_122, 1249).
+mlb_lanza_equi_precio(mlb_the_show_19, 2019, equipos_122, 1299).
+mlb_lanza_equi_precio(mlb_the_show_20, 2020, equipos_122, 1299).
+mlb_lanza_equi_precio(mlb_the_show_21, 2021, equipos_122, 1299).
+mlb_lanza_equi_precio(mlb_the_show_22, 2022, equipos_122, 1299).
+mlb_lanza_equi_precio(mlb_the_show_23, 2023, equipos_142, 1299).
+mlb_lanza_equi_precio(mlb_the_show_24, 2024, equipos_124, 1299).
+mlb_lanza_equi_precio(mlb_the_show_25, 2025, equipos_126, 1299).
+mlb_lanza_equi_precio(mlb_the_show_26, 2026, equipos_144, 1299).
+
+/* Hechos (coleccion de nhl - hockey con su año de lanzamiento, cantidad de equipos seleccionables, precio)
+    nhl_lanza_equi_precio(nombre juego, año de lanzamiento, cantidad equipos, precio en pesos aproximado de su lanzamiento)*/
+nhl_lanza_equi_precio(nhl_hockey, 1991, equipos_22, 460).
+nhl_lanza_equi_precio(nhlpa_hockey_93, 1992, equipos_24, 495).
+nhl_lanza_equi_precio(nhl_94, 1993, equipos_28, 525).
+nhl_lanza_equi_precio(nhl_95, 1994, equipos_28, 555).
+nhl_lanza_equi_precio(nhl_96, 1995, equipos_28, 605).
+nhl_lanza_equi_precio(nhl_97, 1996, equipos_32, 655).
+nhl_lanza_equi_precio(nhl_98, 1997, equipos_44, 705).
+nhl_lanza_equi_precio(nhl_99, 1998, equipos_45, 755).
+nhl_lanza_equi_precio(nhl_2000, 1999, equipos_46, 785).
+nhl_lanza_equi_precio(nhl_2001, 2000, equipos_50, 805).
+nhl_lanza_equi_precio(nhl_2002, 2001, equipos_50, 830).
+nhl_lanza_equi_precio(nhl_2003, 2002, equipos_50, 855).
+nhl_lanza_equi_precio(nhl_2004, 2003, equipos_92, 870).
+nhl_lanza_equi_precio(nhl_2005, 2004, equipos_99, 890).
+nhl_lanza_equi_precio(nhl_06, 2005, equipos_102, 905).
+nhl_lanza_equi_precio(nhl_07, 2006, equipos_112, 930).
+nhl_lanza_equi_precio(nhl_08, 2007, equipos_148, 955).
+nhl_lanza_equi_precio(nhl_09, 2008, equipos_162, 975).
+nhl_lanza_equi_precio(nhl_10, 2009, equipos_175, 995).
+nhl_lanza_equi_precio(nhl_11, 2010, equipos_195, 1015).
+nhl_lanza_equi_precio(nhl_12, 2011, equipos_198, 1035).
+nhl_lanza_equi_precio(nhl_13, 2012, equipos_200, 1055).
+nhl_lanza_equi_precio(nhl_14, 2013, equipos_202, 1085).
+nhl_lanza_equi_precio(nhl_15, 2014, equipos_185, 1125).
+nhl_lanza_equi_precio(nhl_16, 2015, equipos_196, 1165).
+nhl_lanza_equi_precio(nhl_17, 2016, equipos_205, 1199).
+nhl_lanza_equi_precio(nhl_18, 2017, equipos_212, 1225).
+nhl_lanza_equi_precio(nhl_19, 2018, equipos_218, 1275).
+nhl_lanza_equi_precio(nhl_20, 2019, equipos_220, 1325).
+nhl_lanza_equi_precio(nhl_21, 2020, equipos_222, 1387).
+nhl_lanza_equi_precio(nhl_22, 2021, equipos_228, 1386).
+nhl_lanza_equi_precio(nhl_23, 2022, equipos_235, 1398).
+nhl_lanza_equi_precio(nhl_24, 2023, equipos_238, 1396).
+nhl_lanza_equi_precio(nhl_25, 2024, equipos_244, 1391).
+nhl_lanza_equi_precio(nhl_26, 2025, equipos_246, 1399).
+nhl_lanza_equi_precio(nhl_27, 2026, equipos_248, 1399).
+
+/* Hechos (coleccion de wwe - lucha libre con su año de lanzamiento, cantidad de superestrellas/marcas, precio)
+    wwe_2k_lanza_lucha_precio(nombre juego, año de lanzamiento, cantidad luchadores, precio en pesos aproximado de su lanzamiento)*/
+wwe_2k_lanza_lucha_precio(wwf_smackdown_1, 2000, luchadores_36, 790).
+wwe_2k_lanza_lucha_precio(wwf_smackdown_2_know_your_role, 2000, luchadores_58, 810).
+wwe_2k_lanza_lucha_precio(wwf_smackdown_just_bring_it, 2001, luchadores_39, 835).
+wwe_2k_lanza_lucha_precio(wwe_smackdown_shut_your_mouth, 2002, luchadores_56, 855).
+wwe_2k_lanza_lucha_precio(wwe_smackdown_here_comes_the_pain, 2003, luchadores_55, 875).
+wwe_2k_lanza_lucha_precio(wwe_smackdown_vs_raw, 2004, luchadores_48, 895).
+wwe_2k_lanza_lucha_precio(wwe_smackdown_vs_raw_2006, 2005, luchadores_62, 915).
+wwe_2k_lanza_lucha_precio(wwe_smackdown_vs_raw_2007, 2006, luchadores_67, 940).
+wwe_2k_lanza_lucha_precio(wwe_smackdown_vs_raw_2008, 2007, luchadores_53, 965).
+wwe_2k_lanza_lucha_precio(wwe_smackdown_vs_raw_2009, 2008, luchadores_65, 985).
+wwe_2k_lanza_lucha_precio(wwe_smackdown_vs_raw_2010, 2009, luchadores_67, 999).
+wwe_2k_lanza_lucha_precio(wwe_smackdown_vs_raw_2011, 2010, luchadores_74, 1020).
+wwe_2k_lanza_lucha_precio(wwe_12, 2011, luchadores_76, 1045).
+wwe_2k_lanza_lucha_precio(wwe_13, 2012, luchadores_105, 1065).
+wwe_2k_lanza_lucha_precio(wwe_2k14, 2013, luchadores_104, 1099).
+wwe_2k_lanza_lucha_precio(wwe_2k15, 2014, luchadores_92, 1149).
+wwe_2k_lanza_lucha_precio(wwe_2k16, 2015, luchadores_145, 1199).
+wwe_2k_lanza_lucha_precio(wwe_2k17, 2016, luchadores_169, 1199).
+wwe_2k_lanza_lucha_precio(wwe_2k18, 2017, luchadores_204, 1249).
+wwe_2k_lanza_lucha_precio(wwe_2k19, 2018, luchadores_237, 1299).
+wwe_2k_lanza_lucha_precio(wwe_2k20, 2019, luchadores_238, 1349).
+wwe_2k_lanza_lucha_precio(wwe_2k_battlegrounds, 2020, luchadores_138, 899).
+wwe_2k_lanza_lucha_precio(wwe_2k22, 2022, luchadores_196, 1399).
+wwe_2k_lanza_lucha_precio(wwe_2k23, 2023, luchadores_229, 1399).
+wwe_2k_lanza_lucha_precio(wwe_2k24, 2024, luchadores_274, 1399).
+wwe_2k_lanza_lucha_precio(wwe_2k25, 2025, luchadores_302, 1399).
+wwe_2k_lanza_lucha_precio(wwe_2k26, 2026, luchadores_315, 1399).
+
+/* Hechos (coleccion de formula 1 f1 con lanzamiento, cantidad de escuderias, precio)
+    f1_lanza_equi_precio(nombre juego, año de lanzamiento, cantidad equipos, precio en pesos aproximado de su lanzamiento)*/
+f1_lanza_equi_precio(f1_2009, 2009, equipos_10, 899).
+f1_lanza_equi_precio(f1_2010, 2010, equipos_12, 999).
+f1_lanza_equi_precio(f1_2011, 2011, equipos_12, 1029).
+f1_lanza_equi_precio(f1_2012, 2012, equipos_12, 1049).
+f1_lanza_equi_precio(f1_2013, 2013, equipos_11, 1089).
+f1_lanza_equi_precio(f1_2014, 2014, equipos_11, 1099).
+f1_lanza_equi_precio(f1_2015, 2015, equipos_10, 1149).
+f1_lanza_equi_precio(f1_2016, 2016, equipos_11, 1199).
+f1_lanza_equi_precio(f1_2017, 2017, equipos_10, 1199).
+f1_lanza_equi_precio(f1_2018, 2018, equipos_10, 1249).
+f1_lanza_equi_precio(f1_2019, 2019, equipos_20, 1299).
+f1_lanza_equi_precio(f1_2020, 2020, equipos_20, 1299).
+f1_lanza_equi_precio(f1_2021, 2021, equipos_20, 1399).
+f1_lanza_equi_precio(f1_22, 2022, equipos_20, 1399).
+f1_lanza_equi_precio(f1_23, 2023, equipos_20, 1399).
+f1_lanza_equi_precio(f1_24, 2024, equipos_20, 1399).
+f1_lanza_equi_precio(f1_25, 2025, equipos_20, 1399).
+f1_lanza_equi_precio(f1_26, 2026, equipos_22, 1399).
 
 
 /*CONSOLAS*/
-/* 18 Hechos (consolas de Nintendo con su año de lanzamiento y control con el que venia)
+/* Hechos (consolas de Nintendo con su año de lanzamiento y control con el que venia)
     consola_nintendo_lanzamiento_control(nombre de la consola, año, nombre_control)*/
 consola_nintendo_lanzamiento_control(color_tv_game, 1977, diales_giratorios_integrados).
 consola_nintendo_lanzamiento_control(game_and_watch, 1980, cruceta_y_botones_integrados).
@@ -663,7 +865,7 @@ consola_nintendo_lanzamiento_control(wii_u, 2012, wii_u_gamepad).
 consola_nintendo_lanzamiento_control(nintendo_switch, 2017, joy_con).
 consola_nintendo_lanzamiento_control(nintendo_switch_2, 2025, joy_con_2).
 
-/* 9 Hechos (consolas de PlayStation de Sony con su año de lanzamiento y control con el que venia)
+/* Hechos (consolas de PlayStation de Sony con su año de lanzamiento y control con el que venia)
     consola_playstation_lanzamiento_control(nombre de la consola, año en que salio, nombre control)*/
 consola_playstation_lanzamiento_control(playstation_1, 1994, playstation_controller_y_dualshock).
 consola_playstation_lanzamiento_control(playstation_2, 2000, dualshock_2).
@@ -675,7 +877,7 @@ consola_playstation_lanzamiento_control(playstation_5, 2020, dualsense).
 consola_playstation_lanzamiento_control(playstation_portal, 2023, controles_dualsense_integrados).
 consola_playstation_lanzamiento_control(playstation_5_pro, 2024, dualsense).
 
-/* 8 Hechos (consolas de Xbox de Microsoft con su año de lanzamiento y control con el que venia)
+/* Hechos (consolas de Xbox de Microsoft con su año de lanzamiento y control con el que venia)
     consola_xbox_lanzamiento_control(nombre de la consola, año lanzamiento, nombre control)*/
 consola_xbox_lanzamiento_control(xbox_original, 2001, mando_the_duke_y_controller_s).
 consola_xbox_lanzamiento_control(xbox_360, 2005, xbox_360_wireless_controller).
