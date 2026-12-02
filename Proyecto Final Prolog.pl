@@ -995,7 +995,12 @@ ubicada_en(videojuegos_inc, sendero_sur).
 ubicada_en(videojuegos_inc, mirasierra).
 
 /* tiene_horario_de (sucursal, hora apertura, hora cerrar)*/
-tiene_horario_de(videojuegos_inc_centro, 9, 10).
-tiene_horario_de(videojuegos_inc_sendero_sur, 9, 10).
-tiene_horario_de(videojuegos_inc_mirasierra, 9, 10).
+tiene_horario_de(videojuegos_inc_centro, 9, 20).
+tiene_horario_de(videojuegos_inc_sendero_sur, 10, 21).
+tiene_horario_de(videojuegos_inc_mirasierra, 10, 21).
+/*Los domingos*/
+tiene_horario_de(videojuegos_inc_centro, 9, 18).
 
+dias_abierto(videojuegos_inc_centro, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
+dias_abierto(videojuegos_inc_sendero_sur, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
+dias_abierto(videojuegos_inc_mirasierra, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
