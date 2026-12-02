@@ -81,14 +81,19 @@ lineas.forEach((lineaCruda, indice) => {
     return;
   }
 
-  totalHechos++;
   const predicado = coincidencia[1];
-  const argumentos = coincidencia[2].split(',').map((arg) => arg.trim());
+  const argumentos = coincidencia[2]
+    .split(',')
+    .map((arg) => arg.trim())
+    .filter(Boolean);
 
+  // Ignorar hechos de 1 solo argumento
+  if (argumentos.length < 2) return;
+
+  totalHechos++;
   conteoPredicados.set(predicado, (conteoPredicados.get(predicado) || 0) + 1);
 
   for (const arg of argumentos) {
-    if (!arg) continue;
     conteoArgumentos.set(arg, (conteoArgumentos.get(arg) || 0) + 1);
   }
 });

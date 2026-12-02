@@ -887,3 +887,82 @@ consola_xbox_lanzamiento_control(xbox_one_x, 2017, xbox_one_wireless_controller_
 consola_xbox_lanzamiento_control(xbox_series_s, 2020, xbox_wireless_controller).
 consola_xbox_lanzamiento_control(xbox_series_x, 2020, xbox_wireless_controller).
 consola_xbox_lanzamiento_control(rog_xbox_ally, 2025, controles_estilo_xbox_integrados).
+
+/* Hechos de clasificacion de exclusivos (plataformas como playstation, nintendo, xbox)
+    Exclusivos de playstation */
+exclusivo_playstation(the_legend_of_dragon).
+exclusivo_playstation(rogue_galaxy).
+exclusivo_playstation(okage_shadow_king).
+exclusivo_playstation(shadow_of_the_colossus).
+exclusivo_playstation(rise_of_the_ronin).
+exclusivo_playstation(stellar_blade).
+exclusivo_playstation(god_of_war_1).
+exclusivo_playstation(god_of_war_2).
+exclusivo_playstation(god_of_war_3).
+exclusivo_playstation(god_of_war_2018).
+exclusivo_playstation(god_of_war_ragnarok).
+exclusivo_playstation(marvels_spider_man).
+exclusivo_playstation(marvels_spider_man_miles_morales).
+exclusivo_playstation(marvels_spider_man_2).
+exclusivo_playstation(horizon_zero_dawn).
+exclusivo_playstation(horizon_forbidden_west).
+exclusivo_playstation(uncharted_drakes_fortune).
+exclusivo_playstation(uncharted_2_among_thieves).
+exclusivo_playstation(uncharted_3_drakes_deception).
+exclusivo_playstation(uncharted_4_a_thiefs_end).
+exclusivo_playstation(uncharted_the_lost_legacy).
+exclusivo_playstation(siren_1).
+exclusivo_playstation(parasite_eve_1).
+exclusivo_playstation(haunting_ground).
+exclusivo_playstation(rule_of_rose).
+
+/* Exclusivos de xbox */
+exclusivo_xbox(lost_odyssey).
+exclusivo_xbox(gears_of_war_1).
+exclusivo_xbox(gears_of_war_2).
+exclusivo_xbox(gears_of_war_3).
+exclusivo_xbox(gears_of_war_judgment).
+exclusivo_xbox(gears_of_war_4).
+exclusivo_xbox(gears_5).
+exclusivo_xbox(gears_tactics).
+exclusivo_xbox(gears_of_war_e_day).
+exclusivo_xbox(halo_combat_evolved).
+exclusivo_xbox(halo_2).
+exclusivo_xbox(halo_3).
+exclusivo_xbox(halo_wars).
+exclusivo_xbox(halo_reach).
+exclusivo_xbox(halo_4).
+exclusivo_xbox(halo_5_guardians).
+exclusivo_xbox(halo_wars_2).
+exclusivo_xbox(halo_infinite).
+exclusivo_xbox(dino_crisis_3).
+exclusivo_xbox(condemned_criminal_origins).
+
+/* Exclusivos de nintendo */
+exclusivo_nintendo(the_legend_of_zelda).
+exclusivo_nintendo(the_legend_of_zelda_a_link_to_the_past).
+exclusivo_nintendo(the_legend_of_zelda_ocarina_of_time).
+exclusivo_nintendo(the_legend_of_zelda_majoras_mask).
+exclusivo_nintendo(the_legend_of_zelda_the_wind_waker).
+exclusivo_nintendo(the_legend_of_zelda_twilight_princess).
+exclusivo_nintendo(the_legend_of_zelda_breath_of_the_wild).
+exclusivo_nintendo(the_legend_of_zelda_tears_of_the_kingdom).
+exclusivo_nintendo(the_legend_of_zelda_echoes_of_wisdom).
+exclusivo_nintendo(super_mario_bros).
+exclusivo_nintendo(super_mario_bros_3).
+exclusivo_nintendo(super_mario_world).
+exclusivo_nintendo(super_mario_64).
+exclusivo_nintendo(super_mario_sunshine).
+exclusivo_nintendo(super_mario_galaxy).
+exclusivo_nintendo(super_mario_odyssey).
+exclusivo_nintendo(super_mario_bros_wonder).
+exclusivo_nintendo(super_metroid).
+exclusivo_nintendo(metroid_prime).
+exclusivo_nintendo(metroid_dread).
+exclusivo_nintendo(radiant_historia).
+exclusivo_nintendo(pandoras_tower).
+exclusivo_nintendo(doshin_the_giant).
+exclusivo_nintendo(sweet_home).
+exclusivo_nintendo(nanashi_no_game_1).
+
+/* Hechos que afirman que un juego esta en un servicio de suscripcion como game pass o playstation pluss */
