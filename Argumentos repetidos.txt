@@ -1,6 +1,6 @@
-Total de hechos: 664
+Total de hechos: 673
 
-Predicados (71):
+Predicados (74):
 madden_lanza_equi_precio - 38
 nhl_lanza_equi_precio - 36
 fifa_lanza_equi_precio - 34
@@ -39,6 +39,7 @@ mundo_abierto_mexicano_desarrolladora_personaje - 5
 saga_batman_arkham_lanzamiento_villano - 5
 saga_fatal_frame_lanzamiento_villano - 5
 saga_legacy_of_kain_lanzamiento_villano - 5
+es_suscripcion_xbox_cuesta - 4
 saga_amnesia_lanzamiento_villano - 4
 saga_clock_tower_lanzamiento_villano - 4
 saga_corpse_party_lanzamiento_villano - 4
@@ -47,6 +48,7 @@ saga_little_nightmares_lanzamiento_villano - 4
 terror_survival_chino_desarrolladora_personaje - 4
 terror_survival_colomb_desarrolladora_personaje - 4
 terror_survival_mexicano_desarrolladora_personaje - 4
+es_suscripcion_playstation_cuesta - 3
 saga_alan_wake_lanzamiento_villano - 3
 saga_dino_crisis_lanzamiento_villano - 3
 saga_echo_night_lanzamiento_villano - 3
@@ -61,6 +63,7 @@ saga_twilight_syndrome_lanzamiento_villano - 3
 saga_watchdogs_lanzamiento_villano - 3
 terror_survival_coreano_desarrolladora_personaje - 3
 terror_survival_eu_desarrolladora_personaje - 3
+es_suscripcion_nintendo_cuesta - 2
 saga_bloodrayne_lanzamiento_villano - 2
 saga_condemned_lanzamiento_villano - 2
 saga_deep_fear_blue_stinger_lanzamiento_villano - 2
@@ -73,7 +76,7 @@ saga_the_7th_guest_lanzamiento_villano - 2
 saga_the_evil_within_lanzamiento_villano - 2
 saga_the_suffering_lanzamiento_villano - 2
 
-Argumentos repetidos (215):
+Argumentos repetidos (289):
 2004 - 23
 2013 - 23
 2017 - 23
@@ -154,6 +157,8 @@ octubre_27 - 4
 895 - 3
 955 - 3
 albert_wesker - 3
+basica - 3
+completa - 3
 equipos_11 - 3
 equipos_12 - 3
 equipos_33 - 3
@@ -180,6 +185,7 @@ septiembre_13 - 3
 shao_kahn - 3
 vaati - 3
 1015 - 2
+1029 - 2
 1030 - 2
 1035 - 2
 1055 - 2
@@ -207,11 +213,14 @@ agosto_27 - 2
 agosto_5 - 2
 black_doom - 2
 capcom - 2
+condemned_criminal_origins - 2
 coronel_volgin - 2
 dahlia_gillespie - 2
 diciembre_16 - 2
 diciembre_5 - 2
 diciembre_8 - 2
+dino_crisis_3 - 2
+doshin_the_giant - 2
 dualsense - 2
 enero_31 - 2
 equipos_102 - 2
@@ -231,8 +240,34 @@ febrero_23 - 2
 febrero_9 - 2
 ganbarion - 2
 ganon - 2
+gears_5 - 2
+gears_of_war_1 - 2
+gears_of_war_2 - 2
+gears_of_war_3 - 2
+gears_of_war_4 - 2
+gears_of_war_e_day - 2
+gears_of_war_judgment - 2
+gears_tactics - 2
 glitchtrap - 2
+god_of_war_1 - 2
+god_of_war_2 - 2
+god_of_war_2018 - 2
+god_of_war_3 - 2
+god_of_war_ragnarok - 2
+halo_2 - 2
+halo_3 - 2
+halo_4 - 2
+halo_5_guardians - 2
+halo_combat_evolved - 2
+halo_infinite - 2
+halo_reach - 2
+halo_wars - 2
+halo_wars_2 - 2
+haunting_ground - 2
 henry_stauf - 2
+horizon_forbidden_west - 2
+horizon_zero_dawn - 2
+intermedia - 2
 irem - 2
 joker - 2
 julio_1 - 2
@@ -243,7 +278,11 @@ junio_17 - 2
 junio_6 - 2
 la_efigie_roja - 2
 lienzo - 2
+lost_odyssey - 2
 luchadores_67 - 2
+marvels_spider_man - 2
+marvels_spider_man_2 - 2
+marvels_spider_man_miles_morales - 2
 marzo_12 - 2
 marzo_13 - 2
 marzo_16 - 2
@@ -254,7 +293,10 @@ marzo_5 - 2
 mayo_12 - 2
 mayo_23 - 2
 meta_ridley - 2
+metroid_dread - 2
+metroid_prime - 2
 moebius - 2
+nanashi_no_game_1 - 2
 noviembre_19 - 2
 noviembre_22 - 2
 noviembre_8 - 2
@@ -268,10 +310,17 @@ octubre_31 - 2
 octubre_5 - 2
 octubre_7 - 2
 octubre_9 - 2
+okage_shadow_king - 2
 osmund_saddler - 2
+pandoras_tower - 2
+parasite_eve_1 - 2
 pearl_abyss - 2
 protagonista_anonimo - 2
 pyramid_head - 2
+radiant_historia - 2
+rise_of_the_ronin - 2
+rogue_galaxy - 2
+rule_of_rose - 2
 septiembre_1 - 2
 septiembre_10 - 2
 septiembre_14 - 2
@@ -280,11 +329,39 @@ septiembre_24 - 2
 septiembre_25 - 2
 septiembre_26 - 2
 septiembre_7 - 2
+shadow_of_the_colossus - 2
 shinnok - 2
 shodan - 2
+siren_1 - 2
 skull_face - 2
 steambot_chronicles - 2
+stellar_blade - 2
+super_mario_64 - 2
+super_mario_bros - 2
+super_mario_bros_3 - 2
+super_mario_bros_wonder - 2
+super_mario_galaxy - 2
+super_mario_odyssey - 2
+super_mario_sunshine - 2
+super_mario_world - 2
+super_metroid - 2
+sweet_home - 2
+the_legend_of_dragon - 2
+the_legend_of_zelda - 2
+the_legend_of_zelda_a_link_to_the_past - 2
+the_legend_of_zelda_breath_of_the_wild - 2
+the_legend_of_zelda_echoes_of_wisdom - 2
+the_legend_of_zelda_majoras_mask - 2
+the_legend_of_zelda_ocarina_of_time - 2
+the_legend_of_zelda_tears_of_the_kingdom - 2
+the_legend_of_zelda_the_wind_waker - 2
+the_legend_of_zelda_twilight_princess - 2
 the_mimic - 2
+uncharted_2_among_thieves - 2
+uncharted_3_drakes_deception - 2
+uncharted_4_a_thiefs_end - 2
+uncharted_drakes_fortune - 2
+uncharted_the_lost_legacy - 2
 vanilla_beans - 2
 vladimir_makarov - 2
 xbox_wireless_controller - 2

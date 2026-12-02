@@ -965,4 +965,21 @@ exclusivo_nintendo(doshin_the_giant).
 exclusivo_nintendo(sweet_home).
 exclusivo_nintendo(nanashi_no_game_1).
 
-/* Hechos que afirman que un juego esta en un servicio de suscripcion como game pass o playstation pluss */
+/* SERVICIOS DE SUSCRIPCION */
+/* Hechos (suscripciones de Xbox)
+    es_suscripcion_xbox_cuesta(nombre suscripcion, nivel, precio anual) */
+es_suscripcion_xbox_cuesta(xbox_game_pass_essential, basica, 2028).
+es_suscripcion_xbox_cuesta(pc_game_pass, solo_pc, 2508).
+es_suscripcion_xbox_cuesta(xbox_game_pass_premium, intermedia, 2628).
+es_suscripcion_xbox_cuesta(xbox_game_pass_ultimate, completa, 4068).
+
+/* Hechos (suscripciones de PlayStation)
+    es_suscripcion_playstation_cuesta(nombre suscripcion, nivel, precio anual) */
+es_suscripcion_playstation_cuesta(playstation_plus_essential, basica, 1120).
+es_suscripcion_playstation_cuesta(playstation_plus_extra, intermedia, 1861).
+es_suscripcion_playstation_cuesta(playstation_plus_deluxe, completa, 3348).
+
+/* Hechos (suscripciones de Nintendo)
+    es_suscripcion_nintendo_cuesta(nombre suscripcion, nivel, precio anual) */
+es_suscripcion_nintendo_cuesta(nintendo_switch_online_basico, basica, 409).
+es_suscripcion_nintendo_cuesta(nintendo_switch_online_paquete_expansion, completa, 1029).

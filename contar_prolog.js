@@ -87,15 +87,16 @@ lineas.forEach((lineaCruda, indice) => {
     .map((arg) => arg.trim())
     .filter(Boolean);
 
-  // Ignorar hechos de 1 solo argumento
+  // Contar argumentos siempre (incluyendo hechos de 1 solo argumento)
+  for (const arg of argumentos) {
+    conteoArgumentos.set(arg, (conteoArgumentos.get(arg) || 0) + 1);
+  }
+
+  // Ignorar hechos de 1 solo argumento en el conteo de hechos y predicados
   if (argumentos.length < 2) return;
 
   totalHechos++;
   conteoPredicados.set(predicado, (conteoPredicados.get(predicado) || 0) + 1);
-
-  for (const arg of argumentos) {
-    conteoArgumentos.set(arg, (conteoArgumentos.get(arg) || 0) + 1);
-  }
 });
 
 const ordenarDesc = (a, b) => b[1] - a[1] || a[0].localeCompare(b[0]);
