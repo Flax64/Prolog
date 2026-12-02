@@ -1,15 +1,15 @@
-Total de hechos: 781
+Total de hechos: 811
 
-Predicados (84):
+Predicados (87):
 madden_lanza_equi_precio - 38
 nhl_lanza_equi_precio - 36
 fifa_lanza_equi_precio - 34
+exclusivo_nintendo - 30
+exclusivo_playstation - 30
+exclusivo_xbox - 30
 mlb_lanza_equi_precio - 30
 nba_2k_lanza_equi_precio - 28
 wwe_2k_lanza_lucha_precio - 27
-exclusivo_nintendo - 25
-exclusivo_playstation - 25
-exclusivo_xbox - 22
 saga_mario_bros_lanzamiento_villano - 22
 saga_zelda_lanzamiento_villano - 21
 rpg_japones_desarrolladora_personaje - 20
@@ -40,6 +40,7 @@ saga_gta_lanzamiento_villano - 8
 saga_alone_in_the_dark_lanzamiento_villano - 6
 saga_darkpictanth_lanzamiento_villano - 6
 saga_uncharted_lanzamiento_villano - 6
+vende_consolas_xbox - 6
 mundo_abierto_chino_desarrollado_personaje - 5
 mundo_abierto_mexicano_desarrolladora_personaje - 5
 saga_batman_arkham_lanzamiento_villano - 5
@@ -72,6 +73,8 @@ saga_watchdogs_lanzamiento_villano - 3
 terror_survival_coreano_desarrolladora_personaje - 3
 terror_survival_eu_desarrolladora_personaje - 3
 ubicada_en - 3
+vende_consolas_nintendo - 3
+vende_consolas_playstation - 3
 es_suscripcion_nintendo_cuesta - 2
 saga_bloodrayne_lanzamiento_villano - 2
 saga_condemned_lanzamiento_villano - 2
@@ -86,7 +89,7 @@ saga_the_evil_within_lanzamiento_villano - 2
 saga_the_suffering_lanzamiento_villano - 2
 tiene_sucursales_en - 1
 
-Argumentos repetidos (307):
+Argumentos repetidos (330):
 2004 - 23
 2013 - 23
 2017 - 23
@@ -107,6 +110,7 @@ equipos_34 - 18
 2024 - 17
 2005 - 16
 bowser - 16
+videojuegos_inc - 16
 2016 - 15
 2021 - 15
 2000 - 14
@@ -158,7 +162,6 @@ noviembre_17 - 4
 noviembre_6 - 4
 octubre_25 - 4
 octubre_27 - 4
-videojuegos_inc - 4
 1099 - 3
 1986 - 3
 1988 - 3
@@ -240,6 +243,7 @@ capcom - 2
 condemned_criminal_origins - 2
 coronel_volgin - 2
 dahlia_gillespie - 2
+days_gone - 2
 diciembre_16 - 2
 diciembre_5 - 2
 diciembre_8 - 2
@@ -272,11 +276,14 @@ gears_of_war_4 - 2
 gears_of_war_e_day - 2
 gears_of_war_judgment - 2
 gears_tactics - 2
+ghost_of_tsushima - 2
 glitchtrap - 2
 god_of_war_1 - 2
 god_of_war_2 - 2
 god_of_war_2018 - 2
 god_of_war_3 - 2
+god_of_war_chains_of_olympus - 2
+god_of_war_ghost_of_sparta - 2
 god_of_war_ragnarok - 2
 halo_2 - 2
 halo_3 - 2
@@ -318,9 +325,13 @@ mayo_12 - 2
 mayo_23 - 2
 meta_ridley - 2
 metroid_dread - 2
+metroid_fusion - 2
 metroid_prime - 2
 moebius - 2
 nanashi_no_game_1 - 2
+nintendo_3ds - 2
+nintendo_switch - 2
+nintendo_switch_2 - 2
 noviembre_19 - 2
 noviembre_22 - 2
 noviembre_8 - 2
@@ -339,6 +350,9 @@ osmund_saddler - 2
 pandoras_tower - 2
 parasite_eve_1 - 2
 pearl_abyss - 2
+playstation_3 - 2
+playstation_4 - 2
+playstation_5 - 2
 protagonista_anonimo - 2
 pyramid_head - 2
 radiant_historia - 2
@@ -359,14 +373,17 @@ shinnok - 2
 shodan - 2
 siren_1 - 2
 skull_face - 2
+starfield - 2
 steambot_chronicles - 2
 stellar_blade - 2
 sunset_overdrive - 2
+super_mario_3d_world - 2
 super_mario_64 - 2
 super_mario_bros - 2
 super_mario_bros_3 - 2
 super_mario_bros_wonder - 2
 super_mario_galaxy - 2
+super_mario_galaxy_2 - 2
 super_mario_odyssey - 2
 super_mario_sunshine - 2
 super_mario_world - 2
@@ -377,8 +394,10 @@ the_legend_of_zelda - 2
 the_legend_of_zelda_a_link_to_the_past - 2
 the_legend_of_zelda_breath_of_the_wild - 2
 the_legend_of_zelda_echoes_of_wisdom - 2
+the_legend_of_zelda_links_awakening - 2
 the_legend_of_zelda_majoras_mask - 2
 the_legend_of_zelda_ocarina_of_time - 2
+the_legend_of_zelda_skyward_sword - 2
 the_legend_of_zelda_tears_of_the_kingdom - 2
 the_legend_of_zelda_the_wind_waker - 2
 the_legend_of_zelda_twilight_princess - 2
@@ -387,10 +406,17 @@ uncharted_2_among_thieves - 2
 uncharted_3_drakes_deception - 2
 uncharted_4_a_thiefs_end - 2
 uncharted_drakes_fortune - 2
+uncharted_golden_abyss - 2
 uncharted_the_lost_legacy - 2
 vanilla_beans - 2
 videojuegos_inc_mirasierra - 2
 videojuegos_inc_sendero_sur - 2
 vladimir_makarov - 2
+xbox_360 - 2
+xbox_one - 2
+xbox_one_s - 2
+xbox_one_x - 2
+xbox_series_s - 2
+xbox_series_x - 2
 xbox_wireless_controller - 2
 zeus - 2

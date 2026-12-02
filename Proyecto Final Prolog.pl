@@ -951,6 +951,11 @@ exclusivo_playstation(siren_1).
 exclusivo_playstation(parasite_eve_1).
 exclusivo_playstation(haunting_ground).
 exclusivo_playstation(rule_of_rose).
+exclusivo_playstation(days_gone).
+exclusivo_playstation(ghost_of_tsushima).
+exclusivo_playstation(god_of_war_chains_of_olympus).
+exclusivo_playstation(god_of_war_ghost_of_sparta).
+exclusivo_playstation(uncharted_golden_abyss).
 
 /* Exclusivos de xbox */
 exclusivo_xbox(lost_odyssey).
@@ -975,6 +980,14 @@ exclusivo_xbox(dino_crisis_3).
 exclusivo_xbox(condemned_criminal_origins).
 exclusivo_xbox(sunset_overdrive).
 exclusivo_xbox(alan_wakes_american_nightmare).
+exclusivo_xbox(starfield).
+exclusivo_xbox(fable_2).
+exclusivo_xbox(fable_3).
+exclusivo_xbox(quantum_break).
+exclusivo_xbox(ryse_son_of_rome).
+exclusivo_xbox(forza_horizon_4).
+exclusivo_xbox(state_of_decay_2).
+exclusivo_xbox(crackdown).
 
 /* Exclusivos de nintendo */
 exclusivo_nintendo(the_legend_of_zelda).
@@ -1002,6 +1015,11 @@ exclusivo_nintendo(pandoras_tower).
 exclusivo_nintendo(doshin_the_giant).
 exclusivo_nintendo(sweet_home).
 exclusivo_nintendo(nanashi_no_game_1).
+exclusivo_nintendo(the_legend_of_zelda_links_awakening).
+exclusivo_nintendo(the_legend_of_zelda_skyward_sword).
+exclusivo_nintendo(super_mario_galaxy_2).
+exclusivo_nintendo(super_mario_3d_world).
+exclusivo_nintendo(metroid_fusion).
 
 
 /* SERVICIOS DE SUSCRIPCION */
@@ -1045,3 +1063,21 @@ esta_abierto_los_dias(videojuegos_inc_mirasierra, lunes, martes, miercoles, juev
 
 
 /* HECHOS SOBRE INVENTARIO */
+
+/* Consolas xbox */
+vende_consolas_xbox(videojuegos_inc, xbox_360).
+vende_consolas_xbox(videojuegos_inc, xbox_one).
+vende_consolas_xbox(videojuegos_inc, xbox_one_s).
+vende_consolas_xbox(videojuegos_inc, xbox_one_x).
+vende_consolas_xbox(videojuegos_inc, xbox_series_s).
+vende_consolas_xbox(videojuegos_inc, xbox_series_x).
+
+/* Consolas playStation */
+vende_consolas_playstation(videojuegos_inc, playstation_3).
+vende_consolas_playstation(videojuegos_inc, playstation_4).
+vende_consolas_playstation(videojuegos_inc, playstation_5).
+
+/* Consolas nintendo */
+vende_consolas_nintendo(videojuegos_inc, nintendo_3ds).
+vende_consolas_nintendo(videojuegos_inc, nintendo_switch).
+vende_consolas_nintendo(videojuegos_inc, nintendo_switch_2).
