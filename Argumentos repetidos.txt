@@ -1,12 +1,15 @@
-Total de hechos: 709
+Total de hechos: 781
 
-Predicados (81):
+Predicados (84):
 madden_lanza_equi_precio - 38
 nhl_lanza_equi_precio - 36
 fifa_lanza_equi_precio - 34
 mlb_lanza_equi_precio - 30
 nba_2k_lanza_equi_precio - 28
 wwe_2k_lanza_lucha_precio - 27
+exclusivo_nintendo - 25
+exclusivo_playstation - 25
+exclusivo_xbox - 22
 saga_mario_bros_lanzamiento_villano - 22
 saga_zelda_lanzamiento_villano - 21
 rpg_japones_desarrolladora_personaje - 20
@@ -83,7 +86,7 @@ saga_the_evil_within_lanzamiento_villano - 2
 saga_the_suffering_lanzamiento_villano - 2
 tiene_sucursales_en - 1
 
-Argumentos repetidos (305):
+Argumentos repetidos (307):
 2004 - 23
 2013 - 23
 2017 - 23
@@ -231,6 +234,7 @@ viernes - 3
 995 - 2
 agosto_27 - 2
 agosto_5 - 2
+alan_wakes_american_nightmare - 2
 black_doom - 2
 capcom - 2
 condemned_criminal_origins - 2
@@ -357,6 +361,7 @@ siren_1 - 2
 skull_face - 2
 steambot_chronicles - 2
 stellar_blade - 2
+sunset_overdrive - 2
 super_mario_64 - 2
 super_mario_bros - 2
 super_mario_bros_3 - 2

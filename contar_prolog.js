@@ -87,14 +87,12 @@ lineas.forEach((lineaCruda, indice) => {
     .map((arg) => arg.trim())
     .filter(Boolean);
 
-  // Contar argumentos siempre (incluyendo hechos de 1 solo argumento)
+  // Contar argumentos (incluyendo hechos de 1 solo argumento)
   for (const arg of argumentos) {
     conteoArgumentos.set(arg, (conteoArgumentos.get(arg) || 0) + 1);
   }
 
-  // Ignorar hechos de 1 solo argumento en el conteo de hechos y predicados
-  if (argumentos.length < 2) return;
-
+  // Contar hechos y predicados (incluyendo los de 1 solo argumento)
   totalHechos++;
   conteoPredicados.set(predicado, (conteoPredicados.get(predicado) || 0) + 1);
 });

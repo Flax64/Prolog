@@ -973,6 +973,8 @@ exclusivo_xbox(halo_wars_2).
 exclusivo_xbox(halo_infinite).
 exclusivo_xbox(dino_crisis_3).
 exclusivo_xbox(condemned_criminal_origins).
+exclusivo_xbox(sunset_overdrive).
+exclusivo_xbox(alan_wakes_american_nightmare).
 
 /* Exclusivos de nintendo */
 exclusivo_nintendo(the_legend_of_zelda).
