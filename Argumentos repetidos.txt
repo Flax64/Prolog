@@ -1,6 +1,6 @@
-Total de hechos: 680
+Total de hechos: 684
 
-Predicados (77):
+Predicados (78):
 madden_lanza_equi_precio - 38
 nhl_lanza_equi_precio - 36
 fifa_lanza_equi_precio - 34
@@ -48,6 +48,8 @@ saga_little_nightmares_lanzamiento_villano - 4
 terror_survival_chino_desarrolladora_personaje - 4
 terror_survival_colomb_desarrolladora_personaje - 4
 terror_survival_mexicano_desarrolladora_personaje - 4
+tiene_horario_de - 4
+dias_abierto - 3
 es_suscripcion_playstation_cuesta - 3
 saga_alan_wake_lanzamiento_villano - 3
 saga_dino_crisis_lanzamiento_villano - 3
@@ -63,7 +65,6 @@ saga_twilight_syndrome_lanzamiento_villano - 3
 saga_watchdogs_lanzamiento_villano - 3
 terror_survival_coreano_desarrolladora_personaje - 3
 terror_survival_eu_desarrolladora_personaje - 3
-tiene_horario_de - 3
 ubicada_en - 3
 es_suscripcion_nintendo_cuesta - 2
 saga_bloodrayne_lanzamiento_villano - 2
@@ -79,7 +80,7 @@ saga_the_evil_within_lanzamiento_villano - 2
 saga_the_suffering_lanzamiento_villano - 2
 tiene_sucursales_en - 1
 
-Argumentos repetidos (292):
+Argumentos repetidos (303):
 2004 - 23
 2013 - 23
 2017 - 23
@@ -152,7 +153,6 @@ noviembre_6 - 4
 octubre_25 - 4
 octubre_27 - 4
 videojuegos_inc - 4
-10 - 3
 1099 - 3
 1986 - 3
 1988 - 3
@@ -160,19 +160,23 @@ videojuegos_inc - 4
 790 - 3
 855 - 3
 895 - 3
-9 - 3
 955 - 3
 albert_wesker - 3
 basica - 3
 completa - 3
+domingo - 3
 equipos_11 - 3
 equipos_12 - 3
 equipos_33 - 3
 febrero_21 - 3
 febrero_27 - 3
+jueves - 3
 julio_28 - 3
+lunes - 3
+martes - 3
 marzo_20 - 3
 marzo_22 - 3
+miercoles - 3
 mother_brain - 3
 noviembre_12 - 3
 noviembre_16 - 3
@@ -186,10 +190,14 @@ octubre_21 - 3
 octubre_22 - 3
 octubre_29 - 3
 octubre_8 - 3
+sabado - 3
 sachiko_shinozaki - 3
 septiembre_13 - 3
 shao_kahn - 3
 vaati - 3
+videojuegos_inc_centro - 3
+viernes - 3
+10 - 2
 1015 - 2
 1029 - 2
 1030 - 2
@@ -205,11 +213,13 @@ vaati - 3
 1401 - 2
 1409 - 2
 1989 - 2
+21 - 2
 760 - 2
 810 - 2
 835 - 2
 865 - 2
 875 - 2
+9 - 2
 915 - 2
 950 - 2
 975 - 2
@@ -369,6 +379,8 @@ uncharted_4_a_thiefs_end - 2
 uncharted_drakes_fortune - 2
 uncharted_the_lost_legacy - 2
 vanilla_beans - 2
+videojuegos_inc_mirasierra - 2
+videojuegos_inc_sendero_sur - 2
 vladimir_makarov - 2
 xbox_wireless_controller - 2
 zeus - 2
