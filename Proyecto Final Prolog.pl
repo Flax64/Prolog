@@ -571,6 +571,42 @@ saga_evil_dead_lanzamiento_villano(evil_dead_hail_to_the_king, diciembre_5, 2000
 saga_evil_dead_lanzamiento_villano(evil_dead_a_fistful_of_boomstick, junio_17, 2003, profesor_knowby).
 saga_evil_dead_lanzamiento_villano(evil_dead_regeneration, septiembre_13, 2005, dr_reinhard).
 
+/* 2 Hechos (saga system shock con su fecha de lanzamiento y personaje antagonista principal)
+    saga_system_shock_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_system_shock_lanzamiento_villano(system_shock_1, septiembre_23, 1994, shodan).
+saga_system_shock_lanzamiento_villano(system_shock_2, agosto_11, 1999, shodan).
+
+/* 4 Hechos (saga corpse party con su fecha de lanzamiento y personaje antagonista principal)
+    saga_corpse_party_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_corpse_party_lanzamiento_villano(corpse_party_1, abril_22, 1996, sachiko_shinozaki).
+saga_corpse_party_lanzamiento_villano(corpse_party_blood_covered, agosto_12, 2010, sachiko_shinozaki).
+saga_corpse_party_lanzamiento_villano(corpse_party_book_of_shadows, septiembre_1, 2011, sachiko_shinozaki).
+saga_corpse_party_lanzamiento_villano(corpse_party_blood_drive, julio_24, 2014, misuto_kiriya).
+
+/* 2 Hechos (saga the 7th guest con su fecha de lanzamiento y personaje antagonista principal)
+    saga_the_7th_guest_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_the_7th_guest_lanzamiento_villano(the_7th_guest, abril_28, 1993, henry_stauf).
+saga_the_7th_guest_lanzamiento_villano(the_11th_hour, diciembre_13, 1995, henry_stauf).
+
+/* 2 Hechos (saga bloodrayne con su fecha de lanzamiento y personaje antagonista principal)
+    saga_bloodrayne_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_bloodrayne_lanzamiento_villano(bloodrayne_1, octubre_15, 2002, jurgen_wulf).
+saga_bloodrayne_lanzamiento_villano(bloodrayne_2, octubre_12, 2004, kagan).
+
+/* 3 Hechos (saga shadow hearts con su fecha de lanzamiento y personaje antagonista principal)
+    saga_shadow_hearts_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_shadow_hearts_lanzamiento_villano(shadow_hearts_1, junio_28, 2001, albert_simon).
+saga_shadow_hearts_lanzamiento_villano(shadow_hearts_covenant, febrero_19, 2004, nicolai_conrad).
+saga_shadow_hearts_lanzamiento_villano(shadow_hearts_from_the_new_world, julio_28, 2005, lady).
+
+/* 5 Hechos (saga legacy of kain con su fecha de lanzamiento y personaje antagonista principal)
+    saga_legacy_of_kain_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+saga_legacy_of_kain_lanzamiento_villano(blood_omen_legacy_of_kain, noviembre_15, 1996, moebius).
+saga_legacy_of_kain_lanzamiento_villano(legacy_of_kain_soul_reaver, agosto_16, 1999, kain).
+saga_legacy_of_kain_lanzamiento_villano(soul_reaver_2, octubre_31, 2001, moebius).
+saga_legacy_of_kain_lanzamiento_villano(blood_omen_2, marzo_21, 2002, lord_sarafan).
+saga_legacy_of_kain_lanzamiento_villano(legacy_of_kain_defiance, noviembre_11, 2003, el_dios_antiguo).
+
 /* Hechos (coleccion de fifa con su año de lanzamiento, cantidad de equipos seleccionables, precio)
     coleccion_fifa_lanzamiento_equipos(nombre juego, año de lanzamiento, cantidad equipos, precio en pesos aproximado de su lanzamiento)*/
 coleccion_fifa_lanzamiento_equipos(fifa_international_soccer, 1993, equipos_49, 500).
