@@ -3,7 +3,7 @@
 
 /* JUEGOS RPG */
 /* Primeros 20 Hechos (juegos sin saga japoneses con su desarrolladora y personaje principal)
-    juego_rpg_japones_desarrolladora_personaje(Nombre del juego, desarrolladora, personaje principal) */
+    juego_rpg_japones_desarrolladora_personaje(Nombre juego, desarrolladora, personaje principal) */
 rpg_japones_desarrolladora_personaje(the_legend_of_dragon, japan_studio, dart_feld).
 rpg_japones_desarrolladora_personaje(skies_of_arcadia, overworks, vyse).
 rpg_japones_desarrolladora_personaje(lost_odyssey, mistwalker_feelplus, kaim_argonar).
@@ -26,7 +26,7 @@ rpg_japones_desarrolladora_personaje(okage_shadow_king, zener_works, ari).
 rpg_japones_desarrolladora_personaje(steambot_chronicles, irem, vanilla_beans).
 
 /* 15 Hechos (juegos rpg coreanos con su desarrolladora y personaje principal)
-    rpg_coreano_desarrolladora_personaje(Nombre del juego, desarrolladora, personaje principal)*/
+    rpg_coreano_desarrolladora_personaje(Nombre juego, desarrolladora, personaje principal)*/
 rpg_coreano_desarrolladora_personaje(lies_of_p, round8_studio, pinocho).
 rpg_coreano_desarrolladora_personaje(the_first_berserker_khazan, neople, khazan).
 rpg_coreano_desarrolladora_personaje(lost_eidolons, ocean_drive_studio, eden).
@@ -45,7 +45,7 @@ rpg_coreano_desarrolladora_personaje(seven_knights, netmarble_nexus, evan).
 
 /*JUEGOS MUNDO ABIERTO*/
 /* 15 Hechos (juegos de mundo abierto japoneses con su desarrolladora y personaje)
-    mundo_abierto_japones_desarrollado_personaje(Nombre del juego, desarrolladora, personaje principal)*/
+    mundo_abierto_japones_desarrollado_personaje(Nombre juego, desarrolladora, personaje principal)*/
 mundo_abierto_japones_desarrollado_personaje(shadow_of_the_colossus, team_ico, wander).
 mundo_abierto_japones_desarrollado_personaje(ghostwire_tokyo, tango_gameworks, akito_izuki).
 mundo_abierto_japones_desarrollado_personaje(forspoken, luminous_productions, frey_holland).
@@ -63,7 +63,7 @@ mundo_abierto_japones_desarrollado_personaje(dragon_ball_z_kakarot, cyberconnect
 mundo_abierto_japones_desarrollado_personaje(golvellius_valley_of_doom, compile, kelesis).
 
 /*15 Hechos (juegos de mundo abierto coreanos con su desarrolladora y personaje principal)
-    mundo_abierto_coreano_desarrolladora_personaje(Nombre del juego, desarrolladora, personaje principal)*/
+    mundo_abierto_coreano_desarrolladora_personaje(Nombre juego, desarrolladora, personaje principal)*/
 mundo_abierto_coreano_desarrolladora_personaje(crimson_desert, pearl_abyss, kliff).
 mundo_abierto_coreano_desarrolladora_personaje(black_desert_online, pearl_abyss, descendiente_de_edana).
 mundo_abierto_coreano_desarrolladora_personaje(the_seven_deadly_sins_origin, netmarble_fc, tristan).
@@ -137,7 +137,7 @@ terror_survival_chino_desarrolladora_personaje(karma_the_dark_world, pollard_stu
 
 /* SAGAS */
 /* 8 Hechos (saga gears of war con su fecha de lanzamiento y personaje antagonista principal)
-    saga_gears_of_war_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_gears_of_war_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_gears_of_war_lanzamiento_villano(gears_of_war_1, noviembre_7, 2006, general_raam).
 saga_gears_of_war_lanzamiento_villano(gears_of_war_2, noviembre_7, 2008, skorge).
 saga_gears_of_war_lanzamiento_villano(gears_of_war_3, septiembre_20, 2011, reina_myrrah).
@@ -148,7 +148,7 @@ saga_gears_of_war_lanzamiento_villano(gears_tactics, abril_28, 2020, ukkon).
 saga_gears_of_war_lanzamiento_villano(gears_of_war_e_day, octubre_6, 2026, krav_vraahk).
 
 /* 15 Hechos (saga resident evil con fecha de lanzamiento y antagonista principal)
-    saga_resident_evil_lanzamiento_villano(Nombre del juego, mes, año, persona antagonista principal)*/
+    saga_resident_evil_lanzamiento_villano(Nombre juego, mes, año, persona antagonista principal)*/
 saga_resident_evil_lanzamiento_villano(resident_evil_1, marzo_22, 1996, albert_wesker).
 saga_resident_evil_lanzamiento_villano(resident_evil_2, enero_21, 1998, william_birkin).
 saga_resident_evil_lanzamiento_villano(resident_evil_3, septiembre_22, 1999, nemesis).
@@ -166,7 +166,7 @@ saga_resident_evil_lanzamiento_villano(resident_evil_4_remake, marzo_24, 2023, o
 saga_resident_evil_lanzamiento_villano(resident_evil_requiem, febrero_27, 2026, dr_victor_gideon).
 
 /*8 Hechos (saga god of war con su fecha de lanzamiento y personaje antagonista principal)
-    saga_god_of_war_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_god_of_war_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_god_of_war_lanzamiento_villano(god_of_war_1, marzo_22, 2005, ares).
 saga_god_of_war_lanzamiento_villano(god_of_war_2, marzo_13, 2007, zeus).
 saga_god_of_war_lanzamiento_villano(god_of_war_chains_of_olympus, marzo_4, 2008, persefone).
@@ -177,13 +177,13 @@ saga_god_of_war_lanzamiento_villano(god_of_war_2018, abril_20, 2018, baldur).
 saga_god_of_war_lanzamiento_villano(god_of_war_ragnarok, noviembre_9, 2022, odin).
 
 /* 3 Hechos (saga marvels spiderman de insomniac con su fecha de lanzamiento y personaje antagonista principal)
-    saga_spiderman_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_spiderman_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_spiderman_lanzamiento_villano(marvels_spider_man, septiembre_7, 2018, doctor_octopus).
 saga_spiderman_lanzamiento_villano(marvels_spider_man_miles_morales, noviembre_12, 2020, tinkerer).
 saga_spiderman_lanzamiento_villano(marvels_spider_man_2, octubre_20, 2023, venom).
 
 /*15 Hechos (saga call of duty con su fecha de lanzamiento y personaje antagonista principal)
-    saga_cod_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_cod_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_cod_lanzamiento_villano(call_of_duty_4_modern_warfare, noviembre_5, 2007, imran_zakhaev).
 saga_cod_lanzamiento_villano(call_of_duty_modern_warfare_2, noviembre_10, 2009, general_shepherd).
 saga_cod_lanzamiento_villano(call_of_duty_black_ops, noviembre_9, 2010, nikita_dragovich).
@@ -201,12 +201,12 @@ saga_cod_lanzamiento_villano(call_of_duty_modern_warfare_iii_2023, noviembre_10,
 saga_cod_lanzamiento_villano(call_of_duty_black_ops_6, octubre_25, 2024, jane_harrow).
 
 /* 2 Hechos (saga horizon con su fecha de lanzamiento y personaje antagonista principal)
-    saga_horizon_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_horizon_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_horizon_lanzamiento_villano(horizon_zero_dawn, febrero_28, 2017, hades).
 saga_horizon_lanzamiento_villano(horizon_forbidden_west, febrero_18, 2022, tilda_van_der_meer).
 
 /* 6 Hechos (saga uncharted con su fecha de lanzamiento y personaje antagonista principal)
-    saga_uncharted_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_uncharted_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_uncharted_lanzamiento_villano(uncharted_drakes_fortune, noviembre_19, 2007, gabriel_roman).
 saga_uncharted_lanzamiento_villano(uncharted_2_among_thieves, octubre_13, 2009, zoran_lazarevic).
 saga_uncharted_lanzamiento_villano(uncharted_3_drakes_deception, noviembre_1, 2011, katherine_marlowe).
@@ -215,7 +215,7 @@ saga_uncharted_lanzamiento_villano(uncharted_4_a_thiefs_end, mayo_10, 2016, rafe
 saga_uncharted_lanzamiento_villano(uncharted_the_lost_legacy, agosto_22, 2017, asav).
 
 /* 9 Hechos (saga far cry con su fecha de lanzamiento y personaje antagonista principal)
-    saga_farcry_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_farcry_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_farcry_lanzamiento_villano(far_cry_1, marzo_23, 2004, dr_krieger).
 saga_farcry_lanzamiento_villano(far_cry_2, octubre_21, 2008, el_chacal).
 saga_farcry_lanzamiento_villano(far_cry_3, noviembre_29, 2012, vaas_montenegro).
@@ -227,13 +227,13 @@ saga_farcry_lanzamiento_villano(far_cry_new_dawn, febrero_15, 2019, mickey_y_lou
 saga_farcry_lanzamiento_villano(far_cry_6, octubre_7, 2021, anton_castillo).
 
 /* 3 Hechos (saga watch dogs con su fecha de lanzamiento y personaje antagonista principal)
-    saga_watchdogs_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_watchdogs_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_watchdogs_lanzamiento_villano(watch_dogs_1, mayo_27, 2014, damien_brenks).
 saga_watchdogs_lanzamiento_villano(watch_dogs_2, noviembre_15, 2016, dusan_nemec).
 saga_watchdogs_lanzamiento_villano(watch_dogs_legion, octubre_29, 2020, sabine_brandt).
 
 /* 8 Hechos (saga grand theft auto con su fecha de lanzamiento y personaje antagonista principal)
-    saga_gta_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_gta_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_gta_lanzamiento_villano(gta_3, octubre_22, 2001, catalina).
 saga_gta_lanzamiento_villano(gta_vice_city, octubre_29, 2002, sonny_forelli).
 saga_gta_lanzamiento_villano(gta_san_andreas, octubre_26, 2004, frank_tenpenny).
@@ -244,7 +244,7 @@ saga_gta_lanzamiento_villano(gta_chinatown_wars, marzo_17, 2009, kenny_lee).
 saga_gta_lanzamiento_villano(gta_5, septiembre_17, 2013, devin_weston).
 
 /* 21 Hechos (saga the legend of zelda con su fecha de lanzamiento y personaje antagonista principal)
-    saga_zelda_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_zelda_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_zelda_lanzamiento_villano(the_legend_of_zelda, febrero_21, 1986, ganon).
 saga_zelda_lanzamiento_villano(zelda_ii_the_adventure_of_link, enero_14, 1987, dark_link).
 saga_zelda_lanzamiento_villano(the_legend_of_zelda_a_link_to_the_past, noviembre_21, 1991, ganon).
@@ -268,7 +268,7 @@ saga_zelda_lanzamiento_villano(the_legend_of_zelda_tears_of_the_kingdom, mayo_12
 saga_zelda_lanzamiento_villano(the_legend_of_zelda_echoes_of_wisdom, septiembre_26, 2024, nihil).
 
 /* 22 Hechos (saga principal super mario bros con su fecha de lanzamiento y personaje antagonista principal)
-    saga_mario_bros_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_mario_bros_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_mario_bros_lanzamiento_villano(super_mario_bros, septiembre_13, 1985, bowser).
 saga_mario_bros_lanzamiento_villano(super_mario_bros_the_lost_levels, junio_3, 1986, bowser).
 saga_mario_bros_lanzamiento_villano(super_mario_bros_2, octubre_9, 1988, wart).
@@ -293,7 +293,7 @@ saga_mario_bros_lanzamiento_villano(super_mario_3d_world_bowsers_fury, febrero_1
 saga_mario_bros_lanzamiento_villano(super_mario_bros_wonder, octubre_20, 2023, bowser).
 
 /* 9 Hechos (saga halo con su fecha de lanzamiento y personaje antagonista principal)
-    saga_halo_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_halo_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_halo_lanzamiento_villano(halo_combat_evolved, noviembre_15, 2001, guilty_spark).
 saga_halo_lanzamiento_villano(halo_2, noviembre_9, 2004, tartarus).
 saga_halo_lanzamiento_villano(halo_3, septiembre_25, 2007, profeta_de_la_verdad).
@@ -305,7 +305,7 @@ saga_halo_lanzamiento_villano(halo_wars_2, febrero_21, 2017, atriox).
 saga_halo_lanzamiento_villano(halo_infinite, diciembre_8, 2021, escharum).
 
 /* 14 Hechos (saga assassins creed con su fecha de lanzamiento y personaje antagonista principal)
-    saga_assassins_creed_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_assassins_creed_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_assassins_creed_lanzamiento_villano(assassins_creed_1, noviembre_13, 2007, al_mualim).
 saga_assassins_creed_lanzamiento_villano(assassins_creed_2, noviembre_17, 2009, rodrigo_borgia).
 saga_assassins_creed_lanzamiento_villano(assassins_creed_brotherhood, noviembre_16, 2010, cesare_borgia).
@@ -322,7 +322,7 @@ saga_assassins_creed_lanzamiento_villano(assassins_creed_mirage, octubre_5, 2023
 saga_assassins_creed_lanzamiento_villano(assassins_creed_shadows, marzo_20, 2025, akechi_mitsuhide).
 
 /* 5 Hechos (saga batman arkham con su fecha de lanzamiento y personaje antagonista principal)
-    saga_batman_arkham_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_batman_arkham_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_batman_arkham_lanzamiento_villano(batman_arkham_asylum, agosto_25, 2009, joker).
 saga_batman_arkham_lanzamiento_villano(batman_arkham_city, octubre_18, 2011, hugo_strange).
 saga_batman_arkham_lanzamiento_villano(batman_arkham_origins, octubre_25, 2013, joker).
@@ -330,7 +330,7 @@ saga_batman_arkham_lanzamiento_villano(batman_arkham_knight, junio_23, 2015, esp
 saga_batman_arkham_lanzamiento_villano(batman_arkham_shadow, octubre_21, 2024, rey_rata).
 
 /* 20 Hechos (saga sonic con su fecha de lanzamiento y personaje antagonista principal)
-    saga_sonic_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_sonic_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_sonic_lanzamiento_villano(sonic_the_hedgehog_1, junio_23, 1991, dr_eggman).
 saga_sonic_lanzamiento_villano(sonic_the_hedgehog_2, noviembre_21, 1992, dr_eggman).
 saga_sonic_lanzamiento_villano(sonic_cd, septiembre_23, 1993, metal_sonic).
@@ -353,7 +353,7 @@ saga_sonic_lanzamiento_villano(sonic_superstars, octubre_17, 2023, fang_the_hunt
 saga_sonic_lanzamiento_villano(sonic_x_shadow_generations, octubre_25, 2024, black_doom).
 
 /* 10 Hechos (saga metal gear solid con su fecha de lanzamiento y personaje antagonista principal)
-    saga_mgs_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_mgs_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_mgs_lanzamiento_villano(metal_gear_solid, septiembre_3, 1998, liquid_snake).
 saga_mgs_lanzamiento_villano(metal_gear_solid_2_sons_of_liberty, noviembre_13, 2001, solidus_snake).
 saga_mgs_lanzamiento_villano(metal_gear_solid_3_snake_eater, noviembre_17, 2004, coronel_volgin).
@@ -366,7 +366,7 @@ saga_mgs_lanzamiento_villano(metal_gear_solid_v_the_phantom_pain, septiembre_1, 
 saga_mgs_lanzamiento_villano(metal_gear_solid_delta_snake_eater, agosto_28, 2025, coronel_volgin).
 
 /* 13 Hechos (saga metroid con su fecha de lanzamiento y personaje antagonista principal)
-    saga_metroid_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_metroid_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_metroid_lanzamiento_villano(metroid, agosto_6, 1986, mother_brain).
 saga_metroid_lanzamiento_villano(metroid_ii_return_of_samus, noviembre_1, 1991, reina_metroid).
 saga_metroid_lanzamiento_villano(super_metroid, marzo_19, 1994, mother_brain).
@@ -382,7 +382,7 @@ saga_metroid_lanzamiento_villano(metroid_dread, octubre_8, 2021, raven_beak).
 saga_metroid_lanzamiento_villano(metroid_prime_remastered, febrero_8, 2023, meta_ridley).
 
 /* 12 Hechos (saga mortal kombat con su fecha de lanzamiento y personaje antagonista principal)
-    saga_mk_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_mk_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_mk_lanzamiento_villano(mortal_kombat_1992, octubre_8, 1992, shang_tsung).
 saga_mk_lanzamiento_villano(mortal_kombat_ii, junio_25, 1993, shao_kahn).
 saga_mk_lanzamiento_villano(mortal_kombat_3, abril_15, 1995, shao_kahn).
@@ -397,7 +397,7 @@ saga_mk_lanzamiento_villano(mortal_kombat_11, abril_23, 2019, kronika).
 saga_mk_lanzamiento_villano(mortal_kombat_1, septiembre_19, 2023, titan_shang_tsung).
 
 /* Hechos (saga de the dark pictures anthology - darkpictanth con su fecha de lanzamiento y personaje antagonista principal)
-    saga_darkpictanth_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_darkpictanth_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_darkpictanth_lanzamiento_villano(man_of_medan, agosto_30, 2019, olson).
 saga_darkpictanth_lanzamiento_villano(little_hope, octubre_30, 2020, reverendo_simon_carver).
 saga_darkpictanth_lanzamiento_villano(house_of_ashes, octubre_22, 2021, balathu_y_kurum).
@@ -422,7 +422,7 @@ saga_silent_hill_lanzamiento_villano(silent_hill_f, septiembre_25, 2025, entidad
 saga_silent_hill_lanzamiento_villano(silent_hill_townfall, septiembre_24, 2026, entidades_de_st_amelia).
 
 /* 5 Hechos (saga fatal frame con su fecha de lanzamiento y personaje antagonista principal)
-    saga_fatal_frame_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_fatal_frame_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_fatal_frame_lanzamiento_villano(fatal_frame_1, diciembre_13, 2001, kirie_himuro).
 saga_fatal_frame_lanzamiento_villano(fatal_frame_2_crimson_butterfly, noviembre_27, 2003, sae_kurosawa).
 saga_fatal_frame_lanzamiento_villano(fatal_frame_3_the_tormented, julio_28, 2005, reika_kuze).
@@ -430,39 +430,39 @@ saga_fatal_frame_lanzamiento_villano(fatal_frame_mask_of_the_lunar_eclipse, juli
 saga_fatal_frame_lanzamiento_villano(fatal_frame_maiden_of_black_water, septiembre_27, 2014, ose_kurosawa).
 
 /* 4 Hechos (saga dead space con su fecha de lanzamiento y personaje antagonista principal)
-    saga_dead_space_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_dead_space_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_dead_space_lanzamiento_villano(dead_space_1, octubre_14, 2008, la_efigie_roja).
 saga_dead_space_lanzamiento_villano(dead_space_2, enero_25, 2011, hans_tiedemann).
 saga_dead_space_lanzamiento_villano(dead_space_3, febrero_5, 2013, jacob_danik).
 saga_dead_space_lanzamiento_villano(dead_space_remake, enero_27, 2023, la_efigie_roja).
 
 /* 3 Hechos (saga outlast con su fecha de lanzamiento y personaje antagonista principal)
-    saga_outlast_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_outlast_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_outlast_lanzamiento_villano(outlast_1, septiembre_4, 2013, el_walrider).
 saga_outlast_lanzamiento_villano(outlast_2, abril_25, 2017, sullivan_knoth).
 saga_outlast_lanzamiento_villano(the_outlast_trials, marzo_5, 2024, dr_hendrick_easterman).
 
 /* 4 Hechos (saga amnesia con su fecha de lanzamiento y personaje antagonista principal)
-    saga_amnesia_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_amnesia_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_amnesia_lanzamiento_villano(amnesia_the_dark_descent, septiembre_8, 2010, alexander_de_brennenburg).
 saga_amnesia_lanzamiento_villano(amnesia_a_machine_for_pigs, septiembre_10, 2013, la_maquina).
 saga_amnesia_lanzamiento_villano(amnesia_rebirth, octubre_20, 2020, emperatriz_tihana).
 saga_amnesia_lanzamiento_villano(amnesia_the_bunker, junio_6, 2023, la_bestia).
 
 /* 2 Hechos (saga the evil within con su fecha de lanzamiento y personaje antagonista principal)
-    saga_the_evil_within_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_the_evil_within_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_the_evil_within_lanzamiento_villano(the_evil_within_1, octubre_14, 2014, ruvik).
 saga_the_evil_within_lanzamiento_villano(the_evil_within_2, octubre_13, 2017, stefano_valentini).
 
 /* 4 Hechos (saga little nightmares con su fecha de lanzamiento y personaje antagonista principal)
-    saga_little_nightmares_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_little_nightmares_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_little_nightmares_lanzamiento_villano(little_nightmares_1, abril_28, 2017, la_dama).
 saga_little_nightmares_lanzamiento_villano(very_little_nightmares, mayo_30, 2019, la_pretendiente).
 saga_little_nightmares_lanzamiento_villano(little_nightmares_2, febrero_11, 2021, el_hombre_delgado).
 saga_little_nightmares_lanzamiento_villano(little_nightmares_3, octubre_10, 2025, el_hipnotizador).
 
 /* 13 Hechos (saga five nights at freddys con su fecha de lanzamiento y personaje antagonista principal)
-    saga_fnaf_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_fnaf_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_fnaf_lanzamiento_villano(five_nights_at_freddys_1, agosto_8, 2014, freddy_fazbear).
 saga_fnaf_lanzamiento_villano(five_nights_at_freddys_2, noviembre_10, 2014, the_puppet).
 saga_fnaf_lanzamiento_villano(five_nights_at_freddys_3, marzo_2, 2015, springtrap).
@@ -478,14 +478,14 @@ saga_fnaf_lanzamiento_villano(fnaf_into_the_pit, agosto_7, 2024, el_conejo_amari
 saga_fnaf_lanzamiento_villano(fnaf_secret_of_the_mimic, junio_13, 2025, the_mimic).
 
 /* 4 Hechos (saga clock tower con su fecha de lanzamiento y personaje antagonista principal)
-    saga_clock_tower_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_clock_tower_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_clock_tower_lanzamiento_villano(clock_tower_1, septiembre_14, 1995, bobby_barrows).
 saga_clock_tower_lanzamiento_villano(clock_tower_2, diciembre_13, 1996, edward_scissorman).
 saga_clock_tower_lanzamiento_villano(clock_tower_2_the_struggle_within, marzo_12, 1998, george_maxwell).
 saga_clock_tower_lanzamiento_villano(clock_tower_3, diciembre_12, 2002, lord_burroughs).
 
 /* 6 Hechos (saga alone in the dark con su fecha de lanzamiento y personaje antagonista principal)
-    saga_alone_in_the_dark_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_alone_in_the_dark_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_alone_in_the_dark_lanzamiento_villano(alone_in_the_dark_1, julio_1, 1992, ezekiel_pregzt).
 saga_alone_in_the_dark_lanzamiento_villano(alone_in_the_dark_2, diciembre_1, 1993, one_eyed_jack).
 saga_alone_in_the_dark_lanzamiento_villano(alone_in_the_dark_3, diciembre_31, 1994, jed_stone).
@@ -494,55 +494,82 @@ saga_alone_in_the_dark_lanzamiento_villano(alone_in_the_dark_2008, junio_20, 200
 saga_alone_in_the_dark_lanzamiento_villano(alone_in_the_dark_2024, marzo_20, 2024, el_hombre_oscuro).
 
 /* 3 Hechos (saga siren con su fecha de lanzamiento y personaje antagonista principal)
-    saga_siren_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_siren_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_siren_lanzamiento_villano(siren_1, noviembre_6, 2003, datatsushi).
 saga_siren_lanzamiento_villano(forbidden_siren_2, febrero_9, 2006, madre).
 saga_siren_lanzamiento_villano(siren_blood_curse, julio_24, 2008, kaiko).
 
 /* 3 Hechos (saga dino crisis con su fecha de lanzamiento y personaje antagonista principal)
-    saga_dino_crisis_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_dino_crisis_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_dino_crisis_lanzamiento_villano(dino_crisis_1, julio_1, 1999, dr_edward_kirk).
 saga_dino_crisis_lanzamiento_villano(dino_crisis_2, septiembre_13, 2000, giganotosaurus).
 saga_dino_crisis_lanzamiento_villano(dino_crisis_3, junio_26, 2003, mthr).
 
 /* 3 Hechos (saga alan wake con su fecha de lanzamiento y personaje antagonista principal)
-    saga_alan_wake_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_alan_wake_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_alan_wake_lanzamiento_villano(alan_wake_1, mayo_14, 2010, la_presencia_oscura).
 saga_alan_wake_lanzamiento_villano(alan_wakes_american_nightmare, febrero_22, 2012, mr_scratch).
 saga_alan_wake_lanzamiento_villano(alan_wake_2, octubre_27, 2023, scratch).
 
 /* 3 Hechos (saga parasite eve con su fecha de lanzamiento y personaje antagonista principal)
-    saga_parasite_eve_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_parasite_eve_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_parasite_eve_lanzamiento_villano(parasite_eve_1, marzo_29, 1998, eve).
 saga_parasite_eve_lanzamiento_villano(parasite_eve_2, diciembre_16, 1999, numero_9).
 saga_parasite_eve_lanzamiento_villano(the_3rd_birthday, diciembre_22, 2010, hyde_bohr).
 
 /* 2 Hechos (saga obscure con su fecha de lanzamiento y personaje antagonista principal)
-    saga_obscure_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_obscure_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_obscure_lanzamiento_villano(obscure_1, octubre_1, 2004, leonard_friedman).
 saga_obscure_lanzamiento_villano(obscure_2, septiembre_7, 2007, jedidiah).
 
 /* 2 Hechos (saga the suffering con su fecha de lanzamiento y personaje antagonista principal)
-    saga_the_suffering_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_the_suffering_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_the_suffering_lanzamiento_villano(the_suffering_1, marzo_9, 2004, dr_killjoy).
 saga_the_suffering_lanzamiento_villano(the_suffering_ties_that_bind, septiembre_26, 2005, blackmore).
 
 /* 2 Hechos (saga condemned con su fecha de lanzamiento y personaje antagonista principal)
-    saga_condemned_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_condemned_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_condemned_lanzamiento_villano(condemned_criminal_origins, noviembre_22, 2005, serial_killer_x).
 saga_condemned_lanzamiento_villano(condemned_2_bloodshot, marzo_11, 2008, la_oro).
 
 /* 3 Hechos (saga fear effect con su fecha de lanzamiento y personaje antagonista principal)
-    saga_fear_effect_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_fear_effect_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_fear_effect_lanzamiento_villano(fear_effect_1, enero_31, 2000, lam).
 saga_fear_effect_lanzamiento_villano(fear_effect_2_retro_helix, febrero_21, 2001, jin).
 saga_fear_effect_lanzamiento_villano(fear_effect_sedna, marzo_6, 2018, sedna).
 
 /* 3 Hechos (saga echo night con su fecha de lanzamiento y personaje antagonista principal)
-    saga_echo_night_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
+    saga_echo_night_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_echo_night_lanzamiento_villano(echo_night_1, agosto_13, 1998, william_rockwell).
 saga_echo_night_lanzamiento_villano(echo_night_2_the_lord_of_nightmares, agosto_5, 1999, christina).
 saga_echo_night_lanzamiento_villano(echo_night_beyond, enero_22, 2004, espectro_del_anillo_maldito).
+
+/* 2 Hechos (saga espiritual deep fear y blue stinger con su fecha de lanzamiento y personaje antagonista principal)
+    saga_deep_fear_blue_stinger_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
+saga_deep_fear_blue_stinger_lanzamiento_villano(deep_fear, julio_16, 1998, comandante_clancy).
+saga_deep_fear_blue_stinger_lanzamiento_villano(blue_stinger, marzo_25, 1999, nephilim).
+
+/* 3 Hechos (saga twilight syndrome con su fecha de lanzamiento y personaje antagonista principal)
+    saga_twilight_syndrome_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
+saga_twilight_syndrome_lanzamiento_villano(twilight_syndrome_tansaku_hen, marzo_1, 1996, espiritus_urbanos_de_hinashiro).
+saga_twilight_syndrome_lanzamiento_villano(twilight_syndrome_kyumei_hen, julio_19, 1996, entidad_escolar).
+saga_twilight_syndrome_lanzamiento_villano(twilight_syndrome_saikai, julio_27, 2000, espiritus_vengativos).
+
+/* 2 Hechos (saga phantasmagoria con su fecha de lanzamiento y personaje antagonista principal)
+    saga_phantasmagoria_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
+saga_phantasmagoria_lanzamiento_villano(phantasmagoria_1, julio_31, 1995, zoltan_carnovasch).
+saga_phantasmagoria_lanzamiento_villano(phantasmagoria_a_puzzle_of_flesh, noviembre_30, 1996, paul_allen_warner).
+
+/* 2 Hechos (saga nanashi no game con su fecha de lanzamiento y personaje antagonista principal)
+    saga_nanashi_no_game_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
+saga_nanashi_no_game_lanzamiento_villano(nanashi_no_game_1, julio_3, 2008, regret).
+saga_nanashi_no_game_lanzamiento_villano(nanashi_no_game_me, agosto_27, 2009, maldicion_del_ojo_izquierdo).
+
+/* 3 Hechos (saga evil dead con su fecha de lanzamiento y personaje antagonista principal)
+    saga_evil_dead_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
+saga_evil_dead_lanzamiento_villano(evil_dead_hail_to_the_king, diciembre_5, 2000, evil_ash).
+saga_evil_dead_lanzamiento_villano(evil_dead_a_fistful_of_boomstick, junio_17, 2003, profesor_knowby).
+saga_evil_dead_lanzamiento_villano(evil_dead_regeneration, septiembre_13, 2005, dr_reinhard).
 
 /* Hechos (coleccion de fifa con su año de lanzamiento, cantidad de equipos seleccionables, precio)
     coleccion_fifa_lanzamiento_equipos(nombre juego, año de lanzamiento, cantidad equipos, precio en pesos aproximado de su lanzamiento)*/
