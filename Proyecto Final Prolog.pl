@@ -1113,11 +1113,79 @@ tiene_en_stock(videojuegos_inc_sendero_sur, sixaxis_y_dualshock_3).
 tiene_en_stock(videojuegos_inc_sendero_sur, xbox_360_wireless_controller).
 tiene_en_stock(videojuegos_inc_sendero_sur, xbox_one_s_wireless_controller).
 
-/* Precios de consolas en stock */
+
+/* PRECIOS DE CONSOLAS, CONTROLES, ETC EN STOCK DE LAS SUCURSALES */
+/*  Hechos (precios de consolas en la sucursal centro en stock y si es nueva o seminueva)
+    precio_consola_centro(nombre consola, estado nueva-seminueva-etc, precio)*/
 precio_consola_centro(playstation_4, consola_nueva, 8999).
 precio_consola_centro(playstation_4, consola_seminueva, 6999).
 precio_consola_centro(playstation_5, consola_nueva, 11999).
 precio_consola_centro(playstation_5, consola_seminueva, 9999).
+precio_consola_centro(xbox_series_x, consola_nueva, 12499).
+precio_consola_centro(xbox_series_x, consola_seminueva, 10299).
+precio_consola_centro(nintendo_switch, consola_nueva, 6499).
+precio_consola_centro(nintendo_switch, consola_seminueva, 4999).
+precio_consola_centro(nintendo_switch_2, consola_nueva, 13499).
+precio_consola_centro(nintendo_switch_2, consola_seminueva, 11499).
+
+/*  Hechos (precios de consolas en la sucursal mirasierra en stock)
+    precio_consola_mirasierra(nombre consola, estado, precio)*/
+precio_consola_mirasierra(playstation_5, consola_nueva, 12199).
+precio_consola_mirasierra(playstation_5, consola_seminueva, 10199).
+precio_consola_mirasierra(xbox_series_s, consola_nueva, 6799).
+precio_consola_mirasierra(xbox_series_s, consola_seminueva, 5299).
+precio_consola_mirasierra(xbox_series_x, consola_nueva, 12699).
+precio_consola_mirasierra(xbox_series_x, consola_seminueva, 10499).
+precio_consola_mirasierra(nintendo_switch_2, consola_nueva, 13699).
+precio_consola_mirasierra(nintendo_switch_2, consola_seminueva, 11699).
+
+/*  Hechos (precios de consolas en la sucursal sendero sur en stock)
+    precio_consola_sendero(nombre consola, estado, precio)*/
+precio_consola_sendero(playstation_1, consola_seminueva, 1899).
+precio_consola_sendero(playstation_1, consola_reacondicionada, 2399).
+precio_consola_sendero(playstation_2, consola_seminueva, 2199).
+precio_consola_sendero(playstation_2, consola_reacondicionada, 2699).
+precio_consola_sendero(playstation_3, consola_seminueva, 2899).
+precio_consola_sendero(playstation_3, consola_reacondicionada, 3499).
+precio_consola_sendero(xbox_360, consola_seminueva, 2499).
+precio_consola_sendero(xbox_360, consola_reacondicionada, 2999).
+precio_consola_sendero(xbox_one_s, consola_seminueva, 4299).
+precio_consola_sendero(xbox_one_s, consola_reacondicionada, 4899).
+
+/*  Hechos (precios de controles en la sucursal centro en stock)
+    precio_control_centro(nombre control, estado, precio)*/
+precio_control_centro(dualsense, control_nuevo, 1599).
+precio_control_centro(dualsense, control_seminuevo, 1149).
+precio_control_centro(dualshock_4, control_nuevo, 1299).
+precio_control_centro(dualshock_4, control_seminuevo, 849).
+precio_control_centro(xbox_wireless_controller, control_nuevo, 1499).
+precio_control_centro(xbox_wireless_controller, control_seminuevo, 1049).
+precio_control_centro(joy_con, control_nuevo, 1799).
+precio_control_centro(joy_con, control_seminuevo, 1249).
+precio_control_centro(joy_con_2, control_nuevo, 2199).
+precio_control_centro(joy_con_2, control_seminuevo, 1699).
+
+/*  Hechos (precios de controles en la sucursal mirasierra en stock)
+    precio_control_mirasierra(nombre control, estado, precio)*/
+precio_control_mirasierra(dualsense, control_nuevo, 1649).
+precio_control_mirasierra(dualsense, control_seminuevo, 1199).
+precio_control_mirasierra(xbox_wireless_controller, control_nuevo, 1549).
+precio_control_mirasierra(xbox_wireless_controller, control_seminuevo, 1099).
+precio_control_mirasierra(joy_con_2, control_nuevo, 2249).
+precio_control_mirasierra(joy_con_2, control_seminuevo, 1749).
+
+/*  Hechos (precios de controles en la sucursal sendero sur en stock)
+    precio_control_sendero(nombre control, estado, precio)*/
+precio_control_sendero(playstation_controller_y_dualshock, control_seminuevo, 449).
+precio_control_sendero(playstation_controller_y_dualshock, control_reacondicionado, 599).
+precio_control_sendero(dualshock_2, control_seminuevo, 499).
+precio_control_sendero(dualshock_2, control_reacondicionado, 649).
+precio_control_sendero(sixaxis_y_dualshock_3, control_seminuevo, 599).
+precio_control_sendero(sixaxis_y_dualshock_3, control_reacondicionado, 749).
+precio_control_sendero(xbox_360_wireless_controller, control_seminuevo, 549).
+precio_control_sendero(xbox_360_wireless_controller, control_reacondicionado, 699).
+precio_control_sendero(xbox_one_s_wireless_controller, control_seminuevo, 799).
+precio_control_sendero(xbox_one_s_wireless_controller, control_reacondicionado, 949).
 
 
 /* PELEAS */
