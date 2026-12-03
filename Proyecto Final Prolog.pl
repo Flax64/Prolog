@@ -1082,6 +1082,44 @@ vende_consolas_nintendo(videojuegos_inc, nintendo_3ds).
 vende_consolas_nintendo(videojuegos_inc, nintendo_switch).
 vende_consolas_nintendo(videojuegos_inc, nintendo_switch_2).
 
+/* Stock en sucursales */
+tiene_en_stock(videojuegos_inc_centro, playstation_4).
+tiene_en_stock(videojuegos_inc_centro, playstation_5).
+tiene_en_stock(videojuegos_inc_centro, xbox_series_x).
+tiene_en_stock(videojuegos_inc_centro, nintendo_switch).
+tiene_en_stock(videojuegos_inc_centro, nintendo_switch_2).
+tiene_en_stock(videojuegos_inc_centro, dualsense).
+tiene_en_stock(videojuegos_inc_centro, dualshock_4).
+tiene_en_stock(videojuegos_inc_centro, xbox_wireless_controller).
+tiene_en_stock(videojuegos_inc_centro, joy_con).
+tiene_en_stock(videojuegos_inc_centro, joy_con_2).
+
+tiene_en_stock(videojuegos_inc_mirasierra, playstation_5).
+tiene_en_stock(videojuegos_inc_mirasierra, xbox_series_s).
+tiene_en_stock(videojuegos_inc_mirasierra, xbox_series_x).
+tiene_en_stock(videojuegos_inc_mirasierra, nintendo_switch_2).
+tiene_en_stock(videojuegos_inc_mirasierra, dualsense).
+tiene_en_stock(videojuegos_inc_mirasierra, xbox_wireless_controller).
+tiene_en_stock(videojuegos_inc_mirasierra, joy_con_2).
+
+tiene_en_stock(videojuegos_inc_sendero_sur, playstation_1).
+tiene_en_stock(videojuegos_inc_sendero_sur, playstation_2).
+tiene_en_stock(videojuegos_inc_sendero_sur, playstation_3).
+tiene_en_stock(videojuegos_inc_sendero_sur, xbox_360).
+tiene_en_stock(videojuegos_inc_sendero_sur, xbox_one_s).
+tiene_en_stock(videojuegos_inc_sendero_sur, playstation_controller_y_dualshock).
+tiene_en_stock(videojuegos_inc_sendero_sur, dualshock_2).
+tiene_en_stock(videojuegos_inc_sendero_sur, sixaxis_y_dualshock_3).
+tiene_en_stock(videojuegos_inc_sendero_sur, xbox_360_wireless_controller).
+tiene_en_stock(videojuegos_inc_sendero_sur, xbox_one_s_wireless_controller).
+
+/* Precios de consolas en stock */
+precio_consola_centro(playstation_4, consola_nueva, 8999).
+precio_consola_centro(playstation_4, consola_seminueva, 6999).
+precio_consola_centro(playstation_5, consola_nueva, 11999).
+precio_consola_centro(playstation_5, consola_seminueva, 9999).
+
+
 /* PELEAS */
 /* Hechos (saga street fighter con su fecha de lanzamiento, peleadores y jefe o novedad)
     saga_street_fighter(nombre juego, fecha lanzamiento, cantidad peleadores, jefe o novedad)*/

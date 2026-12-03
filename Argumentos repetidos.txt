@@ -1,6 +1,6 @@
-Total de hechos: 1611
+Total de hechos: 1642
 
-Predicados (147):
+Predicados (149):
 madden_lanza_equi_precio - 38
 nhl_lanza_equi_precio - 36
 fifa_lanza_equi_precio - 34
@@ -10,6 +10,7 @@ exclusivo_xbox - 30
 mlb_lanza_equi_precio - 30
 protagonista_de - 30
 nba_2k_lanza_equi_precio - 28
+tiene_en_stock - 27
 wwe_2k_lanza_lucha_precio - 27
 arma_del_personaje - 25
 estudio_videojuegos - 25
@@ -104,6 +105,7 @@ saga_batman_arkham_lanzamiento_villano - 5
 saga_fatal_frame_lanzamiento_villano - 5
 saga_legacy_of_kain_lanzamiento_villano - 5
 es_suscripcion_xbox_cuesta - 4
+precio_consola_centro - 4
 red_social_tienda - 4
 saga_amnesia_lanzamiento_villano - 4
 saga_clock_tower_lanzamiento_villano - 4
@@ -149,7 +151,7 @@ saga_the_evil_within_lanzamiento_villano - 2
 saga_the_suffering_lanzamiento_villano - 2
 tiene_sucursales_en - 1
 
-Argumentos repetidos (330):
+Argumentos repetidos (342):
 2004 - 23
 2013 - 23
 2017 - 23
@@ -182,10 +184,13 @@ videojuegos_inc - 16
 1998 - 13
 1999 - 13
 2018 - 13
+videojuegos_inc_centro - 13
 1299 - 12
 2022 - 12
+videojuegos_inc_sendero_sur - 12
 2026 - 11
 1995 - 9
+videojuegos_inc_mirasierra - 9
 1199 - 8
 1993 - 8
 1994 - 8
@@ -195,18 +200,21 @@ equipos_28 - 7
 1992 - 6
 equipos_120 - 6
 noviembre_15 - 6
+playstation_5 - 6
 1991 - 5
 1997 - 5
 equipos_32 - 5
 equipos_36 - 5
 noviembre_18 - 5
 noviembre_21 - 5
+playstation_4 - 5
 1249 - 4
 899 - 4
 999 - 4
 abril_28 - 4
 diciembre_13 - 4
 dr_eggman - 4
+dualsense - 4
 equipos_10 - 4
 equipos_30 - 4
 equipos_35 - 4
@@ -214,6 +222,7 @@ equipos_50 - 4
 equipos_92 - 4
 ganondorf - 4
 junio_23 - 4
+nintendo_switch_2 - 4
 noviembre_1 - 4
 noviembre_10 - 4
 noviembre_11 - 4
@@ -222,6 +231,8 @@ noviembre_17 - 4
 noviembre_6 - 4
 octubre_25 - 4
 octubre_27 - 4
+xbox_series_x - 4
+xbox_wireless_controller - 4
 1099 - 3
 1986 - 3
 1988 - 3
@@ -233,12 +244,14 @@ octubre_27 - 4
 albert_wesker - 3
 basica - 3
 completa - 3
+consola_nueva - 3
 domingo - 3
 equipos_11 - 3
 equipos_12 - 3
 equipos_33 - 3
 febrero_21 - 3
 febrero_27 - 3
+joy_con_2 - 3
 jueves - 3
 julio_28 - 3
 lunes - 3
@@ -247,6 +260,7 @@ marzo_20 - 3
 marzo_22 - 3
 miercoles - 3
 mother_brain - 3
+nintendo_switch - 3
 noviembre_12 - 3
 noviembre_16 - 3
 noviembre_4 - 3
@@ -259,14 +273,17 @@ octubre_21 - 3
 octubre_22 - 3
 octubre_29 - 3
 octubre_8 - 3
+playstation_3 - 3
 protagonista_personalizable - 3
 sabado - 3
 sachiko_shinozaki - 3
 septiembre_13 - 3
 shao_kahn - 3
 vaati - 3
-videojuegos_inc_centro - 3
 viernes - 3
+xbox_360 - 3
+xbox_one_s - 3
+xbox_series_s - 3
 10 - 2
 1015 - 2
 1029 - 2
@@ -301,6 +318,7 @@ alan_wakes_american_nightmare - 2
 black_doom - 2
 capcom - 2
 condemned_criminal_origins - 2
+consola_seminueva - 2
 coronel_volgin - 2
 dahlia_gillespie - 2
 days_gone - 2
@@ -309,7 +327,8 @@ diciembre_5 - 2
 diciembre_8 - 2
 dino_crisis_3 - 2
 doshin_the_giant - 2
-dualsense - 2
+dualshock_2 - 2
+dualshock_4 - 2
 enero_31 - 2
 equipos_102 - 2
 equipos_124 - 2
@@ -361,6 +380,7 @@ horizon_zero_dawn - 2
 intermedia - 2
 irem - 2
 joker - 2
+joy_con - 2
 julio_1 - 2
 julio_19 - 2
 julio_24 - 2
@@ -390,8 +410,6 @@ metroid_prime - 2
 moebius - 2
 nanashi_no_game_1 - 2
 nintendo_3ds - 2
-nintendo_switch - 2
-nintendo_switch_2 - 2
 noviembre_19 - 2
 noviembre_22 - 2
 noviembre_8 - 2
@@ -410,9 +428,9 @@ osmund_saddler - 2
 pandoras_tower - 2
 parasite_eve_1 - 2
 pearl_abyss - 2
-playstation_3 - 2
-playstation_4 - 2
-playstation_5 - 2
+playstation_1 - 2
+playstation_2 - 2
+playstation_controller_y_dualshock - 2
 protagonista_anonimo - 2
 pyramid_head - 2
 radiant_historia - 2
@@ -432,6 +450,7 @@ shadow_of_the_colossus - 2
 shinnok - 2
 shodan - 2
 siren_1 - 2
+sixaxis_y_dualshock_3 - 2
 skull_face - 2
 starfield - 2
 steambot_chronicles - 2
@@ -469,14 +488,9 @@ uncharted_drakes_fortune - 2
 uncharted_golden_abyss - 2
 uncharted_the_lost_legacy - 2
 vanilla_beans - 2
-videojuegos_inc_mirasierra - 2
-videojuegos_inc_sendero_sur - 2
 vladimir_makarov - 2
-xbox_360 - 2
+xbox_360_wireless_controller - 2
 xbox_one - 2
-xbox_one_s - 2
+xbox_one_s_wireless_controller - 2
 xbox_one_x - 2
-xbox_series_s - 2
-xbox_series_x - 2
-xbox_wireless_controller - 2
 zeus - 2
