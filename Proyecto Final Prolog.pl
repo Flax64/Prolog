@@ -1081,3 +1081,1004 @@ vende_consolas_playstation(videojuegos_inc, playstation_5).
 vende_consolas_nintendo(videojuegos_inc, nintendo_3ds).
 vende_consolas_nintendo(videojuegos_inc, nintendo_switch).
 vende_consolas_nintendo(videojuegos_inc, nintendo_switch_2).
+
+/* PELEAS */
+/* Hechos (saga street fighter con su fecha de lanzamiento, peleadores y jefe o novedad)
+    saga_street_fighter(nombre juego, fecha lanzamiento, cantidad peleadores, jefe o novedad)*/
+saga_street_fighter(street_fighter_1, agosto_30_1987, peleadores_12, sagat).
+saga_street_fighter(street_fighter_2_world_warrior, febrero_6_1991, peleadores_8, m_bison).
+saga_street_fighter(street_fighter_2_champion, abril_1_1992, peleadores_13, jefes_jugables).
+saga_street_fighter(street_fighter_2_turbo, diciembre_9_1992, peleadores_14, modo_turbo).
+saga_street_fighter(super_street_fighter_2, septiembre_10_1993, peleadores_16, cammy_debut).
+saga_street_fighter(super_street_fighter_2_turbo, febrero_23_1994, peleadores_17, akuma_secreto).
+saga_street_fighter(street_fighter_alpha_1, junio_5_1995, peleadores_10, alpha_counter).
+saga_street_fighter(street_fighter_alpha_2, febrero_27_1996, peleadores_18, custom_combo).
+saga_street_fighter(street_fighter_alpha_3, junio_29_1998, peleadores_28, sistema_ismos).
+saga_street_fighter(street_fighter_ex, noviembre_30_1996, peleadores_15, garuda).
+saga_street_fighter(street_fighter_ex2, mayo_26_1998, peleadores_20, kairi).
+saga_street_fighter(street_fighter_ex3, marzo_4_2000, peleadores_24, combate_en_pareja).
+saga_street_fighter(street_fighter_3_new_generation, febrero_4_1997, peleadores_11, gill).
+saga_street_fighter(street_fighter_3_2nd_impact, septiembre_30_1997, peleadores_19, urien).
+saga_street_fighter(street_fighter_3_3rd_strike, mayo_12_1999, peleadores_21, parry_ofensivo).
+saga_street_fighter(street_fighter_4, julio_18_2008, peleadores_25, seth).
+saga_street_fighter(super_street_fighter_4, abril_27_2010, peleadores_35, juri_han).
+saga_street_fighter(ultra_street_fighter_4, abril_17_2014, peleadores_44, red_focus).
+saga_street_fighter(street_fighter_x_tekken, marzo_6_2012, peleadores_38, ogre_jefe).
+saga_street_fighter(street_fighter_5, febrero_16_2016, peleadores_22, necalli).
+saga_street_fighter(street_fighter_5_champion, febrero_14_2020, peleadores_40, v_shift).
+saga_street_fighter(street_fighter_6, junio_2_2023, peleadores_23, jp_nayshall).
+
+/* Hechos (saga tekken con su fecha de lanzamiento, peleadores y jefe o novedad)
+    saga_tekken(nombre juego, fecha lanzamiento, cantidad peleadores, jefe o novedad)*/
+saga_tekken(tekken_1, diciembre_9_1994, luchadores_t_18, heihachi_mishima).
+saga_tekken(tekken_2, agosto_3_1995, luchadores_t_25, devil_kazuya).
+saga_tekken(tekken_3, marzo_20_1997, luchadores_t_23, true_ogre).
+saga_tekken(tekken_tag_tournament, julio_20_1999, luchadores_t_39, unknown_jefe).
+saga_tekken(tekken_advance, diciembre_21_2001, luchadores_t_10, version_portatil_gba).
+saga_tekken(tekken_4, julio_28_2001, luchadores_t_24, escenarios_con_paredes).
+saga_tekken(tekken_5, noviembre_16_2004, luchadores_t_32, jinpachi_mishima).
+saga_tekken(tekken_5_dark_resurrection, diciembre_20_2005, luchadores_t_35, lili_y_dragunov).
+saga_tekken(tekken_6, noviembre_26_2007, luchadores_t_40, azazel).
+saga_tekken(tekken_6_bloodline_rebellion, diciembre_18_2008, luchadores_t_42, alisa_y_lars).
+saga_tekken(tekken_tag_tournament_2, septiembre_14_2011, luchadores_t_59, jun_kazama_jefe).
+saga_tekken(tekken_revolution, junio_11_2013, luchadores_t_29, formato_gratuito_ps3).
+saga_tekken(tekken_7, marzo_18_2015, luchadores_t_51, kazumi_mishima).
+saga_tekken(tekken_8, enero_26_2024, luchadores_t_36, sistema_heat).
+
+/* Hechos (saga king of fighters con fecha de lanzamiento, peleadores y jefe o saga)
+    saga_king_of_fighters(nombre juego, fecha lanzamiento, cantidad peleadores, jefe o saga)*/
+saga_king_of_fighters(kof_94, agosto_25_1994, peleadores_k_24, rugal_bernstein).
+saga_king_of_fighters(kof_95, julio_25_1995, peleadores_k_26, omega_rugal).
+saga_king_of_fighters(kof_96, julio_30_1996, peleadores_k_29, goenitz).
+saga_king_of_fighters(kof_97, julio_28_1997, peleadores_k_35, orochi).
+saga_king_of_fighters(kof_98, julio_23_1998, peleadores_k_38, dream_match_sin_historia).
+saga_king_of_fighters(kof_99, julio_22_1999, peleadores_k_33, krizalid).
+saga_king_of_fighters(kof_2000, julio_26_2000, peleadores_k_36, zero_clon).
+saga_king_of_fighters(kof_2001, noviembre_15_2001, peleadores_k_42, igniz).
+saga_king_of_fighters(kof_2002, octubre_10_2002, peleadores_k_44, max_mode_libre).
+saga_king_of_fighters(kof_2003, diciembre_12_2003, peleadores_k_37, mukai).
+saga_king_of_fighters(kof_xi, octubre_26_2005, peleadores_k_47, magaki).
+saga_king_of_fighters(kof_xii, abril_10_2009, peleadores_k_22, sprites_hd_dibujados).
+saga_king_of_fighters(kof_xiii, julio_14_2010, peleadores_k_34, saiki_oscuro).
+saga_king_of_fighters(kof_xiv, agosto_23_2016, peleadores_k_50, verse).
+saga_king_of_fighters(kof_xv, febrero_17_2022, peleadores_k_39, otoma_raga).
+saga_king_of_fighters(kof_maximum_impact, agosto_12_2004, peleadores_k_20, duke_southtown).
+
+/* Hechos (saga marvel vs capcom con fecha de lanzamiento y jefe final)
+    saga_marvel_vs_capcom(nombre juego, fecha lanzamiento, jefe final)*/
+saga_marvel_vs_capcom(x_men_vs_street_fighter, septiembre_9_1996, apocalipsis).
+saga_marvel_vs_capcom(marvel_super_heroes_vs_sf, junio_25_1997, cyber_akuma).
+saga_marvel_vs_capcom(marvel_vs_capcom_1, enero_12_1998, onslaught).
+saga_marvel_vs_capcom(marvel_vs_capcom_2, febrero_24_2000, abyss_jefe).
+saga_marvel_vs_capcom(marvel_vs_capcom_3, febrero_15_2011, galactus).
+saga_marvel_vs_capcom(ultimate_marvel_vs_capcom_3, noviembre_15_2011, doce_personajes_extra).
+saga_marvel_vs_capcom(marvel_vs_capcom_infinite, septiembre_19_2017, ultron_sigma).
+saga_marvel_vs_capcom(marvel_vs_capcom_fighting_collection, septiembre_12_2024, recopilacion_arcade_online).
+
+/* Hechos (coleccion juegos de dragon ball con fecha, personajes jugables y precio)
+    saga_dragon_ball(nombre juego, fecha lanzamiento, personajes, precio)*/
+saga_dragon_ball(dbz_super_butoden, marzo_20_1993, pers_db_13, 412).
+saga_dragon_ball(dbz_super_butoden_2, diciembre_17_1993, pers_db_10, 432).
+saga_dragon_ball(dbz_hyper_dimension, marzo_29_1996, pers_db_11, 512).
+saga_dragon_ball(dbz_ultimate_battle_22, julio_28_1995, pers_db_27, 542).
+saga_dragon_ball(db_final_bout, agosto_21_1997, pers_db_17, 592).
+saga_dragon_ball(dbz_budokai_1, noviembre_29_2002, pers_db_23, 742).
+saga_dragon_ball(dbz_budokai_2, noviembre_14_2003, pers_db_29, 772).
+saga_dragon_ball(dbz_budokai_3, noviembre_20_2004, pers_db_42, 802).
+saga_dragon_ball(dbz_budokai_tenkaichi_1, octubre_6_2005, pers_db_64, 822).
+saga_dragon_ball(dbz_budokai_tenkaichi_2, octubre_5_2006, pers_db_129, 842).
+saga_dragon_ball(dbz_budokai_tenkaichi_3, octubre_4_2007, pers_db_161, 862).
+saga_dragon_ball(dbz_burst_limit, junio_5_2008, pers_db_21, 892).
+saga_dragon_ball(dbz_raging_blast, noviembre_10_2009, pers_db_73, 922).
+saga_dragon_ball(dbz_raging_blast_2, noviembre_2_2010, pers_db_90, 942).
+saga_dragon_ball(db_xenoverse_1, febrero_5_2015, pers_db_47, 1072).
+saga_dragon_ball(db_xenoverse_2, octubre_25_2016, pers_db_87, 1112).
+saga_dragon_ball(db_fighterz, enero_26_2018, pers_db_44, 1212).
+saga_dragon_ball(db_sparking_zero, octubre_11_2024, pers_db_182, 1412).
+
+/* Hechos (saga naruto ultimate ninja con fecha, personajes y precio)
+    saga_naruto(nombre juego, fecha lanzamiento, personajes, precio)*/
+saga_naruto(naruto_ultimate_ninja_1, octubre_23_2003, ninjas_14, 712).
+saga_naruto(naruto_ultimate_ninja_2, septiembre_30_2004, ninjas_33, 748).
+saga_naruto(naruto_ultimate_ninja_3, diciembre_22_2005, ninjas_42, 782).
+saga_naruto(naruto_shippuden_un_4, abril_5_2007, ninjas_52, 818).
+saga_naruto(naruto_shippuden_un_5, diciembre_20_2007, ninjas_62, 838).
+saga_naruto(naruto_ultimate_ninja_storm_1, noviembre_4_2008, ninjas_25, 912).
+saga_naruto(naruto_ultimate_ninja_storm_2, octubre_15_2010, ninjas_44, 962).
+saga_naruto(naruto_ultimate_ninja_storm_3, marzo_5_2013, ninjas_80, 1042).
+saga_naruto(naruto_ultimate_ninja_storm_4, febrero_4_2016, ninjas_106, 1142).
+saga_naruto(naruto_x_boruto_connections, noviembre_17_2023, ninjas_130, 1362).
+
+
+/* CARRERAS */
+/* Hechos (saga need for speed con fecha de lanzamiento, autos y precio)
+    saga_need_for_speed(nombre juego, fecha lanzamiento, cantidad autos, precio)*/
+saga_need_for_speed(the_need_for_speed, agosto_31_1994, autos_nfs_8, 418).
+saga_need_for_speed(need_for_speed_2, marzo_31_1997, autos_nfs_12, 522).
+saga_need_for_speed(need_for_speed_3_hot_pursuit, marzo_25_1998, autos_nfs_15, 562).
+saga_need_for_speed(need_for_speed_high_stakes, marzo_1_1999, autos_nfs_19, 602).
+saga_need_for_speed(need_for_speed_porsche_unleashed, febrero_29_2000, autos_nfs_80, 642).
+saga_need_for_speed(need_for_speed_hot_pursuit_2, octubre_1_2002, autos_nfs_22, 702).
+saga_need_for_speed(need_for_speed_underground, noviembre_17_2003, autos_nfs_20, 732).
+saga_need_for_speed(need_for_speed_underground_2, noviembre_9_2004, autos_nfs_31, 762).
+saga_need_for_speed(need_for_speed_most_wanted_2005, noviembre_15_2005, autos_nfs_36, 792).
+saga_need_for_speed(need_for_speed_carbon, octubre_31_2006, autos_nfs_43, 828).
+saga_need_for_speed(need_for_speed_prostreet, noviembre_14_2007, autos_nfs_55, 858).
+saga_need_for_speed(need_for_speed_undercover, noviembre_18_2008, autos_nfs_58, 888).
+saga_need_for_speed(need_for_speed_shift, septiembre_15_2009, autos_nfs_65, 918).
+saga_need_for_speed(need_for_speed_nitro, noviembre_3_2009, autos_nfs_30, 878).
+saga_need_for_speed(need_for_speed_hot_pursuit_2010, noviembre_16_2010, autos_nfs_66, 948).
+saga_need_for_speed(shift_2_unleashed, marzo_29_2011, autos_nfs_145, 978).
+saga_need_for_speed(need_for_speed_the_run, noviembre_18_2011, autos_nfs_68, 1008).
+saga_need_for_speed(need_for_speed_most_wanted_2012, octubre_30_2012, autos_nfs_41, 1038).
+saga_need_for_speed(need_for_speed_rivals, noviembre_19_2013, autos_nfs_46, 1068).
+saga_need_for_speed(need_for_speed_no_limits, septiembre_30_2015, autos_nfs_170, 302).
+saga_need_for_speed(need_for_speed_2015, noviembre_3_2015, autos_nfs_51, 1118).
+saga_need_for_speed(need_for_speed_payback, noviembre_10_2017, autos_nfs_74, 1178).
+saga_need_for_speed(need_for_speed_heat, noviembre_8_2019, autos_nfs_127, 1258).
+saga_need_for_speed(nfs_hot_pursuit_remastered, noviembre_6_2020, autos_nfs_77, 938).
+saga_need_for_speed(need_for_speed_unbound, diciembre_2_2022, autos_nfs_143, 1378).
+
+/* Hechos (saga gran turismo con fecha de lanzamiento, autos y precio)
+    saga_gran_turismo(nombre juego, fecha lanzamiento, cantidad autos, precio)*/
+saga_gran_turismo(gran_turismo_1, diciembre_23_1997, autos_gt_140, 572).
+saga_gran_turismo(gran_turismo_2, diciembre_11_1999, autos_gt_650, 632).
+saga_gran_turismo(gran_turismo_3_a_spec, abril_28_2001, autos_gt_181, 692).
+saga_gran_turismo(gran_turismo_concept, enero_1_2002, autos_gt_115, 662).
+saga_gran_turismo(gran_turismo_4_prologue, diciembre_4_2003, autos_gt_64, 612).
+saga_gran_turismo(gran_turismo_4, diciembre_28_2004, autos_gt_721, 788).
+saga_gran_turismo(gran_turismo_5_prologue, diciembre_13_2007, autos_gt_71, 722).
+saga_gran_turismo(gran_turismo_psp, octubre_1_2009, autos_gt_830, 752).
+saga_gran_turismo(gran_turismo_5, noviembre_24_2010, autos_gt_1031, 988).
+saga_gran_turismo(gran_turismo_6, diciembre_6_2013, autos_gt_1197, 1078).
+saga_gran_turismo(gran_turismo_sport, octubre_17_2017, autos_gt_338, 1208).
+
+/* Hechos (saga mario kart con fecha de lanzamiento, pistas y precio)
+    saga_mario_kart(nombre juego, fecha lanzamiento, pistas, precio)*/
+saga_mario_kart(super_mario_kart, agosto_27_1992, pistas_mk_20, 408).
+saga_mario_kart(mario_kart_64, diciembre_14_1996, pistas_mk_16, 538).
+saga_mario_kart(mario_kart_super_circuit, julio_21_2001, pistas_mk_40, 622).
+saga_mario_kart(mario_kart_double_dash, noviembre_7_2003, pistas_mk_17, 738).
+saga_mario_kart(mario_kart_arcade_gp, noviembre_19_2005, pistas_mk_24, 492).
+saga_mario_kart(mario_kart_ds, noviembre_14_2005, pistas_mk_32, 672).
+saga_mario_kart(mario_kart_arcade_gp_2, marzo_14_2007, pistas_mk_26, 502).
+saga_mario_kart(mario_kart_wii, abril_10_2008, pistas_mk_33, 868).
+saga_mario_kart(mario_kart_7, diciembre_1_2011, pistas_mk_34, 848).
+saga_mario_kart(mario_kart_8, mayo_29_2014, pistas_mk_48, 1088).
+saga_mario_kart(mario_kart_8_deluxe, abril_28_2017, pistas_mk_96, 1218).
+saga_mario_kart(mario_kart_live_home_circuit, octubre_16_2020, pistas_mk_realidad_mixta, 2198).
+
+/* Hechos (saga burnout con fecha de lanzamiento, autos y precio)
+    saga_burnout(nombre juego, fecha lanzamiento, autos, precio)*/
+saga_burnout(burnout_1, noviembre_2_2001, autos_bn_15, 668).
+saga_burnout(burnout_2_point_of_impact, septiembre_30_2002, autos_bn_21, 698).
+saga_burnout(burnout_3_takedown, septiembre_7_2004, autos_bn_67, 764).
+saga_burnout(burnout_revenge, septiembre_13_2005, autos_bn_77, 794).
+saga_burnout(burnout_legends, septiembre_16_2005, autos_bn_89, 684).
+saga_burnout(burnout_dominator, marzo_6_2007, autos_bn_38, 814).
+saga_burnout(burnout_paradise, enero_22_2008, autos_bn_75, 874).
+saga_burnout(burnout_crash, septiembre_20_2011, autos_bn_arcade, 312).
+
+/* Hechos (saga twisted metal con fecha de lanzamiento y jefe o vehiculo)
+    saga_twisted_metal(nombre juego, fecha lanzamiento, jefe o vehiculo)*/
+saga_twisted_metal(twisted_metal_1, noviembre_5_1995, minion_tanque).
+saga_twisted_metal(twisted_metal_2, octubre_31_1996, dark_tooth).
+saga_twisted_metal(twisted_metal_3, octubre_31_1998, primeval_jefe).
+saga_twisted_metal(twisted_metal_4, octubre_31_1999, sweet_tooth_rey).
+saga_twisted_metal(twisted_metal_black, junio_18_2001, warhawk_helicoptero).
+saga_twisted_metal(twisted_metal_small_brawl, noviembre_26_2001, trapper_juguete).
+saga_twisted_metal(twisted_metal_head_on, abril_1_2005, tower_tooth).
+saga_twisted_metal(twisted_metal_2012, febrero_14_2012, iron_maiden_jefe).
+
+/* Hechos (saga f zero con fecha de lanzamiento y cantidad de pistas)
+    saga_f_zero(nombre juego, fecha lanzamiento, pistas)*/
+saga_f_zero(f_zero_snes, noviembre_21_1990, pistas_fz_15).
+saga_f_zero(f_zero_x, julio_14_1998, pistas_fz_24).
+saga_f_zero(f_zero_maximum_velocity, marzo_21_2001, pistas_fz_20).
+saga_f_zero(f_zero_gx, julio_25_2003, pistas_fz_26).
+saga_f_zero(f_zero_gp_legend, noviembre_28_2003, pistas_fz_34).
+saga_f_zero(f_zero_climax, octubre_21_2004, pistas_fz_28).
+saga_f_zero(f_zero_99, septiembre_14_2023, pistas_fz_multijugador_99).
+
+
+/* PLATAFORMAS Y ARCADE */
+/* Hechos (saga mega man clasico con fecha de lanzamiento, robot master destacado y precio)
+    saga_mega_man(nombre juego, fecha lanzamiento, robot master, precio)*/
+saga_mega_man(mega_man_1, diciembre_17_1987, cut_man, 342).
+saga_mega_man(mega_man_2, diciembre_24_1988, metal_man, 358).
+saga_mega_man(mega_man_3, septiembre_28_1990, shadow_man, 378).
+saga_mega_man(mega_man_4, diciembre_6_1991, pharaoh_man, 392).
+saga_mega_man(mega_man_5, diciembre_4_1992, napalm_man, 404).
+saga_mega_man(mega_man_6, noviembre_5_1993, knight_man, 428).
+saga_mega_man(mega_man_7, marzo_24_1995, freeze_man, 468).
+saga_mega_man(mega_man_8, diciembre_17_1996, tengu_man, 508).
+saga_mega_man(mega_man_and_bass, abril_24_1998, king_robot, 544).
+saga_mega_man(mega_man_9, septiembre_22_2008, splash_woman, 268).
+saga_mega_man(mega_man_10, marzo_1_2010, nitro_man, 278).
+saga_mega_man(mega_man_11, octubre_2_2018, block_man, 696).
+saga_mega_man(mega_man_legends_1, diciembre_18_1997, tron_bonne, 568).
+saga_mega_man(mega_man_legends_2, abril_20_2000, sera_jefe, 616).
+
+/* Hechos (saga mega man x con fecha de lanzamiento, maverick destacado y precio)
+    saga_mega_man_x(nombre juego, fecha lanzamiento, maverick, precio)*/
+saga_mega_man_x(mega_man_x1, enero_12_1994, storm_eagle, 434).
+saga_mega_man_x(mega_man_x2, diciembre_16_1994, magna_centipede, 454).
+saga_mega_man_x(mega_man_x3, diciembre_1_1995, gravity_beetle, 474).
+saga_mega_man_x(mega_man_x4, agosto_1_1997, magma_dragoon, 554).
+saga_mega_man_x(mega_man_x5, noviembre_30_2000, duff_mcwhalen, 634).
+saga_mega_man_x(mega_man_x6, noviembre_29_2001, blaze_heatnix, 654).
+saga_mega_man_x(mega_man_x7, julio_17_2003, flame_hyenard, 706).
+saga_mega_man_x(mega_man_x8, diciembre_7_2004, lumine_jefe, 734).
+saga_mega_man_x(mega_man_x_command_mission, julio_29_2004, epsilon_rebelion, 726).
+saga_mega_man_x(mega_man_maverick_hunter_x, diciembre_15_2005, vile_modo_jugable, 674).
+
+/* Hechos (saga castlevania con fecha de lanzamiento, protagonista o zona y precio)
+    saga_castlevania(nombre juego, fecha lanzamiento, protagonista o zona, precio)*/
+saga_castlevania(castlevania_1, septiembre_26_1986, simon_belmont, 332).
+saga_castlevania(castlevania_2_simons_quest, agosto_28_1987, valaquia_nocturna, 344).
+saga_castlevania(castlevania_3_draculas_curse, diciembre_22_1989, trevor_belmont, 364).
+saga_castlevania(super_castlevania_4, octubre_31_1991, latigo_ocho_direcciones, 394).
+saga_castlevania(castlevania_rondo_of_blood, octubre_29_1993, richter_belmont, 424).
+saga_castlevania(castlevania_bloodlines, marzo_17_1994, john_morris, 444).
+saga_castlevania(castlevania_symphony_of_the_night, octubre_2_1997, alucard, 546).
+saga_castlevania(castlevania_64, enero_26_1999, reinhardt_schneider, 584).
+saga_castlevania(castlevania_circle_of_the_moon, junio_11_2001, nathan_graves, 626).
+saga_castlevania(castlevania_harmony_of_dissonance, junio_6_2002, juste_belmont, 666).
+saga_castlevania(castlevania_aria_of_sorrow, mayo_6_2003, soma_cruz, 708).
+saga_castlevania(castlevania_lament_of_innocence, octubre_21_2003, leon_belmont, 736).
+saga_castlevania(castlevania_dawn_of_sorrow, agosto_25_2005, celia_fortner, 766).
+saga_castlevania(castlevania_curse_of_darkness, noviembre_1_2005, hector_forjador, 786).
+saga_castlevania(castlevania_portrait_of_ruin, noviembre_16_2006, jonathan_y_charlotte, 806).
+saga_castlevania(castlevania_order_of_ecclesia, octubre_21_2008, shanoa, 856).
+saga_castlevania(castlevania_lords_of_shadow_1, octubre_5_2010, gabriel_belmont, 936).
+saga_castlevania(castlevania_lords_of_shadow_2, febrero_25_2014, dracula_moderno, 1046).
+
+/* Hechos (saga kirby con fecha de lanzamiento y habilidad o jefe)
+    saga_kirby(nombre juego, fecha lanzamiento, habilidad o jefe)*/
+saga_kirby(kirbys_dream_land, abril_27_1992, rey_dedede).
+saga_kirby(kirbys_adventure, marzo_23_1993, copia_de_habilidades).
+saga_kirby(kirbys_dream_land_2, marzo_21_1995, dark_matter).
+saga_kirby(kirby_super_star, marzo_21_1996, marx_bufon).
+saga_kirby(kirbys_dream_land_3, noviembre_27_1997, zero_ojo_oscuro).
+saga_kirby(kirby_64_crystal_shards, marzo_24_2000, combinacion_poderes).
+saga_kirby(kirby_nightmare_in_dream_land, diciembre_2_2002, meta_knightmare).
+saga_kirby(kirby_amazing_mirror, abril_15_2004, dark_mind).
+saga_kirby(kirby_canvas_curse, junio_13_2005, drawcia_pincel).
+saga_kirby(kirby_squeak_squad, noviembre_2_2006, daroach_banda).
+saga_kirby(kirby_epic_yarn, octubre_14_2010, yin_yarn_estambre).
+saga_kirby(kirby_return_to_dream_land, octubre_24_2011, magolor).
+saga_kirby(kirby_triple_deluxe, enero_11_2014, reina_sectonia).
+saga_kirby(kirby_planet_robobot, abril_28_2016, armadura_robobot).
+saga_kirby(kirby_star_allies, marzo_16_2018, void_termina).
+saga_kirby(kirby_forgotten_land, marzo_25_2022, fecto_elfilis).
+
+/* Hechos (saga donkey kong con fecha de lanzamiento y escenario o jefe)
+    saga_donkey_kong(nombre juego, fecha lanzamiento, escenario o jefe)*/
+saga_donkey_kong(donkey_kong_arcade, julio_9_1981, obra_en_construccion).
+saga_donkey_kong(donkey_kong_jr, agosto_1_1982, jaula_de_mario).
+saga_donkey_kong(donkey_kong_3, octubre_1_1983, invernadero_stanley).
+saga_donkey_kong(donkey_kong_94_gb, junio_14_1994, cien_niveles_puzle).
+saga_donkey_kong(donkey_kong_country_1, noviembre_21_1994, king_k_rool).
+saga_donkey_kong(donkey_kong_country_2, noviembre_20_1995, kaptain_k_rool).
+saga_donkey_kong(donkey_kong_country_3, noviembre_22_1996, baron_k_roolenstein).
+saga_donkey_kong(donkey_kong_64, noviembre_22_1999, cinco_kongs_jugables).
+saga_donkey_kong(donkey_kong_jungle_beat, diciembre_16_2004, control_con_bongos).
+saga_donkey_kong(dk_king_of_swing, febrero_4_2005, escalada_con_gatillos).
+saga_donkey_kong(donkey_kong_barrel_blast, junio_28_2007, carreras_de_barriles).
+saga_donkey_kong(donkey_kong_country_returns, noviembre_21_2010, tribu_tiki_tak).
+saga_donkey_kong(donkey_kong_tropical_freeze, febrero_21_2014, lord_fredrik).
+saga_donkey_kong(mario_vs_donkey_kong_2024, febrero_16_2024, mini_marios_rescate).
+
+/* Hechos (saga crash bandicoot con fecha de lanzamiento y villano o novedad)
+    saga_crash_bandicoot(nombre juego, fecha lanzamiento, villano o novedad)*/
+saga_crash_bandicoot(crash_bandicoot_1, noviembre_9_1996, doctor_neo_cortex).
+saga_crash_bandicoot(crash_bandicoot_2_cortex_strikes, octubre_31_1997, doctor_n_gin).
+saga_crash_bandicoot(crash_bandicoot_3_warped, noviembre_4_1998, nefarious_tropy).
+saga_crash_bandicoot(crash_team_racing, septiembre_30_1999, nitros_oxide).
+saga_crash_bandicoot(crash_bash, noviembre_6_2000, minijuegos_aku_uka).
+saga_crash_bandicoot(crash_wrath_of_cortex, octubre_29_2001, crunch_bandicoot).
+saga_crash_bandicoot(crash_huge_adventure, febrero_25_2002, planeta_encogido).
+saga_crash_bandicoot(crash_nitro_kart, noviembre_11_2003, emperador_velo).
+saga_crash_bandicoot(crash_twinsanity, septiembre_28_2004, gemelos_malvados).
+saga_crash_bandicoot(crash_tag_team_racing, octubre_19_2005, ebenezer_von_clutch).
+saga_crash_bandicoot(crash_of_the_titans, octubre_2_2007, control_de_mutantes).
+saga_crash_bandicoot(crash_mind_over_mutant, octubre_7_2008, casco_nv_mental).
+saga_crash_bandicoot(crash_bandicoot_4_its_about_time, octubre_2_2020, mascaras_cuanticas).
+
+/* Hechos (saga spyro con fecha de lanzamiento y reino o jefe)
+    saga_spyro(nombre juego, fecha lanzamiento, reino o jefe)*/
+saga_spyro(spyro_the_dragon, septiembre_9_1998, gnasty_gnorc).
+saga_spyro(spyro_2_riptos_rage, noviembre_2_1999, ripto_avalar).
+saga_spyro(spyro_year_of_the_dragon, octubre_24_2000, la_hechicera).
+saga_spyro(spyro_season_of_ice, noviembre_16_2001, grendor_rhynoc).
+saga_spyro(spyro_enter_the_dragonfly, noviembre_3_2002, libelulas_robadas).
+saga_spyro(spyro_a_heros_tail, noviembre_3_2004, red_dragon_oscuro).
+saga_spyro(spyro_shadow_legacy, octubre_18_2005, reino_sombra_ds).
+saga_spyro(legend_of_spyro_new_beginning, octubre_10_2006, cynder_oscura).
+saga_spyro(legend_of_spyro_eternal_night, noviembre_2_2007, gaul_rey_simio).
+saga_spyro(legend_of_spyro_dawn_of_the_dragon, noviembre_14_2008, malefor_dragon).
+
+/* Hechos (saga rayman con fecha de lanzamiento y mundo o villano)
+    saga_rayman(nombre juego, fecha lanzamiento, mundo o villano)*/
+saga_rayman(rayman_1, septiembre_1_1995, mr_dark).
+saga_rayman(rayman_2_great_escape, octubre_29_1999, almirante_barbaguda).
+saga_rayman(rayman_m_arena, noviembre_30_2001, carreras_y_batalla).
+saga_rayman(rayman_3_hoodlum_havoc, febrero_21_2003, andre_lum_oscuro).
+saga_rayman(rayman_hoodlums_revenge, marzo_17_2005, reflux_clon).
+saga_rayman(rayman_raving_rabbids, noviembre_19_2006, conejos_rabbids).
+saga_rayman(rayman_raving_rabbids_2, noviembre_13_2007, invasion_mundial_rabbids).
+saga_rayman(rayman_origins, noviembre_24_2011, mago_ales_mansay).
+saga_rayman(rayman_jungle_run, septiembre_20_2012, corredor_tactil).
+saga_rayman(rayman_legends, agosto_29_2013, niveles_musicales).
+
+/* Hechos (saga contra con fecha de lanzamiento y amenaza o escenario)
+    saga_contra(nombre juego, fecha lanzamiento, amenaza o escenario)*/
+saga_contra(contra_arcade, febrero_20_1987, isla_galuga).
+saga_contra(super_contra, enero_1_1988, base_militar_alien).
+saga_contra(operation_c, enero_8_1991, celula_alien_gb).
+saga_contra(contra_3_alien_wars, febrero_28_1992, guerra_alien_2636).
+saga_contra(contra_force, septiembre_1_1992, ciudad_neocity).
+saga_contra(contra_hard_corps, agosto_8_1994, coronel_bahamut).
+saga_contra(contra_legacy_of_war, noviembre_29_1996, vista_isometrica_3d).
+saga_contra(contra_shattered_soldier, octubre_22_2002, triumvirato_tierra).
+saga_contra(neo_contra, octubre_19_2004, neo_contra_organizacion).
+saga_contra(contra_4, noviembre_19_2007, black_viper_ds).
+saga_contra(hard_corps_uprising, febrero_16_2011, bahamut_joven).
+saga_contra(contra_operation_galuga, marzo_12_2024, red_falcon_remake).
+
+/* Hechos (saga metal slug con fecha de lanzamiento y jefe o vehiculo)
+    saga_metal_slug(nombre juego, fecha lanzamiento, jefe o vehiculo)*/
+saga_metal_slug(metal_slug_1, abril_18_1996, general_donald_morden).
+saga_metal_slug(metal_slug_2, febrero_23_1998, marcianos_invasion).
+saga_metal_slug(metal_slug_x, marzo_18_1999, camel_slug_y_momias).
+saga_metal_slug(metal_slug_3, marzo_23_2000, rootmars_espacio).
+saga_metal_slug(metal_slug_4, marzo_27_2002, sindicato_amadeus).
+saga_metal_slug(metal_slug_5, febrero_19_2004, ejercito_ptolemaico).
+saga_metal_slug(metal_slug_advance, noviembre_18_2004, isla_entrenamiento_gba).
+saga_metal_slug(metal_slug_6, febrero_24_2006, invaders_venus).
+saga_metal_slug(metal_slug_7, julio_17_2008, ejercito_rebelde_futuro).
+saga_metal_slug(metal_slug_tactics, noviembre_5_2024, estrategia_por_turnos_ms).
+
+
+/* DISPAROS Y ACCION TACTICA */
+/* Hechos (saga battlefield con fecha, conflicto, mapas y precio)
+    saga_battlefield(nombre juego, fecha lanzamiento, conflicto, mapas, precio)*/
+saga_battlefield(battlefield_1942, septiembre_10_2002, segunda_guerra_mundial, mapas_bf_16, 703).
+saga_battlefield(battlefield_vietnam, marzo_14_2004, guerra_de_vietnam, mapas_bf_14, 733).
+saga_battlefield(battlefield_2, junio_21_2005, conflicto_medio_oriente, mapas_bf_12, 773).
+saga_battlefield(battlefield_2_modern_combat, octubre_24_2005, kazajistan_ficticio, mapas_bf_15, 793).
+saga_battlefield(battlefield_2142, octubre_17_2006, edad_de_hielo_2142, mapas_bf_10, 813).
+saga_battlefield(battlefield_bad_company_1, junio_23_2008, serdaristan_oro, mapas_bf_8, 883).
+saga_battlefield(battlefield_bad_company_2, marzo_2_2010, arma_escalar_rusa, mapas_bf_11, 933).
+saga_battlefield(battlefield_3, octubre_25_2011, teheran_y_paris, mapas_bf_9, 993).
+saga_battlefield(battlefield_4, octubre_29_2013, shanghai_y_baku, mapas_bf_13, 1063).
+saga_battlefield(battlefield_hardline, marzo_17_2015, policias_y_ladrones, mapas_bf_17, 1113).
+saga_battlefield(battlefield_1, octubre_21_2016, primera_guerra_mundial, mapas_bf_18, 1163).
+saga_battlefield(battlefield_5, noviembre_20_2018, europa_1940_batallas, mapas_bf_19, 1223).
+saga_battlefield(battlefield_2042, noviembre_19_2021, crisis_climatica_2042, mapas_bf_7, 1323).
+
+/* Hechos (saga splinter cell con fecha de lanzamiento, mision o amenaza y precio)
+    saga_splinter_cell(nombre juego, fecha lanzamiento, mision, precio)*/
+saga_splinter_cell(splinter_cell_1, noviembre_17_2002, crisis_georgia_kombayn, 707).
+saga_splinter_cell(splinter_cell_pandora_tomorrow, marzo_23_2004, suhadi_sadono_viruela, 737).
+saga_splinter_cell(splinter_cell_chaos_theory, marzo_28_2005, algoritmo_masse_kernels, 777).
+saga_splinter_cell(splinter_cell_essentials, marzo_21_2006, recuerdos_sam_fisher, 667).
+saga_splinter_cell(splinter_cell_double_agent, octubre_27_2006, infiltracion_ejercito_jba, 817).
+saga_splinter_cell(splinter_cell_conviction, abril_13_2010, venganza_tercer_echelon, 937).
+saga_splinter_cell(splinter_cell_blacklist, agosto_20_2013, cuarto_echelon_ingenieros, 1047).
+
+/* Hechos (saga doom con fecha de lanzamiento, demonio o arma y precio)
+    saga_doom(nombre juego, fecha lanzamiento, elemento, precio)*/
+saga_doom(doom_1993, diciembre_10_1993, ciberdemonio_phobos, 427).
+saga_doom(doom_2_hell_on_earth, septiembre_30_1994, superescopeta_icono, 447).
+saga_doom(final_doom, junio_17_1996, tnt_y_plutonia, 497).
+saga_doom(doom_64, abril_4_1997, madre_demonio, 537).
+saga_doom(doom_3, agosto_3_2004, linterna_base_marte, 757).
+saga_doom(doom_3_resurrection_of_evil, abril_3_2005, artefacto_corazon, 647).
+saga_doom(doom_2016, mayo_13_2016, ejecuciones_glory_kill, 1127).
+saga_doom(doom_eternal, marzo_20_2020, gancho_carnicero_espada, 1267).
+saga_doom(doom_the_dark_ages, mayo_15_2025, escudo_sierra_medieval, 1417).
+
+/* Hechos (saga wolfenstein con fecha de lanzamiento y escenario o jefe)
+    saga_wolfenstein(nombre juego, fecha lanzamiento, escenario o jefe)*/
+saga_wolfenstein(castle_wolfenstein_1981, septiembre_1_1981, sigilo_prision_apple2).
+saga_wolfenstein(beyond_castle_wolfenstein, abril_1_1984, bunker_berlin_84).
+saga_wolfenstein(wolfenstein_3d, mayo_5_1992, hans_grosse_mecha).
+saga_wolfenstein(spear_of_destiny, septiembre_18_1992, lanza_del_destino).
+saga_wolfenstein(return_to_castle_wolfenstein, noviembre_19_2001, heinrich_primero).
+saga_wolfenstein(wolfenstein_enemy_territory, mayo_29_2003, multijugador_clases).
+saga_wolfenstein(wolfenstein_2009, agosto_18_2009, dimension_velo_negro).
+saga_wolfenstein(wolfenstein_the_new_order, mayo_20_2014, general_deathshead).
+saga_wolfenstein(wolfenstein_the_old_blood, mayo_5_2015, castillo_helga_zombis).
+saga_wolfenstein(wolfenstein_2_new_colossus, octubre_27_2017, frau_engel_america).
+
+/* Hechos (saga quake con su fecha de lanzamiento)
+    saga_quake(nombre juego, fecha lanzamiento)*/
+saga_quake(quake_1, junio_22_1996).
+saga_quake(quake_2, diciembre_9_1997).
+saga_quake(quake_3_arena, diciembre_2_1999).
+saga_quake(quake_4, octubre_21_2005).
+saga_quake(enemy_territory_quake_wars, septiembre_28_2007).
+saga_quake(quake_live, agosto_6_2010).
+saga_quake(quake_champions, agosto_22_2017).
+
+/* Hechos (saga sniper elite con fecha de lanzamiento y teatro de guerra)
+    saga_sniper_elite(nombre juego, fecha lanzamiento, teatro guerra)*/
+saga_sniper_elite(sniper_elite_1, septiembre_30_2005, batalla_de_berlin_1945).
+saga_sniper_elite(sniper_elite_v2, mayo_2_2012, cohetes_v2_alemania).
+saga_sniper_elite(sniper_elite_3, junio_27_2014, norte_de_africa_tobruk).
+saga_sniper_elite(sniper_elite_4, febrero_14_2017, italia_1943_resistencia).
+saga_sniper_elite(sniper_elite_5, mayo_26_2022, francia_1944_kraken).
+saga_sniper_elite(sniper_elite_resistance, enero_30_2025, harry_hawker_francia).
+
+
+/* ESTRATEGIA */
+/* Hechos (saga civilization con fecha de lanzamiento, novedad o lider y precio)
+    saga_civilization(nombre juego, fecha lanzamiento, novedad, precio)*/
+saga_civilization(civilization_1, septiembre_1_1991, arbol_tecnologico_4x, 381).
+saga_civilization(civilization_2, febrero_29_1996, vista_isometrica_consejo, 501).
+saga_civilization(civilization_3, octubre_30_2001, fronteras_culturales, 661).
+saga_civilization(civilization_4, noviembre_4_2005, religiones_y_grandes_personajes, 781).
+saga_civilization(civilization_revolution, junio_13_2008, version_agil_consolas, 861).
+saga_civilization(civilization_5, septiembre_21_2010, mapa_hexagonal_sin_apilar, 951).
+saga_civilization(civilization_beyond_earth, octubre_24_2014, colonizacion_exoplaneta, 1071).
+saga_civilization(civilization_6, octubre_22_2016, distritos_en_el_mapa, 1151).
+saga_civilization(civilization_7, febrero_11_2025, tres_eras_dinamicas, 1421).
+
+/* Hechos (saga age of empires con fecha de lanzamiento, era o campana y precio)
+    saga_age_of_empires(nombre juego, fecha lanzamiento, era o campana, precio)*/
+saga_age_of_empires(age_of_empires_1, octubre_15_1997, edad_de_piedra_a_hierro, 551).
+saga_age_of_empires(age_of_empires_rise_of_rome, noviembre_2_1998, expansion_imperio_romano, 431).
+saga_age_of_empires(age_of_empires_2, octubre_15_1999, juana_de_arco_y_saladino, 601).
+saga_age_of_empires(age_of_empires_2_conquerors, agosto_24_2000, aztecas_y_mayas, 491).
+saga_age_of_empires(age_of_mythology, octubre_30_2002, dioses_griegos_egipcios_nordicos, 721).
+saga_age_of_empires(age_of_empires_3, noviembre_3_2005, colonizacion_america_metropoli, 791).
+saga_age_of_empires(age_of_empires_online, agosto_16_2011, civilizaciones_en_linea, 231).
+saga_age_of_empires(age_of_empires_2_definitive, noviembre_14_2019, cuarenta_civilizaciones_4k, 411).
+saga_age_of_empires(age_of_empires_4, octubre_28_2021, documentales_historicos_rts, 1241).
+
+
+/* RITMO SIMULACION Y PARTY */
+/* Hechos (saga mario party con fecha de lanzamiento, cantidad de minijuegos y precio)
+    saga_mario_party(nombre juego, fecha lanzamiento, minijuegos, precio)*/
+saga_mario_party(mario_party_1, diciembre_18_1998, minijuegos_50, 576).
+saga_mario_party(mario_party_2, diciembre_17_1999, minijuegos_65, 606).
+saga_mario_party(mario_party_3, diciembre_7_2000, minijuegos_71, 636).
+saga_mario_party(mario_party_4, octubre_21_2002, minijuegos_60, 730).
+saga_mario_party(mario_party_5, noviembre_10_2003, minijuegos_75, 740).
+saga_mario_party(mario_party_6, diciembre_6_2004, minijuegos_82, 770).
+saga_mario_party(mario_party_7, noviembre_7_2005, minijuegos_88, 798).
+saga_mario_party(mario_party_8, mayo_29_2007, minijuegos_81, 854).
+saga_mario_party(mario_party_ds, noviembre_8_2007, minijuegos_73, 689).
+saga_mario_party(mario_party_9, marzo_2_2012, minijuegos_80, 969).
+saga_mario_party(mario_party_island_tour, noviembre_22_2013, minijuegos_83, 879).
+saga_mario_party(mario_party_10, marzo_20_2015, minijuegos_76, 1069).
+saga_mario_party(super_mario_party, octubre_6_2018, minijuegos_84, 1209).
+saga_mario_party(mario_party_superstars, octubre_29_2021, minijuegos_100, 1279).
+saga_mario_party(super_mario_party_jamboree, octubre_17_2024, minijuegos_112, 1379).
+
+/* Hechos (sagas simcity y los sims con fecha de lanzamiento y novedad principal)
+    saga_sims_y_simcity(nombre juego, fecha lanzamiento, novedad)*/
+saga_sims_y_simcity(simcity_1989, febrero_2_1989, construccion_ciudades_original).
+saga_sims_y_simcity(simcity_2000, diciembre_1_1993, tuberias_y_vista_isometrica).
+saga_sims_y_simcity(simcity_3000, enero_31_1999, tratados_con_vecinos).
+saga_sims_y_simcity(simcity_4, enero_14_2003, regiones_interconectadas).
+saga_sims_y_simcity(simcity_societies, noviembre_16_2007, energias_sociales).
+saga_sims_y_simcity(simcity_2013, marzo_7_2013, motor_glassbox_en_linea).
+saga_sims_y_simcity(the_sims_1, febrero_4_2000, simulacion_vida_cotidiana).
+saga_sims_y_simcity(the_sims_2, septiembre_14_2004, genetica_y_envejecimiento).
+saga_sims_y_simcity(the_sims_stories, febrero_6_2007, modo_historia_portatiles).
+saga_sims_y_simcity(the_sims_3, junio_2_2009, vecindario_abierto_sin_cargas).
+saga_sims_y_simcity(the_sims_medieval, marzo_22_2011, reino_medieval_misiones).
+saga_sims_y_simcity(the_sims_4, septiembre_2_2014, emociones_y_galeria_sims).
+
+/* Hechos (saga tetris con su fecha de lanzamiento)
+    saga_tetris(nombre juego, fecha lanzamiento)*/
+saga_tetris(tetris_1984, junio_6_1984).
+saga_tetris(tetris_game_boy, junio_14_1989).
+saga_tetris(tetris_attack, octubre_27_1995).
+saga_tetris(tetrisphere, agosto_11_1997).
+saga_tetris(the_new_tetris, julio_31_1999).
+saga_tetris(tetris_worlds, septiembre_5_2001).
+saga_tetris(tetris_ds, marzo_20_2006).
+saga_tetris(puyo_puyo_tetris, abril_25_2017).
+saga_tetris(tetris_effect, noviembre_9_2018).
+saga_tetris(tetris_99, febrero_13_2019).
+
+
+/* AVENTURA Y HACK AND SLASH */
+/* Hechos (saga devil may cry con fecha de lanzamiento, jefe o novedad y precio)
+    saga_devil_may_cry(nombre juego, fecha lanzamiento, jefe o novedad, precio)*/
+saga_devil_may_cry(devil_may_cry_1, agosto_23_2001, mundus_isla_mallet, 653).
+saga_devil_may_cry(devil_may_cry_2, enero_25_2003, lucia_y_arius, 683).
+saga_devil_may_cry(devil_may_cry_3, febrero_17_2005, vergil_torre_temen_ni_gru, 776).
+saga_devil_may_cry(devil_may_cry_4, enero_31_2008, nero_brazo_demoniaco, 867).
+saga_devil_may_cry(dmc_devil_may_cry_2013, enero_15_2013, limbo_y_mundus_moderno, 1027).
+saga_devil_may_cry(devil_may_cry_5, marzo_8_2019, urizen_y_v_jugable, 1227).
+saga_devil_may_cry(devil_may_cry_peak_of_combat, enero_10_2024, combate_movil_cooperativo, 237).
+
+
+/* CONSOLAS, MOTORES Y SERVICIOS DE LA TIENDA */
+/* Hechos (consolas portatiles de videojuegos)
+    es_consola_portatil(nombre consola)*/
+es_consola_portatil(sega_game_gear).
+es_consola_portatil(atari_lynx).
+es_consola_portatil(neo_geo_pocket).
+es_consola_portatil(wonderswan_color).
+es_consola_portatil(steam_deck).
+es_consola_portatil(asus_rog_ally).
+es_consola_portatil(lenovo_legion_go).
+es_consola_portatil(playdate).
+es_consola_portatil(analogue_pocket).
+es_consola_portatil(evercade_exp).
+es_consola_portatil(nvidia_shield_portable).
+es_consola_portatil(nokia_ngage).
+
+/* Hechos (motores graficos usados para crear videojuegos)
+    es_motor_grafico(nombre motor)*/
+es_motor_grafico(unreal_engine).
+es_motor_grafico(unity_engine).
+es_motor_grafico(godot_engine).
+es_motor_grafico(cryengine).
+es_motor_grafico(frostbite_engine).
+es_motor_grafico(re_engine).
+es_motor_grafico(decima_engine).
+es_motor_grafico(source_engine).
+es_motor_grafico(id_tech).
+es_motor_grafico(rpg_maker).
+
+/* Hechos (generos y subgeneros de videojuegos que maneja la tienda)
+    es_genero_juego(nombre genero)*/
+es_genero_juego(subgenero_metroidvania).
+es_genero_juego(subgenero_roguelike).
+es_genero_juego(subgenero_soulslike).
+es_genero_juego(subgenero_battle_royale).
+es_genero_juego(subgenero_tower_defense).
+es_genero_juego(subgenero_novela_visual).
+es_genero_juego(subgenero_ritmo_musical).
+es_genero_juego(subgenero_simulacion_granja).
+es_genero_juego(subgenero_estrategia_turnos).
+es_genero_juego(subgenero_disparos_tacticos).
+es_genero_juego(subgenero_mundo_isometrico).
+es_genero_juego(subgenero_aventura_grafica).
+
+/* Hechos (metodos de pago aceptados en la tienda)
+    metodo_pago_tienda(metodo)*/
+metodo_pago_tienda(efectivo_pesos).
+metodo_pago_tienda(tarjeta_debito).
+metodo_pago_tienda(tarjeta_credito).
+metodo_pago_tienda(transferencia_spei).
+metodo_pago_tienda(vales_de_tienda).
+metodo_pago_tienda(meses_sin_intereses).
+
+/* Hechos (servicios adicionales que ofrece la tienda)
+    servicio_tienda(servicio)*/
+servicio_tienda(limpieza_interna_consola).
+servicio_tienda(cambio_pasta_termica).
+servicio_tienda(reparacion_puerto_hdmi).
+servicio_tienda(calibracion_joystick).
+servicio_tienda(compra_juegos_usados).
+servicio_tienda(intercambio_cartuchos).
+servicio_tienda(apartado_preventas).
+servicio_tienda(envio_domicilio_local).
+
+/* Hechos (clasificaciones de edad ESRB para videojuegos)
+    clasificacion_esrb(categoria)*/
+clasificacion_esrb(esrb_ec_infantil).
+clasificacion_esrb(esrb_e_todos).
+clasificacion_esrb(esrb_e10_mayores_diez).
+clasificacion_esrb(esrb_t_adolescentes).
+clasificacion_esrb(esrb_m_maduro).
+clasificacion_esrb(esrb_ao_adultos).
+
+/* Hechos (premios importantes de la industria de los videojuegos)
+    premio_industria(nombre premio)*/
+premio_industria(the_game_awards).
+premio_industria(premios_bafta_games).
+premio_industria(premios_dice).
+premio_industria(golden_joystick_awards).
+premio_industria(japan_game_awards).
+premio_industria(independent_games_festival).
+
+
+/* PROTAGONISTAS, ARMAS, MUSICA Y ACCESORIOS */
+/* Hechos (juegos populares con su protagonista principal)
+    protagonista_de(nombre juego, protagonista)*/
+protagonista_de(hollow_knight, el_caballero_hueco).
+protagonista_de(celeste, madeline).
+protagonista_de(hades_juego, zagreo).
+protagonista_de(cuphead, cuphead_taza).
+protagonista_de(ori_and_the_blind_forest, espiritu_ori).
+protagonista_de(portal_2, chell).
+protagonista_de(half_life_2, gordon_freeman).
+protagonista_de(bioshock_infinite, booker_dewitt).
+protagonista_de(dishonored_1, corvo_attano).
+protagonista_de(control_remedy, jesse_faden).
+protagonista_de(returnal, selene_vassos).
+protagonista_de(cyberpunk_2077, mercenario_v).
+protagonista_de(the_witcher_3, geralt_de_rivia).
+protagonista_de(red_dead_redemption_2, arthur_morgan).
+protagonista_de(mass_effect_1, comandante_shepard).
+protagonista_de(dragon_age_origins, guarda_gris).
+protagonista_de(persona_5_royal, ren_amamiya).
+protagonista_de(chrono_trigger, crono).
+protagonista_de(final_fantasy_7, cloud_strife).
+protagonista_de(final_fantasy_10, tidus).
+protagonista_de(final_fantasy_16, clive_rosfield).
+protagonista_de(nier_automata, androide_2b).
+protagonista_de(bayonetta_1, cereza_umbra).
+protagonista_de(okami, amaterasu).
+protagonista_de(undertale, humano_frisk).
+protagonista_de(stardew_valley, granjero_pelicano).
+protagonista_de(subnautica, ryley_robinson).
+protagonista_de(elden_ring, el_sinluz).
+protagonista_de(sekiro_juego, lobo_shinobi).
+protagonista_de(bloodborne, cazador_yharnam).
+
+/* Hechos (personajes famosos con su arma principal)
+    arma_del_personaje(personaje, arma)*/
+arma_del_personaje(kratos_espartano, espadas_del_caos).
+arma_del_personaje(link_heroe, espada_maestra).
+arma_del_personaje(samus_aran, canon_chozo).
+arma_del_personaje(jefe_maestro, rifle_ma5b).
+arma_del_personaje(marcus_fenix, rifle_lancer).
+arma_del_personaje(leon_kennedy, pistola_silver_ghost).
+arma_del_personaje(sephiroth_soldado, katana_masamune).
+arma_del_personaje(sora_kh, llave_espada).
+arma_del_personaje(doom_slayer, superescopeta).
+arma_del_personaje(isaac_clarke, cortadora_plasma).
+arma_del_personaje(aloy_nora, arco_cazadora).
+arma_del_personaje(hanzo_scorpion, kunai_cadena).
+arma_del_personaje(ryu_hayabusa, espada_dragon).
+arma_del_personaje(rock_mega_man, mega_buster).
+arma_del_personaje(dante_cazador, espada_rebellion).
+arma_del_personaje(vergil_sparda, katana_yamato).
+arma_del_personaje(ellie_williams, navaja_mariposa).
+arma_del_personaje(lara_croft, pistolas_gemelas).
+arma_del_personaje(agente_47, pistolas_silverballers).
+arma_del_personaje(sub_zero, hacha_de_hielo).
+arma_del_personaje(kitana_edenia, abanicos_acero).
+arma_del_personaje(tifa_lockhart, guantes_combate).
+arma_del_personaje(barret_wallace, brazo_ametralladora).
+arma_del_personaje(nathan_drake, pistola_para_9).
+arma_del_personaje(ezio_auditore, hojas_ocultas).
+
+/* Hechos (temas musicales famosos de videojuegos y su compositor)
+    compositor_de(tema musical, compositor)*/
+compositor_de(tema_overworld_mario, koji_kondo).
+compositor_de(tema_one_winged_angel, nobuo_uematsu).
+compositor_de(tema_dearly_beloved, yoko_shimomura).
+compositor_de(tema_corridors_of_time, yasunori_mitsuda).
+compositor_de(tema_bfg_division, mick_gordon).
+compositor_de(tema_halo_principal, martin_odonnell).
+compositor_de(tema_promise_sh2, akira_yamaoka).
+compositor_de(tema_ezios_family, jesper_kyd).
+compositor_de(tema_dragonborn_skyrim, jeremy_soule).
+compositor_de(tema_city_of_tears, christopher_larkin).
+compositor_de(tema_good_riddance, darren_korb).
+compositor_de(tema_resurrections, lena_raine).
+compositor_de(tema_megalovania, toby_fox).
+compositor_de(tema_god_of_war_nordico, bear_mccreary).
+compositor_de(tema_last_of_us, gustavo_santaolalla).
+compositor_de(tema_apotheosis_journey, austin_wintory).
+compositor_de(tema_aquatic_ambience, david_wise).
+compositor_de(tema_rivers_in_the_desert, shoji_meguro).
+compositor_de(tema_weight_of_the_world, keiichi_okabe).
+compositor_de(tema_shadowbringers, masayoshi_soken).
+
+/* Hechos (accesorios gamer que se venden en la tienda y para que sirven)
+    vende_accesorio(accesorio, funcion)*/
+vende_accesorio(volante_logitech_g29, conduccion_con_fuerza_real).
+vende_accesorio(visor_ps_vr2, realidad_virtual_oled).
+vende_accesorio(audifonos_pulse_3d, audio_espacial_consola).
+vende_accesorio(control_xbox_elite_2, palancas_traseras_ajustables).
+vende_accesorio(mando_pro_switch, bateria_larga_con_giroscopio).
+vende_accesorio(base_carga_dualsense, recarga_doble_sin_cables).
+vende_accesorio(capturadora_elgato_hd60x, grabacion_y_streaming_4k).
+vende_accesorio(teclado_razer_mini, interruptores_opticos_compactos).
+vende_accesorio(raton_logitech_superlight, sensor_ultraligero_competitivo).
+vende_accesorio(silla_secretlab_titan, soporte_lumbar_ergonomico).
+vende_accesorio(microfono_hyperx_quadcast, voz_clara_para_transmision).
+vende_accesorio(camara_elgato_facecam, video_nitido_a_60_fps).
+vende_accesorio(estuche_rigido_switch, proteccion_contra_golpes).
+vende_accesorio(adaptador_gamecube_usb, conexion_cuatro_controles_clasicos).
+vende_accesorio(cable_hdmi_ultra_8k, salida_de_video_120hz).
+vende_accesorio(monitor_asus_rog_240hz, respuesta_rapida_un_milisegundo).
+vende_accesorio(disco_ssd_nvme_2tb, expansion_interna_de_espacio).
+vende_accesorio(fightstick_hori_alpha, palanca_arcade_para_peleas).
+vende_accesorio(microsd_sandisk_512gb, memoria_extra_para_portatil).
+vende_accesorio(kit_carga_y_juega, bateria_interna_recargable).
+
+/* Hechos (glosario de terminos comunes en videojuegos)
+    termino_gamer(termino, significado)*/
+termino_gamer(speedrun, terminar_el_juego_lo_mas_rapido_posible).
+termino_gamer(hitbox, zona_que_genera_dano_al_golpear).
+termino_gamer(respawn, reaparicion_despues_de_morir).
+termino_gamer(aggro, atencion_de_los_enemigos_hacia_un_jugador).
+termino_gamer(nerf, reduccion_de_poder_en_un_parche).
+termino_gamer(buff, mejora_de_estadisticas_en_un_parche).
+termino_gamer(gacha, obtencion_aleatoria_de_personajes).
+termino_gamer(permadeath, muerte_definitiva_del_personaje).
+termino_gamer(crossplay, jugar_en_linea_entre_distintas_consolas).
+termino_gamer(ray_tracing, iluminacion_y_reflejos_realistas).
+termino_gamer(input_lag, retraso_entre_presionar_boton_y_accion).
+termino_gamer(crafting, fabricar_objetos_con_materiales).
+termino_gamer(grinding, repetir_combates_para_subir_nivel).
+termino_gamer(easter_egg, secreto_oculto_por_los_creadores).
+termino_gamer(parry, bloqueo_exacto_para_contraatacar).
+
+
+/* ESTUDIOS, MUNDOS, JEFES Y OPERACION DE LA TIENDA */
+/* Hechos (estudios desarrolladores, su ciudad sede y un juego conocido)
+    estudio_videojuegos(estudio, ciudad sede, juego conocido)*/
+estudio_videojuegos(nintendo_epd, kioto, splatoon_3).
+estudio_videojuegos(valve_corp, bellevue, counter_strike_2).
+estudio_videojuegos(cd_projekt_red, varsovia, gwent_card_game).
+estudio_videojuegos(naughty_dog, santa_monica, the_last_of_us_2).
+estudio_videojuegos(polyphony_digital, tokio_koto, gran_turismo_7).
+estudio_videojuegos(team_asobi, tokio_minato, astro_bot).
+estudio_videojuegos(housemarque, helsinki, resogun).
+estudio_videojuegos(remedy_ent, espoo, max_payne_2).
+estudio_videojuegos(larian_studios, gante, baldurs_gate_3).
+estudio_videojuegos(mojang_studios, estocolmo, minecraft).
+estudio_videojuegos(hazelight_studios, solna, it_takes_two).
+estudio_videojuegos(ubisoft_montreal, montreal, for_honor).
+estudio_videojuegos(arkane_lyon, lyon, deathloop).
+estudio_videojuegos(asobo_studio, burdeos, a_plague_tale).
+estudio_videojuegos(quantic_dream, paris, detroit_become_human).
+estudio_videojuegos(blizzard_ent, irvine, overwatch_2).
+estudio_videojuegos(riot_games, los_angeles, league_of_legends).
+estudio_videojuegos(respawn_ent, chatsworth, titanfall_2).
+estudio_videojuegos(obsidian_ent, condado_orange, fallout_new_vegas).
+estudio_videojuegos(epic_games, cary, fortnite).
+estudio_videojuegos(rare_ltd, twycross, sea_of_thieves).
+estudio_videojuegos(playground_games, leamington_spa, forza_horizon_5).
+estudio_videojuegos(team_cherry, adelaida, silksong).
+estudio_videojuegos(warhorse_studios, praga, kingdom_come_2).
+estudio_videojuegos(atlus_japon, tokio_setagaya, metaphor_refantazio).
+
+/* Hechos (mundos ficticios de videojuegos y una ciudad o lugar clave)
+    mundo_del_juego(juego, mundo o reino, lugar clave)*/
+mundo_del_juego(elder_scrolls_skyrim, tamriel, carrera_blanca).
+mundo_del_juego(elder_scrolls_oblivion, cyrodiil, ciudad_imperial).
+mundo_del_juego(elder_scrolls_morrowind, vvardenfell, balmora).
+mundo_del_juego(fallout_4_boston, commonwealth, diamond_city).
+mundo_del_juego(fallout_3_dc, yermo_capital, megaton).
+mundo_del_juego(world_of_warcraft, azeroth, ventormenta).
+mundo_del_juego(final_fantasy_14, eorzea, limsa_lominsa).
+mundo_del_juego(persona_4_golden, inaba, tienda_junes).
+mundo_del_juego(persona_3_reload, isla_tatsumi, torre_tartaro).
+mundo_del_juego(bioshock_1, oceano_atlantico, rapture).
+mundo_del_juego(pokemon_rojo, kanto, pueblo_paleta).
+mundo_del_juego(pokemon_oro, johto, pueblo_primavera).
+mundo_del_juego(pokemon_rubi, hoenn, villa_raiz).
+mundo_del_juego(pokemon_diamante, sinnoh, pueblo_hojaverde).
+mundo_del_juego(pokemon_escarlata, paldea, ciudad_meseta).
+mundo_del_juego(monster_hunter_world, nuevo_mundo, base_astera).
+mundo_del_juego(monster_hunter_rise, tierras_orientales, aldea_kamura).
+mundo_del_juego(xenoblade_1, bionis, colonia_9).
+mundo_del_juego(xenoblade_2, alrest, reino_gormott).
+mundo_del_juego(dragon_quest_11, erdrea, pueblo_penascal).
+mundo_del_juego(kingdom_hearts_1, islas_del_destino, ciudad_de_paso).
+mundo_del_juego(diablo_2, santuario, tristram).
+mundo_del_juego(starcraft_2, sector_koprulu, mar_sara).
+mundo_del_juego(destiny_2, sistema_solar, la_ultima_ciudad).
+mundo_del_juego(animal_crossing_nh, isla_desierta, plaza_nook).
+
+/* Hechos (empleados de las sucursales de videojuegos inc en saltillo)
+    empleado_tienda(clave empleado, nombre, puesto)*/
+empleado_tienda(emp_01, carlos_mendoza, gerente_centro).
+empleado_tienda(emp_02, ana_garza, subgerente_centro).
+empleado_tienda(emp_03, luis_valdez, inventario_centro).
+empleado_tienda(emp_04, mariana_castillo, caja_matutina_centro).
+empleado_tienda(emp_05, diego_soto, caja_vespertina_centro).
+empleado_tienda(emp_06, paola_jimenez, asesora_nintendo_centro).
+empleado_tienda(emp_07, jorge_ramirez, asesor_playstation_centro).
+empleado_tienda(emp_08, valeria_morales, asesora_xbox_centro).
+empleado_tienda(emp_09, hector_delgado, tecnico_hdmi_centro).
+empleado_tienda(emp_10, andrea_ortiz, preventas_centro).
+empleado_tienda(emp_11, sergio_cavazos, gerente_sendero_sur).
+empleado_tienda(emp_12, karla_ramos, subgerente_sendero_sur).
+empleado_tienda(emp_13, eduardo_medina, inventario_sendero_sur).
+empleado_tienda(emp_14, lucia_rojas, caja_sendero_sur).
+empleado_tienda(emp_15, raul_espinosa, tecnico_controles_sendero_sur).
+empleado_tienda(emp_16, javier_villarreal, gerente_mirasierra).
+empleado_tienda(emp_17, patricia_cardenas, subgerente_mirasierra).
+empleado_tienda(emp_18, cesar_dominguez, inventario_mirasierra).
+empleado_tienda(emp_19, elena_zavala, caja_mirasierra).
+empleado_tienda(emp_20, rodolfo_galvan, tecnico_consolas_mirasierra).
+
+/* Hechos (jefes dificiles de videojuegos con su ataque y punto debil)
+    jefe_dificil(jefe, ataque famoso, debilidad)*/
+jefe_dificil(malenia_er, danza_aves_acuaticas, olla_congelante).
+jefe_dificil(ornstein_y_smough, embestida_electrica, usar_los_pilares).
+jefe_dificil(sans_juez, gaster_blasters, esquivar_hasta_cansarlo).
+jefe_dificil(radiance_hk, lluvia_de_espadas, grito_del_abismo).
+jefe_dificil(artorias_abismo, salto_del_abismo, cortar_su_carga_oscura).
+jefe_dificil(isshin_ashina, cruz_de_ashina, contraataque_mikiri).
+jefe_dificil(lady_maria, cortes_de_sangre, disparo_de_parry).
+jefe_dificil(kefka_ff6, rayo_angel_caido, hechizo_ultima).
+jefe_dificil(lavos_ct, lluvia_celestial, destruir_capsula_derecha).
+jefe_dificil(cynthia_campeona, garchomp_terremoto, ataques_tipo_hielo).
+jefe_dificil(fatalis_mh, aliento_azul, romper_cuernos_con_canon).
+jefe_dificil(psycho_mantis, lectura_de_controles, cambiar_al_puerto_dos).
+jefe_dificil(sigrun_valkiria, salto_valhalla, lanzar_hacha_al_aire).
+jefe_dificil(king_dice, marcha_de_cartas, parry_en_cartas_rosas).
+jefe_dificil(doctor_wily, capsula_elemental, disparo_congelante).
+jefe_dificil(dracula_sotn, bolas_infernales, golpear_cabeza_al_saltar).
+jefe_dificil(glados_portal, gas_neurotoxina, incinerar_nucleos).
+jefe_dificil(ender_dragon, curacion_cristales, destruir_torres_obsidiana).
+jefe_dificil(moon_lord, rayo_de_la_frente, cubrirse_bajo_techo).
+jefe_dificil(adam_smasher, aceleracion_sandevistan, hackeo_cortocircuito).
+
+/* Hechos (consolas retro clasicas con su fabricante y formato de juego)
+    consola_retro(consola, fabricante, formato)*/
+consola_retro(atari_2600, atari_1977, cartucho_atari).
+consola_retro(colecovision, coleco, cartucho_coleco).
+consola_retro(intellivision, mattel, cartucho_mattel).
+consola_retro(vectrex, general_consumer, cartucho_vectorial).
+consola_retro(sega_master_system, sega_8bit, tarjeta_y_cartucho).
+consola_retro(sega_genesis, sega_16bit, cartucho_mega_drive).
+consola_retro(sega_saturn, sega_32bit, disco_cd_saturn).
+consola_retro(sega_dreamcast, sega_128bit, disco_gd_rom).
+consola_retro(neo_geo_aes, snk_hogar, cartucho_gigante_aes).
+consola_retro(turbografx_16, nec_hudson, tarjeta_hucard).
+consola_retro(consola_3do, panasonic_3do, disco_cd_3do).
+consola_retro(philips_cdi, philips, disco_interactivo).
+consola_retro(magnavox_odyssey, magnavox, tarjetas_circuito).
+consola_retro(commodore_64, commodore, casete_y_disquete).
+consola_retro(ordenador_msx2, ascii_japon, cartucho_msx).
+
+/* Hechos (politicas de garantia de videojuegos inc)
+    politica_garantia(tipo producto, cobertura, condicion)*/
+politica_garantia(consola_nueva, un_ano_garantia, con_ticket_y_caja).
+politica_garantia(juego_nuevo, treinta_dias_garantia, disco_sin_rayones).
+politica_garantia(juego_seminuevo, quince_dias_cambio, garantia_de_lectura).
+
+/* Hechos (niveles de membresia y descuentos para clientes)
+    descuento_cliente(nivel, descuento, beneficio)*/
+descuento_cliente(membresia_bronce, descuento_5_porciento, puntos_en_compras).
+descuento_cliente(membresia_plata, descuento_10_porciento, apartado_sin_comision).
+descuento_cliente(membresia_oro, descuento_15_porciento, acceso_torneos_gratis).
+
+/* Hechos (redes sociales oficiales de videojuegos inc)
+    red_social_tienda(red social, usuario, contenido)*/
+red_social_tienda(instagram, videojuegos_inc_oficial, fotos_estrenos_y_ofertas).
+red_social_tienda(tiktok, videojuegos_inc_saltillo, clips_torneos_y_unboxing).
+red_social_tienda(facebook, videojuegos_inc_mx, avisos_sucursales_y_preventas).
+red_social_tienda(youtube, canal_videojuegos_inc, resenas_y_guias_juegos).
+
+
+/* TALLER, INDIES, ESPORTS, COLECCIONISTAS Y EVENTOS */
+/* Hechos (reparaciones del taller de videojuegos inc con folio, consola, falla y costo)
+    reparacion_consola(folio, consola, falla, costo)*/
+reparacion_consola(rep_01, ps5_cliente_01, puerto_hdmi_roto, 1450).
+reparacion_consola(rep_02, switch_cliente_02, drift_en_joycon_izq, 380).
+reparacion_consola(rep_03, ps4_cliente_03, sobrecalentamiento_ventilador, 553).
+reparacion_consola(rep_04, xbox_series_x_cliente_04, fuente_poder_danada, 1620).
+reparacion_consola(rep_05, switch_lite_cliente_05, pantalla_estrellada, 1580).
+reparacion_consola(rep_06, xbox_one_cliente_06, lector_discos_no_lee, 894).
+reparacion_consola(rep_07, ps5_cliente_07, control_gatillo_suelto, 340).
+reparacion_consola(rep_08, nintendo_3ds_cliente_08, bisagra_rota_superior, 670).
+reparacion_consola(rep_09, ps4_pro_cliente_09, disco_duro_danado, 1310).
+reparacion_consola(rep_10, xbox_360_cliente_10, charola_atorada, 410).
+reparacion_consola(rep_11, switch_oled_cliente_11, puerto_carga_usbc, 960).
+reparacion_consola(rep_12, ps3_cliente_12, cambio_pasta_completa, 490).
+reparacion_consola(rep_13, control_xbox_cliente_13, boton_rb_hundido, 290).
+reparacion_consola(rep_14, control_ps5_cliente_14, stick_derecho_desviado, 360).
+reparacion_consola(rep_15, wii_u_cliente_15, bateria_gamepad_agotada, 440).
+reparacion_consola(rep_16, psp_cliente_16, pantalla_con_lineas, 620).
+reparacion_consola(rep_17, ps_vita_cliente_17, conector_carga_flojedad, 530).
+reparacion_consola(rep_18, gamecube_cliente_18, calibracion_laser_optico, 580).
+reparacion_consola(rep_19, xbox_series_s_cliente_19, limpieza_polvo_profunda, 470).
+reparacion_consola(rep_20, steam_deck_cliente_20, cambio_ventilador_interno, 1180).
+
+/* Hechos (juegos independientes destacados con creador, motor y estilo)
+    juego_indie(nombre juego, estudio, motor, estilo)*/
+juego_indie(dead_cells, motion_twin, heaps_motor, accion_celulas_2d).
+juego_indie(slay_the_spire, mega_crit, libgdx_java, cartas_mazmorras).
+juego_indie(vampire_survivors, poncle, phaser_motor, oleadas_automaticas).
+juego_indie(balatro, localthunk, love2d_lua, poker_roguelike).
+juego_indie(dave_the_diver, mintrocket, unity_2022, buceo_y_restaurante).
+juego_indie(sea_of_stars, sabotage_studio, unity_pixel, turnos_retro_sol_luna).
+juego_indie(blasphemous, the_game_kitchen, unity_2d, plataformas_gotico).
+juego_indie(tunic, isometricorp, unity_isometrico, zorro_manual_secreto).
+juego_indie(inscryption, daniel_mullins, unity_terror, cartas_cabana_oscura).
+juego_indie(papers_please, lucas_pope, haxe_openfl, control_fronterizo).
+juego_indie(faster_than_light, subset_games, motor_cpp_ftl, nave_espacial_tactica).
+juego_indie(braid, number_none, motor_braid, retroceso_del_tiempo).
+juego_indie(super_meat_boy, team_meat, motor_meat, plataformas_precision).
+juego_indie(binding_of_isaac, edmund_mcmillen, motor_rebirth, sotano_lagrimas).
+juego_indie(spelunky_2, mossmouth, motor_spelunky, cuevas_trampas).
+juego_indie(enter_the_gungeon, dodge_roll, unity_balas, mazmorra_armas).
+juego_indie(risk_of_rain_2, hopoo_games, unity_3d_ror, supervivencia_planeta).
+juego_indie(katana_zero, askiisoft, gamemaker_kz, accion_neon_un_golpe).
+juego_indie(hotline_miami, dennaton_games, gamemaker_hm, vista_aerea_ochentera).
+juego_indie(neon_white, angel_matrix, unity_veloz, velocidad_con_cartas).
+juego_indie(sifu, sloclap, unreal_4_sifu, artes_marciales_edad).
+juego_indie(stray, bluetwelve, unreal_4_stray, gato_ciudad_ciber).
+juego_indie(gris_aventura, nomada_studio, unity_acuarela, aventura_artistica).
+juego_indie(inside_juego, playdead, unity_sombras, puzles_oscuros_2d).
+juego_indie(valheim, iron_gate, unity_vikingo, supervivencia_nordica).
+
+/* Hechos (torneos internacionales de esports con juego, campeon y sede)
+    torneo_esports(torneo, juego, campeon, sede)*/
+torneo_esports(worlds_2023, lol_mundial_23, equipo_t1_23, seul).
+torneo_esports(worlds_2024, lol_mundial_24, equipo_t1_24, londres).
+torneo_esports(the_international_2023, dota_2_ti12, team_spirit_23, seattle).
+torneo_esports(the_international_2024, dota_2_ti13, team_liquid_24, copenhague).
+torneo_esports(valorant_champions_2023, valorant_23, evil_geniuses_23, inglewood).
+torneo_esports(valorant_champions_2024, valorant_24, edward_gaming_24, incheon).
+torneo_esports(cs2_major_2024_eu, cs2_copenhague, natus_vincere_24, dinamarca_royal).
+torneo_esports(cs2_major_2024_asia, cs2_shanghai, team_spirit_donk, shanghai).
+torneo_esports(evo_2023_sf6, sf6_evo_23, angrybird, las_vegas_23).
+torneo_esports(evo_2024_sf6, sf6_evo_24, punk_victor, las_vegas_24).
+torneo_esports(evo_2024_tekken, tekken_8_evo, arslan_ash, mandalay_bay).
+torneo_esports(evo_2019_smash, smash_ultimate_19, mkleo_mexico, nevada_2019).
+torneo_esports(capcom_cup_x, sf6_capcom_x, uma_taiwan, hollywood).
+torneo_esports(capcom_cup_xi, sf6_capcom_xi, kakeru, ryogoku_tokio).
+torneo_esports(rlcs_2023, rocket_league_23, team_vitality_zen, dusseldorf).
+torneo_esports(rlcs_2024, rocket_league_24, team_bds_24, fort_worth).
+torneo_esports(fortnite_world_cup, fortnite_solo_19, bugha, nueva_york).
+torneo_esports(six_invitational_2024, r6_siege_24, w7m_esports, sao_paulo).
+torneo_esports(six_invitational_2025, r6_siege_25, faze_clan_25, boston).
+torneo_esports(pokemon_worlds_2024, pokemon_vgc_24, luca_ceribelli, honolulu).
+
+/* Hechos (ediciones coleccionista disponibles con objeto fisico, extra digital y precio)
+    edicion_coleccionista(codigo, juego, objeto fisico, extra digital, precio)*/
+edicion_coleccionista(col_01, elden_ring_ce, estatua_malenia_23cm, banda_sonora_er, 4150).
+edicion_coleccionista(col_02, zelda_totk_ce, libro_arte_hyrule, pins_esmeralda, 3490).
+edicion_coleccionista(col_03, god_of_war_jotnar, replica_martillo_mjolnir, armadura_valle_oscuro, 5250).
+edicion_coleccionista(col_04, spiderman_2_ce, estatua_venom_48cm, trajes_extra_arana, 4890).
+edicion_coleccionista(col_05, cyberpunk_ce, figura_v_moto, compendio_night_city, 4650).
+edicion_coleccionista(col_06, resident_evil_4_ce, figura_leon_rifles, maletin_dorado_dlc, 4790).
+edicion_coleccionista(col_07, ff7_rebirth_ce, estatua_sephiroth_48cm, materia_invocacion_mog, 6490).
+edicion_coleccionista(col_08, armored_core_6_ce, figura_mecha_nightfall, calcomanias_rubicon, 4450).
+edicion_coleccionista(col_09, starfield_constellation, reloj_inteligente_chronomark, expansion_shattered, 5890).
+edicion_coleccionista(col_10, baldurs_gate_3_deluxe, mapa_tela_faerun, dados_capa_bardo, 2490).
+edicion_coleccionista(col_11, tekken_8_ce, figura_jin_electrica, trajes_oro_torneo, 5190).
+edicion_coleccionista(col_12, street_fighter_6_ce, figuras_luke_kimberly, pase_ano_uno_sf6, 4950).
+edicion_coleccionista(col_13, doom_eternal_ce, casco_tamano_real_slayer, casete_musica_metal, 4390).
+edicion_coleccionista(col_14, horizon_regalla_ce, figura_tremortusk, arco_carja_elite, 5390).
+edicion_coleccionista(col_15, mortal_kombat_1_kollector, estatua_liu_kang, aspecto_liu_fuego, 4750).
+edicion_coleccionista(col_16, persona_3_aigis_ce, figura_aigis_especial, trajes_phantom_thieves, 4250).
+edicion_coleccionista(col_17, metroid_dread_special, caja_metalica_samus, tarjetas_holograficas, 2290).
+edicion_coleccionista(col_18, hollow_knight_ce, broche_metal_caballero, mapa_plegable_hallownest, 1950).
+edicion_coleccionista(col_19, witcher_3_ce, estatua_geralt_grifo, medallon_lobo_metal, 4590).
+edicion_coleccionista(col_20, fallout_4_pipboy, replica_pipboy_movil, poster_habilidades_vault, 3790).
+
+/* Hechos (torneos locales organizados en sucursales de videojuegos inc)
+    torneo_local_tienda(clave, evento sucursal, juego, premio, inscripcion)*/
+torneo_local_tienda(tor_01, copa_centro_enero, smash_bros_local, tarjeta_regalo_2000, 110).
+torneo_local_tienda(tor_02, copa_sendero_febrero, fifa_local_25, control_dualsense_premio, 120).
+torneo_local_tienda(tor_03, copa_mirasierra_marzo, mario_kart_local, audifonos_gamer_premio, 115).
+torneo_local_tienda(tor_04, reto_centro_abril, sf6_local, fightstick_torneo, 130).
+torneo_local_tienda(tor_05, reto_sendero_mayo, tekken_8_local, teclado_mecanico_premio, 125).
+torneo_local_tienda(tor_06, reto_mirasierra_junio, kof_xv_local, vale_tienda_1500, 105).
+torneo_local_tienda(tor_07, verano_centro_julio, dragon_ball_local, figura_coleccion_premio, 135).
+torneo_local_tienda(tor_08, verano_sendero_agosto, mortal_kombat_local, juego_estreno_premio, 140).
+torneo_local_tienda(tor_09, patrio_mirasierra_sep, halo_local_4v4, cuatro_tarjetas_gamepass, 150).
+torneo_local_tienda(tor_10, otono_centro_octubre, cod_local_duos, dos_controles_xbox, 160).
+torneo_local_tienda(tor_11, terror_sendero_octubre, resident_evil_speedrun, edicion_especial_terror, 145).
+torneo_local_tienda(tor_12, buen_fin_mirasierra, rocket_league_local, monitor_gamer_premio, 175).
+torneo_local_tienda(tor_13, navidad_centro_dic, just_dance_navidad, nintendo_switch_lite_premio, 180).
+torneo_local_tienda(tor_14, posada_sendero_dic, mario_party_local, paquete_tres_juegos, 155).
+torneo_local_tienda(tor_15, fin_ano_mirasierra, gran_turismo_contrarreloj, volante_carreras_premio, 190).
+
+/* Hechos (preventas registradas de proximos lanzamientos en videojuegos inc)
+    preventa_juego(folio, cliente, juego reservado, entrega estimada, anticipo)*/
+preventa_juego(prev_01, cliente_roberto_h, gta_6_edicion_estandar, otono_2026_gta, 205).
+preventa_juego(prev_02, cliente_sofia_m, monster_hunter_wilds_ps5, febrero_2025_mh, 215).
+preventa_juego(prev_03, cliente_diego_r, metroid_prime_4_beyond, verano_2025_mp4, 225).
+preventa_juego(prev_04, cliente_laura_g, pokemon_leyendas_za, otono_2025_pk, 235).
+preventa_juego(prev_05, cliente_miguel_t, death_stranding_2, junio_2025_ds2, 245).
+preventa_juego(prev_06, cliente_valeria_c, ghost_of_yotei, octubre_2025_gy, 255).
+preventa_juego(prev_07, cliente_fernando_s, fable_nuevo_xbox, invierno_2026_fb, 265).
+preventa_juego(prev_08, cliente_camila_p, mafia_the_old_country, agosto_2025_mf, 275).
+preventa_juego(prev_09, cliente_oscar_l, borderlands_4, septiembre_2025_bl4, 285).
+preventa_juego(prev_10, cliente_daniela_v, silksong_fisico, estreno_2025_sk, 295).
+preventa_juego(prev_11, cliente_arturo_n, mario_kart_switch_2, lanzamiento_2025_mk, 305).
+preventa_juego(prev_12, cliente_brenda_d, elder_scrolls_6_apartado, futuro_tes6, 315).
+preventa_juego(prev_13, cliente_ivan_f, witcher_4_apartado, futuro_tw4, 325).
+preventa_juego(prev_14, cliente_natalia_b, wolverine_insomniac, otono_2026_wv, 335).
+preventa_juego(prev_15, cliente_hector_z, kingdom_hearts_4_apartado, futuro_kh4, 345).
