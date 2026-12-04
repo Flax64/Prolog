@@ -1154,6 +1154,61 @@ exclusivo_nintendo(super_mario_galaxy_2).
 exclusivo_nintendo(super_mario_3d_world).
 exclusivo_nintendo(metroid_fusion).
 
+/* PRECUELAS Y SECUELAS */
+/* es_precuela_de(precuela del juego x, juego x)*/
+es_precuela_de(gears_of_war_e_day, gears_of_war_1).
+es_precuela_de(god_of_war_3, god_of_war_2018).
+es_precuela_de(gears_of_war_judgment, gears_of_war_1).
+es_precuela_de(gears_tactics, gears_of_war_1).
+es_precuela_de(god_of_war_ascension, god_of_war_1).
+es_precuela_de(resident_evil_zero, resident_evil_1).
+es_precuela_de(halo_reach, halo_combat_evolved).
+es_precuela_de(halo_wars, halo_combat_evolved).
+es_precuela_de(metal_gear_solid_3_snake_eater, metal_gear_solid).
+es_precuela_de(batman_arkham_origins, batman_arkham_asylum).
+es_precuela_de(uncharted_golden_abyss, uncharted_drakes_fortune).
+es_precuela_de(silent_hill_origins, silent_hill_1).
+es_precuela_de(devil_may_cry_3, devil_may_cry_1).
+es_precuela_de(doom_the_dark_ages, doom_2016).
+es_precuela_de(wolfenstein_the_old_blood, wolfenstein_the_new_order).
+es_precuela_de(spear_of_destiny, wolfenstein_3d).
+es_precuela_de(gta_liberty_city_stories, gta_3).
+es_precuela_de(gta_vice_city_stories, gta_vice_city).
+es_precuela_de(the_legend_of_zelda_skyward_sword, the_legend_of_zelda_ocarina_of_time).
+es_precuela_de(five_nights_at_freddys_2, five_nights_at_freddys_1).
+es_precuela_de(little_nightmares_2, little_nightmares_1).
+es_precuela_de(castlevania_lament_of_innocence, castlevania_1).
+es_precuela_de(street_fighter_alpha_1, street_fighter_2_world_warrior).
+es_precuela_de(super_mario_world_2_yoshis_island, super_mario_world).
+es_precuela_de(assassins_creed_mirage, assassins_creed_valhalla).
+
+/* es_secuela_de(secuela del juego x, juego x)*/
+es_secuela_de(god_of_war_ragnarok, god_of_war_2018).
+es_secuela_de(horizon_forbidden_west, horizon_zero_dawn).
+es_secuela_de(marvels_spider_man_2, marvels_spider_man_miles_morales).
+es_secuela_de(the_legend_of_zelda_tears_of_the_kingdom, the_legend_of_zelda_breath_of_the_wild).
+es_secuela_de(the_legend_of_zelda_majoras_mask, the_legend_of_zelda_ocarina_of_time).
+es_secuela_de(super_mario_galaxy_2, super_mario_galaxy).
+es_secuela_de(gears_5, gears_of_war_4).
+es_secuela_de(halo_3, halo_2).
+es_secuela_de(uncharted_4_a_thiefs_end, uncharted_3_drakes_deception).
+es_secuela_de(resident_evil_village, resident_evil_7_biohazard).
+es_secuela_de(batman_arkham_knight, batman_arkham_city).
+es_secuela_de(assassins_creed_brotherhood, assassins_creed_2).
+es_secuela_de(far_cry_new_dawn, far_cry_5).
+es_secuela_de(watch_dogs_2, watch_dogs_1).
+es_secuela_de(metal_gear_solid_v_the_phantom_pain, metal_gear_solid_v_ground_zeroes).
+es_secuela_de(metroid_dread, metroid_fusion).
+es_secuela_de(doom_eternal, doom_2016).
+es_secuela_de(wolfenstein_2_new_colossus, wolfenstein_the_new_order).
+es_secuela_de(dead_space_2, dead_space_1).
+es_secuela_de(alan_wake_2, alan_wake_1).
+es_secuela_de(the_evil_within_2, the_evil_within_1).
+es_secuela_de(silent_hill_3, silent_hill_1).
+es_secuela_de(final_fantasy_7_rebirth, final_fantasy_7_remake).
+es_secuela_de(final_fantasy_10_2, final_fantasy_10).
+es_secuela_de(castlevania_symphony_of_the_night, castlevania_rondo_of_blood).
+
 
 /* SERVICIOS DE SUSCRIPCION */
 /* Hechos (suscripciones de Xbox)
@@ -1198,21 +1253,36 @@ esta_abierto_los_dias(videojuegos_inc_mirasierra, lunes, martes, miercoles, juev
 /* HECHOS SOBRE INVENTARIO */
 /* Consolas xbox */
 vende_consolas_xbox(videojuegos_inc, xbox_360).
-vende_consolas_xbox(videojuegos_inc, xbox_one).
 vende_consolas_xbox(videojuegos_inc, xbox_one_s).
-vende_consolas_xbox(videojuegos_inc, xbox_one_x).
 vende_consolas_xbox(videojuegos_inc, xbox_series_s).
 vende_consolas_xbox(videojuegos_inc, xbox_series_x).
 
 /* Consolas playStation */
+vende_consolas_playstation(videojuegos_inc, playstation_1).
+vende_consolas_playstation(videojuegos_inc, playstation_2).
 vende_consolas_playstation(videojuegos_inc, playstation_3).
 vende_consolas_playstation(videojuegos_inc, playstation_4).
 vende_consolas_playstation(videojuegos_inc, playstation_5).
 
 /* Consolas nintendo */
-vende_consolas_nintendo(videojuegos_inc, nintendo_3ds).
 vende_consolas_nintendo(videojuegos_inc, nintendo_switch).
 vende_consolas_nintendo(videojuegos_inc, nintendo_switch_2).
+
+/* Controles xbox */
+vende_control_xbox(videojuegos_inc, xbox_360_wireless_controller).
+vende_control_xbox(videojuegos_inc, xbox_one_s_wireless_controller).
+vende_control_xbox(videojuegos_inc, xbox_wireless_controller).
+
+/* Controles playstation */
+vende_control_playstation(videojuegos_inc, playstation_controller_y_dualshock).
+vende_control_playstation(videojuegos_inc, dualshock_2).
+vende_control_playstation(videojuegos_inc, sixaxis_y_dualshock_3).
+vende_control_playstation(videojuegos_inc, dualshock_4).
+vende_control_playstation(videojuegos_inc, dualsense).
+
+/* Controles nintendo */
+vende_control_nintendo(videojuegos_inc, joy_con).
+vende_control_nintendo(videojuegos_inc, joy_con_2).
 
 /* Stock en sucursales */
 tiene_en_stock(videojuegos_inc_centro, playstation_4).
