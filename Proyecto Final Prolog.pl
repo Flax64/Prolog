@@ -635,13 +635,125 @@ saga_shadow_hearts_lanzamiento_villano(shadow_hearts_1, junio_28, 2001, albert_s
 saga_shadow_hearts_lanzamiento_villano(shadow_hearts_covenant, febrero_19, 2004, nicolai_conrad).
 saga_shadow_hearts_lanzamiento_villano(shadow_hearts_from_the_new_world, julio_28, 2005, lady).
 
-/* 5 Hechos (saga legacy of kain con su fecha de lanzamiento y personaje antagonista principal)
+/* 5 Hechos (saga legacy of kain con fecha de lanzamiento y personaje antagonista principal)
     saga_legacy_of_kain_lanzamiento_villano(Nombre del juego, dia y mes, año, personaje antagonista principal)*/
 saga_legacy_of_kain_lanzamiento_villano(blood_omen_legacy_of_kain, noviembre_15, 1996, moebius).
 saga_legacy_of_kain_lanzamiento_villano(legacy_of_kain_soul_reaver, agosto_16, 1999, kain).
 saga_legacy_of_kain_lanzamiento_villano(soul_reaver_2, octubre_31, 2001, moebius).
 saga_legacy_of_kain_lanzamiento_villano(blood_omen_2, marzo_21, 2002, lord_sarafan).
 saga_legacy_of_kain_lanzamiento_villano(legacy_of_kain_defiance, noviembre_11, 2003, el_dios_antiguo).
+
+/* Hechos (saga final fantasy, fecha de lanzamiento y antagonista principal)
+    saga_final_fantasy_clasica_lanzamiento_villano(Nombre juego, dia y mes, año, antagonista principal) */
+saga_final_fantasy_lanzamiento_villano(final_fantasy_1, diciembre_18, 1987, garland_caos).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_2, diciembre_17, 1988, emperador_mateus).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_3, abril_27, 1990, nube_de_oscuridad).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_4, julio_19, 1991, zemus).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_5, diciembre_6, 1992, exdeath).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_6, abril_2, 1994, kefka_palazzo).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_7, enero_31, 1997, sephiroth).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_8, febrero_11, 1999, artemisa_hechicera).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_9, julio_7, 2000, kuja).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_10, julio_19, 2001, sinh_y_yu_yevon).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_10_2, marzo_13, 2003, shuyin_y_vegnagun).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_11, mayo_16, 2002, senor_de_las_sombras).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_12, marzo_16, 2006, vayne_carudas_solidor).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_13, diciembre_17, 2009, barthandelus).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_14, agosto_27, 2013, gaius_y_ascianos).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_15, noviembre_29, 2016, ardyn_izunia).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_7_remake, abril_10, 2020, ecos_y_sephiroth_remake).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_16, junio_22, 2023, ultima_ff16).
+saga_final_fantasy_lanzamiento_villano(final_fantasy_7_rebirth, febrero_29, 2024, jenova_y_sephiroth_rebirth).
+
+/* Hechos (saga dragon quest con fecha de lanzamiento y antagonista principal)
+    saga_dragon_quest_lanzamiento_villano(Nombre juego, dia y mes, año, antagonista principal) */
+saga_dragon_quest_lanzamiento_villano(dragon_quest_1, mayo_27, 1986, dragonlord).
+saga_dragon_quest_lanzamiento_villano(dragon_quest_2, enero_26, 1987, malroth).
+saga_dragon_quest_lanzamiento_villano(dragon_quest_3, febrero_10, 1988, zoma).
+saga_dragon_quest_lanzamiento_villano(dragon_quest_4, febrero_11, 1990, psaro_el_carnicero).
+saga_dragon_quest_lanzamiento_villano(dragon_quest_5, septiembre_27, 1992, nimzo).
+saga_dragon_quest_lanzamiento_villano(dragon_quest_6, diciembre_9, 1995, mortamor).
+saga_dragon_quest_lanzamiento_villano(dragon_quest_7, agosto_26, 2000, orgodemir).
+saga_dragon_quest_lanzamiento_villano(dragon_quest_8, noviembre_27, 2004, rhapthorne).
+saga_dragon_quest_lanzamiento_villano(dragon_quest_9, julio_11, 2009, corvus_caido).
+saga_dragon_quest_lanzamiento_villano(dragon_quest_10, agosto_2, 2012, nelgel_senor_oscuridad).
+saga_dragon_quest_lanzamiento_villano(dragon_quest_11, julio_29, 2017, mordegon_y_calasmos).
+
+/* 7 Hechos (saga kingdom hearts, fecha de lanzamiento y antagonista principal)
+    saga_kingdom_hearts_lanzamiento_villano(Nombre juego, dia y mes, año, antagonista principal) */
+saga_kingdom_hearts_lanzamiento_villano(kingdom_hearts_1, marzo_28, 2002, ansem_buscador_oscuridad).
+saga_kingdom_hearts_lanzamiento_villano(kingdom_hearts_chain_of_memories, noviembre_11, 2004, marluxia).
+saga_kingdom_hearts_lanzamiento_villano(kingdom_hearts_2, diciembre_22, 2005, xemnas).
+saga_kingdom_hearts_lanzamiento_villano(kingdom_hearts_358_2_days, mayo_30, 2009, organizacion_xiii_saix).
+saga_kingdom_hearts_lanzamiento_villano(kingdom_hearts_birth_by_sleep, enero_9, 2010, maestro_xehanort_bbs).
+saga_kingdom_hearts_lanzamiento_villano(kingdom_hearts_dream_drop_distance, marzo_29, 2012, joven_xehanort).
+saga_kingdom_hearts_lanzamiento_villano(kingdom_hearts_3, enero_25, 2019, maestro_xehanort_kh3).
+
+/* Hechos (saga yakuza like a dragon con fecha de lanzamiento y antagonista principal)
+    saga_yakuza_like_a_dragon_lanzamiento_villano(Nombre juego, dia y mes, año, antagonista principal) */
+saga_yakuza_like_a_dragon_lanzamiento_villano(yakuza_1, diciembre_8, 2005, akira_nishikiyama).
+saga_yakuza_like_a_dragon_lanzamiento_villano(yakuza_2, diciembre_7, 2006, ryuji_goda).
+saga_yakuza_like_a_dragon_lanzamiento_villano(yakuza_3, febrero_26, 2009, yoshitaka_mine).
+saga_yakuza_like_a_dragon_lanzamiento_villano(yakuza_4, marzo_18, 2010, seishiro_munakata).
+saga_yakuza_like_a_dragon_lanzamiento_villano(yakuza_5, diciembre_6, 2012, masato_aizawa).
+saga_yakuza_like_a_dragon_lanzamiento_villano(yakuza_0, marzo_12, 2015, keiji_shibusawa).
+saga_yakuza_like_a_dragon_lanzamiento_villano(yakuza_6, diciembre_8, 2016, tsuneo_iwami).
+saga_yakuza_like_a_dragon_lanzamiento_villano(yakuza_like_a_dragon, enero_16, 2020, masato_arakawa).
+saga_yakuza_like_a_dragon_lanzamiento_villano(like_a_dragon_gaiden, noviembre_9, 2023, homare_nishitani_iii).
+saga_yakuza_like_a_dragon_lanzamiento_villano(like_a_dragon_infinite_wealth, enero_26, 2024, bryce_fairchild).
+
+/* Hechos (saga monster hunter con fecha de lanzamiento y monstruo insignia o jefe)
+    saga_monster_hunter_lanzamiento_villano(Nombre juego, dia y mes, año, monstruo insignia) */
+saga_monster_hunter_lanzamiento_villano(monster_hunter_1, marzo_11, 2004, rathalos).
+saga_monster_hunter_lanzamiento_villano(monster_hunter_dos, febrero_16, 2006, kushala_daora).
+saga_monster_hunter_lanzamiento_villano(monster_hunter_freedom_unite, marzo_27, 2008, nargacuga).
+saga_monster_hunter_lanzamiento_villano(monster_hunter_tri, agosto_1, 2009, lagiacrus).
+saga_monster_hunter_lanzamiento_villano(monster_hunter_4_ultimate, octubre_11, 2014, gore_magala).
+saga_monster_hunter_lanzamiento_villano(monster_hunter_generations, noviembre_28, 2015, glavenus).
+saga_monster_hunter_lanzamiento_villano(monster_hunter_world, enero_26, 2018, nergigante).
+saga_monster_hunter_lanzamiento_villano(monster_hunter_rise, marzo_26, 2021, magnamalo).
+saga_monster_hunter_lanzamiento_villano(monster_hunter_wilds, febrero_28, 2025, arkveld).
+
+/* Hechos (saga diablo con fecha de lanzamiento y antagonista principal)
+    saga_diablo_lanzamiento_villano(Nombre juego, dia y mes, año, antagonista principal) */
+saga_diablo_lanzamiento_villano(diablo_1, enero_3, 1997, diablo_senor_del_terror).
+saga_diablo_lanzamiento_villano(diablo_2, junio_28, 2000, baal_y_diablo_d2).
+saga_diablo_lanzamiento_villano(diablo_3, mayo_15, 2012, malthael_y_diablo_d3).
+saga_diablo_lanzamiento_villano(diablo_immortal, junio_2, 2022, skarn_senor_condenacion).
+saga_diablo_lanzamiento_villano(diablo_4, junio_5, 2023, lilith_hija_del_odio).
+
+/* Hechos (saga fallout con fecha de lanzamiento y antagonista principal)
+    saga_fallout_lanzamiento_villano(Nombre juego, dia y mes, año, antagonista principal) */
+saga_fallout_lanzamiento_villano(fallout_1, octubre_10, 1997, el_maestro_supermutante).
+saga_fallout_lanzamiento_villano(fallout_2, octubre_29, 1998, frank_horrigan).
+saga_fallout_lanzamiento_villano(fallout_tactics, marzo_15, 2001, calculadora_refugio_0).
+saga_fallout_lanzamiento_villano(fallout_3_dc, octubre_28, 2008, coronel_autumn).
+saga_fallout_lanzamiento_villano(fallout_new_vegas, octubre_19, 2010, cesar_de_la_legion).
+saga_fallout_lanzamiento_villano(fallout_4_boston, noviembre_10, 2015, instituto_padre_shaun).
+saga_fallout_lanzamiento_villano(fallout_76, noviembre_14, 2018, reina_bestia_calcinada).
+
+/* Hechos (saga hitman con fecha de lanzamiento y antagonista principal)
+    saga_hitman_lanzamiento_villano(Nombre juego, dia y mes, año, antagonista principal) */
+saga_hitman_lanzamiento_villano(hitman_codename_47, noviembre_19, 2000, otto_wolfgang_ort_meyer).
+saga_hitman_lanzamiento_villano(hitman_2_silent_assassin, octubre_1, 2002, sergei_zavorotko).
+saga_hitman_lanzamiento_villano(hitman_contracts, abril_20, 2004, inspector_albert_fournier).
+saga_hitman_lanzamiento_villano(hitman_blood_money, mayo_26, 2006, alexander_leland_cayne).
+saga_hitman_lanzamiento_villano(hitman_absolution, noviembre_20, 2012, benjamin_travis).
+saga_hitman_lanzamiento_villano(hitman_2016, marzo_11, 2016, erich_soders).
+saga_hitman_lanzamiento_villano(hitman_2_2018, noviembre_13, 2018, socios_providence).
+saga_hitman_lanzamiento_villano(hitman_3, enero_20, 2021, arthur_edwards_constante).
+
+/* Hechos (sagas forza horizon y motorsport con fecha de lanzamiento y rival o portada)
+    saga_forza_horizon_y_motorsport_lanzamiento_villano(Nombre juego, dia y mes, año, rival o portada) */
+saga_forza_horizon_y_motorsport_lanzamiento_villano(forza_motorsport_1, mayo_3, 2005, honda_nsx_simulacion).
+saga_forza_horizon_y_motorsport_lanzamiento_villano(forza_motorsport_4, octubre_11, 2011, ferrari_458_autovista).
+saga_forza_horizon_y_motorsport_lanzamiento_villano(forza_motorsport_7, octubre_3, 2017, porsche_911_gt2_rs).
+saga_forza_horizon_y_motorsport_lanzamiento_villano(forza_motorsport_2023, octubre_10, 2023, cadillac_v_series_r).
+saga_forza_horizon_y_motorsport_lanzamiento_villano(forza_horizon_1, octubre_23, 2012, darius_flynt_campeon).
+saga_forza_horizon_y_motorsport_lanzamiento_villano(forza_horizon_2, septiembre_30, 2014, sur_francia_y_norte_italia).
+saga_forza_horizon_y_motorsport_lanzamiento_villano(forza_horizon_3, septiembre_27, 2016, festival_australia_centenario).
+saga_forza_horizon_y_motorsport_lanzamiento_villano(forza_horizon_4, octubre_2, 2018, estaciones_gran_bretana).
+saga_forza_horizon_y_motorsport_lanzamiento_villano(forza_horizon_5, noviembre_9, 2021, festival_mexico_amg_one).
 
 
 /* COLECCIONES DE DEPORTES */
@@ -930,63 +1042,28 @@ exclusivo_playstation(the_legend_of_dragon).
 exclusivo_playstation(rogue_galaxy).
 exclusivo_playstation(okage_shadow_king).
 exclusivo_playstation(shadow_of_the_colossus).
-exclusivo_playstation(rise_of_the_ronin).
-exclusivo_playstation(stellar_blade).
 exclusivo_playstation(god_of_war_1).
 exclusivo_playstation(god_of_war_2).
 exclusivo_playstation(god_of_war_3).
-exclusivo_playstation(god_of_war_2018).
-exclusivo_playstation(god_of_war_ragnarok).
-exclusivo_playstation(marvels_spider_man).
-exclusivo_playstation(marvels_spider_man_miles_morales).
-exclusivo_playstation(marvels_spider_man_2).
-exclusivo_playstation(horizon_zero_dawn).
-exclusivo_playstation(horizon_forbidden_west).
 exclusivo_playstation(uncharted_drakes_fortune).
 exclusivo_playstation(uncharted_2_among_thieves).
 exclusivo_playstation(uncharted_3_drakes_deception).
-exclusivo_playstation(uncharted_4_a_thiefs_end).
-exclusivo_playstation(uncharted_the_lost_legacy).
 exclusivo_playstation(siren_1).
 exclusivo_playstation(parasite_eve_1).
 exclusivo_playstation(haunting_ground).
 exclusivo_playstation(rule_of_rose).
-exclusivo_playstation(days_gone).
-exclusivo_playstation(ghost_of_tsushima).
 exclusivo_playstation(god_of_war_chains_of_olympus).
 exclusivo_playstation(god_of_war_ghost_of_sparta).
 exclusivo_playstation(uncharted_golden_abyss).
 
 /* Exclusivos de xbox */
 exclusivo_xbox(lost_odyssey).
-exclusivo_xbox(gears_of_war_1).
 exclusivo_xbox(gears_of_war_2).
 exclusivo_xbox(gears_of_war_3).
 exclusivo_xbox(gears_of_war_judgment).
-exclusivo_xbox(gears_of_war_4).
-exclusivo_xbox(gears_5).
-exclusivo_xbox(gears_tactics).
-exclusivo_xbox(gears_of_war_e_day).
-exclusivo_xbox(halo_combat_evolved).
-exclusivo_xbox(halo_2).
-exclusivo_xbox(halo_3).
-exclusivo_xbox(halo_wars).
-exclusivo_xbox(halo_reach).
-exclusivo_xbox(halo_4).
 exclusivo_xbox(halo_5_guardians).
-exclusivo_xbox(halo_wars_2).
-exclusivo_xbox(halo_infinite).
 exclusivo_xbox(dino_crisis_3).
-exclusivo_xbox(condemned_criminal_origins).
-exclusivo_xbox(sunset_overdrive).
-exclusivo_xbox(alan_wakes_american_nightmare).
-exclusivo_xbox(starfield).
 exclusivo_xbox(fable_2).
-exclusivo_xbox(fable_3).
-exclusivo_xbox(quantum_break).
-exclusivo_xbox(ryse_son_of_rome).
-exclusivo_xbox(forza_horizon_4).
-exclusivo_xbox(state_of_decay_2).
 exclusivo_xbox(crackdown).
 
 /* Exclusivos de nintendo */
@@ -1063,7 +1140,6 @@ esta_abierto_los_dias(videojuegos_inc_mirasierra, lunes, martes, miercoles, juev
 
 
 /* HECHOS SOBRE INVENTARIO */
-
 /* Consolas xbox */
 vende_consolas_xbox(videojuegos_inc, xbox_360).
 vende_consolas_xbox(videojuegos_inc, xbox_one).
@@ -1186,6 +1262,53 @@ precio_control_sendero(xbox_360_wireless_controller, control_seminuevo, 549).
 precio_control_sendero(xbox_360_wireless_controller, control_reacondicionado, 699).
 precio_control_sendero(xbox_one_s_wireless_controller, control_seminuevo, 799).
 precio_control_sendero(xbox_one_s_wireless_controller, control_reacondicionado, 949).
+
+/* ESPECIFICACION DE CONSOLAS */
+/* (almacenamiento de consolas en gb)
+    tiene_almacenamiento_de(nombre consola, capacidad en gb)*/
+tiene_almacenamiento_de(playstation_4, 500).
+tiene_almacenamiento_de(playstation_5, 825).
+tiene_almacenamiento_de(playstation_5_pro, 2048).
+tiene_almacenamiento_de(xbox_one, 500).
+tiene_almacenamiento_de(xbox_one_s, 1024).
+tiene_almacenamiento_de(xbox_one_x, 1024).
+tiene_almacenamiento_de(xbox_series_s, 512).
+tiene_almacenamiento_de(xbox_series_x, 1024).
+tiene_almacenamiento_de(rog_xbox_ally, 512).
+tiene_almacenamiento_de(wii_u, 32).
+tiene_almacenamiento_de(nintendo_switch, 32).
+tiene_almacenamiento_de(nintendo_switch_2, 256).
+tiene_almacenamiento_de(steam_deck, 512).
+tiene_almacenamiento_de(asus_rog_ally, 512).
+tiene_almacenamiento_de(lenovo_legion_go, 1024).
+
+
+/* EN DONDE SE PUEDE JUGAR */
+se_puede_jugar_en(god_of_war_1, playstation_2).
+se_puede_jugar_en(god_of_war_1, playstation_3).
+se_puede_jugar_en(god_of_war_2, playstation_2).
+se_puede_jugar_en(god_of_war_2, playstation_3).
+se_puede_jugar_en(god_of_war_chains_of_olympus, playstation_portable_psp).
+se_puede_jugar_en(god_of_war_chains_of_olympus, playstation_3).
+se_puede_jugar_en(god_of_war_3, playstation_3).
+se_puede_jugar_en(god_of_war_3, playstation_4).
+se_puede_jugar_en(god_of_war_3, playstation_5).
+se_puede_jugar_en(god_of_war_2018, playstation_4).
+se_puede_jugar_en(god_of_war_2018, playstation_5).
+se_puede_jugar_en(god_of_war_ragnarok, playstation_4).
+se_puede_jugar_en(god_of_war_ragnarok, playstation_5).
+se_puede_jugar_en(gears_of_war_1, xbox_360).
+se_puede_jugar_en(gears_of_war_1, xbox_one).
+se_puede_jugar_en(gears_of_war_1, xbox_series_s).
+se_puede_jugar_en(gears_of_war_1, xbox_series_x).
+se_puede_jugar_en(gears_of_war_4, xbox_one).
+se_puede_jugar_en(gears_5, xbox_one).
+se_puede_jugar_en(gears_5, xbox_series_s).
+se_puede_jugar_en(gears_5, xbox_series_x).
+se_puede_jugar_en(gears_of_war_e_day, xbox_series_s).
+se_puede_jugar_en(gears_of_war_e_day, xbox_series_x).
+se_puede_jugar_en(gears_of_war_2, xbox_series_x).
+se_puede_jugar_en(gears_of_war_2, xbox_series_s).
 
 
 /* PELEAS */
