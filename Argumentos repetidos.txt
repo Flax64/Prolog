@@ -1,6 +1,6 @@
-Total de hechos: 1782
+Total de hechos: 1821
 
-Predicados (165):
+Predicados (170):
 madden_lanza_equi_precio - 38
 nhl_lanza_equi_precio - 36
 fifa_lanza_equi_precio - 34
@@ -80,6 +80,7 @@ saga_spyro - 10
 saga_tetris - 10
 saga_wolfenstein - 10
 saga_yakuza_like_a_dragon_lanzamiento_villano - 10
+shooter_multijugador_eu_desarrolladora_personaje - 10
 consola_playstation_lanzamiento_control - 9
 saga_age_of_empires - 9
 saga_civilization - 9
@@ -100,6 +101,9 @@ saga_hitman_lanzamiento_villano - 8
 saga_marvel_vs_capcom - 8
 saga_twisted_metal - 8
 servicio_tienda - 8
+shooter_multijugador_chino_desarrolladora_personaje - 8
+shooter_multijugador_coreano_desarrolladora_personaje - 8
+shooter_multijugador_japones_desarrolladora_personaje - 8
 saga_devil_may_cry - 7
 saga_f_zero - 7
 saga_fallout_lanzamiento_villano - 7
@@ -121,6 +125,7 @@ saga_batman_arkham_lanzamiento_villano - 5
 saga_diablo_lanzamiento_villano - 5
 saga_fatal_frame_lanzamiento_villano - 5
 saga_legacy_of_kain_lanzamiento_villano - 5
+shooter_multijugador_mexicano_desarrolladora_personaje - 5
 es_suscripcion_xbox_cuesta - 4
 red_social_tienda - 4
 saga_amnesia_lanzamiento_villano - 4
@@ -167,7 +172,7 @@ saga_the_evil_within_lanzamiento_villano - 2
 saga_the_suffering_lanzamiento_villano - 2
 tiene_sucursales_en - 1
 
-Argumentos repetidos (384):
+Argumentos repetidos (388):
 2004 - 27
 2023 - 27
 2012 - 25
@@ -299,6 +304,7 @@ xbox_one_s_wireless_controller - 4
 agosto_27 - 3
 albert_wesker - 3
 basica - 3
+capcom - 3
 completa - 3
 diciembre_17 - 3
 domingo - 3
@@ -390,7 +396,6 @@ abril_27 - 2
 agosto_5 - 2
 asus_rog_ally - 2
 black_doom - 2
-capcom - 2
 coronel_volgin - 2
 dahlia_gillespie - 2
 diablo_2 - 2
@@ -471,6 +476,7 @@ moebius - 2
 monster_hunter_rise - 2
 monster_hunter_world - 2
 nanashi_no_game_1 - 2
+nexon_games - 2
 nintendo_3ds - 2
 noviembre_14 - 2
 noviembre_22 - 2
@@ -499,9 +505,11 @@ playstation_portable_psp - 2
 protagonista_anonimo - 2
 pyramid_head - 2
 radiant_historia - 2
+riot_games - 2
 rog_xbox_ally - 2
 rogue_galaxy - 2
 rule_of_rose - 2
+ryu_ga_gotoku_studio - 2
 sable - 2
 septiembre_1 - 2
 septiembre_10 - 2
@@ -548,6 +556,7 @@ uncharted_2_among_thieves - 2
 uncharted_3_drakes_deception - 2
 uncharted_drakes_fortune - 2
 uncharted_golden_abyss - 2
+valve_corp - 2
 vanilla_beans - 2
 vladimir_makarov - 2
 wii_u - 2
