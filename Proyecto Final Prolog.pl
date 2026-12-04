@@ -171,6 +171,62 @@ terror_survival_chino_desarrolladora_personaje(the_killing_antidote, metalhead_g
 terror_survival_chino_desarrolladora_personaje(karma_the_dark_world, pollard_studio, daniel_mcgovern).
 
 
+/* JUEGOS SHOOTER MULTIJUGADOR */
+/* Hechos (shooters multijugador chinos sin secuela con desarrolladora y protagonista)
+    shooter_multijugador_chino_desarrolladora_personaje(nombre juego, desarrolladora, protagonista) */
+shooter_multijugador_chino_desarrolladora_personaje(fragpunk, bad_guitar_studio, nitro_lancer).
+shooter_multijugador_chino_desarrolladora_personaje(strinova, idreamsky, michele_li).
+shooter_multijugador_chino_desarrolladora_personaje(mecha_break, amazing_seasun_games, piloto_alysnes).
+shooter_multijugador_chino_desarrolladora_personaje(arena_breakout, morefun_studios, operador_kamona).
+shooter_multijugador_chino_desarrolladora_personaje(farlight_84, farlight_games, maggie_capsuler).
+shooter_multijugador_chino_desarrolladora_personaje(ring_of_elysium, aurora_studios, gavin_superviviente).
+shooter_multijugador_chino_desarrolladora_personaje(synced, next_studios, dead_cut_runner).
+shooter_multijugador_chino_desarrolladora_personaje(boundary, surgical_scalpel_studios, astroperador_orlan).
+
+/* Hechos (shooters multijugador japoneses sin secuela con desarrolladora y protagonista)
+    shooter_multijugador_japones_desarrolladora_personaje(nombre juego, desarrolladora, protagonista) */
+shooter_multijugador_japones_desarrolladora_personaje(exoprimal, capcom, ace_exopiloto).
+shooter_multijugador_japones_desarrolladora_personaje(foamstars, toylogic, soa_foamstar).
+shooter_multijugador_japones_desarrolladora_personaje(gundam_evolution, bandai_namco_online, piloto_rx78_gundam).
+shooter_multijugador_japones_desarrolladora_personaje(synduality_echo_of_ada, game_studio_japon, drifter_y_magus_ada).
+shooter_multijugador_japones_desarrolladora_personaje(binary_domain, ryu_ga_gotoku_studio, dan_marshall).
+shooter_multijugador_japones_desarrolladora_personaje(devils_third, valhalla_game_studios, ivan_guerrero).
+shooter_multijugador_japones_desarrolladora_personaje(quantum_theory, team_tachyon, syd_guerrero).
+shooter_multijugador_japones_desarrolladora_personaje(border_break, sega_am2, piloto_blast_runner).
+
+/* Hechos (shooters multijugador coreanos sin secuela con desarrolladora y protagonista)
+    shooter_multijugador_coreano_desarrolladora_personaje(nombre juego, desarrolladora, protagonista) */
+shooter_multijugador_coreano_desarrolladora_personaje(the_first_descendant, nexon_games, bunny_descendiente).
+shooter_multijugador_coreano_desarrolladora_personaje(veiled_experts, nexon_games, jack_agente_vx).
+shooter_multijugador_coreano_desarrolladora_personaje(black_squad, ns_studio, operador_peacemaker).
+shooter_multijugador_coreano_desarrolladora_personaje(ironsight, wiple_games, mercenario_eden).
+shooter_multijugador_coreano_desarrolladora_personaje(alliance_of_valiant_arms, red_duck, soldado_fuerza_eu).
+shooter_multijugador_coreano_desarrolladora_personaje(combat_arms, doobic_studios, soldado_alfa_ca).
+shooter_multijugador_coreano_desarrolladora_personaje(s4_league, pentavision, jugador_netsphere).
+shooter_multijugador_coreano_desarrolladora_personaje(microvolts, sk_imedia, naomi_juguete).
+
+/* Hechos (shooters multijugador mexicanos sin secuela con desarrolladora y protagonista)
+    shooter_multijugador_mexicano_desarrolladora_personaje(nombre juego, desarrolladora, protagonista) */
+shooter_multijugador_mexicano_desarrolladora_personaje(al_grito_de_guerra, maquina_voladora, soldado_revolucionario).
+shooter_multijugador_mexicano_desarrolladora_personaje(cyberspace_vr, fuse_people_and_technology, agente_ciberespacio).
+shooter_multijugador_mexicano_desarrolladora_personaje(nahualli, xolo_studios, cazador_fx05).
+shooter_multijugador_mexicano_desarrolladora_personaje(sx_beyond, legendarylegion_mx, sobreviviente_ciberciudad).
+shooter_multijugador_mexicano_desarrolladora_personaje(quien_es_el_mechaburro, michael_ramirez_mx, mechaburro_competidor).
+
+/* Hechos (shooters multijugador estadounidenses sin secuela con desarrolladora y protagonista)
+    shooter_multijugador_eu_desarrolladora_personaje(Nombre juego, desarrolladora, protagonista) */
+shooter_multijugador_eu_desarrolladora_personaje(valorant, riot_games, jett_duelista).
+shooter_multijugador_eu_desarrolladora_personaje(deadlock, valve_corp, abrams_detective).
+shooter_multijugador_eu_desarrolladora_personaje(rogue_company, first_watch_games, ronin_mercenario).
+shooter_multijugador_eu_desarrolladora_personaje(xdefiant, ubisoft_san_francisco, agente_libertad).
+shooter_multijugador_eu_desarrolladora_personaje(spectre_divide, mountaintop_studios, competidor_espectro).
+shooter_multijugador_eu_desarrolladora_personaje(battleborn, gearbox_software, oscar_mike).
+shooter_multijugador_eu_desarrolladora_personaje(evolve, turtle_rock_studios, markov_asaltante).
+shooter_multijugador_eu_desarrolladora_personaje(lawbreakers, boss_key_productions, kitsune_asesina).
+shooter_multijugador_eu_desarrolladora_personaje(mag, zipper_interactive, soldado_sver).
+shooter_multijugador_eu_desarrolladora_personaje(hawken, adhesive_games, piloto_mecha_crt).
+
+
 /* SAGAS */
 /* 8 Hechos (saga gears of war con su fecha de lanzamiento y personaje antagonista principal)
     saga_gears_of_war_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
