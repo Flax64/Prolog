@@ -1303,7 +1303,7 @@ se_considera(baldur, villano).
 se_considera(nightwing, heroe).
 se_considera(robin, heroe).
 se_considera(baldur, villano).
-se_considera(freezer villano).
+se_considera(freezer, villano).
 se_considera(jormungandr, neutral).
 se_considera(freya, heroe).
 se_considera(atreus, heroe).

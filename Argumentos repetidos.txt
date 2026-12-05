@@ -255,6 +255,7 @@ equipos_122 - 7
 equipos_20 - 7
 equipos_28 - 7
 playstation_2 - 7
+villano - 7
 1991 - 6
 batman_arkham_knight - 6
 equipos_120 - 6
@@ -264,7 +265,6 @@ nintendo_switch - 6
 noviembre_15 - 6
 super_mario_galaxy - 6
 thor - 6
-villano - 6
 xbox_360 - 6
 xbox_one_s - 6
 1249 - 5
@@ -354,6 +354,7 @@ febrero_11 - 3
 febrero_21 - 3
 febrero_27 - 3
 final_fantasy_10 - 3
+freezer - 3
 gears_of_war_4 - 3
 gears_of_war_judgment - 3
 halo_combat_evolved - 3
@@ -517,7 +518,6 @@ final_fantasy_7_remake - 2
 five_nights_at_freddys_1 - 2
 five_nights_at_freddys_2 - 2
 forza_horizon_5 - 2
-freezer - 2
 ganbarion - 2
 ganon - 2
 gears_of_war_3 - 2
