@@ -1,6 +1,6 @@
-Total de hechos: 1880
+Total de hechos: 1959
 
-Predicados (175):
+Predicados (182):
 madden_lanza_equi_precio - 38
 nhl_lanza_equi_precio - 36
 fifa_lanza_equi_precio - 34
@@ -10,6 +10,7 @@ protagonista_de - 30
 nba_2k_lanza_equi_precio - 28
 tiene_en_stock - 27
 wwe_2k_lanza_lucha_precio - 27
+aparece_en - 26
 arma_del_personaje - 25
 es_precuela_de - 25
 es_secuela_de - 25
@@ -30,11 +31,12 @@ rpg_japones_desarrolladora_personaje - 20
 saga_sonic_lanzamiento_villano - 20
 torneo_esports - 20
 vende_accesorio - 20
+saga_dragon_ball - 19
 saga_final_fantasy_lanzamiento_villano - 19
+se_considera - 19
 consola_nintendo_lanzamiento_control - 18
 f1_lanza_equi_precio - 18
 saga_castlevania - 18
-saga_dragon_ball - 18
 exclusivo_playstation - 17
 saga_king_of_fighters - 16
 saga_kirby - 16
@@ -93,6 +95,8 @@ saga_halo_lanzamiento_villano - 9
 saga_monster_hunter_lanzamiento_villano - 9
 terror_survival_japones_desarrolladora_personaje - 9
 consola_xbox_lanzamiento_control - 8
+es_hijo_de - 8
+es_maestro_de - 8
 exclusivo_xbox - 8
 precio_consola_mirasierra - 8
 saga_burnout - 8
@@ -106,6 +110,7 @@ servicio_tienda - 8
 shooter_multijugador_chino_desarrolladora_personaje - 8
 shooter_multijugador_coreano_desarrolladora_personaje - 8
 shooter_multijugador_japones_desarrolladora_personaje - 8
+es_amigo_de - 7
 saga_devil_may_cry - 7
 saga_f_zero - 7
 saga_fallout_lanzamiento_villano - 7
@@ -113,6 +118,7 @@ saga_kingdom_hearts_lanzamiento_villano - 7
 saga_quake - 7
 saga_splinter_cell - 7
 clasificacion_esrb - 6
+es_enemigo_de - 6
 metodo_pago_tienda - 6
 precio_control_mirasierra - 6
 premio_industria - 6
@@ -129,6 +135,7 @@ saga_legacy_of_kain_lanzamiento_villano - 5
 shooter_multijugador_mexicano_desarrolladora_personaje - 5
 vende_consolas_playstation - 5
 vende_control_playstation - 5
+es_rival_de - 4
 es_suscripcion_xbox_cuesta - 4
 red_social_tienda - 4
 saga_amnesia_lanzamiento_villano - 4
@@ -177,7 +184,7 @@ vende_consolas_nintendo - 2
 vende_control_nintendo - 2
 tiene_sucursales_en - 1
 
-Argumentos repetidos (456):
+Argumentos repetidos (485):
 2004 - 27
 2023 - 27
 2012 - 25
@@ -193,6 +200,7 @@ videojuegos_inc - 25
 2006 - 21
 2014 - 20
 2015 - 20
+bowser - 20
 2005 - 19
 2016 - 19
 2020 - 19
@@ -202,7 +210,6 @@ videojuegos_inc - 25
 equipos_34 - 18
 2007 - 17
 2018 - 17
-bowser - 16
 2003 - 15
 2019 - 15
 2025 - 15
@@ -219,12 +226,17 @@ xbox_series_x - 13
 playstation_5 - 12
 videojuegos_inc_sendero_sur - 12
 2026 - 11
+god_of_war_ragnarok - 11
+kratos_espartano - 11
 1995 - 10
 consola_nueva - 10
+son_goku - 10
 xbox_series_s - 10
 1199 - 9
 1994 - 9
+db_sparking_zero - 9
 dualsense - 9
+heroe - 9
 nintendo_switch_2 - 9
 playstation_3 - 9
 playstation_4 - 9
@@ -236,15 +248,23 @@ xbox_wireless_controller - 9
 control_nuevo - 8
 gears_of_war_1 - 8
 joy_con_2 - 8
+atreus - 7
+baldur - 7
+batman - 7
 equipos_122 - 7
 equipos_20 - 7
 equipos_28 - 7
 playstation_2 - 7
 1991 - 6
+batman_arkham_knight - 6
 equipos_120 - 6
 god_of_war_3 - 6
+god_of_war_chains_of_olympus - 6
 nintendo_switch - 6
 noviembre_15 - 6
+super_mario_galaxy - 6
+thor - 6
+villano - 6
 xbox_360 - 6
 xbox_one_s - 6
 1249 - 5
@@ -257,16 +277,21 @@ dualshock_2 - 5
 dualshock_4 - 5
 equipos_32 - 5
 equipos_36 - 5
+freya - 5
 gears_5 - 5
 god_of_war_1 - 5
 god_of_war_2018 - 5
+joker - 5
 joy_con - 5
+krilin - 5
+maestro_roshi - 5
 noviembre_10 - 5
 noviembre_11 - 5
 noviembre_13 - 5
 noviembre_18 - 5
 noviembre_21 - 5
 noviembre_9 - 5
+odin - 5
 playstation_1 - 5
 playstation_controller_y_dualshock - 5
 sixaxis_y_dualshock_3 - 5
@@ -279,6 +304,7 @@ xbox_one_s_wireless_controller - 5
 899 - 4
 999 - 4
 abril_28 - 4
+batman_arkham_asylum - 4
 diciembre_13 - 4
 diciembre_8 - 4
 dr_eggman - 4
@@ -288,12 +314,12 @@ equipos_30 - 4
 equipos_35 - 4
 equipos_50 - 4
 equipos_92 - 4
+espantapajaros - 4
+faye - 4
 ganondorf - 4
 gears_of_war_2 - 4
 gears_of_war_e_day - 4
 god_of_war_2 - 4
-god_of_war_chains_of_olympus - 4
-god_of_war_ragnarok - 4
 julio_19 - 4
 junio_23 - 4
 noviembre_1 - 4
@@ -313,6 +339,8 @@ the_legend_of_zelda_ocarina_of_time - 4
 agosto_27 - 3
 albert_wesker - 3
 basica - 3
+bills - 3
+bowser_jr - 3
 capcom - 3
 completa - 3
 diciembre_17 - 3
@@ -329,9 +357,11 @@ final_fantasy_10 - 3
 gears_of_war_4 - 3
 gears_of_war_judgment - 3
 halo_combat_evolved - 3
+jormungandr - 3
 jueves - 3
 julio_28 - 3
 lunes - 3
+mario - 3
 martes - 3
 marzo_11 - 3
 marzo_12 - 3
@@ -343,7 +373,9 @@ marzo_22 - 3
 metroid_dread - 3
 metroid_fusion - 3
 miercoles - 3
+mimir - 3
 mother_brain - 3
+nightwing - 3
 noviembre_12 - 3
 noviembre_16 - 3
 noviembre_19 - 3
@@ -359,13 +391,13 @@ octubre_22 - 3
 octubre_23 - 3
 octubre_8 - 3
 protagonista_personalizable - 3
+robin - 3
 sabado - 3
 sachiko_shinozaki - 3
 septiembre_13 - 3
 septiembre_27 - 3
 shao_kahn - 3
 silent_hill_1 - 3
-super_mario_galaxy - 3
 super_mario_galaxy_2 - 3
 super_mario_world - 3
 the_legend_of_zelda_breath_of_the_wild - 3
@@ -376,7 +408,9 @@ uncharted_3_drakes_deception - 3
 uncharted_drakes_fortune - 3
 uncharted_golden_abyss - 3
 vaati - 3
+vegeta - 3
 viernes - 3
+whis - 3
 wolfenstein_the_new_order - 3
 10 - 2
 1015 - 2
@@ -425,11 +459,10 @@ assassins_creed_brotherhood - 2
 assassins_creed_mirage - 2
 assassins_creed_valhalla - 2
 asus_rog_ally - 2
-batman_arkham_asylum - 2
 batman_arkham_city - 2
-batman_arkham_knight - 2
 batman_arkham_origins - 2
 black_doom - 2
+caliope - 2
 castlevania_1 - 2
 castlevania_lament_of_innocence - 2
 castlevania_rondo_of_blood - 2
@@ -450,6 +483,7 @@ dino_crisis_3 - 2
 doom_eternal - 2
 doom_the_dark_ages - 2
 doshin_the_giant - 2
+dragon_ball_z_kakarot - 2
 dragon_quest_11 - 2
 enero_25 - 2
 equipos_102 - 2
@@ -483,6 +517,7 @@ final_fantasy_7_remake - 2
 five_nights_at_freddys_1 - 2
 five_nights_at_freddys_2 - 2
 forza_horizon_5 - 2
+freezer - 2
 ganbarion - 2
 ganon - 2
 gears_of_war_3 - 2
@@ -490,6 +525,7 @@ gears_tactics - 2
 glitchtrap - 2
 god_of_war_ascension - 2
 god_of_war_ghost_of_sparta - 2
+gohan - 2
 gta_3 - 2
 gta_liberty_city_stories - 2
 gta_vice_city - 2
@@ -505,7 +541,6 @@ horizon_forbidden_west - 2
 horizon_zero_dawn - 2
 intermedia - 2
 irem - 2
-joker - 2
 julio_1 - 2
 julio_24 - 2
 julio_31 - 2
@@ -625,6 +660,7 @@ uncharted_2_among_thieves - 2
 uncharted_4_a_thiefs_end - 2
 valve_corp - 2
 vanilla_beans - 2
+villano_neutral - 2
 vladimir_makarov - 2
 watch_dogs_1 - 2
 watch_dogs_2 - 2

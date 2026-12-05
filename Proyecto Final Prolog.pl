@@ -1210,6 +1210,107 @@ es_secuela_de(final_fantasy_10_2, final_fantasy_10).
 es_secuela_de(castlevania_symphony_of_the_night, castlevania_rondo_of_blood).
 
 
+/* RELACION DE PERSONAJES Y VIDEOJUEGOS EN LOS QUE SALEN */
+/* Hechos sobre apariciones de personajes en juegos 
+    aparece_en(personaje, juego en el que aparece)*/
+aparece_en(vegeta, db_sparking_zero).
+aparece_en(son_goku, db_sparking_zero).
+aparece_en(krilin, db_sparking_zero).
+aparece_en(freezer, db_sparking_zero).
+aparece_en(maestro_roshi, db_sparking_zero).
+aparece_en(whis, db_sparking_zero).
+aparece_en(bills, db_sparking_zero).
+aparece_en(gohan, db_sparking_zero).
+aparece_en(bowser, super_mario_galaxy).
+aparece_en(bowser_jr, super_mario_galaxy).
+aparece_en(mario, super_mario_galaxy).
+aparece_en(batman, batman_arkham_knight).
+aparece_en(batman, batman_arkham_asylum).
+aparece_en(nightwing, batman_arkham_knight).
+aparece_en(robin, batman_arkham_knight).
+aparece_en(espantapajaros, batman_arkham_knight).
+aparece_en(joker, batman_arkham_asylum).
+aparece_en(atreus, god_of_war_ragnarok).
+aparece_en(caliope, god_of_war_chains_of_olympus).
+aparece_en(kratos_espartano, god_of_war_ragnarok).
+aparece_en(kratos_espartano, god_of_war_chains_of_olympus).
+aparece_en(freya, god_of_war_ragnarok).
+aparece_en(mimir, god_of_war_ragnarok).
+aparece_en(thor, god_of_war_ragnarok).
+aparece_en(jormungandr, god_of_war_ragnarok).
+aparece_en(faye, god_of_war_ragnarok).
+
+/* Hechos sobre rivales
+    es_rival_de(rival, personaje)*/
+es_rival_de(vegeta, son_goku).
+es_rival_de(baldur, thor).
+es_rival_de(thor, jormungandr).
+es_rival_de(faye, thor).
+
+/* Hechos sobre amistades y aliados 
+    es_amigo_de(amigo, personje)*/
+es_amigo_de(krilin, son_goku).
+es_amigo_de(freya, kratos_espartano).
+es_amigo_de(mimir, kratos_espartano).
+es_amigo_de(maestro_roshi, son_goku).
+es_amigo_de(maestro_roshi, krilin).
+es_amigo_de(mimir, atreus).
+es_amigo_de(freya, atreus).
+
+/* Hechos sobre maestros 
+    es_maestro_de(maestro, alumno)*/
+es_maestro_de(batman, robin).
+es_maestro_de(batman, nightwing).
+es_maestro_de(kratos_espartano, atreus).
+es_maestro_de(maestro_roshi, son_goku).
+es_maestro_de(maestro_roshi, krilin).
+es_maestro_de(whis, son_goku).
+es_maestro_de(whis, bills).
+es_maestro_de(bills, vegeta).
+
+/* relacion de paternidad o maternidad 
+    es_hijo_de(hijo, padre o madre)*/
+es_hijo_de(gohan, son_goku).
+es_hijo_de(atreus, kratos_espartano).
+es_hijo_de(caliope, kratos_espartano).
+es_hijo_de(baldur, odin).
+es_hijo_de(baldur, freya).
+es_hijo_de(thor, odin).
+es_hijo_de(atreus, faye).
+es_hijo_de(bowser_jr, bowser).
+
+/* Hechos sobre enemigos
+    es_enemigo_de(enemigo, personaje)*/
+es_enemigo_de(bowser, mario).
+es_enemigo_de(espantapajaros, batman).
+es_enemigo_de(joker, batman).
+es_enemigo_de(odin, kratos_espartano).
+es_enemigo_de(baldur, kratos_espartano).
+es_enemigo_de(freezer, son_goku).
+
+/* Hechos sobre tipo de personaje 
+    se_considera(pesonaje, caracteristica)*/
+se_considera(bowser, villano).
+se_considera(joker, villano).
+se_considera(batman, heroe).
+se_considera(mario, heroe).
+se_considera(espantapajaros, villano).
+se_considera(kratos_espartano, villano_neutral).
+se_considera(odin, villano).
+se_considera(son_goku, heroe).
+se_considera(krilin, heroe).
+se_considera(baldur, villano).
+se_considera(nightwing, heroe).
+se_considera(robin, heroe).
+se_considera(baldur, villano).
+se_considera(freezer villano).
+se_considera(jormungandr, neutral).
+se_considera(freya, heroe).
+se_considera(atreus, heroe).
+se_considera(thor, villano_neutral).
+se_considera(faye, heroe).
+
+
 /* SERVICIOS DE SUSCRIPCION */
 /* Hechos (suscripciones de Xbox)
     es_suscripcion_xbox_cuesta(nombre suscripcion, nivel, precio anual) */
@@ -1526,6 +1627,7 @@ saga_dragon_ball(dbz_budokai_tenkaichi_3, octubre_4_2007, pers_db_161, 862).
 saga_dragon_ball(dbz_burst_limit, junio_5_2008, pers_db_21, 892).
 saga_dragon_ball(dbz_raging_blast, noviembre_10_2009, pers_db_73, 922).
 saga_dragon_ball(dbz_raging_blast_2, noviembre_2_2010, pers_db_90, 942).
+saga_dragon_ball(dragon_ball_z_kakarot, enero_16_2020, pers_db_7, 514).
 saga_dragon_ball(db_xenoverse_1, febrero_5_2015, pers_db_47, 1072).
 saga_dragon_ball(db_xenoverse_2, octubre_25_2016, pers_db_87, 1112).
 saga_dragon_ball(db_fighterz, enero_26_2018, pers_db_44, 1212).
