@@ -3081,7 +3081,20 @@ saga_dark_cloud(dark_cloud_1, diciembre_14_2000, reconstruccion_georama_toan).
 saga_dark_cloud(dark_cloud_2_chronicle, noviembre_28_2002, max_y_monica_fotografia).
 
 
+/* PREGUNTAS GENERALES */
+/* 
+1. ¿Cuales juegos son exclusivos de playstation?
+exclusivo_playstation(J).
+*/
+
+
+/* PREGUNTAS ESPECIFICAS */
+/*
+1. ¿Quien es el padre de gohan en el videojuego dragon ball sparking zero?
+es_hijo_de(gohan, P), aparece_en(P, db_sparking_zero).
+*/
+
 
 /* CLAUSULAS */
-/* Padre de gohan que aparece en sparking zero */
-padre_de_en_sparking(son_goku, gohan) :- aparece_en(son_goku, db_sparking_zero), aparece_en(gohan, db_sparking_zero).
+/* goku de sparking zero es el padre de gohan si aparece en sparking zero */
+padre_de_en_sparking(son_goku, gohan) :- aparece_en(son_goku, db_sparking_zero).
