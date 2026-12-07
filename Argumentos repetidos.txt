@@ -1,7 +1,8 @@
-Total de hechos: 2193
+Total de hechos: 2242
 
 Predicados (266):
 madden_lanza_equi_precio - 38
+es_dlc_de - 37
 nhl_lanza_equi_precio - 36
 fifa_lanza_equi_precio - 34
 aparece_en - 33
@@ -23,6 +24,7 @@ saga_mario_bros_lanzamiento_villano - 22
 saga_street_fighter - 22
 saga_zelda_lanzamiento_villano - 21
 compositor_de - 20
+cuenta_con_dlc - 20
 edicion_coleccionista - 20
 empleado_tienda - 20
 exclusivo_playstation - 20
@@ -137,8 +139,6 @@ saga_the_last_of_us_lanzamiento_villano - 5
 shooter_multijugador_mexicano_desarrolladora_personaje - 5
 vende_consolas_playstation - 5
 vende_control_playstation - 5
-cuenta_con_dlc - 4
-es_dlc_de - 4
 es_suscripcion_xbox_cuesta - 4
 red_social_tienda - 4
 saga_amnesia_lanzamiento_villano - 4
@@ -268,7 +268,7 @@ vende_consolas_nintendo - 2
 vende_control_nintendo - 2
 tiene_sucursales_en - 1
 
-Argumentos repetidos (503):
+Argumentos repetidos (513):
 2004 - 27
 2023 - 27
 2012 - 25
@@ -297,11 +297,13 @@ equipos_34 - 18
 2003 - 15
 2019 - 15
 2025 - 15
+db_sparking_zero - 15
 1998 - 14
 1999 - 14
 2022 - 14
 consola_seminueva - 14
 playstation_5 - 14
+1 - 13
 1299 - 13
 1399 - 13
 1996 - 13
@@ -310,12 +312,12 @@ videojuegos_inc_centro - 13
 xbox_series_x - 13
 videojuegos_inc_sendero_sur - 12
 2026 - 11
+dragon_ball_z_kakarot - 11
 god_of_war_ragnarok - 11
 kratos_espartano - 11
 playstation_4 - 11
 1995 - 10
 consola_nueva - 10
-db_sparking_zero - 10
 playstation_3 - 10
 son_goku - 10
 the_last_of_us_2_remastered - 10
@@ -342,13 +344,13 @@ playstation_2 - 7
 1991 - 6
 baldur - 6
 batman_arkham_knight - 6
-dragon_ball_z_kakarot - 6
 equipos_120 - 6
 god_of_war_3 - 6
 god_of_war_chains_of_olympus - 6
 nintendo_switch - 6
 noviembre_15 - 6
 super_mario_galaxy - 6
+the_legend_of_zelda_breath_of_the_wild - 6
 thor - 6
 villano - 6
 xbox_360 - 6
@@ -359,6 +361,7 @@ xbox_one_s - 6
 512 - 5
 consola_reacondicionada - 5
 control_reacondicionado - 5
+doom_eternal - 5
 dualshock_2 - 5
 dualshock_4 - 5
 equipos_32 - 5
@@ -371,6 +374,7 @@ joker - 5
 joy_con - 5
 krilin - 5
 maestro_roshi - 5
+marvels_spider_man - 5
 noviembre_10 - 5
 noviembre_11 - 5
 noviembre_13 - 5
@@ -388,10 +392,12 @@ xbox_one_s_wireless_controller - 5
 1024 - 4
 1099 - 4
 1986 - 4
+2 - 4
 899 - 4
 999 - 4
 abril_28 - 4
 batman_arkham_asylum - 4
+dark_souls_3 - 4
 diciembre_13 - 4
 diciembre_8 - 4
 dr_eggman - 4
@@ -408,17 +414,23 @@ ganondorf - 4
 gears_of_war_2 - 4
 gears_of_war_e_day - 4
 god_of_war_2 - 4
+horizon_forbidden_west - 4
+horizon_zero_dawn - 4
 julio_19 - 4
 junio_23 - 4
+monster_hunter_rise - 4
+monster_hunter_world - 4
 noviembre_1 - 4
 noviembre_17 - 4
 noviembre_6 - 4
 octubre_25 - 4
 octubre_27 - 4
 octubre_29 - 4
+resident_evil_village - 4
 the_last_of_us_1_remastered - 4
 the_last_of_us_2 - 4
 the_legend_of_zelda_ocarina_of_time - 4
+the_witcher_3 - 4
 1149 - 3
 1987 - 3
 500 - 3
@@ -431,13 +443,17 @@ agosto_27 - 3
 albert_wesker - 3
 basica - 3
 bills - 3
+bloodborne - 3
 bowser_jr - 3
 caliope - 3
 capcom - 3
 completa - 3
+cuphead - 3
+cyberpunk_2077 - 3
 diciembre_17 - 3
 domingo - 3
 doom_2016 - 3
+elden_ring - 3
 enero_31 - 3
 equipos_11 - 3
 equipos_12 - 3
@@ -455,6 +471,7 @@ jueves - 3
 julio_28 - 3
 lunes - 3
 mario - 3
+mario_kart_8_deluxe - 3
 marlen - 3
 martes - 3
 marzo_11 - 3
@@ -484,7 +501,9 @@ octubre_21 - 3
 octubre_22 - 3
 octubre_23 - 3
 octubre_8 - 3
+outer_wilds - 3
 protagonista_personalizable - 3
+resident_evil_4_remake - 3
 robin - 3
 sabado - 3
 sachiko_shinozaki - 3
@@ -494,7 +513,6 @@ shao_kahn - 3
 silent_hill_1 - 3
 super_mario_galaxy_2 - 3
 super_mario_world - 3
-the_legend_of_zelda_breath_of_the_wild - 3
 the_legend_of_zelda_majoras_mask - 3
 the_legend_of_zelda_skyward_sword - 3
 the_legend_of_zelda_tears_of_the_kingdom - 3
@@ -506,7 +524,6 @@ vegeta - 3
 viernes - 3
 whis - 3
 wolfenstein_the_new_order - 3
-1 - 2
 10 - 2
 1015 - 2
 1029 - 2
@@ -575,11 +592,9 @@ diciembre_6 - 2
 diciembre_7 - 2
 dina - 2
 dino_crisis_3 - 2
-doom_eternal - 2
 doom_the_dark_ages - 2
 doshin_the_giant - 2
 dragon_quest_11 - 2
-elden_ring - 2
 enero_25 - 2
 equipos_102 - 2
 equipos_124 - 2
@@ -631,8 +646,6 @@ halo_reach - 2
 halo_wars - 2
 haunting_ground - 2
 henry_stauf - 2
-horizon_forbidden_west - 2
-horizon_zero_dawn - 2
 intermedia - 2
 irem - 2
 isaac - 2
@@ -674,8 +687,6 @@ metal_gear_solid_v_ground_zeroes - 2
 metal_gear_solid_v_the_phantom_pain - 2
 metroid_prime - 2
 moebius - 2
-monster_hunter_rise - 2
-monster_hunter_world - 2
 nanashi_no_game_1 - 2
 nexon_games - 2
 noviembre_14 - 2
@@ -707,7 +718,6 @@ pyramid_head - 2
 radiant_historia - 2
 resident_evil_1 - 2
 resident_evil_7_biohazard - 2
-resident_evil_village - 2
 resident_evil_zero - 2
 riot_games - 2
 rog_xbox_ally - 2
