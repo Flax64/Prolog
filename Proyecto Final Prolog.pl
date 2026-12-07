@@ -771,7 +771,7 @@ saga_monster_hunter_lanzamiento_villano(monster_hunter_rise, marzo_26, 2021, mag
 saga_monster_hunter_lanzamiento_villano(monster_hunter_wilds, febrero_28, 2025, arkveld).
 
 /* Hechos (saga diablo con fecha de lanzamiento y antagonista principal)
-    saga_diablo_lanzamiento_villano(Nombre juego, dia y mes, año, antagonista principal) */
+    saga_diablo_lanzamiento_villano(Nombre juego, dia y mes, año, antagonista) */
 saga_diablo_lanzamiento_villano(diablo_1, enero_3, 1997, diablo_senor_del_terror).
 saga_diablo_lanzamiento_villano(diablo_2, junio_28, 2000, baal_y_diablo_d2).
 saga_diablo_lanzamiento_villano(diablo_3, mayo_15, 2012, malthael_y_diablo_d3).
@@ -779,7 +779,7 @@ saga_diablo_lanzamiento_villano(diablo_immortal, junio_2, 2022, skarn_senor_cond
 saga_diablo_lanzamiento_villano(diablo_4, junio_5, 2023, lilith_hija_del_odio).
 
 /* Hechos (saga fallout con fecha de lanzamiento y antagonista principal)
-    saga_fallout_lanzamiento_villano(Nombre juego, dia y mes, año, antagonista principal) */
+    saga_fallout_lanzamiento_villano(Nombre juego, dia y mes, año, antagonista) */
 saga_fallout_lanzamiento_villano(fallout_1, octubre_10, 1997, el_maestro_supermutante).
 saga_fallout_lanzamiento_villano(fallout_2, octubre_29, 1998, frank_horrigan).
 saga_fallout_lanzamiento_villano(fallout_tactics, marzo_15, 2001, calculadora_refugio_0).
@@ -789,7 +789,7 @@ saga_fallout_lanzamiento_villano(fallout_4_boston, noviembre_10, 2015, instituto
 saga_fallout_lanzamiento_villano(fallout_76, noviembre_14, 2018, reina_bestia_calcinada).
 
 /* Hechos (saga hitman con fecha de lanzamiento y antagonista principal)
-    saga_hitman_lanzamiento_villano(Nombre juego, dia y mes, año, antagonista principal) */
+    saga_hitman_lanzamiento_villano(Nombre juego, dia y mes, año, antagonista) */
 saga_hitman_lanzamiento_villano(hitman_codename_47, noviembre_19, 2000, otto_wolfgang_ort_meyer).
 saga_hitman_lanzamiento_villano(hitman_2_silent_assassin, octubre_1, 2002, sergei_zavorotko).
 saga_hitman_lanzamiento_villano(hitman_contracts, abril_20, 2004, inspector_albert_fournier).
@@ -800,7 +800,7 @@ saga_hitman_lanzamiento_villano(hitman_2_2018, noviembre_13, 2018, socios_provid
 saga_hitman_lanzamiento_villano(hitman_3, enero_20, 2021, arthur_edwards_constante).
 
 /* Hechos (sagas forza horizon y motorsport con fecha de lanzamiento y rival o portada)
-    saga_forza_horizon_y_motorsport_lanzamiento_villano(Nombre juego, dia y mes, año, rival o portada) */
+    saga_forza_horizon_y_motorsport_lanzamiento_villano(Nombre juego, dia y mes, año, vehiculo rival) */
 saga_forza_horizon_y_motorsport_lanzamiento_villano(forza_motorsport_1, mayo_3, 2005, honda_nsx_simulacion).
 saga_forza_horizon_y_motorsport_lanzamiento_villano(forza_motorsport_4, octubre_11, 2011, ferrari_458_autovista).
 saga_forza_horizon_y_motorsport_lanzamiento_villano(forza_motorsport_7, octubre_3, 2017, porsche_911_gt2_rs).
@@ -810,6 +810,14 @@ saga_forza_horizon_y_motorsport_lanzamiento_villano(forza_horizon_2, septiembre_
 saga_forza_horizon_y_motorsport_lanzamiento_villano(forza_horizon_3, septiembre_27, 2016, festival_australia_centenario).
 saga_forza_horizon_y_motorsport_lanzamiento_villano(forza_horizon_4, octubre_2, 2018, estaciones_gran_bretana).
 saga_forza_horizon_y_motorsport_lanzamiento_villano(forza_horizon_5, noviembre_9, 2021, festival_mexico_amg_one).
+
+/* Hechos (saga the last of us)
+    saga_the_last_of_us_lanzamiento_villano(nombre, dia y mes, año, rival)*/
+saga_the_last_of_us_lanzamiento_villano(the_last_of_us_1, junio_14, 2013, marlen).
+saga_the_last_of_us_lanzamiento_villano(the_last_of_us_2, junio_19, 2020, isaac).
+saga_the_last_of_us_lanzamiento_villano(the_last_of_us_1_remastered, julio_29, 2014, marlen).
+saga_the_last_of_us_lanzamiento_villano(the_last_of_us_1_remake, septiembre_2, 2022, marlen).
+saga_the_last_of_us_lanzamiento_villano(the_last_of_us_2_remastered, enero_19, 2024, isaac).
 
 
 /* COLECCIONES DE DEPORTES */
@@ -1111,6 +1119,9 @@ exclusivo_playstation(rule_of_rose).
 exclusivo_playstation(god_of_war_chains_of_olympus).
 exclusivo_playstation(god_of_war_ghost_of_sparta).
 exclusivo_playstation(uncharted_golden_abyss).
+exclusivo_playstation(the_last_of_us_1).
+exclusivo_playstation(the_last_of_us_1_remastered).
+exclusivo_playstation(the_last_of_us_2).
 
 /* Exclusivos de xbox */
 exclusivo_xbox(lost_odyssey).
@@ -1208,6 +1219,20 @@ es_secuela_de(silent_hill_3, silent_hill_1).
 es_secuela_de(final_fantasy_7_rebirth, final_fantasy_7_remake).
 es_secuela_de(final_fantasy_10_2, final_fantasy_10).
 es_secuela_de(castlevania_symphony_of_the_night, castlevania_rondo_of_blood).
+es_secuela_de(the_last_of_us_2_remastered, the_last_of_us_1_remastered).
+
+/* Hechos sobre expansiones o DLCs 
+    cuenta_con_dlc(juego, cantidad de DLCs)*/
+cuenta_con_dlc(the_last_of_us_1, 1).
+cuenta_con_dlc(dragon_ball_z_kakarot, 8).
+cuenta_con_dlc(db_sparking_zero, 5).
+cuenta_con_dlc(elden_ring, 1).
+
+es_dlc_de(left_behind, the_last_of_us_1).
+es_dlc_de(a_new_power_awakens_part_1, dragon_ball_z_kakarot).
+es_dlc_de(a_new_power_awakens_part_2, dragon_ball_z_kakarot).
+es_dlc_de(trunks_the_warrior_of_hope, dragon_ball_z_kakarot).
+
 
 
 /* RELACION DE PERSONAJES Y VIDEOJUEGOS EN LOS QUE SALEN */
@@ -1239,6 +1264,13 @@ aparece_en(mimir, god_of_war_ragnarok).
 aparece_en(thor, god_of_war_ragnarok).
 aparece_en(jormungandr, god_of_war_ragnarok).
 aparece_en(faye, god_of_war_ragnarok).
+aparece_en(elie, the_last_of_us_2_remastered).
+aparece_en(dina, the_last_of_us_2_remastered).
+aparece_en(jesse, the_last_of_us_2_remastered).
+aparece_en(joel, the_last_of_us_2_remastered).
+aparece_en(tommy, the_last_of_us_2_remastered).
+aparece_en(abby, the_last_of_us_2_remastered).
+aparece_en(lev, the_last_of_us_2_remastered).
 
 /* Hechos sobre rivales
     es_rival_de(rival, personaje)*/
@@ -1246,6 +1278,7 @@ es_rival_de(vegeta, son_goku).
 es_rival_de(baldur, thor).
 es_rival_de(thor, jormungandr).
 es_rival_de(faye, thor).
+es_rival_de(elie, abby).
 
 /* Hechos sobre amistades y aliados 
     es_amigo_de(amigo, personje)*/
@@ -1256,6 +1289,9 @@ es_amigo_de(maestro_roshi, son_goku).
 es_amigo_de(maestro_roshi, krilin).
 es_amigo_de(mimir, atreus).
 es_amigo_de(freya, atreus).
+es_amigo_de(jesse, elie).
+es_amigo_de(dina, elie).
+es_amigo_de(lev, abby).
 
 /* Hechos sobre maestros 
     es_maestro_de(maestro, alumno)*/
@@ -1278,6 +1314,11 @@ es_hijo_de(baldur, freya).
 es_hijo_de(thor, odin).
 es_hijo_de(atreus, faye).
 es_hijo_de(bowser_jr, bowser).
+
+/* relacion de hermandad 
+    es_hermano_de(hermano1, hermano2)*/
+es_hermano_de(joel, tommy).
+es_hermano_de(atreus, caliope).
 
 /* Hechos sobre enemigos
     es_enemigo_de(enemigo, personaje)*/
@@ -1535,6 +1576,11 @@ se_puede_jugar_en(gears_of_war_e_day, xbox_series_s).
 se_puede_jugar_en(gears_of_war_e_day, xbox_series_x).
 se_puede_jugar_en(gears_of_war_2, xbox_series_x).
 se_puede_jugar_en(gears_of_war_2, xbox_series_s).
+se_puede_jugar_en(the_last_of_us_1, playstation_3).
+se_puede_jugar_en(the_last_of_us_1_remastered, playstation_4).
+se_puede_jugar_en(the_last_of_us_1_remake, playstation_5).
+se_puede_jugar_en(the_last_of_us_2, playstation_4).
+se_puede_jugar_en(the_last_of_us_2_remastered, playstation_5).
 
 
 /* PELEAS */
