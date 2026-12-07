@@ -1,6 +1,6 @@
-Total de hechos: 2242
+Total de hechos: 2243
 
-Predicados (266):
+Predicados (267):
 madden_lanza_equi_precio - 38
 es_dlc_de - 37
 nhl_lanza_equi_precio - 36
@@ -266,6 +266,7 @@ saga_unravel - 2
 saga_zone_of_the_enders - 2
 vende_consolas_nintendo - 2
 vende_control_nintendo - 2
+padre_de_en_sparking - 1
 tiene_sucursales_en - 1
 
 Argumentos repetidos (513):
@@ -294,10 +295,10 @@ bowser - 20
 equipos_34 - 18
 2007 - 17
 2018 - 17
+db_sparking_zero - 16
 2003 - 15
 2019 - 15
 2025 - 15
-db_sparking_zero - 15
 1998 - 14
 1999 - 14
 2022 - 14
@@ -316,10 +317,10 @@ dragon_ball_z_kakarot - 11
 god_of_war_ragnarok - 11
 kratos_espartano - 11
 playstation_4 - 11
+son_goku - 11
 1995 - 10
 consola_nueva - 10
 playstation_3 - 10
-son_goku - 10
 the_last_of_us_2_remastered - 10
 xbox_series_s - 10
 1199 - 9
