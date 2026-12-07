@@ -1227,11 +1227,62 @@ cuenta_con_dlc(the_last_of_us_1, 1).
 cuenta_con_dlc(dragon_ball_z_kakarot, 8).
 cuenta_con_dlc(db_sparking_zero, 5).
 cuenta_con_dlc(elden_ring, 1).
+cuenta_con_dlc(cyberpunk_2077, 1).
+cuenta_con_dlc(the_witcher_3, 2).
+cuenta_con_dlc(bloodborne, 1).
+cuenta_con_dlc(cuphead, 1).
+cuenta_con_dlc(horizon_zero_dawn, 1).
+cuenta_con_dlc(horizon_forbidden_west, 1).
+cuenta_con_dlc(the_legend_of_zelda_breath_of_the_wild, 2).
+cuenta_con_dlc(monster_hunter_world, 1).
+cuenta_con_dlc(monster_hunter_rise, 1).
+cuenta_con_dlc(resident_evil_4_remake, 1).
+cuenta_con_dlc(resident_evil_village, 1).
+cuenta_con_dlc(doom_eternal, 2).
+cuenta_con_dlc(outer_wilds, 1).
+cuenta_con_dlc(dark_souls_3, 2).
+cuenta_con_dlc(mario_kart_8_deluxe, 1).
+cuenta_con_dlc(marvels_spider_man, 3).
 
+/* Hechos sobre relacion de juego principal y su expancion (DLC)
+    es_dlc_de(dlc, juego principal)*/
 es_dlc_de(left_behind, the_last_of_us_1).
 es_dlc_de(a_new_power_awakens_part_1, dragon_ball_z_kakarot).
 es_dlc_de(a_new_power_awakens_part_2, dragon_ball_z_kakarot).
 es_dlc_de(trunks_the_warrior_of_hope, dragon_ball_z_kakarot).
+es_dlc_de(bardock_alone_against_fate, dragon_ball_z_kakarot).
+es_dlc_de(the_23rd_world_tournament, dragon_ball_z_kakarot).
+es_dlc_de(gokus_next_journey, dragon_ball_z_kakarot).
+es_dlc_de(daima_adventure_through_the_demon_realm_part_1, dragon_ball_z_kakarot).
+es_dlc_de(daima_adventure_through_the_demon_realm_part_2, dragon_ball_z_kakarot).
+es_dlc_de(hero_of_justice_pack, db_sparking_zero).
+es_dlc_de(dragon_ball_daima_character_pack_1, db_sparking_zero).
+es_dlc_de(dragon_ball_daima_character_pack_2, db_sparking_zero).
+es_dlc_de(shallot_dlc, db_sparking_zero).
+es_dlc_de(super_limit_breaking_neo, db_sparking_zero).
+es_dlc_de(shadow_of_the_erdtree, elden_ring).
+es_dlc_de(phantom_liberty, cyberpunk_2077).
+es_dlc_de(hearts_of_stone, the_witcher_3).
+es_dlc_de(blood_and_wine, the_witcher_3).
+es_dlc_de(the_old_hunters, bloodborne).
+es_dlc_de(the_delicious_last_course, cuphead).
+es_dlc_de(the_frozen_wilds, horizon_zero_dawn).
+es_dlc_de(burning_shores, horizon_forbidden_west).
+es_dlc_de(the_master_trials, the_legend_of_zelda_breath_of_the_wild).
+es_dlc_de(the_champions_ballad, the_legend_of_zelda_breath_of_the_wild).
+es_dlc_de(iceborne, monster_hunter_world).
+es_dlc_de(sunbreak, monster_hunter_rise).
+es_dlc_de(separate_ways, resident_evil_4_remake).
+es_dlc_de(winters_expansion, resident_evil_village).
+es_dlc_de(the_ancient_gods_part_one, doom_eternal).
+es_dlc_de(the_ancient_gods_part_two, doom_eternal).
+es_dlc_de(echoes_of_the_eye, outer_wilds).
+es_dlc_de(ashes_of_ariandel, dark_souls_3).
+es_dlc_de(the_ringed_city, dark_souls_3).
+es_dlc_de(booster_course_pass, mario_kart_8_deluxe).
+es_dlc_de(the_heist, marvels_spider_man).
+es_dlc_de(turf_wars, marvels_spider_man).
+es_dlc_de(silver_lining, marvels_spider_man).
 
 
 
