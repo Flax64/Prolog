@@ -3083,5 +3083,5 @@ saga_dark_cloud(dark_cloud_2_chronicle, noviembre_28_2002, max_y_monica_fotograf
 
 
 /* CLAUSULAS */
-/* goku es padre de gohan y ambos aparecen en sparking zero */
-padre_de_en_sparking(son_goku, gohan) :- aparece_en(son_goku, db_sparking_zero); aparece_en(gohan, db_sparking_zero).
+/* Padre de gohan que aparece en sparking zero */
+padre_de_en_sparking(son_goku, gohan) :- aparece_en(son_goku, db_sparking_zero), aparece_en(gohan, db_sparking_zero).
