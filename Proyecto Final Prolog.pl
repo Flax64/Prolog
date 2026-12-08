@@ -2132,6 +2132,106 @@ protagonista_de(ryley_robinson, subnautica).
 protagonista_de(el_sinluz, elden_ring).
 protagonista_de(lobo_shinobi, sekiro_juego).
 protagonista_de(cazador_yharnam, bloodborne).
+protagonista_de(kratos_espartano, god_of_war_ragnarok).
+protagonista_de(link_heroe, the_legend_of_zelda_tears_of_the_kingdom).
+protagonista_de(samus_aran, metroid_dread).
+protagonista_de(jefe_maestro, halo_infinite).
+protagonista_de(marcus_fenix, gears_of_war_e_day).
+protagonista_de(leon_kennedy, resident_evil_4_remake).
+protagonista_de(sephiroth_soldado, final_fantasy_7_rebirth).
+protagonista_de(sora_kh, kingdom_hearts_3).
+protagonista_de(doom_slayer, doom_the_dark_ages).
+protagonista_de(isaac_clarke, dead_space_remake).
+protagonista_de(aloy_nora, horizon_forbidden_west).
+protagonista_de(hanzo_scorpion, mortal_kombat_1).
+protagonista_de(ryu_hayabusa, ninja_gaiden_2_black).
+protagonista_de(rock_mega_man, mega_man_11).
+protagonista_de(dante_cazador, devil_may_cry_5).
+protagonista_de(vergil_sparda, devil_may_cry_3).
+protagonista_de(ellie_williams, the_last_of_us_2_remastered).
+protagonista_de(lara_croft, shadow_of_the_tomb_raider).
+protagonista_de(agente_47, hitman_3).
+protagonista_de(sub_zero, mortal_kombat_11).
+protagonista_de(kitana_edenia, mortal_kombat_x).
+protagonista_de(tifa_lockhart, final_fantasy_7_remake).
+protagonista_de(barret_wallace, final_fantasy_7_remake).
+protagonista_de(nathan_drake, uncharted_4_a_thiefs_end).
+protagonista_de(ezio_auditore, assassins_creed_revelations).
+protagonista_de(batman, batman_arkham_knight).
+protagonista_de(mario, super_mario_bros_wonder).
+protagonista_de(luigi, luigis_mansion_3).
+protagonista_de(peter_parker, marvels_spider_man_2).
+protagonista_de(miles_morales, marvels_spider_man_miles_morales).
+protagonista_de(logan, marvels_wolverine).
+protagonista_de(joel, the_last_of_us_1_remake).
+protagonista_de(son_goku, db_sparking_zero).
+protagonista_de(kait_diaz, gears_5).
+protagonista_de(ethan_winters, resident_evil_village).
+protagonista_de(jill_valentine, resident_evil_3).
+protagonista_de(chris_redfield, resident_evil_5).
+protagonista_de(chloe_frazer, uncharted_the_lost_legacy).
+protagonista_de(bayek_de_siwa, assassins_creed_origins).
+protagonista_de(kassandra, assassins_creed_odyssey).
+protagonista_de(eivor_varinsdottir, assassins_creed_valhalla).
+protagonista_de(basim_ibn_ishaq, assassins_creed_mirage).
+protagonista_de(carl_johnson_cj, gta_san_andreas).
+protagonista_de(tommy_vercetti, gta_vice_city).
+protagonista_de(niko_bellic, gta_4).
+protagonista_de(michael_de_santa, gta_5).
+protagonista_de(aiden_pearce, watch_dogs_1).
+protagonista_de(marcus_holloway, watch_dogs_2).
+protagonista_de(jason_brody, far_cry_3).
+protagonista_de(dani_rojas, far_cry_6).
+protagonista_de(solid_snake, metal_gear_solid_4_guns_of_the_patriots).
+protagonista_de(naked_snake_big_boss, metal_gear_solid_delta_snake_eater).
+protagonista_de(raiden, metal_gear_rising_revengeance).
+protagonista_de(sam_fisher, splinter_cell_blacklist).
+protagonista_de(james_sunderland, silent_hill_2_remake).
+protagonista_de(heather_mason, silent_hill_3).
+protagonista_de(alan_wake, alan_wake_2).
+protagonista_de(sebastian_castellanos, the_evil_within_2).
+protagonista_de(regina, dino_crisis_2).
+protagonista_de(aya_brea, parasite_eve_2).
+protagonista_de(six, little_nightmares_1).
+protagonista_de(mono, little_nightmares_2).
+protagonista_de(bj_blazkowicz, wolfenstein_2_new_colossus).
+protagonista_de(artyom, metro_exodus).
+protagonista_de(kyle_crane, dying_light_the_beast).
+protagonista_de(aiden_caldwell, dying_light_2_stay_human).
+protagonista_de(vito_scaletta, mafia_2).
+protagonista_de(lincoln_clay, mafia_3).
+protagonista_de(cal_kestis, star_wars_jedi_survivor).
+protagonista_de(talion, shadow_of_war).
+protagonista_de(senua, senuas_saga_hellblade_2).
+protagonista_de(kazuma_kiryu, like_a_dragon_gaiden).
+protagonista_de(ichiban_kasuga, like_a_dragon_infinite_wealth).
+protagonista_de(sonic_el_erizo, sonic_frontiers).
+protagonista_de(shadow_el_erizo, sonic_x_shadow_generations).
+protagonista_de(crash_bandicoot, crash_bandicoot_4_its_about_time).
+protagonista_de(spyro_el_dragon, legend_of_spyro_dawn_of_the_dragon).
+protagonista_de(rayman, rayman_legends).
+protagonista_de(kirby, kirby_forgotten_land).
+protagonista_de(donkey_kong, donkey_kong_tropical_freeze).
+protagonista_de(alucard, castlevania_symphony_of_the_night).
+protagonista_de(simon_belmont, castlevania_1).
+protagonista_de(mega_man_x, mega_man_x8).
+protagonista_de(squall_leonhart, final_fantasy_8).
+protagonista_de(zidane_tribal, final_fantasy_9).
+protagonista_de(lightning_farron, final_fantasy_13).
+protagonista_de(noctis_lucis_caelum, final_fantasy_15).
+protagonista_de(cole_macgrath, infamous_2).
+protagonista_de(delsin_rowe, infamous_second_son).
+protagonista_de(guerra_jinete, darksiders_1).
+protagonista_de(muerte_jinete, darksiders_2).
+protagonista_de(furia_jinete, darksiders_3).
+protagonista_de(alex_mercer, prototype_1).
+protagonista_de(james_heller, prototype_2).
+protagonista_de(faith_connors, mirrors_edge_catalyst).
+protagonista_de(kat_gravedad, gravity_rush_2).
+protagonista_de(razputin_aquato, psychonauts_2).
+protagonista_de(sly_cooper, sly_3_honor_among_thieves).
+protagonista_de(jak_heroe, jak_3).
+protagonista_de(princesa_zelda, the_legend_of_zelda_echoes_of_wisdom).
 
 /* Hechos (armas de personajes famosos)
     es_arma_del_personaje(arma, personaje) */
@@ -2821,6 +2921,8 @@ aparece_en(gohan, db_sparking_zero).
 aparece_en(bowser, super_mario_galaxy).
 aparece_en(bowser_jr, super_mario_galaxy).
 aparece_en(mario, super_mario_galaxy).
+aparece_en(luigi, super_mario_galaxy).
+aparece_en(princesa_peach, super_mario_galaxy).
 aparece_en(batman, batman_arkham_knight).
 aparece_en(batman, batman_arkham_asylum).
 aparece_en(nightwing, batman_arkham_knight).
@@ -2867,6 +2969,41 @@ aparece_en(sand_man, marvels_spider_man_2).
 aparece_en(norman_osborn, marvels_spider_man_2).
 aparece_en(harry_osborn, marvels_spider_man_2).
 aparece_en(mj, marvels_spider_man_2).
+aparece_en(jefe_maestro, halo_infinite).
+aparece_en(cortana, halo_infinite).
+aparece_en(marcus_fenix, gears_of_war_e_day).
+aparece_en(dom_santiago, gears_of_war_e_day).
+aparece_en(krav_vraahk, gears_of_war_e_day).
+aparece_en(general_raam, gears_of_war_1).
+aparece_en(skorge, gears_of_war_2).
+aparece_en(reina_myrrah, gears_of_war_3).
+aparece_en(marcus_fenix, gears_of_war_3).
+aparece_en(tren_cole, gears_of_war_3).
+aparece_en(kait_diaz, gears_5).
+aparece_en(jd_fenix, gears_5).
+aparece_en(marcus_fenix, gears_5).
+aparece_en(del_walker, gears_5).
+aparece_en(damon_baird, gears_5).
+aparece_en(tren_cole, gears_5).
+aparece_en(reina_reyna, gears_5).
+aparece_en(leon_kennedy, resident_evil_4_remake).
+aparece_en(ashley_graham, resident_evil_4_remake).
+aparece_en(ada_wong, resident_evil_4_remake).
+aparece_en(luis_sera, resident_evil_4_remake).
+aparece_en(jack_krauser, resident_evil_4_remake).
+aparece_en(osmund_saddler, resident_evil_4_remake).
+aparece_en(nathan_drake, uncharted_4_a_thiefs_end).
+aparece_en(sam_drake, uncharted_4_a_thiefs_end).
+aparece_en(elena_fisher, uncharted_4_a_thiefs_end).
+aparece_en(victor_sullivan, uncharted_4_a_thiefs_end).
+aparece_en(rafe_adler, uncharted_4_a_thiefs_end).
+aparece_en(nadine_ross, uncharted_4_a_thiefs_end).
+aparece_en(aloy_nora, horizon_forbidden_west).
+aparece_en(varl, horizon_forbidden_west).
+aparece_en(erend, horizon_forbidden_west).
+aparece_en(sylens, horizon_forbidden_west).
+aparece_en(beta_clon, horizon_forbidden_west).
+aparece_en(tilda_van_der_meer, horizon_forbidden_west).
 
 /* Hechos sobre rivales
     es_rival_de(rival, personaje)*/
@@ -2877,6 +3014,10 @@ es_rival_de(faye, thor).
 es_rival_de(elie, abby).
 es_rival_de(kratos, thor).
 es_rival_de(logan, sabretooth).
+es_rival_de(jack_krauser, leon_kennedy).
+es_rival_de(nadine_ross, nathan_drake).
+es_rival_de(nadine_ross, sam_drake).
+es_rival_de(sylens, aloy_nora).
 
 /* Hechos sobre amistades y aliados 
     es_amigo_de(amigo, personje)*/
@@ -2896,6 +3037,26 @@ es_amigo_de(peter_parker, miles_morales).
 es_amigo_de(black_cat, peter_parker).
 es_amigo_de(harry_osborn, peter_parker).
 es_amigo_de(mj, harry_osborn).
+es_amigo_de(princesa_peach, mario).
+es_amigo_de(princesa_peach, luigi).
+es_amigo_de(cortana, jefe_maestro).
+es_amigo_de(dom_santiago, marcus_fenix).
+es_amigo_de(tren_cole, marcus_fenix).
+es_amigo_de(damon_baird, marcus_fenix).
+es_amigo_de(tren_cole, damon_baird).
+es_amigo_de(tren_cole, dom_santiago).
+es_amigo_de(del_walker, jd_fenix).
+es_amigo_de(del_walker, kait_diaz).
+es_amigo_de(kait_diaz, jd_fenix).
+es_amigo_de(ashley_graham, leon_kennedy).
+es_amigo_de(luis_sera, leon_kennedy).
+es_amigo_de(elena_fisher, nathan_drake).
+es_amigo_de(victor_sullivan, nathan_drake).
+es_amigo_de(victor_sullivan, sam_drake).
+es_amigo_de(victor_sullivan, elena_fisher).
+es_amigo_de(varl, aloy_nora).
+es_amigo_de(erend, aloy_nora).
+es_amigo_de(varl, erend).
 
 /* Hechos sobre maestros 
     es_maestro_de(maestro, alumno)*/
@@ -2908,6 +3069,9 @@ es_maestro_de(whis, son_goku).
 es_maestro_de(whis, bills).
 es_maestro_de(bills, vegeta).
 es_maestro_de(peter_parker, miles_morales).
+es_maestro_de(jack_krauser, leon_kennedy).
+es_maestro_de(victor_sullivan, nathan_drake).
+es_maestro_de(aloy_nora, beta_clon).
 
 /* relacion de paternidad o maternidad 
     es_hijo_de(hijo, padre o madre)*/
@@ -2919,15 +3083,22 @@ es_hijo_de(baldur, freya).
 es_hijo_de(thor, odin).
 es_hijo_de(atreus, faye).
 es_hijo_de(bowser_jr, bowser).
+es_hijo_de(jd_fenix, marcus_fenix).
+es_hijo_de(kait_diaz, reina_reyna).
+es_hijo_de(reina_reyna, reina_myrrah).
 
 /* relacion de hermandad 
     es_hermano_de(hermano1, hermano2)*/
 es_hermano_de(joel, tommy).
 es_hermano_de(atreus, caliope).
+es_hermano_de(luigi, mario).
+es_hermano_de(nathan_drake, sam_drake).
+es_hermano_de(aloy_nora, beta_clon).
 
 /* Hechos sobre enemigos
     es_enemigo_de(enemigo, personaje)*/
 es_enemigo_de(bowser, mario).
+es_enemigo_de(bowser, luigi).
 es_enemigo_de(espantapajaros, batman).
 es_enemigo_de(joker, batman).
 es_enemigo_de(el_pinguino, batman).
@@ -2955,6 +3126,32 @@ es_enemigo_de(venom, miles_morales).
 es_enemigo_de(sand_man, miles_morales).
 es_enemigo_de(kraven, miles_morales).
 es_enemigo_de(scorpion, miles_morales).
+es_enemigo_de(krav_vraahk, marcus_fenix).
+es_enemigo_de(krav_vraahk, dom_santiago).
+es_enemigo_de(general_raam, marcus_fenix).
+es_enemigo_de(general_raam, dom_santiago).
+es_enemigo_de(skorge, marcus_fenix).
+es_enemigo_de(skorge, dom_santiago).
+es_enemigo_de(reina_myrrah, marcus_fenix).
+es_enemigo_de(reina_myrrah, dom_santiago).
+es_enemigo_de(reina_myrrah, tren_cole).
+es_enemigo_de(reina_myrrah, damon_baird).
+es_enemigo_de(reina_reyna, kait_diaz).
+es_enemigo_de(reina_reyna, jd_fenix).
+es_enemigo_de(reina_reyna, del_walker).
+es_enemigo_de(reina_reyna, marcus_fenix).
+es_enemigo_de(osmund_saddler, leon_kennedy).
+es_enemigo_de(osmund_saddler, ashley_graham).
+es_enemigo_de(osmund_saddler, luis_sera).
+es_enemigo_de(jack_krauser, leon_kennedy).
+es_enemigo_de(jack_krauser, luis_sera).
+es_enemigo_de(rafe_adler, nathan_drake).
+es_enemigo_de(rafe_adler, sam_drake).
+es_enemigo_de(rafe_adler, elena_fisher).
+es_enemigo_de(rafe_adler, victor_sullivan).
+es_enemigo_de(tilda_van_der_meer, aloy_nora).
+es_enemigo_de(tilda_van_der_meer, beta_clon).
+es_enemigo_de(tilda_van_der_meer, varl).
 
 /* Hechos sobre tipo de personaje 
     se_considera(pesonaje, caracteristica)*/
@@ -2986,6 +3183,38 @@ se_considera(deathstrike, villano).
 se_considera(bane, villano_neutral).
 se_considera(rasalgul, villano_neutral).
 se_considera(black_cat, villano_neutral).
+se_considera(jefe_maestro, heroe).
+se_considera(cortana, neutral).
+se_considera(marcus_fenix, heroe).
+se_considera(dom_santiago, heroe).
+se_considera(krav_vraahk, villano).
+se_considera(general_raam, villano).
+se_considera(skorge, villano).
+se_considera(reina_myrrah, villano).
+se_considera(tren_cole, heroe).
+se_considera(kait_diaz, heroe).
+se_considera(jd_fenix, heroe).
+se_considera(del_walker, heroe).
+se_considera(damon_baird, heroe).
+se_considera(reina_reyna, villano_neutral).
+se_considera(leon_kennedy, heroe).
+se_considera(ashley_graham, neutral).
+se_considera(ada_wong, villano_neutral).
+se_considera(luis_sera, heroe).
+se_considera(jack_krauser, villano).
+se_considera(osmund_saddler, villano).
+se_considera(nathan_drake, heroe).
+se_considera(sam_drake, neutral).
+se_considera(elena_fisher, heroe).
+se_considera(victor_sullivan, heroe).
+se_considera(rafe_adler, villano).
+se_considera(nadine_ross, villano_neutral).
+se_considera(aloy_nora, heroe).
+se_considera(varl, heroe).
+se_considera(erend, heroe).
+se_considera(sylens, neutral).
+se_considera(beta_clon, heroe).
+se_considera(tilda_van_der_meer, villano).
 
 
 /* SERVICIOS DE SUSCRIPCION */
