@@ -2133,33 +2133,108 @@ protagonista_de(el_sinluz, elden_ring).
 protagonista_de(lobo_shinobi, sekiro_juego).
 protagonista_de(cazador_yharnam, bloodborne).
 
-/* Hechos (personajes famosos con su arma principal)
-    arma_del_personaje(personaje, arma)*/
-arma_del_personaje(kratos_espartano, espadas_del_caos).
-arma_del_personaje(link_heroe, espada_maestra).
-arma_del_personaje(samus_aran, canon_chozo).
-arma_del_personaje(jefe_maestro, rifle_ma5b).
-arma_del_personaje(marcus_fenix, rifle_lancer).
-arma_del_personaje(leon_kennedy, pistola_silver_ghost).
-arma_del_personaje(sephiroth_soldado, katana_masamune).
-arma_del_personaje(sora_kh, llave_espada).
-arma_del_personaje(doom_slayer, superescopeta).
-arma_del_personaje(isaac_clarke, cortadora_plasma).
-arma_del_personaje(aloy_nora, arco_cazadora).
-arma_del_personaje(hanzo_scorpion, kunai_cadena).
-arma_del_personaje(ryu_hayabusa, espada_dragon).
-arma_del_personaje(rock_mega_man, mega_buster).
-arma_del_personaje(dante_cazador, espada_rebellion).
-arma_del_personaje(vergil_sparda, katana_yamato).
-arma_del_personaje(ellie_williams, navaja_mariposa).
-arma_del_personaje(lara_croft, pistolas_gemelas).
-arma_del_personaje(agente_47, pistolas_silverballers).
-arma_del_personaje(sub_zero, hacha_de_hielo).
-arma_del_personaje(kitana_edenia, abanicos_acero).
-arma_del_personaje(tifa_lockhart, guantes_combate).
-arma_del_personaje(barret_wallace, brazo_ametralladora).
-arma_del_personaje(nathan_drake, pistola_para_9).
-arma_del_personaje(ezio_auditore, hojas_ocultas).
+/* Hechos (armas de personajes famosos)
+    es_arma_del_personaje(arma, personaje) */
+es_arma_del_personaje(espadas_del_caos, kratos_espartano).
+es_arma_del_personaje(hacha_leviatan, kratos_espartano).
+es_arma_del_personaje(lanza_draupnir, kratos_espartano).
+es_arma_del_personaje(espada_del_olimpo, kratos_espartano).
+es_arma_del_personaje(cestus_de_nemea, kratos_espartano).
+es_arma_del_personaje(espada_maestra, link_heroe).
+es_arma_del_personaje(escudo_hyliano, link_heroe).
+es_arma_del_personaje(arco_de_luz, link_heroe).
+es_arma_del_personaje(espada_biggoron, link_heroe).
+es_arma_del_personaje(canon_chozo, samus_aran).
+es_arma_del_personaje(rayo_de_hielo, samus_aran).
+es_arma_del_personaje(rayo_de_plasma, samus_aran).
+es_arma_del_personaje(supermisiles, samus_aran).
+es_arma_del_personaje(rifle_ma5b, jefe_maestro).
+es_arma_del_personaje(espada_de_energia, jefe_maestro).
+es_arma_del_personaje(pistola_m6d, jefe_maestro).
+es_arma_del_personaje(rifle_de_batalla_br55, jefe_maestro).
+es_arma_del_personaje(rifle_lancer, marcus_fenix).
+es_arma_del_personaje(escopeta_gnasher, marcus_fenix).
+es_arma_del_personaje(martillo_del_alba, marcus_fenix).
+es_arma_del_personaje(pistola_snub, marcus_fenix).
+es_arma_del_personaje(pistola_silver_ghost, leon_kennedy).
+es_arma_del_personaje(pistola_matilda, leon_kennedy).
+es_arma_del_personaje(escopeta_w870, leon_kennedy).
+es_arma_del_personaje(cuchillo_de_combate, leon_kennedy).
+es_arma_del_personaje(katana_masamune, sephiroth_soldado).
+es_arma_del_personaje(materia_negra, sephiroth_soldado).
+es_arma_del_personaje(espada_de_entrenamiento, sephiroth_soldado).
+es_arma_del_personaje(llave_espada, sora_kh).
+es_arma_del_personaje(llave_prometida, sora_kh).
+es_arma_del_personaje(llave_recuerdos_lejanos, sora_kh).
+es_arma_del_personaje(arma_artema, sora_kh).
+es_arma_del_personaje(superescopeta, doom_slayer).
+es_arma_del_personaje(bfg_9000, doom_slayer).
+es_arma_del_personaje(motosierra, doom_slayer).
+es_arma_del_personaje(espada_crisol, doom_slayer).
+es_arma_del_personaje(cortadora_plasma, isaac_clarke).
+es_arma_del_personaje(rifle_de_pulsos, isaac_clarke).
+es_arma_del_personaje(sierra_trituradora, isaac_clarke).
+es_arma_del_personaje(canon_lineal, isaac_clarke).
+es_arma_del_personaje(arco_cazadora, aloy_nora).
+es_arma_del_personaje(lanza_nora, aloy_nora).
+es_arma_del_personaje(lanzacuerdas, aloy_nora).
+es_arma_del_personaje(honda_explosiva, aloy_nora).
+es_arma_del_personaje(kunai_cadena, hanzo_scorpion).
+es_arma_del_personaje(katana_shirai_ryu, hanzo_scorpion).
+es_arma_del_personaje(espada_mugai_ryu, hanzo_scorpion).
+es_arma_del_personaje(hacha_ninja, hanzo_scorpion).
+es_arma_del_personaje(espada_dragon, ryu_hayabusa).
+es_arma_del_personaje(garras_del_halcon, ryu_hayabusa).
+es_arma_del_personaje(guadana_eclipse, ryu_hayabusa).
+es_arma_del_personaje(shuriken_molino, ryu_hayabusa).
+es_arma_del_personaje(mega_buster, rock_mega_man).
+es_arma_del_personaje(hoja_metalica, rock_mega_man).
+es_arma_del_personaje(cortador_giratorio, rock_mega_man).
+es_arma_del_personaje(tormenta_de_fuego, rock_mega_man).
+es_arma_del_personaje(espada_rebellion, dante_cazador).
+es_arma_del_personaje(pistolas_ebony_y_ivory, dante_cazador).
+es_arma_del_personaje(escopeta_coyote_a, dante_cazador).
+es_arma_del_personaje(guanteletes_beowulf, dante_cazador).
+es_arma_del_personaje(katana_yamato, vergil_sparda).
+es_arma_del_personaje(espada_force_edge, vergil_sparda).
+es_arma_del_personaje(guanteletes_beowulf, vergil_sparda).
+es_arma_del_personaje(espadas_espectrales, vergil_sparda).
+es_arma_del_personaje(navaja_mariposa, ellie_williams).
+es_arma_del_personaje(arco_recurvo, ellie_williams).
+es_arma_del_personaje(escopeta_corredera, ellie_williams).
+es_arma_del_personaje(rifle_de_cerrojo, ellie_williams).
+es_arma_del_personaje(pistolas_gemelas, lara_croft).
+es_arma_del_personaje(arco_compuesto, lara_croft).
+es_arma_del_personaje(piolet_escalada, lara_croft).
+es_arma_del_personaje(escopeta_tactica, lara_croft).
+es_arma_del_personaje(pistolas_silverballers, agente_47).
+es_arma_del_personaje(cuerda_de_piano, agente_47).
+es_arma_del_personaje(rifle_wa2000, agente_47).
+es_arma_del_personaje(jeringa_letal, agente_47).
+es_arma_del_personaje(hacha_de_hielo, sub_zero).
+es_arma_del_personaje(espada_kori, sub_zero).
+es_arma_del_personaje(daga_de_hielo, sub_zero).
+es_arma_del_personaje(martillo_de_hielo, sub_zero).
+es_arma_del_personaje(abanicos_acero, kitana_edenia).
+es_arma_del_personaje(baston_de_jade, kitana_edenia).
+es_arma_del_personaje(sai_de_mileena, kitana_edenia).
+es_arma_del_personaje(bumeran_razorang, kitana_edenia).
+es_arma_del_personaje(guantes_combate, tifa_lockhart).
+es_arma_del_personaje(nudillos_de_mitrilo, tifa_lockhart).
+es_arma_del_personaje(garras_de_tigre, tifa_lockhart).
+es_arma_del_personaje(guantes_corazon_supremo, tifa_lockhart).
+es_arma_del_personaje(brazo_ametralladora, barret_wallace).
+es_arma_del_personaje(canon_gatling, barret_wallace).
+es_arma_del_personaje(brazo_sierra, barret_wallace).
+es_arma_del_personaje(brazo_lanzacohetes, barret_wallace).
+es_arma_del_personaje(pistola_para_9, nathan_drake).
+es_arma_del_personaje(rifle_ak_47, nathan_drake).
+es_arma_del_personaje(pistola_desert_5, nathan_drake).
+es_arma_del_personaje(escopeta_moss_12, nathan_drake).
+es_arma_del_personaje(hojas_ocultas, ezio_auditore).
+es_arma_del_personaje(espada_de_altair, ezio_auditore).
+es_arma_del_personaje(pistola_oculta, ezio_auditore).
+es_arma_del_personaje(ballesta_asesino, ezio_auditore).
 
 /* Hechos (temas musicales famosos de videojuegos y su compositor)
     compositor_de(tema musical, compositor)*/
@@ -3400,7 +3475,8 @@ saga_donkey_kong(X, Y, _).
 74. ¿Cuales son algunos mundos de videojuegos y a cual pertenece cada uno?
 mundo_del_juego(X, Y, _).
 
-
+75. ¿Quienes son protagonistas de su juego y a que juego pertenecen?
+protagonista_de(X, Y).
 */
 
 
