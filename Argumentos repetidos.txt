@@ -1,25 +1,25 @@
 RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)
-Total de hechos (todos): 2242 / 2300 (faltan 58)
-  - Hechos de 2 o más argumentos: 2124 / 2300 (faltan 176)
+Total de hechos (todos): 2290 / 2300 (faltan 10)
+  - Hechos de 2 o más argumentos: 2172 / 2300 (faltan 128)
   - Hechos de 1 argumento: 118
-  - Distribución por argumentos (hechos): 1 arg(s): 118 | 2 arg(s): 422 | 3 arg(s): 644 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
+  - Distribución por argumentos (hechos): 1 arg(s): 118 | 2 arg(s): 470 | 3 arg(s): 644 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
   - Hechos repetidos exactos: 0
 Total de cláusulas de Horn: 1 / 150 (faltan 149)
   - Distribución por argumentos en cabeza: 2 arg(s): 1
   - Cláusulas repetidas exactas: 0
 Preguntas generales: 1 / 100 (faltan 99) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
-Preguntas específicas: 1 / 100 (faltan 99) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas específicas: 2 / 100 (faltan 98) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Argumentos en umbral de riesgo (>= 40 repeticiones): 0
 
 Predicados de cláusulas de Horn (1):
 padre_de_en_sparking - 1
 
 Predicados de hechos (266):
+aparece_en - 51
 madden_lanza_equi_precio - 38
 es_dlc_de - 37
 nhl_lanza_equi_precio - 36
 fifa_lanza_equi_precio - 34
-aparece_en - 33
 exclusivo_nintendo - 30
 mlb_lanza_equi_precio - 30
 protagonista_de - 30
@@ -34,8 +34,10 @@ estudio_videojuegos - 25
 juego_indie - 25
 mundo_del_juego - 25
 saga_need_for_speed - 25
+se_considera - 24
 saga_mario_bros_lanzamiento_villano - 22
 saga_street_fighter - 22
+es_enemigo_de - 21
 saga_zelda_lanzamiento_villano - 21
 compositor_de - 20
 cuenta_con_dlc - 20
@@ -53,7 +55,7 @@ saga_final_fantasy_lanzamiento_villano - 19
 consola_nintendo_lanzamiento_control - 18
 f1_lanza_equi_precio - 18
 saga_castlevania - 18
-se_considera - 18
+es_amigo_de - 16
 saga_king_of_fighters - 16
 saga_kirby - 16
 consola_retro - 15
@@ -84,7 +86,6 @@ saga_mk_lanzamiento_villano - 12
 saga_sims_y_simcity - 12
 saga_dragon_quest_lanzamiento_villano - 11
 saga_gran_turismo - 11
-es_amigo_de - 10
 es_motor_grafico - 10
 mundo_abierto_eu_desarrollado_personaje - 10
 precio_consola_centro - 10
@@ -103,6 +104,7 @@ saga_wolfenstein - 10
 saga_yakuza_like_a_dragon_lanzamiento_villano - 10
 shooter_multijugador_eu_desarrolladora_personaje - 10
 consola_playstation_lanzamiento_control - 9
+es_maestro_de - 9
 saga_age_of_empires - 9
 saga_civilization - 9
 saga_doom - 9
@@ -113,7 +115,6 @@ saga_monster_hunter_lanzamiento_villano - 9
 terror_survival_japones_desarrolladora_personaje - 9
 consola_xbox_lanzamiento_control - 8
 es_hijo_de - 8
-es_maestro_de - 8
 exclusivo_xbox - 8
 precio_consola_mirasierra - 8
 saga_burnout - 8
@@ -127,6 +128,7 @@ servicio_tienda - 8
 shooter_multijugador_chino_desarrolladora_personaje - 8
 shooter_multijugador_coreano_desarrolladora_personaje - 8
 shooter_multijugador_japones_desarrolladora_personaje - 8
+es_rival_de - 7
 saga_devil_may_cry - 7
 saga_f_zero - 7
 saga_fallout_lanzamiento_villano - 7
@@ -134,7 +136,6 @@ saga_kingdom_hearts_lanzamiento_villano - 7
 saga_quake - 7
 saga_splinter_cell - 7
 clasificacion_esrb - 6
-es_enemigo_de - 6
 metodo_pago_tienda - 6
 precio_control_mirasierra - 6
 premio_industria - 6
@@ -142,7 +143,6 @@ saga_alone_in_the_dark_lanzamiento_villano - 6
 saga_darkpictanth_lanzamiento_villano - 6
 saga_sniper_elite - 6
 saga_uncharted_lanzamiento_villano - 6
-es_rival_de - 5
 mundo_abierto_chino_desarrollado_personaje - 5
 mundo_abierto_mexicano_desarrolladora_personaje - 5
 saga_batman_arkham_lanzamiento_villano - 5
@@ -282,7 +282,7 @@ vende_consolas_nintendo - 2
 vende_control_nintendo - 2
 tiene_sucursales_en - 1
 
-Argumentos repetidos en hechos (513):
+Argumentos repetidos en hechos (530):
 2004 - 27
 2023 - 27
 2012 - 25
@@ -322,13 +322,15 @@ playstation_5 - 14
 1399 - 13
 1996 - 13
 control_seminuevo - 13
+kratos_espartano - 13
 videojuegos_inc_centro - 13
 xbox_series_x - 13
+god_of_war_ragnarok - 12
+marvels_spider_man_2 - 12
 videojuegos_inc_sendero_sur - 12
 2026 - 11
 dragon_ball_z_kakarot - 11
-god_of_war_ragnarok - 11
-kratos_espartano - 11
+heroe - 11
 playstation_4 - 11
 1995 - 10
 consola_nueva - 10
@@ -338,23 +340,28 @@ the_last_of_us_2_remastered - 10
 xbox_series_s - 10
 1199 - 9
 1994 - 9
+atreus - 9
 dualsense - 9
-heroe - 9
 nintendo_switch_2 - 9
+peter_parker - 9
 videojuegos_inc_mirasierra - 9
 xbox_wireless_controller - 9
 1992 - 8
 1993 - 8
 1997 - 8
-atreus - 8
 control_nuevo - 8
 gears_of_war_1 - 8
 joy_con_2 - 8
+marvels_wolverine - 8
+villano - 8
 batman - 7
 equipos_122 - 7
 equipos_20 - 7
 equipos_28 - 7
+logan - 7
+miles_morales - 7
 playstation_2 - 7
+thor - 7
 1991 - 6
 baldur - 6
 batman_arkham_knight - 6
@@ -363,10 +370,9 @@ god_of_war_3 - 6
 god_of_war_chains_of_olympus - 6
 nintendo_switch - 6
 noviembre_15 - 6
+odin - 6
 super_mario_galaxy - 6
 the_legend_of_zelda_breath_of_the_wild - 6
-thor - 6
-villano - 6
 xbox_360 - 6
 xbox_one_s - 6
 1249 - 5
@@ -380,6 +386,7 @@ dualshock_2 - 5
 dualshock_4 - 5
 equipos_32 - 5
 equipos_36 - 5
+essex - 5
 freya - 5
 gears_5 - 5
 god_of_war_1 - 5
@@ -395,7 +402,6 @@ noviembre_13 - 5
 noviembre_18 - 5
 noviembre_21 - 5
 noviembre_9 - 5
-odin - 5
 playstation_1 - 5
 playstation_controller_y_dualshock - 5
 sixaxis_y_dualshock_3 - 5
@@ -428,12 +434,15 @@ ganondorf - 4
 gears_of_war_2 - 4
 gears_of_war_e_day - 4
 god_of_war_2 - 4
+heimdall - 4
 horizon_forbidden_west - 4
 horizon_zero_dawn - 4
+jean - 4
 julio_19 - 4
 junio_23 - 4
 monster_hunter_rise - 4
 monster_hunter_world - 4
+mystique - 4
 noviembre_1 - 4
 noviembre_17 - 4
 noviembre_6 - 4
@@ -441,10 +450,12 @@ octubre_25 - 4
 octubre_27 - 4
 octubre_29 - 4
 resident_evil_village - 4
+sabretooth - 4
 the_last_of_us_1_remastered - 4
 the_last_of_us_2 - 4
 the_legend_of_zelda_ocarina_of_time - 4
 the_witcher_3 - 4
+venom - 4
 1149 - 3
 1987 - 3
 500 - 3
@@ -480,9 +491,11 @@ freezer - 3
 gears_of_war_4 - 3
 gears_of_war_judgment - 3
 halo_combat_evolved - 3
+harry_osborn - 3
 jormungandr - 3
 jueves - 3
 julio_28 - 3
+kraven - 3
 lunes - 3
 mario - 3
 mario_kart_8_deluxe - 3
@@ -521,6 +534,8 @@ resident_evil_4_remake - 3
 robin - 3
 sabado - 3
 sachiko_shinozaki - 3
+sand_man - 3
+scorpion - 3
 septiembre_13 - 3
 septiembre_27 - 3
 shao_kahn - 3
@@ -536,6 +551,7 @@ uncharted_golden_abyss - 3
 vaati - 3
 vegeta - 3
 viernes - 3
+villano_neutral - 3
 whis - 3
 wolfenstein_the_new_order - 3
 10 - 2
@@ -587,6 +603,7 @@ assassins_creed_valhalla - 2
 asus_rog_ally - 2
 batman_arkham_city - 2
 batman_arkham_origins - 2
+black_cat - 2
 black_doom - 2
 castlevania_1 - 2
 castlevania_lament_of_innocence - 2
@@ -682,7 +699,6 @@ little_nightmares_1 - 2
 little_nightmares_2 - 2
 lost_odyssey - 2
 luchadores_67 - 2
-marvels_spider_man_2 - 2
 marvels_spider_man_miles_morales - 2
 marzo_19 - 2
 marzo_27 - 2
@@ -700,8 +716,10 @@ metal_gear_solid_3_snake_eater - 2
 metal_gear_solid_v_ground_zeroes - 2
 metal_gear_solid_v_the_phantom_pain - 2
 metroid_prime - 2
+mj - 2
 moebius - 2
 nanashi_no_game_1 - 2
+neutral - 2
 nexon_games - 2
 noviembre_14 - 2
 noviembre_22 - 2
@@ -786,7 +804,6 @@ uncharted_2_among_thieves - 2
 uncharted_4_a_thiefs_end - 2
 valve_corp - 2
 vanilla_beans - 2
-villano_neutral - 2
 vladimir_makarov - 2
 watch_dogs_1 - 2
 watch_dogs_2 - 2

@@ -1315,6 +1315,7 @@ aparece_en(mimir, god_of_war_ragnarok).
 aparece_en(thor, god_of_war_ragnarok).
 aparece_en(jormungandr, god_of_war_ragnarok).
 aparece_en(faye, god_of_war_ragnarok).
+aparece_en(heimdall, god_of_war_ragnarok).
 aparece_en(elie, the_last_of_us_2_remastered).
 aparece_en(dina, the_last_of_us_2_remastered).
 aparece_en(jesse, the_last_of_us_2_remastered).
@@ -1322,6 +1323,23 @@ aparece_en(joel, the_last_of_us_2_remastered).
 aparece_en(tommy, the_last_of_us_2_remastered).
 aparece_en(abby, the_last_of_us_2_remastered).
 aparece_en(lev, the_last_of_us_2_remastered).
+aparece_en(logan, marvels_wolverine).
+aparece_en(jean, marvels_wolverine).
+aparece_en(mystique, marvels_wolverine).
+aparece_en(sabretooth, marvels_wolverine).
+aparece_en(essex, marvels_wolverine).
+aparece_en(omega_red, marvels_wolverine).
+aparece_en(deathstrike, marvels_wolverine).
+aparece_en(peter_parker, marvels_spider_man_2).
+aparece_en(miles_morales, marvels_spider_man_2).
+aparece_en(black_cat, marvels_spider_man_2).
+aparece_en(venom, marvels_spider_man_2).
+aparece_en(kraven, marvels_spider_man_2).
+aparece_en(scorpion, marvels_spider_man_2).
+aparece_en(sand_man, marvels_spider_man_2).
+aparece_en(norman_osborn, marvels_spider_man_2).
+aparece_en(harry_osborn, marvels_spider_man_2).
+aparece_en(mj, marvels_spider_man_2).
 
 /* Hechos sobre rivales
     es_rival_de(rival, personaje)*/
@@ -1330,6 +1348,8 @@ es_rival_de(baldur, thor).
 es_rival_de(thor, jormungandr).
 es_rival_de(faye, thor).
 es_rival_de(elie, abby).
+es_rival_de(kratos, thor).
+es_rival_de(logan, sabretooth).
 
 /* Hechos sobre amistades y aliados 
     es_amigo_de(amigo, personje)*/
@@ -1343,6 +1363,12 @@ es_amigo_de(freya, atreus).
 es_amigo_de(jesse, elie).
 es_amigo_de(dina, elie).
 es_amigo_de(lev, abby).
+es_amigo_de(jean, logan).
+es_amigo_de(mystique, logan).
+es_amigo_de(peter_parker, miles_morales).
+es_amigo_de(black_cat, peter_parker).
+es_amigo_de(harry_osborn, peter_parker).
+es_amigo_de(mj, harry_osborn).
 
 /* Hechos sobre maestros 
     es_maestro_de(maestro, alumno)*/
@@ -1354,6 +1380,7 @@ es_maestro_de(maestro_roshi, krilin).
 es_maestro_de(whis, son_goku).
 es_maestro_de(whis, bills).
 es_maestro_de(bills, vegeta).
+es_maestro_de(peter_parker, miles_morales).
 
 /* relacion de paternidad o maternidad 
     es_hijo_de(hijo, padre o madre)*/
@@ -1379,6 +1406,21 @@ es_enemigo_de(joker, batman).
 es_enemigo_de(odin, kratos_espartano).
 es_enemigo_de(baldur, kratos_espartano).
 es_enemigo_de(freezer, son_goku).
+es_enemigo_de(kratos_espartano, odin).
+es_enemigo_de(heimdall, atreus).
+es_enemigo_de(heimdall, kratos_espartano).
+es_enemigo_de(essex, logan).
+es_enemigo_de(essex, jean).
+es_enemigo_de(sabretooth, logan).
+es_enemigo_de(essex, mystique).
+es_enemigo_de(venom, peter_parker).
+es_enemigo_de(sand_man, peter_parker).
+es_enemigo_de(kraven, peter_parker).
+es_enemigo_de(scorpion, peter_parker).
+es_enemigo_de(venom, miles_morales).
+es_enemigo_de(sand_man, miles_morales).
+es_enemigo_de(kraven, miles_morales).
+es_enemigo_de(scorpion, miles_morales).
 
 /* Hechos sobre tipo de personaje 
     se_considera(pesonaje, caracteristica)*/
@@ -1400,6 +1442,12 @@ se_considera(freya, heroe).
 se_considera(atreus, heroe).
 se_considera(thor, villano_neutral).
 se_considera(faye, heroe).
+se_considera(heimdall, villano).
+se_considera(essex, villano).
+se_considera(logan, heroe).
+se_considera(jean, heroe).
+se_considera(mystique, neutral).
+se_considera(sabretooth, villano_neutral).
 
 
 /* SERVICIOS DE SUSCRIPCION */
@@ -2633,7 +2681,7 @@ preventa_juego(prev_10, cliente_daniela_v, silksong_fisico, estreno_2025_sk, 295
 preventa_juego(prev_11, cliente_arturo_n, mario_kart_switch_2, lanzamiento_2025_mk, 305).
 preventa_juego(prev_12, cliente_brenda_d, elder_scrolls_6_apartado, futuro_tes6, 315).
 preventa_juego(prev_13, cliente_ivan_f, witcher_4_apartado, futuro_tw4, 325).
-preventa_juego(prev_14, cliente_natalia_b, wolverine_insomniac, otono_2026_wv, 335).
+preventa_juego(prev_14, cliente_natalia_b, marvels_wolverine, otono_2026_wv, 335).
 preventa_juego(prev_15, cliente_hector_z, kingdom_hearts_4_apartado, futuro_kh4, 345).
 
 
@@ -3092,8 +3140,10 @@ exclusivo_playstation(J).
 /*
 1. ¿Quien es el padre de gohan en el videojuego dragon ball sparking zero?
 es_hijo_de(gohan, P), aparece_en(P, db_sparking_zero).
-*/
 
+2. ¿Quien es el enemigo de kratos en el juego god of war ragnarok?
+aparece_en(E, god_of_war_ragnarok), es_enemigo_de(E, kratos_espartano).
+*/
 
 /* CLAUSULAS */
 /* goku de sparking zero es el padre de gohan si aparece en sparking zero */
