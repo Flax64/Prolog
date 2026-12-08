@@ -1464,7 +1464,7 @@ se_considera(sabretooth, villano_neutral).
 se_considera(deathstrike, villano).
 se_considera(bane, villano_neutral).
 se_considera(rasalgul, villano_neutral).
-se_considera(black_cat, villano).
+se_considera(black_cat, villano_neutral).
 
 
 /* SERVICIOS DE SUSCRIPCION */
