@@ -2101,37 +2101,37 @@ premio_industria(independent_games_festival).
 
 /* PROTAGONISTAS, ARMAS, MUSICA Y ACCESORIOS */
 /* Hechos (juegos populares con su protagonista principal)
-    protagonista_de(nombre juego, protagonista)*/
-protagonista_de(hollow_knight, el_caballero_hueco).
-protagonista_de(celeste, madeline).
-protagonista_de(hades_juego, zagreo).
-protagonista_de(cuphead, cuphead_taza).
-protagonista_de(ori_and_the_blind_forest, espiritu_ori).
-protagonista_de(portal_2, chell).
-protagonista_de(half_life_2, gordon_freeman).
-protagonista_de(bioshock_infinite, booker_dewitt).
-protagonista_de(dishonored_1, corvo_attano).
-protagonista_de(control_remedy, jesse_faden).
-protagonista_de(returnal, selene_vassos).
-protagonista_de(cyberpunk_2077, mercenario_v).
-protagonista_de(the_witcher_3, geralt_de_rivia).
-protagonista_de(red_dead_redemption_2, arthur_morgan).
-protagonista_de(mass_effect_1, comandante_shepard).
-protagonista_de(dragon_age_origins, guarda_gris).
-protagonista_de(persona_5_royal, ren_amamiya).
-protagonista_de(chrono_trigger, crono).
-protagonista_de(final_fantasy_7, cloud_strife).
-protagonista_de(final_fantasy_10, tidus).
-protagonista_de(final_fantasy_16, clive_rosfield).
-protagonista_de(nier_automata, androide_2b).
-protagonista_de(bayonetta_1, cereza_umbra).
-protagonista_de(okami, amaterasu).
-protagonista_de(undertale, humano_frisk).
-protagonista_de(stardew_valley, granjero_pelicano).
-protagonista_de(subnautica, ryley_robinson).
-protagonista_de(elden_ring, el_sinluz).
-protagonista_de(sekiro_juego, lobo_shinobi).
-protagonista_de(bloodborne, cazador_yharnam).
+    protagonista_de(protagonista, nombre juego)*/
+protagonista_de(el_caballero_hueco, hollow_knight).
+protagonista_de(madeline, celeste).
+protagonista_de(zagreo, hades_juego).
+protagonista_de(cuphead_taza, cuphead).
+protagonista_de(espiritu_ori, ori_and_the_blind_forest).
+protagonista_de(chell, portal_2).
+protagonista_de(gordon_freeman, half_life_2).
+protagonista_de(booker_dewitt, bioshock_infinite).
+protagonista_de(corvo_attano, dishonored_1).
+protagonista_de(jesse_faden, control_remedy).
+protagonista_de(selene_vassos, returnal).
+protagonista_de(mercenario_v, cyberpunk_2077).
+protagonista_de(geralt_de_rivia, the_witcher_3).
+protagonista_de(arthur_morgan, red_dead_redemption_2).
+protagonista_de(comandante_shepard, mass_effect_1).
+protagonista_de(guarda_gris, dragon_age_origins).
+protagonista_de(ren_amamiya, persona_5_royal).
+protagonista_de(crono, chrono_trigger).
+protagonista_de(cloud_strife, final_fantasy_7).
+protagonista_de(tidus, final_fantasy_10).
+protagonista_de(clive_rosfield, final_fantasy_16).
+protagonista_de(androide_2b, nier_automata).
+protagonista_de(cereza_umbra, bayonetta_1).
+protagonista_de(amaterasu, okami).
+protagonista_de(humano_frisk, undertale).
+protagonista_de(granjero_pelicano, stardew_valley).
+protagonista_de(ryley_robinson, subnautica).
+protagonista_de(el_sinluz, elden_ring).
+protagonista_de(lobo_shinobi, sekiro_juego).
+protagonista_de(cazador_yharnam, bloodborne).
 
 /* Hechos (personajes famosos con su arma principal)
     arma_del_personaje(personaje, arma)*/
@@ -3385,7 +3385,22 @@ servicio_tienda(X).
 69. ¿Que metodos de pago acepta videojuegos inc?
 metodo_pago_tienda(X).
 
-70. ¿?
+70. ¿Que juegos pertenecen a la saga doom?
+saga_doom(X, _, _, _).
+
+71. ¿En que año salio cada entrega doom?
+saga_doom(X, Y, _, _).
+
+72. ¿Que juegos pertenecen a la saga don king kong?
+saga_donkey_kong(X, _, _).
+
+73. ¿En que año salio cada donkey kong?
+saga_donkey_kong(X, Y, _).
+
+74. ¿Cuales son algunos mundos de videojuegos y a cual pertenece cada uno?
+mundo_del_juego(X, Y, _).
+
+
 */
 
 
