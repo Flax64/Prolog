@@ -1055,680 +1055,6 @@ f1_lanza_equi_precio(f1_25, 2025, equipos_20, 1399).
 f1_lanza_equi_precio(f1_26, 2026, equipos_22, 1399).
 
 
-/*CONSOLAS*/
-/* Hechos (consolas de Nintendo con su año de lanzamiento y control con el que venia)
-    consola_nintendo_lanzamiento_control(nombre de la consola, año, nombre_control)*/
-consola_nintendo_lanzamiento_control(color_tv_game, 1977, diales_giratorios_integrados).
-consola_nintendo_lanzamiento_control(game_and_watch, 1980, cruceta_y_botones_integrados).
-consola_nintendo_lanzamiento_control(famicom_nes, 1983, nes_controller).
-consola_nintendo_lanzamiento_control(game_boy, 1989, controles_integrados_game_boy).
-consola_nintendo_lanzamiento_control(super_famicom_snes, 1990, snes_controller).
-consola_nintendo_lanzamiento_control(virtual_boy, 1995, virtual_boy_controller).
-consola_nintendo_lanzamiento_control(nintendo_64, 1996, nintendo_64_controller).
-consola_nintendo_lanzamiento_control(game_boy_pocket_light, 1996, controles_integrados_game_boy_pocket).
-consola_nintendo_lanzamiento_control(game_boy_color, 1998, controles_integrados_game_boy_color).
-consola_nintendo_lanzamiento_control(game_boy_advance, 2001, controles_integrados_gba).
-consola_nintendo_lanzamiento_control(nintendo_gamecube, 2001, gamecube_controller).
-consola_nintendo_lanzamiento_control(game_boy_advance_sp_micro, 2003, controles_integrados_gba_sp).
-consola_nintendo_lanzamiento_control(nintendo_ds, 2004, pantalla_tactil_y_stylus_ds).
-consola_nintendo_lanzamiento_control(nintendo_wii, 2006, wii_remote_y_nunchuk).
-consola_nintendo_lanzamiento_control(nintendo_3ds, 2011, circle_pad_y_stylus_3ds).
-consola_nintendo_lanzamiento_control(wii_u, 2012, wii_u_gamepad).
-consola_nintendo_lanzamiento_control(nintendo_switch, 2017, joy_con).
-consola_nintendo_lanzamiento_control(nintendo_switch_2, 2025, joy_con_2).
-
-/* Hechos (consolas de PlayStation de Sony con su año de lanzamiento y control con el que venia)
-    consola_playstation_lanzamiento_control(nombre de la consola, año en que salio, nombre control)*/
-consola_playstation_lanzamiento_control(playstation_1, 1994, playstation_controller_y_dualshock).
-consola_playstation_lanzamiento_control(playstation_2, 2000, dualshock_2).
-consola_playstation_lanzamiento_control(playstation_portable_psp, 2004, stick_analogico_nub_y_botones_psp).
-consola_playstation_lanzamiento_control(playstation_3, 2006, sixaxis_y_dualshock_3).
-consola_playstation_lanzamiento_control(playstation_vita, 2011, doble_stick_y_panel_tactil_ps_vita).
-consola_playstation_lanzamiento_control(playstation_4, 2013, dualshock_4).
-consola_playstation_lanzamiento_control(playstation_5, 2020, dualsense).
-consola_playstation_lanzamiento_control(playstation_portal, 2023, controles_dualsense_integrados).
-consola_playstation_lanzamiento_control(playstation_5_pro, 2024, dualsense).
-
-/* Hechos (consolas de Xbox de Microsoft con su año de lanzamiento y control con el que venia)
-    consola_xbox_lanzamiento_control(nombre de la consola, año lanzamiento, nombre control)*/
-consola_xbox_lanzamiento_control(xbox_original, 2001, mando_the_duke_y_controller_s).
-consola_xbox_lanzamiento_control(xbox_360, 2005, xbox_360_wireless_controller).
-consola_xbox_lanzamiento_control(xbox_one, 2013, xbox_one_wireless_controller_y_kinect_2).
-consola_xbox_lanzamiento_control(xbox_one_s, 2016, xbox_one_s_wireless_controller).
-consola_xbox_lanzamiento_control(xbox_one_x, 2017, xbox_one_wireless_controller_bluetooth).
-consola_xbox_lanzamiento_control(xbox_series_s, 2020, xbox_wireless_controller).
-consola_xbox_lanzamiento_control(xbox_series_x, 2020, xbox_wireless_controller).
-consola_xbox_lanzamiento_control(rog_xbox_ally, 2025, controles_estilo_xbox_integrados).
-
-/* Hechos de clasificacion de exclusivos (plataformas como playstation, nintendo, xbox)
-    Exclusivos de playstation */
-exclusivo_playstation(the_legend_of_dragon).
-exclusivo_playstation(rogue_galaxy).
-exclusivo_playstation(okage_shadow_king).
-exclusivo_playstation(shadow_of_the_colossus).
-exclusivo_playstation(god_of_war_1).
-exclusivo_playstation(god_of_war_2).
-exclusivo_playstation(god_of_war_3).
-exclusivo_playstation(uncharted_drakes_fortune).
-exclusivo_playstation(uncharted_2_among_thieves).
-exclusivo_playstation(uncharted_3_drakes_deception).
-exclusivo_playstation(siren_1).
-exclusivo_playstation(parasite_eve_1).
-exclusivo_playstation(haunting_ground).
-exclusivo_playstation(rule_of_rose).
-exclusivo_playstation(god_of_war_chains_of_olympus).
-exclusivo_playstation(god_of_war_ghost_of_sparta).
-exclusivo_playstation(uncharted_golden_abyss).
-exclusivo_playstation(the_last_of_us_1).
-exclusivo_playstation(the_last_of_us_1_remastered).
-exclusivo_playstation(the_last_of_us_2).
-
-/* Exclusivos de xbox */
-exclusivo_xbox(lost_odyssey).
-exclusivo_xbox(gears_of_war_2).
-exclusivo_xbox(gears_of_war_3).
-exclusivo_xbox(gears_of_war_judgment).
-exclusivo_xbox(halo_5_guardians).
-exclusivo_xbox(dino_crisis_3).
-exclusivo_xbox(fable_2).
-exclusivo_xbox(crackdown).
-
-/* Exclusivos de nintendo */
-exclusivo_nintendo(the_legend_of_zelda).
-exclusivo_nintendo(the_legend_of_zelda_a_link_to_the_past).
-exclusivo_nintendo(the_legend_of_zelda_ocarina_of_time).
-exclusivo_nintendo(the_legend_of_zelda_majoras_mask).
-exclusivo_nintendo(the_legend_of_zelda_the_wind_waker).
-exclusivo_nintendo(the_legend_of_zelda_twilight_princess).
-exclusivo_nintendo(the_legend_of_zelda_breath_of_the_wild).
-exclusivo_nintendo(the_legend_of_zelda_tears_of_the_kingdom).
-exclusivo_nintendo(the_legend_of_zelda_echoes_of_wisdom).
-exclusivo_nintendo(super_mario_bros).
-exclusivo_nintendo(super_mario_bros_3).
-exclusivo_nintendo(super_mario_world).
-exclusivo_nintendo(super_mario_64).
-exclusivo_nintendo(super_mario_sunshine).
-exclusivo_nintendo(super_mario_galaxy).
-exclusivo_nintendo(super_mario_odyssey).
-exclusivo_nintendo(super_mario_bros_wonder).
-exclusivo_nintendo(super_metroid).
-exclusivo_nintendo(metroid_prime).
-exclusivo_nintendo(metroid_dread).
-exclusivo_nintendo(radiant_historia).
-exclusivo_nintendo(pandoras_tower).
-exclusivo_nintendo(doshin_the_giant).
-exclusivo_nintendo(sweet_home).
-exclusivo_nintendo(nanashi_no_game_1).
-exclusivo_nintendo(the_legend_of_zelda_links_awakening).
-exclusivo_nintendo(the_legend_of_zelda_skyward_sword).
-exclusivo_nintendo(super_mario_galaxy_2).
-exclusivo_nintendo(super_mario_3d_world).
-exclusivo_nintendo(metroid_fusion).
-
-/* PRECUELAS Y SECUELAS */
-/* es_precuela_de(precuela del juego x, juego x)*/
-es_precuela_de(gears_of_war_e_day, gears_of_war_1).
-es_precuela_de(god_of_war_3, god_of_war_2018).
-es_precuela_de(gears_of_war_judgment, gears_of_war_1).
-es_precuela_de(gears_tactics, gears_of_war_1).
-es_precuela_de(god_of_war_ascension, god_of_war_1).
-es_precuela_de(resident_evil_zero, resident_evil_1).
-es_precuela_de(halo_reach, halo_combat_evolved).
-es_precuela_de(halo_wars, halo_combat_evolved).
-es_precuela_de(metal_gear_solid_3_snake_eater, metal_gear_solid).
-es_precuela_de(batman_arkham_origins, batman_arkham_asylum).
-es_precuela_de(uncharted_golden_abyss, uncharted_drakes_fortune).
-es_precuela_de(silent_hill_origins, silent_hill_1).
-es_precuela_de(devil_may_cry_3, devil_may_cry_1).
-es_precuela_de(doom_the_dark_ages, doom_2016).
-es_precuela_de(wolfenstein_the_old_blood, wolfenstein_the_new_order).
-es_precuela_de(spear_of_destiny, wolfenstein_3d).
-es_precuela_de(gta_liberty_city_stories, gta_3).
-es_precuela_de(gta_vice_city_stories, gta_vice_city).
-es_precuela_de(the_legend_of_zelda_skyward_sword, the_legend_of_zelda_ocarina_of_time).
-es_precuela_de(five_nights_at_freddys_2, five_nights_at_freddys_1).
-es_precuela_de(little_nightmares_2, little_nightmares_1).
-es_precuela_de(castlevania_lament_of_innocence, castlevania_1).
-es_precuela_de(street_fighter_alpha_1, street_fighter_2_world_warrior).
-es_precuela_de(super_mario_world_2_yoshis_island, super_mario_world).
-es_precuela_de(assassins_creed_mirage, assassins_creed_valhalla).
-
-/* es_secuela_de(secuela del juego x, juego x)*/
-es_secuela_de(god_of_war_ragnarok, god_of_war_2018).
-es_secuela_de(horizon_forbidden_west, horizon_zero_dawn).
-es_secuela_de(marvels_spider_man_2, marvels_spider_man_miles_morales).
-es_secuela_de(the_legend_of_zelda_tears_of_the_kingdom, the_legend_of_zelda_breath_of_the_wild).
-es_secuela_de(the_legend_of_zelda_majoras_mask, the_legend_of_zelda_ocarina_of_time).
-es_secuela_de(super_mario_galaxy_2, super_mario_galaxy).
-es_secuela_de(gears_5, gears_of_war_4).
-es_secuela_de(halo_3, halo_2).
-es_secuela_de(uncharted_4_a_thiefs_end, uncharted_3_drakes_deception).
-es_secuela_de(resident_evil_village, resident_evil_7_biohazard).
-es_secuela_de(batman_arkham_knight, batman_arkham_city).
-es_secuela_de(assassins_creed_brotherhood, assassins_creed_2).
-es_secuela_de(far_cry_new_dawn, far_cry_5).
-es_secuela_de(watch_dogs_2, watch_dogs_1).
-es_secuela_de(metal_gear_solid_v_the_phantom_pain, metal_gear_solid_v_ground_zeroes).
-es_secuela_de(metroid_dread, metroid_fusion).
-es_secuela_de(doom_eternal, doom_2016).
-es_secuela_de(wolfenstein_2_new_colossus, wolfenstein_the_new_order).
-es_secuela_de(dead_space_2, dead_space_1).
-es_secuela_de(alan_wake_2, alan_wake_1).
-es_secuela_de(the_evil_within_2, the_evil_within_1).
-es_secuela_de(silent_hill_3, silent_hill_1).
-es_secuela_de(final_fantasy_7_rebirth, final_fantasy_7_remake).
-es_secuela_de(final_fantasy_10_2, final_fantasy_10).
-es_secuela_de(castlevania_symphony_of_the_night, castlevania_rondo_of_blood).
-es_secuela_de(the_last_of_us_2_remastered, the_last_of_us_1_remastered).
-
-/* Hechos sobre expansiones o DLCs 
-    cuenta_con_dlc(juego, cantidad de DLCs)*/
-cuenta_con_dlc(the_last_of_us_1, 1).
-cuenta_con_dlc(dragon_ball_z_kakarot, 8).
-cuenta_con_dlc(db_sparking_zero, 5).
-cuenta_con_dlc(elden_ring, 1).
-cuenta_con_dlc(cyberpunk_2077, 1).
-cuenta_con_dlc(the_witcher_3, 2).
-cuenta_con_dlc(bloodborne, 1).
-cuenta_con_dlc(cuphead, 1).
-cuenta_con_dlc(horizon_zero_dawn, 1).
-cuenta_con_dlc(horizon_forbidden_west, 1).
-cuenta_con_dlc(the_legend_of_zelda_breath_of_the_wild, 2).
-cuenta_con_dlc(monster_hunter_world, 1).
-cuenta_con_dlc(monster_hunter_rise, 1).
-cuenta_con_dlc(resident_evil_4_remake, 1).
-cuenta_con_dlc(resident_evil_village, 1).
-cuenta_con_dlc(doom_eternal, 2).
-cuenta_con_dlc(outer_wilds, 1).
-cuenta_con_dlc(dark_souls_3, 2).
-cuenta_con_dlc(mario_kart_8_deluxe, 1).
-cuenta_con_dlc(marvels_spider_man, 3).
-
-/* Hechos sobre relacion de juego principal y su expancion (DLC)
-    es_dlc_de(dlc, juego principal)*/
-es_dlc_de(left_behind, the_last_of_us_1).
-es_dlc_de(a_new_power_awakens_part_1, dragon_ball_z_kakarot).
-es_dlc_de(a_new_power_awakens_part_2, dragon_ball_z_kakarot).
-es_dlc_de(trunks_the_warrior_of_hope, dragon_ball_z_kakarot).
-es_dlc_de(bardock_alone_against_fate, dragon_ball_z_kakarot).
-es_dlc_de(the_23rd_world_tournament, dragon_ball_z_kakarot).
-es_dlc_de(gokus_next_journey, dragon_ball_z_kakarot).
-es_dlc_de(daima_adventure_through_the_demon_realm_part_1, dragon_ball_z_kakarot).
-es_dlc_de(daima_adventure_through_the_demon_realm_part_2, dragon_ball_z_kakarot).
-es_dlc_de(hero_of_justice_pack, db_sparking_zero).
-es_dlc_de(dragon_ball_daima_character_pack_1, db_sparking_zero).
-es_dlc_de(dragon_ball_daima_character_pack_2, db_sparking_zero).
-es_dlc_de(shallot_dlc, db_sparking_zero).
-es_dlc_de(super_limit_breaking_neo, db_sparking_zero).
-es_dlc_de(shadow_of_the_erdtree, elden_ring).
-es_dlc_de(phantom_liberty, cyberpunk_2077).
-es_dlc_de(hearts_of_stone, the_witcher_3).
-es_dlc_de(blood_and_wine, the_witcher_3).
-es_dlc_de(the_old_hunters, bloodborne).
-es_dlc_de(the_delicious_last_course, cuphead).
-es_dlc_de(the_frozen_wilds, horizon_zero_dawn).
-es_dlc_de(burning_shores, horizon_forbidden_west).
-es_dlc_de(the_master_trials, the_legend_of_zelda_breath_of_the_wild).
-es_dlc_de(the_champions_ballad, the_legend_of_zelda_breath_of_the_wild).
-es_dlc_de(iceborne, monster_hunter_world).
-es_dlc_de(sunbreak, monster_hunter_rise).
-es_dlc_de(separate_ways, resident_evil_4_remake).
-es_dlc_de(winters_expansion, resident_evil_village).
-es_dlc_de(the_ancient_gods_part_one, doom_eternal).
-es_dlc_de(the_ancient_gods_part_two, doom_eternal).
-es_dlc_de(echoes_of_the_eye, outer_wilds).
-es_dlc_de(ashes_of_ariandel, dark_souls_3).
-es_dlc_de(the_ringed_city, dark_souls_3).
-es_dlc_de(booster_course_pass, mario_kart_8_deluxe).
-es_dlc_de(the_heist, marvels_spider_man).
-es_dlc_de(turf_wars, marvels_spider_man).
-es_dlc_de(silver_lining, marvels_spider_man).
-
-
-
-/* RELACION DE PERSONAJES Y VIDEOJUEGOS EN LOS QUE SALEN */
-/* Hechos sobre apariciones de personajes en juegos 
-    aparece_en(personaje, juego en el que aparece)*/
-aparece_en(vegeta, db_sparking_zero).
-aparece_en(son_goku, db_sparking_zero).
-aparece_en(krilin, db_sparking_zero).
-aparece_en(freezer, db_sparking_zero).
-aparece_en(maestro_roshi, db_sparking_zero).
-aparece_en(whis, db_sparking_zero).
-aparece_en(bills, db_sparking_zero).
-aparece_en(gohan, db_sparking_zero).
-aparece_en(bowser, super_mario_galaxy).
-aparece_en(bowser_jr, super_mario_galaxy).
-aparece_en(mario, super_mario_galaxy).
-aparece_en(batman, batman_arkham_knight).
-aparece_en(batman, batman_arkham_asylum).
-aparece_en(nightwing, batman_arkham_knight).
-aparece_en(robin, batman_arkham_knight).
-aparece_en(espantapajaros, batman_arkham_knight).
-aparece_en(el_pinguino, batman_arkham_knight).
-aparece_en(jason_tod, batman_arkham_knight).
-aparece_en(dos_caras, batman_arkham_knight).
-aparece_en(rasalgul, batman_arkham_knight).
-aparece_en(joker, batman_arkham_asylum).
-aparece_en(bane, batman_arkham_city).
-aparece_en(atreus, god_of_war_ragnarok).
-aparece_en(caliope, god_of_war_chains_of_olympus).
-aparece_en(kratos_espartano, god_of_war_ragnarok).
-aparece_en(kratos_espartano, god_of_war_chains_of_olympus).
-aparece_en(freya, god_of_war_ragnarok).
-aparece_en(mimir, god_of_war_ragnarok).
-aparece_en(thor, god_of_war_ragnarok).
-aparece_en(jormungandr, god_of_war_ragnarok).
-aparece_en(faye, god_of_war_ragnarok).
-aparece_en(heimdall, god_of_war_ragnarok).
-aparece_en(elie, the_last_of_us_2_remastered).
-aparece_en(dina, the_last_of_us_2_remastered).
-aparece_en(jesse, the_last_of_us_2_remastered).
-aparece_en(joel, the_last_of_us_2_remastered).
-aparece_en(tommy, the_last_of_us_2_remastered).
-aparece_en(abby, the_last_of_us_2_remastered).
-aparece_en(lev, the_last_of_us_2_remastered).
-aparece_en(logan, marvels_wolverine).
-aparece_en(jean, marvels_wolverine).
-aparece_en(mystique, marvels_wolverine).
-aparece_en(sabretooth, marvels_wolverine).
-aparece_en(essex, marvels_wolverine).
-aparece_en(omega_red, marvels_wolverine).
-aparece_en(deathstrike, marvels_wolverine).
-aparece_en(la_mano, marvels_wolverine).
-aparece_en(peter_parker, marvels_spider_man_2).
-aparece_en(miles_morales, marvels_spider_man_2).
-aparece_en(black_cat, marvels_spider_man_2).
-aparece_en(venom, marvels_spider_man_2).
-aparece_en(kraven, marvels_spider_man_2).
-aparece_en(scorpion, marvels_spider_man_2).
-aparece_en(sand_man, marvels_spider_man_2).
-aparece_en(norman_osborn, marvels_spider_man_2).
-aparece_en(harry_osborn, marvels_spider_man_2).
-aparece_en(mj, marvels_spider_man_2).
-
-/* Hechos sobre rivales
-    es_rival_de(rival, personaje)*/
-es_rival_de(vegeta, son_goku).
-es_rival_de(baldur, thor).
-es_rival_de(thor, jormungandr).
-es_rival_de(faye, thor).
-es_rival_de(elie, abby).
-es_rival_de(kratos, thor).
-es_rival_de(logan, sabretooth).
-
-/* Hechos sobre amistades y aliados 
-    es_amigo_de(amigo, personje)*/
-es_amigo_de(krilin, son_goku).
-es_amigo_de(freya, kratos_espartano).
-es_amigo_de(mimir, kratos_espartano).
-es_amigo_de(maestro_roshi, son_goku).
-es_amigo_de(maestro_roshi, krilin).
-es_amigo_de(mimir, atreus).
-es_amigo_de(freya, atreus).
-es_amigo_de(jesse, elie).
-es_amigo_de(dina, elie).
-es_amigo_de(lev, abby).
-es_amigo_de(jean, logan).
-es_amigo_de(mystique, logan).
-es_amigo_de(peter_parker, miles_morales).
-es_amigo_de(black_cat, peter_parker).
-es_amigo_de(harry_osborn, peter_parker).
-es_amigo_de(mj, harry_osborn).
-
-/* Hechos sobre maestros 
-    es_maestro_de(maestro, alumno)*/
-es_maestro_de(batman, robin).
-es_maestro_de(batman, nightwing).
-es_maestro_de(kratos_espartano, atreus).
-es_maestro_de(maestro_roshi, son_goku).
-es_maestro_de(maestro_roshi, krilin).
-es_maestro_de(whis, son_goku).
-es_maestro_de(whis, bills).
-es_maestro_de(bills, vegeta).
-es_maestro_de(peter_parker, miles_morales).
-
-/* relacion de paternidad o maternidad 
-    es_hijo_de(hijo, padre o madre)*/
-es_hijo_de(gohan, son_goku).
-es_hijo_de(atreus, kratos_espartano).
-es_hijo_de(caliope, kratos_espartano).
-es_hijo_de(baldur, odin).
-es_hijo_de(baldur, freya).
-es_hijo_de(thor, odin).
-es_hijo_de(atreus, faye).
-es_hijo_de(bowser_jr, bowser).
-
-/* relacion de hermandad 
-    es_hermano_de(hermano1, hermano2)*/
-es_hermano_de(joel, tommy).
-es_hermano_de(atreus, caliope).
-
-/* Hechos sobre enemigos
-    es_enemigo_de(enemigo, personaje)*/
-es_enemigo_de(bowser, mario).
-es_enemigo_de(espantapajaros, batman).
-es_enemigo_de(joker, batman).
-es_enemigo_de(el_pinguino, batman).
-es_enemigo_de(rasalgul, batman).
-es_enemigo_de(dos_caras, batman).
-es_enemigo_de(jason_tod, batman).
-es_enemigo_de(bane, batman).
-es_enemigo_de(odin, kratos_espartano).
-es_enemigo_de(baldur, kratos_espartano).
-es_enemigo_de(freezer, son_goku).
-es_enemigo_de(kratos_espartano, odin).
-es_enemigo_de(heimdall, atreus).
-es_enemigo_de(heimdall, kratos_espartano).
-es_enemigo_de(essex, logan).
-es_enemigo_de(essex, jean).
-es_enemigo_de(sabretooth, logan).
-es_enemigo_de(essex, mystique).
-es_enemigo_de(la_mano, logan).
-es_enemigo_de(la_mano, jean).
-es_enemigo_de(venom, peter_parker).
-es_enemigo_de(sand_man, peter_parker).
-es_enemigo_de(kraven, peter_parker).
-es_enemigo_de(scorpion, peter_parker).
-es_enemigo_de(venom, miles_morales).
-es_enemigo_de(sand_man, miles_morales).
-es_enemigo_de(kraven, miles_morales).
-es_enemigo_de(scorpion, miles_morales).
-
-/* Hechos sobre tipo de personaje 
-    se_considera(pesonaje, caracteristica)*/
-se_considera(bowser, villano).
-se_considera(joker, villano).
-se_considera(batman, heroe).
-se_considera(mario, heroe).
-se_considera(espantapajaros, villano).
-se_considera(kratos_espartano, villano_neutral).
-se_considera(odin, villano).
-se_considera(son_goku, heroe).
-se_considera(krilin, heroe).
-se_considera(baldur, villano).
-se_considera(nightwing, heroe).
-se_considera(robin, heroe).
-se_considera(freezer, villano).
-se_considera(jormungandr, neutral).
-se_considera(freya, heroe).
-se_considera(atreus, heroe).
-se_considera(thor, villano_neutral).
-se_considera(faye, heroe).
-se_considera(heimdall, villano).
-se_considera(essex, villano).
-se_considera(logan, heroe).
-se_considera(jean, heroe).
-se_considera(mystique, neutral).
-se_considera(sabretooth, villano_neutral).
-se_considera(deathstrike, villano).
-se_considera(bane, villano_neutral).
-se_considera(rasalgul, villano_neutral).
-se_considera(black_cat, villano_neutral).
-
-
-/* SERVICIOS DE SUSCRIPCION */
-/* Hechos (suscripciones de Xbox)
-    es_suscripcion_xbox_cuesta(nombre suscripcion, nivel, precio anual) */
-es_suscripcion_xbox_cuesta(xbox_game_pass_essential, basica, 2028).
-es_suscripcion_xbox_cuesta(pc_game_pass, solo_pc, 2508).
-es_suscripcion_xbox_cuesta(xbox_game_pass_premium, intermedia, 2628).
-es_suscripcion_xbox_cuesta(xbox_game_pass_ultimate, completa, 4068).
-
-/* Hechos (suscripciones de PlayStation)
-    es_suscripcion_playstation_cuesta(nombre suscripcion, nivel, precio anual) */
-es_suscripcion_playstation_cuesta(playstation_plus_essential, basica, 1120).
-es_suscripcion_playstation_cuesta(playstation_plus_extra, intermedia, 1861).
-es_suscripcion_playstation_cuesta(playstation_plus_deluxe, completa, 3348).
-
-/* Hechos (suscripciones de Nintendo)
-    es_suscripcion_nintendo_cuesta(nombre suscripcion, nivel, precio anual) */
-es_suscripcion_nintendo_cuesta(nintendo_switch_online_basico, basica, 409).
-es_suscripcion_nintendo_cuesta(nintendo_switch_online_paquete_expansion, completa, 1029).
-
-
-/* VIDEOJUEGOS INC */
-/* Sucursales */
-tiene_sucursales_en(videojuegos_inc, saltillo).
-
-ubicada_en(videojuegos_inc, centro_saltillo).
-ubicada_en(videojuegos_inc, sendero_sur).
-ubicada_en(videojuegos_inc, mirasierra).
-
-/* tiene_horario_de (sucursal, hora apertura, hora cerrar)*/
-tiene_horario_de(videojuegos_inc_centro, 9, 20).
-tiene_horario_de(videojuegos_inc_sendero_sur, 10, 21).
-tiene_horario_de(videojuegos_inc_mirasierra, 10, 21).
-/*Los domingos*/
-tiene_horario_de(videojuegos_inc_centro, 9, 18).
-
-esta_abierto_los_dias(videojuegos_inc_centro, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
-esta_abierto_los_dias(videojuegos_inc_sendero_sur, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
-esta_abierto_los_dias(videojuegos_inc_mirasierra, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
-
-
-/* HECHOS SOBRE INVENTARIO */
-/* Consolas xbox */
-vende_consolas_xbox(videojuegos_inc, xbox_360).
-vende_consolas_xbox(videojuegos_inc, xbox_one_s).
-vende_consolas_xbox(videojuegos_inc, xbox_series_s).
-vende_consolas_xbox(videojuegos_inc, xbox_series_x).
-
-/* Consolas playStation */
-vende_consolas_playstation(videojuegos_inc, playstation_1).
-vende_consolas_playstation(videojuegos_inc, playstation_2).
-vende_consolas_playstation(videojuegos_inc, playstation_3).
-vende_consolas_playstation(videojuegos_inc, playstation_4).
-vende_consolas_playstation(videojuegos_inc, playstation_5).
-
-/* Consolas nintendo */
-vende_consolas_nintendo(videojuegos_inc, nintendo_switch).
-vende_consolas_nintendo(videojuegos_inc, nintendo_switch_2).
-
-/* Controles xbox */
-vende_control_xbox(videojuegos_inc, xbox_360_wireless_controller).
-vende_control_xbox(videojuegos_inc, xbox_one_s_wireless_controller).
-vende_control_xbox(videojuegos_inc, xbox_wireless_controller).
-
-/* Controles playstation */
-vende_control_playstation(videojuegos_inc, playstation_controller_y_dualshock).
-vende_control_playstation(videojuegos_inc, dualshock_2).
-vende_control_playstation(videojuegos_inc, sixaxis_y_dualshock_3).
-vende_control_playstation(videojuegos_inc, dualshock_4).
-vende_control_playstation(videojuegos_inc, dualsense).
-
-/* Controles nintendo */
-vende_control_nintendo(videojuegos_inc, joy_con).
-vende_control_nintendo(videojuegos_inc, joy_con_2).
-
-
-/* Juegos fisicos que vende videojuegos inc 
-    vendido_en_videojuegosinc(nombre, juego, consola en la que se puede correr el juego, precio)*/
-vendido_en_videojuegosinc(marvels_wolverine, playstation_5, 1239).
-vendido_en_videojuegosinc(marvels_spider_man_2, playstation_5, 1199).
-vendido_en_videojuegosinc(marvels_spider_man_2, playstation_4, 1189).
-vendido_en_videojuegosinc(marvels_spider_man_miles_morales, playstation_5, 1099).
-vendido_en_videojuegosinc(marvels_spider_man, playstation_5, 799).
-vendido_en_videojuegosinc(marvels_spider_man, playstation_4, 699).
-vendido_en_videojuegosinc(db_sparking_zero, playstation_5, 1287).
-vendido_en_videojuegosinc(gears_5, xbox_series_x, 685).
-vendido_en_videojuegosinc(gears_of_war_1, xbox_series_x, 235).
-vendido_en_videojuegosinc(gears_of_war_2, xbox_series_x, 276).
-vendido_en_videojuegosinc(gears_of_war_3, xbox_series_x, 287).
-vendido_en_videojuegosinc(gears_of_war_4, xbox_series_x, 398).
-vendido_en_videojuegosinc(gears_of_war_judgment, xbox_one_s, 209).
-vendido_en_videojuegosinc(gears_of_war_e_day, xbox_series_x, 1499).
-vendido_en_videojuegosinc(batman_arkham_asylum, xbox_series_x, 239).
-vendido_en_videojuegosinc(batman_arkham_asylum, playstation_4, 287).
-vendido_en_videojuegosinc(batman_arkham_city, playstation_4, 509).
-vendido_en_videojuegosinc(batman_arkham_knight, playstation_4, 799).
-vendido_en_videojuegosinc(super_mario_galaxy, nintendo_switch_2, 1009).
-vendido_en_videojuegosinc(super_mario_galaxy_2, nintendo_switch_2, 1200).
-vendido_en_videojuegosinc(super_mario_kart, nintendo_switch_2, 1209).
-vendido_en_videojuegosinc(the_last_of_us_1_remake, playstation_5, 1299).
-vendido_en_videojuegosinc(the_last_of_us_2_remastered, playstation_5, 1399).
-vendido_en_videojuegosinc(the_last_of_us_1_remastered, playstation_5, 899).
-vendido_en_videojuegosinc(mortal_kombat_ii, playstation_4, 1121).
-vendido_en_videojuegosinc(elden_ring, playstation_5).
-
-/* Stock en sucursales */
-tiene_en_stock(videojuegos_inc_centro, playstation_4).
-tiene_en_stock(videojuegos_inc_centro, playstation_5).
-tiene_en_stock(videojuegos_inc_centro, xbox_series_x).
-tiene_en_stock(videojuegos_inc_centro, nintendo_switch).
-tiene_en_stock(videojuegos_inc_centro, nintendo_switch_2).
-tiene_en_stock(videojuegos_inc_centro, dualsense).
-tiene_en_stock(videojuegos_inc_centro, dualshock_4).
-tiene_en_stock(videojuegos_inc_centro, xbox_wireless_controller).
-tiene_en_stock(videojuegos_inc_centro, joy_con).
-tiene_en_stock(videojuegos_inc_centro, joy_con_2).
-
-tiene_en_stock(videojuegos_inc_mirasierra, playstation_5).
-tiene_en_stock(videojuegos_inc_mirasierra, xbox_series_s).
-tiene_en_stock(videojuegos_inc_mirasierra, xbox_series_x).
-tiene_en_stock(videojuegos_inc_mirasierra, nintendo_switch_2).
-tiene_en_stock(videojuegos_inc_mirasierra, dualsense).
-tiene_en_stock(videojuegos_inc_mirasierra, xbox_wireless_controller).
-tiene_en_stock(videojuegos_inc_mirasierra, joy_con_2).
-
-tiene_en_stock(videojuegos_inc_sendero_sur, playstation_1).
-tiene_en_stock(videojuegos_inc_sendero_sur, playstation_2).
-tiene_en_stock(videojuegos_inc_sendero_sur, playstation_3).
-tiene_en_stock(videojuegos_inc_sendero_sur, xbox_360).
-tiene_en_stock(videojuegos_inc_sendero_sur, xbox_one_s).
-tiene_en_stock(videojuegos_inc_sendero_sur, playstation_controller_y_dualshock).
-tiene_en_stock(videojuegos_inc_sendero_sur, dualshock_2).
-tiene_en_stock(videojuegos_inc_sendero_sur, sixaxis_y_dualshock_3).
-tiene_en_stock(videojuegos_inc_sendero_sur, xbox_360_wireless_controller).
-tiene_en_stock(videojuegos_inc_sendero_sur, xbox_one_s_wireless_controller).
-
-
-/* PRECIOS DE CONSOLAS, CONTROLES, ETC EN STOCK DE LAS SUCURSALES */
-/*  Hechos (precios de consolas en la sucursal centro en stock y si es nueva o seminueva)
-    precio_consola_centro(nombre consola, estado nueva-seminueva-etc, precio)*/
-precio_consola_centro(playstation_4, consola_nueva, 8999).
-precio_consola_centro(playstation_4, consola_seminueva, 6999).
-precio_consola_centro(playstation_5, consola_nueva, 11999).
-precio_consola_centro(playstation_5, consola_seminueva, 9999).
-precio_consola_centro(xbox_series_x, consola_nueva, 12499).
-precio_consola_centro(xbox_series_x, consola_seminueva, 10299).
-precio_consola_centro(nintendo_switch, consola_nueva, 6499).
-precio_consola_centro(nintendo_switch, consola_seminueva, 4999).
-precio_consola_centro(nintendo_switch_2, consola_nueva, 13499).
-precio_consola_centro(nintendo_switch_2, consola_seminueva, 11499).
-
-/*  Hechos (precios de consolas en la sucursal mirasierra en stock)
-    precio_consola_mirasierra(nombre consola, estado, precio)*/
-precio_consola_mirasierra(playstation_5, consola_nueva, 12199).
-precio_consola_mirasierra(playstation_5, consola_seminueva, 10199).
-precio_consola_mirasierra(xbox_series_s, consola_nueva, 6799).
-precio_consola_mirasierra(xbox_series_s, consola_seminueva, 5299).
-precio_consola_mirasierra(xbox_series_x, consola_nueva, 12699).
-precio_consola_mirasierra(xbox_series_x, consola_seminueva, 10499).
-precio_consola_mirasierra(nintendo_switch_2, consola_nueva, 13699).
-precio_consola_mirasierra(nintendo_switch_2, consola_seminueva, 11699).
-
-/*  Hechos (precios de consolas en la sucursal sendero sur en stock)
-    precio_consola_sendero(nombre consola, estado, precio)*/
-precio_consola_sendero(playstation_1, consola_seminueva, 1899).
-precio_consola_sendero(playstation_1, consola_reacondicionada, 2399).
-precio_consola_sendero(playstation_2, consola_seminueva, 2199).
-precio_consola_sendero(playstation_2, consola_reacondicionada, 2699).
-precio_consola_sendero(playstation_3, consola_seminueva, 2899).
-precio_consola_sendero(playstation_3, consola_reacondicionada, 3499).
-precio_consola_sendero(xbox_360, consola_seminueva, 2499).
-precio_consola_sendero(xbox_360, consola_reacondicionada, 2999).
-precio_consola_sendero(xbox_one_s, consola_seminueva, 4299).
-precio_consola_sendero(xbox_one_s, consola_reacondicionada, 4899).
-
-/*  Hechos (precios de controles en la sucursal centro en stock)
-    precio_control_centro(nombre control, estado, precio)*/
-precio_control_centro(dualsense, control_nuevo, 1599).
-precio_control_centro(dualsense, control_seminuevo, 1149).
-precio_control_centro(dualshock_4, control_nuevo, 1299).
-precio_control_centro(dualshock_4, control_seminuevo, 849).
-precio_control_centro(xbox_wireless_controller, control_nuevo, 1499).
-precio_control_centro(xbox_wireless_controller, control_seminuevo, 1049).
-precio_control_centro(joy_con, control_nuevo, 1799).
-precio_control_centro(joy_con, control_seminuevo, 1249).
-precio_control_centro(joy_con_2, control_nuevo, 2199).
-precio_control_centro(joy_con_2, control_seminuevo, 1699).
-
-/*  Hechos (precios de controles en la sucursal mirasierra en stock)
-    precio_control_mirasierra(nombre control, estado, precio)*/
-precio_control_mirasierra(dualsense, control_nuevo, 1649).
-precio_control_mirasierra(dualsense, control_seminuevo, 1199).
-precio_control_mirasierra(xbox_wireless_controller, control_nuevo, 1549).
-precio_control_mirasierra(xbox_wireless_controller, control_seminuevo, 1099).
-precio_control_mirasierra(joy_con_2, control_nuevo, 2249).
-precio_control_mirasierra(joy_con_2, control_seminuevo, 1749).
-
-/*  Hechos (precios de controles en la sucursal sendero sur en stock)
-    precio_control_sendero(nombre control, estado, precio)*/
-precio_control_sendero(playstation_controller_y_dualshock, control_seminuevo, 449).
-precio_control_sendero(playstation_controller_y_dualshock, control_reacondicionado, 599).
-precio_control_sendero(dualshock_2, control_seminuevo, 499).
-precio_control_sendero(dualshock_2, control_reacondicionado, 649).
-precio_control_sendero(sixaxis_y_dualshock_3, control_seminuevo, 599).
-precio_control_sendero(sixaxis_y_dualshock_3, control_reacondicionado, 749).
-precio_control_sendero(xbox_360_wireless_controller, control_seminuevo, 549).
-precio_control_sendero(xbox_360_wireless_controller, control_reacondicionado, 699).
-precio_control_sendero(xbox_one_s_wireless_controller, control_seminuevo, 799).
-precio_control_sendero(xbox_one_s_wireless_controller, control_reacondicionado, 949).
-
-/* ESPECIFICACION DE CONSOLAS */
-/* (almacenamiento de consolas en gb)
-    tiene_almacenamiento_de(nombre consola, capacidad en gb)*/
-tiene_almacenamiento_de(playstation_4, 500).
-tiene_almacenamiento_de(playstation_5, 825).
-tiene_almacenamiento_de(playstation_5_pro, 2048).
-tiene_almacenamiento_de(xbox_one, 500).
-tiene_almacenamiento_de(xbox_one_s, 1024).
-tiene_almacenamiento_de(xbox_one_x, 1024).
-tiene_almacenamiento_de(xbox_series_s, 512).
-tiene_almacenamiento_de(xbox_series_x, 1024).
-tiene_almacenamiento_de(rog_xbox_ally, 512).
-tiene_almacenamiento_de(wii_u, 32).
-tiene_almacenamiento_de(nintendo_switch, 32).
-tiene_almacenamiento_de(nintendo_switch_2, 256).
-tiene_almacenamiento_de(steam_deck, 512).
-tiene_almacenamiento_de(asus_rog_ally, 512).
-tiene_almacenamiento_de(lenovo_legion_go, 1024).
-
-
-/* EN DONDE SE PUEDE JUGAR */
-se_puede_jugar_en(god_of_war_1, playstation_2).
-se_puede_jugar_en(god_of_war_1, playstation_3).
-se_puede_jugar_en(god_of_war_2, playstation_2).
-se_puede_jugar_en(god_of_war_2, playstation_3).
-se_puede_jugar_en(god_of_war_chains_of_olympus, playstation_portable_psp).
-se_puede_jugar_en(god_of_war_chains_of_olympus, playstation_3).
-se_puede_jugar_en(god_of_war_3, playstation_3).
-se_puede_jugar_en(god_of_war_3, playstation_4).
-se_puede_jugar_en(god_of_war_3, playstation_5).
-se_puede_jugar_en(god_of_war_2018, playstation_4).
-se_puede_jugar_en(god_of_war_2018, playstation_5).
-se_puede_jugar_en(god_of_war_ragnarok, playstation_4).
-se_puede_jugar_en(god_of_war_ragnarok, playstation_5).
-se_puede_jugar_en(gears_of_war_1, xbox_360).
-se_puede_jugar_en(gears_of_war_1, xbox_one).
-se_puede_jugar_en(gears_of_war_1, xbox_series_s).
-se_puede_jugar_en(gears_of_war_1, xbox_series_x).
-se_puede_jugar_en(gears_of_war_4, xbox_one).
-se_puede_jugar_en(gears_5, xbox_one).
-se_puede_jugar_en(gears_5, xbox_series_s).
-se_puede_jugar_en(gears_5, xbox_series_x).
-se_puede_jugar_en(gears_of_war_e_day, xbox_series_s).
-se_puede_jugar_en(gears_of_war_e_day, xbox_series_x).
-se_puede_jugar_en(gears_of_war_2, xbox_series_x).
-se_puede_jugar_en(gears_of_war_2, xbox_series_s).
-se_puede_jugar_en(the_last_of_us_1, playstation_3).
-se_puede_jugar_en(the_last_of_us_1_remastered, playstation_4).
-se_puede_jugar_en(the_last_of_us_1_remake, playstation_5).
-se_puede_jugar_en(the_last_of_us_2, playstation_4).
-se_puede_jugar_en(the_last_of_us_2_remastered, playstation_5).
-
-
 /* PELEAS */
 /* Hechos (saga street fighter con su fecha de lanzamiento, peleadores y jefe o novedad)
     saga_street_fighter(nombre juego, fecha lanzamiento, cantidad peleadores, jefe o novedad)*/
@@ -2245,6 +1571,450 @@ saga_devil_may_cry(dmc_devil_may_cry_2013, enero_15_2013, limbo_y_mundus_moderno
 saga_devil_may_cry(devil_may_cry_5, marzo_8_2019, urizen_y_v_jugable, 1227).
 saga_devil_may_cry(devil_may_cry_peak_of_combat, enero_10_2024, combate_movil_cooperativo, 237).
 
+/* SAGAS CORTAS (TRILOGIAS) */
+/* Hechos (saga dark souls con fecha de lanzamiento, jefe o reino y precio)
+    saga_dark_souls(nombre juego, fecha lanzamiento, jefe o reino, precio)*/
+saga_dark_souls(dark_souls_1, septiembre_22_2011, gwyn_senor_ceniza, 954).
+saga_dark_souls(dark_souls_2, marzo_11_2014, nashandra_drangleic, 1044).
+saga_dark_souls(dark_souls_3, abril_13_2016, alma_de_cenizas, 1134).
+
+/* Hechos (saga metro con fecha de lanzamiento, amenaza o zona y precio)
+    saga_metro(nombre juego, fecha lanzamiento, amenaza o zona, precio)*/
+saga_metro(metro_2033, marzo_17_2010, los_oscuros_moscu, 916).
+saga_metro(metro_last_light, mayo_14_2013, bunker_d6_korbut, 1026).
+saga_metro(metro_exodus, febrero_15_2019, tren_aurora_rusia, 1226).
+
+/* Hechos (saga crysis con fecha de lanzamiento, enemigo o escenario y precio)
+    saga_crysis(nombre juego, fecha lanzamiento, enemigo o escenario, precio)*/
+saga_crysis(crysis_1, noviembre_12_2007, islas_lingshan_ceph, 859).
+saga_crysis(crysis_2, marzo_23_2011, nueva_york_manhattan_ceph, 956).
+saga_crysis(crysis_3, febrero_19_2013, domo_libertad_alfa_ceph, 1034).
+
+/* Hechos (saga mafia con fecha de lanzamiento, ciudad o villano y precio)
+    saga_mafia(nombre juego, fecha lanzamiento, ciudad o villano, precio)*/
+saga_mafia(mafia_1, agosto_28_2002, lost_heaven_salieri, 690).
+saga_mafia(mafia_2, agosto_24_2010, empire_bay_falcone, 934).
+saga_mafia(mafia_3, octubre_8_2016, new_bordeaux_marcano, 1144).
+
+/* Hechos (saga sly cooper con fecha de lanzamiento y villano principal)
+    saga_sly_cooper(nombre juego, fecha lanzamiento, villano)*/
+saga_sly_cooper(sly_cooper_1, septiembre_23_2002, clockwerk_buho).
+saga_sly_cooper(sly_2_band_of_thieves, septiembre_15_2004, banda_klaww).
+saga_sly_cooper(sly_3_honor_among_thieves, septiembre_26_2005, doctor_m_isla).
+
+/* Hechos (saga jak and daxter con fecha de lanzamiento y villano principal)
+    saga_jak_and_daxter(nombre juego, fecha lanzamiento, villano)*/
+saga_jak_and_daxter(jak_and_daxter_1, diciembre_3_2001, gol_y_maia).
+saga_jak_and_daxter(jak_2_renegade, octubre_14_2003, baron_praxis_kor).
+saga_jak_and_daxter(jak_3, noviembre_10_2004, conde_veger_errol).
+
+/* Hechos (saga banjo kazooie con fecha de lanzamiento y novedad o jefe)
+    saga_banjo_kazooie(nombre juego, fecha lanzamiento, novedad o jefe)*/
+saga_banjo_kazooie(banjo_kazooie_1, junio_30_1998, guarida_de_gruntilda).
+saga_banjo_kazooie(banjo_tooie, noviembre_20_2000, isla_de_las_brujas).
+saga_banjo_kazooie(banjo_nuts_and_bolts, noviembre_11_2008, taller_de_vehiculos_l_o_g).
+
+/* Hechos (saga golden sun con fecha de lanzamiento y objetivo o villano)
+    saga_golden_sun(nombre juego, fecha lanzamiento, objetivo o villano)*/
+saga_golden_sun(golden_sun_1, agosto_2_2001, saturos_y_menardi).
+saga_golden_sun(golden_sun_lost_age, junio_28_2002, cuatro_faros_elementales).
+saga_golden_sun(golden_sun_dark_dawn, octubre_28_2010, eclipse_grave_blados).
+
+/* Hechos (saga luigis mansion con fecha de lanzamiento, ubicacion y precio)
+    saga_luigis_mansion(nombre juego, fecha lanzamiento, ubicacion, precio)*/
+saga_luigis_mansion(luigis_mansion_1, septiembre_14_2001, mansion_rey_boo, 665).
+saga_luigis_mansion(luigis_mansion_dark_moon, marzo_20_2013, valle_sombrio_luna, 884).
+saga_luigis_mansion(luigis_mansion_3, octubre_31_2019, hotel_el_descanso_final, 1234).
+
+/* Hechos (saga darksiders con fecha de lanzamiento, jinete protagonista y precio)
+    saga_darksiders(nombre juego, fecha lanzamiento, jinete, precio)*/
+saga_darksiders(darksiders_1, enero_5_2010, guerra_el_destructor, 924).
+saga_darksiders(darksiders_2, agosto_14_2012, muerte_el_segador, 996).
+saga_darksiders(darksiders_3, noviembre_27_2018, furia_siete_pecados, 1196).
+
+/* Hechos (saga infamous con fecha de lanzamiento, protagonista o poder y precio)
+    saga_infamous(nombre juego, fecha lanzamiento, protagonista o poder, precio)*/
+saga_infamous(infamous_1, mayo_26_2009, cole_macgrath_rayos, 896).
+saga_infamous(infamous_2, junio_7_2011, new_marais_la_bestia, 967).
+saga_infamous(infamous_second_son, marzo_21_2014, delsin_rowe_humo_neon, 1064).
+
+/* Hechos (saga killzone con fecha de lanzamiento, conflicto o villano y precio)
+    saga_killzone(nombre juego, fecha lanzamiento, conflicto o villano, precio)*/
+saga_killzone(killzone_1, noviembre_2_2004, general_lente_vekta, 759).
+saga_killzone(killzone_2, febrero_27_2009, coronel_radec_helghan, 902).
+saga_killzone(killzone_3, febrero_22_2011, jorhan_stahl_helghast, 959).
+
+/* Hechos (saga resistance con fecha de lanzamiento y escenario principal)
+    saga_resistance(nombre juego, fecha lanzamiento, escenario)*/
+saga_resistance(resistance_fall_of_man, noviembre_17_2006, reino_unido_quimeras).
+saga_resistance(resistance_2, noviembre_5_2008, estados_unidos_daedalus).
+saga_resistance(resistance_3, septiembre_6_2011, viaje_a_nueva_york_torre).
+
+/* Hechos (saga littlebigplanet con fecha de lanzamiento y novedad principal)
+    saga_littlebigplanet(nombre juego, fecha lanzamiento, novedad)*/
+saga_littlebigplanet(littlebigplanet_1, octubre_27_2008, creacion_niveles_sackboy).
+saga_littlebigplanet(littlebigplanet_2, enero_18_2011, creacion_minijuegos_negativitron).
+saga_littlebigplanet(littlebigplanet_3, noviembre_18_2014, odd_sock_swoop_toggle).
+
+/* Hechos (saga motorstorm con fecha de lanzamiento y escenario extremo)
+    saga_motorstorm(nombre juego, fecha lanzamiento, escenario)*/
+saga_motorstorm(motorstorm_1, diciembre_14_2006, monument_valley_lodo).
+saga_motorstorm(motorstorm_pacific_rift, octubre_29_2008, isla_volcanica_pacifico).
+saga_motorstorm(motorstorm_apocalypse, marzo_16_2011, ciudad_en_terremoto).
+
+/* Hechos (saga fear con fecha de lanzamiento y amenaza paranormal)
+    saga_fear(nombre juego, fecha lanzamiento, amenaza)*/
+saga_fear(fear_1, octubre_17_2005, paxton_fettel_y_alma).
+saga_fear(fear_2_project_origin, febrero_10_2009, armacham_proyecto_origen).
+saga_fear(fear_3, junio_21_2011, point_man_y_fettel_coop).
+
+/* Hechos (saga dead island con fecha de lanzamiento, lugar y precio)
+    saga_dead_island(nombre juego, fecha lanzamiento, lugar, precio)*/
+saga_dead_island(dead_island_1, septiembre_7_2011, isla_turistica_banoi, 976).
+saga_dead_island(dead_island_riptide, abril_23_2013, isla_inundada_palanai, 1014).
+saga_dead_island(dead_island_2, abril_21_2023, los_angeles_hell_a, 1334).
+
+/* Hechos (saga dying light con fecha de lanzamiento, ciudad y precio)
+    saga_dying_light(nombre juego, fecha lanzamiento, ciudad, precio)*/
+saga_dying_light(dying_light_1, enero_27_2015, ciudad_de_harran, 1084).
+saga_dying_light(dying_light_2_stay_human, febrero_4_2022, ciudad_villedor, 1314).
+saga_dying_light(dying_light_the_beast, agosto_22_2025, castor_woods_kyle_crane, 1384).
+
+/* Hechos (saga dead rising con fecha de lanzamiento, lugar y precio)
+    saga_dead_rising(nombre juego, fecha lanzamiento, lugar, precio)*/
+saga_dead_rising(dead_rising_1, agosto_8_2006, centro_comercial_willamette, 820).
+saga_dead_rising(dead_rising_2, septiembre_24_2010, casinos_fortune_city, 945).
+saga_dead_rising(dead_rising_3, noviembre_23_2013, ciudad_los_perdidos, 1074).
+
+/* Hechos (saga lost planet con fecha de lanzamiento y planeta o enemigo)
+    saga_lost_planet(nombre juego, fecha lanzamiento, enemigo)*/
+saga_lost_planet(lost_planet_1, diciembre_22_2006, akrids_planeta_helado).
+saga_lost_planet(lost_planet_2, mayo_11_2010, selvas_y_akrids_gigantes).
+saga_lost_planet(lost_planet_3, agosto_27_2013, jim_peyton_rig_minero).
+
+/* Hechos (saga just cause con fecha de lanzamiento, pais ficticio y precio)
+    saga_just_cause(nombre juego, fecha lanzamiento, pais ficticio, precio)*/
+saga_just_cause(just_cause_1, septiembre_22_2006, isla_san_esperito, 823).
+saga_just_cause(just_cause_2, marzo_23_2010, archipielago_panau, 947).
+saga_just_cause(just_cause_3, diciembre_2_2015, republica_de_medici, 1104).
+
+/* Hechos (saga saints row con fecha de lanzamiento, ciudad o banda y precio)
+    saga_saints_row(nombre juego, fecha lanzamiento, ciudad o banda, precio)*/
+saga_saints_row(saints_row_1, agosto_29_2006, stilwater_tercera_calle, 833).
+saga_saints_row(saints_row_2, octubre_14_2008, corporacion_ultor, 880).
+saga_saints_row(saints_row_the_third, noviembre_16_2011, steelport_sindicato, 987).
+
+/* Hechos (saga army of two con fecha de lanzamiento y escenario cooperativo)
+    saga_army_of_two(nombre juego, fecha lanzamiento, escenario)*/
+saga_army_of_two(army_of_two_1, marzo_4_2008, salem_y_rios_ssc).
+saga_army_of_two(army_of_two_40th_day, enero_12_2010, asedio_en_shanghai).
+saga_army_of_two(army_of_two_devils_cartel, marzo_26_2013, alpha_y_bravo_mexico).
+
+/* Hechos (saga syphon filter con fecha de lanzamiento y trama principal)
+    saga_syphon_filter(nombre juego, fecha lanzamiento, trama)*/
+saga_syphon_filter(syphon_filter_1, febrero_17_1999, erich_rhoemer_virus).
+saga_syphon_filter(syphon_filter_2, marzo_14_2000, dillon_morgan_agencia).
+saga_syphon_filter(syphon_filter_3, noviembre_6_2001, juicio_al_senado_gabe).
+
+/* Hechos (saga timesplitters con fecha de lanzamiento y concepto temporal)
+    saga_timesplitters(nombre juego, fecha lanzamiento, concepto)*/
+saga_timesplitters(timesplitters_1, octubre_28_2000, cristales_del_tiempo_ps2).
+saga_timesplitters(timesplitters_2, octubre_9_2002, sargento_cortez_epocas).
+saga_timesplitters(timesplitters_future_perfect, marzo_21_2005, jacob_crow_futuro).
+
+/* Hechos (saga brothers in arms con fecha de lanzamiento y batalla)
+    saga_brothers_in_arms(nombre juego, fecha lanzamiento, batalla)*/
+saga_brothers_in_arms(brothers_in_arms_hill_30, marzo_1_2005, carentan_colina_30).
+saga_brothers_in_arms(brothers_in_arms_earned_in_blood, octubre_4_2005, cabo_hartsock_normandia).
+saga_brothers_in_arms(brothers_in_arms_hells_highway, septiembre_23_2008, carretera_del_infierno).
+
+/* Hechos (saga company of heroes con fecha de lanzamiento, frente y precio)
+    saga_company_of_heroes(nombre juego, fecha lanzamiento, frente, precio)*/
+saga_company_of_heroes(company_of_heroes_1, septiembre_12_2006, desembarco_francia_rts, 836).
+saga_company_of_heroes(company_of_heroes_2, junio_25_2013, frente_oriental_invierno, 1053).
+saga_company_of_heroes(company_of_heroes_3, febrero_23_2023, mediterraneo_e_italia, 1324).
+
+/* Hechos (saga homeworld con fecha de lanzamiento y flota o destino)
+    saga_homeworld(nombre juego, fecha lanzamiento, destino)*/
+saga_homeworld(homeworld_1, septiembre_28_1999, regreso_a_hiigara).
+saga_homeworld(homeworld_2, septiembre_16_2003, flota_vaygr_makaan).
+saga_homeworld(homeworld_3, mayo_13_2024, anomalia_imogen_sjet).
+
+/* Hechos (saga xcom moderno con fecha de lanzamiento, amenaza y precio)
+    saga_xcom(nombre juego, fecha lanzamiento, amenaza, precio)*/
+saga_xcom(xcom_enemy_unknown, octubre_9_2012, invasion_sectoides_tierra, 997).
+saga_xcom(xcom_2, febrero_5_2016, regimen_advent_guerrilla, 1114).
+saga_xcom(xcom_chimera_squad, abril_24_2020, ciudad_31_escuadron_mixto, 414).
+
+/* Hechos (saga tropico moderna con fecha de lanzamiento y novedad)
+    saga_tropico(nombre juego, fecha lanzamiento, novedad)*/
+saga_tropico(tropico_4, agosto_26_2011, consejo_de_ministros_isla).
+saga_tropico(tropico_5, mayo_23_2014, dinastias_y_cuatro_eras).
+saga_tropico(tropico_6, marzo_29_2019, archipielagos_y_monumentos).
+
+/* Hechos (saga rollercoaster tycoon con fecha de lanzamiento y novedad)
+    saga_rollercoaster_tycoon(nombre juego, fecha lanzamiento, novedad)*/
+saga_rollercoaster_tycoon(rollercoaster_tycoon_1, marzo_31_1999, parques_isometricos_sawyer).
+saga_rollercoaster_tycoon(rollercoaster_tycoon_2, octubre_15_2002, parques_six_flags_editor).
+saga_rollercoaster_tycoon(rollercoaster_tycoon_3, noviembre_1_2004, camara_en_primera_persona_3d).
+
+/* Hechos (saga monkey island clasica con fecha de lanzamiento y villano o isla)
+    saga_monkey_island(nombre juego, fecha lanzamiento, isla o villano)*/
+saga_monkey_island(secret_of_monkey_island, octubre_15_1990, isla_melee_lechuck).
+saga_monkey_island(monkey_island_2_lechuck, diciembre_1_1991, tesoro_big_whoop).
+saga_monkey_island(curse_of_monkey_island, octubre_30_1997, anillo_maldito_plunder).
+
+/* Hechos (saga broken sword con fecha de lanzamiento y misterio)
+    saga_broken_sword(nombre juego, fecha lanzamiento, misterio)*/
+saga_broken_sword(broken_sword_1, septiembre_29_1996, sombra_de_los_templarios).
+saga_broken_sword(broken_sword_2, octubre_17_1997, espejo_humeante_maya).
+saga_broken_sword(broken_sword_3, noviembre_15_2003, sueno_del_dragon_3d).
+
+/* Hechos (saga syberia con fecha de lanzamiento y viaje de kate walker)
+    saga_syberia(nombre juego, fecha lanzamiento, viaje)*/
+saga_syberia(syberia_1, mayo_27_2002, automatas_de_valadilene).
+saga_syberia(syberia_2, marzo_30_2004, isla_de_los_mamuts).
+saga_syberia(syberia_3, abril_20_2017, tribu_youkol_migracion).
+
+/* Hechos (saga mother y earthbound con fecha de lanzamiento y protagonista)
+    saga_mother(nombre juego, fecha lanzamiento, protagonista)*/
+saga_mother(mother_1_beginnings, julio_27_1989, ninten_ocho_melodias).
+saga_mother(earthbound_mother_2, agosto_27_1994, ness_eagleland).
+saga_mother(mother_3, abril_20_2006, lucas_islas_ningun_lugar).
+
+/* Hechos (saga shenmue con fecha de lanzamiento y lugar de investigacion)
+    saga_shenmue(nombre juego, fecha lanzamiento, lugar)*/
+saga_shenmue(shenmue_1, diciembre_29_1999, yokosuka_lan_di).
+saga_shenmue(shenmue_2, septiembre_6_2001, hong_kong_y_kowloon).
+saga_shenmue(shenmue_3, noviembre_19_2019, aldea_bailu_y_niaowu).
+
+/* Hechos (saga no more heroes con fecha de lanzamiento y torneo o enemigo)
+    saga_no_more_heroes(nombre juego, fecha lanzamiento, enemigo)*/
+saga_no_more_heroes(no_more_heroes_1, diciembre_6_2007, ranking_asesinos_santa_destroy).
+saga_no_more_heroes(no_more_heroes_2, enero_26_2010, jasper_batt_venganza).
+saga_no_more_heroes(no_more_heroes_3, agosto_27_2021, principe_fu_extraterrestre).
+
+/* Hechos (saga patapon con fecha de lanzamiento y novedad de ritmo)
+    saga_patapon(nombre juego, fecha lanzamiento, novedad)*/
+saga_patapon(patapon_1, diciembre_21_2007, tambores_pata_pon_don_chaka).
+saga_patapon(patapon_2, noviembre_27_2008, patapon_heroe_multijugador).
+saga_patapon(patapon_3, abril_12_2011, uberheroes_y_mazmorras).
+
+/* Hechos (saga ape escape con fecha de lanzamiento y villano o gadget)
+    saga_ape_escape(nombre juego, fecha lanzamiento, villano o gadget)*/
+saga_ape_escape(ape_escape_1, mayo_30_1999, specter_casco_pico).
+saga_ape_escape(ape_escape_2, julio_18_2002, jimmy_y_cinco_monos_freaky).
+saga_ape_escape(ape_escape_3, julio_14_2005, transformaciones_de_cine).
+
+/* Hechos (saga onimusha con fecha de lanzamiento, samurai protagonista y precio)
+    saga_onimusha(nombre juego, fecha lanzamiento, protagonista, precio)*/
+saga_onimusha(onimusha_warlords, enero_25_2001, samanosuke_akechi, 644).
+saga_onimusha(onimusha_2_samurais_destiny, marzo_7_2002, jubei_yagyu, 685).
+saga_onimusha(onimusha_3_demon_siege, febrero_26_2004, jacques_blanc_paris, 765).
+
+
+/* SAGAS CORTAS (DUOLOGIAS) */
+/* Hechos (saga prototype con fecha de lanzamiento y protagonista)
+    saga_prototype(nombre juego, fecha lanzamiento, protagonista)*/
+saga_prototype(prototype_1, junio_9_2009, alex_mercer_virus_blacklight).
+saga_prototype(prototype_2, abril_24_2012, sargento_james_heller).
+
+/* Hechos (saga left 4 dead con fecha de lanzamiento y campana destacada)
+    saga_left_4_dead(nombre juego, fecha lanzamiento, campana)*/
+saga_left_4_dead(left_4_dead_1, noviembre_17_2008, hospital_no_mercy).
+saga_left_4_dead(left_4_dead_2, noviembre_18_2009, nueva_orleans_parroquia).
+
+/* Hechos (saga mirrors edge con fecha de lanzamiento y ciudad)
+    saga_mirrors_edge(nombre juego, fecha lanzamiento, ciudad)*/
+saga_mirrors_edge(mirrors_edge_1, noviembre_12_2008, faith_connors_ciudad_blanca).
+saga_mirrors_edge(mirrors_edge_catalyst, junio_7_2016, ciudad_de_glass_abierta).
+
+/* Hechos (saga hellblade con fecha de lanzamiento, ambientacion y precio)
+    saga_hellblade(nombre juego, fecha lanzamiento, ambientacion, precio)*/
+saga_hellblade(hellblade_senuas_sacrifice, agosto_8_2017, helheim_guerrera_senua, 615).
+saga_hellblade(senuas_saga_hellblade_2, mayo_21_2024, islandia_vikinga_gigantes, 1184).
+
+/* Hechos (saga gravity rush con fecha de lanzamiento y ciudad flotante)
+    saga_gravity_rush(nombre juego, fecha lanzamiento, ciudad)*/
+saga_gravity_rush(gravity_rush_1, febrero_9_2012, kat_en_hekseville).
+saga_gravity_rush(gravity_rush_2, enero_18_2017, jirga_para_lhao).
+
+/* Hechos (saga psychonauts con fecha de lanzamiento y escenario mental)
+    saga_psychonauts(nombre juego, fecha lanzamiento, escenario)*/
+saga_psychonauts(psychonauts_1, abril_19_2005, campamento_roca_susurrante).
+saga_psychonauts(psychonauts_2, agosto_25_2021, cuartel_motherlobe_maligula).
+
+/* Hechos (saga knack con fecha de lanzamiento y villano o novedad)
+    saga_knack(nombre juego, fecha lanzamiento, novedad)*/
+saga_knack(knack_1, noviembre_15_2013, reliquias_contra_duendes).
+saga_knack(knack_2, septiembre_5_2017, cooperativo_knack_azul).
+
+/* Hechos (saga remnant con fecha de lanzamiento, enemigo y precio)
+    saga_remnant(nombre juego, fecha lanzamiento, enemigo, precio)*/
+saga_remnant(remnant_from_the_ashes, agosto_20_2019, la_raiz_en_la_tierra, 837).
+saga_remnant(remnant_2, julio_25_2023, mundos_procedimentales_raiz, 1148).
+
+/* Hechos (saga nioh con fecha de lanzamiento, epoca y precio)
+    saga_nioh(nombre juego, fecha lanzamiento, epoca, precio)*/
+saga_nioh(nioh_1, febrero_7_2017, william_adams_sekigahara, 1154).
+saga_nioh(nioh_2, marzo_12_2020, hide_mitad_yokai, 1254).
+
+/* Hechos (saga star wars jedi con fecha de lanzamiento, planeta o villano y precio)
+    saga_star_wars_jedi(nombre juego, fecha lanzamiento, villano o planeta, precio)*/
+saga_star_wars_jedi(star_wars_jedi_fallen_order, noviembre_15_2019, cal_kestis_segunda_hermana, 1244).
+saga_star_wars_jedi(star_wars_jedi_survivor, abril_28_2023, planeta_koboh_dagan_gera, 1365).
+
+/* Hechos (saga star wars the force unleashed con fecha de lanzamiento y trama)
+    saga_force_unleashed(nombre juego, fecha lanzamiento, trama)*/
+saga_force_unleashed(force_unleashed_1, septiembre_16_2008, starkiller_aprendiz_vader).
+saga_force_unleashed(force_unleashed_2, octubre_26_2010, clon_kamino_juno_eclipse).
+
+/* Hechos (saga knights of the old republic con fecha de lanzamiento y sith)
+    saga_kotor(nombre juego, fecha lanzamiento, sith)*/
+saga_kotor(kotor_1, julio_15_2003, darth_malak_forja_estelar).
+saga_kotor(kotor_2_sith_lords, diciembre_5_2004, darth_traya_y_nihilus).
+
+/* Hechos (saga middle earth con fecha de lanzamiento, villano y precio)
+    saga_middle_earth(nombre juego, fecha lanzamiento, villano, precio)*/
+saga_middle_earth(shadow_of_mordor, septiembre_30_2014, talion_sistema_nemesis, 1075).
+saga_middle_earth(shadow_of_war, octubre_10_2017, asedio_fortalezas_mordor, 1174).
+
+/* Hechos (saga injustice con fecha de lanzamiento, conflicto y precio)
+    saga_injustice(nombre juego, fecha lanzamiento, conflicto, precio)*/
+saga_injustice(injustice_gods_among_us, abril_16_2013, regimen_de_superman, 1025).
+saga_injustice(injustice_2, mayo_16_2017, invasion_de_brainiac, 1164).
+
+/* Hechos (saga manhunt con fecha de lanzamiento y protagonista)
+    saga_manhunt(nombre juego, fecha lanzamiento, protagonista)*/
+saga_manhunt(manhunt_1, noviembre_18_2003, james_earl_cash_carcer).
+saga_manhunt(manhunt_2, octubre_29_2007, daniel_lamb_proyecto).
+
+/* Hechos (saga midnight club con fecha de lanzamiento y ciudad)
+    saga_midnight_club(nombre juego, fecha lanzamiento, ciudad)*/
+saga_midnight_club(midnight_club_3_dub_edition, abril_11_2005, san_diego_atlanta_detroit).
+saga_midnight_club(midnight_club_los_angeles, octubre_20_2008, carreras_nocturnas_la).
+
+/* Hechos (saga driver con fecha de lanzamiento y protagonista o ciudad)
+    saga_driver(nombre juego, fecha lanzamiento, ciudad)*/
+saga_driver(driver_1, junio_30_1999, tanner_infiltrado_miami).
+saga_driver(driver_san_francisco, septiembre_5_2011, salto_entre_autos_shift).
+
+/* Hechos (saga true crime con fecha de lanzamiento y policia protagonista)
+    saga_true_crime(nombre juego, fecha lanzamiento, protagonista)*/
+saga_true_crime(true_crime_streets_of_la, noviembre_4_2003, nick_kang_los_angeles).
+saga_true_crime(true_crime_new_york_city, noviembre_16_2005, marcus_reed_manhattan).
+
+/* Hechos (saga kane and lynch con fecha de lanzamiento y escenario)
+    saga_kane_and_lynch(nombre juego, fecha lanzamiento, escenario)*/
+saga_kane_and_lynch(kane_and_lynch_dead_men, noviembre_15_2007, los_siete_rescate_tokio).
+saga_kane_and_lynch(kane_and_lynch_2_dog_days, agosto_17_2010, camara_documental_shanghai).
+
+/* Hechos (saga mercenaries con fecha de lanzamiento y zona de conflicto)
+    saga_mercenaries(nombre juego, fecha lanzamiento, zona)*/
+saga_mercenaries(mercenaries_1, enero_11_2005, baraja_de_52_corea).
+saga_mercenaries(mercenaries_2_world_in_flames, agosto_31_2008, destruccion_en_venezuela).
+
+/* Hechos (saga homefront con fecha de lanzamiento y trama)
+    saga_homefront(nombre juego, fecha lanzamiento, trama)*/
+saga_homefront(homefront_1, marzo_14_2011, resistencia_en_colorado).
+saga_homefront(homefront_the_revolution, mayo_17_2016, guerrilla_en_filadelfia).
+
+/* Hechos (saga rage con fecha de lanzamiento y yermo o novedad)
+    saga_rage(nombre juego, fecha lanzamiento, novedad)*/
+saga_rage(rage_1, octubre_4_2011, asteroide_apophis_wingstick).
+saga_rage(rage_2, mayo_14_2019, poderes_nanotritos_abierto).
+
+/* Hechos (saga the division con fecha de lanzamiento, ciudad y precio)
+    saga_the_division(nombre juego, fecha lanzamiento, ciudad, precio)*/
+saga_the_division(the_division_1, marzo_8_2016, manhattan_invierno_virus, 1126).
+saga_the_division(the_division_2, marzo_15_2019, washington_dc_verano, 1235).
+
+/* Hechos (saga the crew con fecha de lanzamiento, mapa y precio)
+    saga_the_crew(nombre juego, fecha lanzamiento, mapa, precio)*/
+saga_the_crew(the_crew_1, diciembre_2_2014, mapa_completo_eeuu, 1066).
+saga_the_crew(the_crew_motorfest, septiembre_15_2023, isla_oahu_hawai, 1344).
+
+/* Hechos (saga helldivers con fecha de lanzamiento, faccion enemiga y precio)
+    saga_helldivers(nombre juego, fecha lanzamiento, enemigo, precio)*/
+saga_helldivers(helldivers_1, marzo_3_2015, vista_aerea_super_tierra, 435).
+saga_helldivers(helldivers_2, febrero_8_2024, terminidos_y_automatas, 866).
+
+/* Hechos (saga chivalry con fecha de lanzamiento y combate medieval)
+    saga_chivalry(nombre juego, fecha lanzamiento, combate)*/
+saga_chivalry(chivalry_medieval_warfare, octubre_16_2012, agatha_contra_masones).
+saga_chivalry(chivalry_2, junio_8_2021, asedios_sesenta_y_cuatro_jugadores).
+
+/* Hechos (saga mount and blade con fecha de lanzamiento y reino)
+    saga_mount_and_blade(nombre juego, fecha lanzamiento, reino)*/
+saga_mount_and_blade(mount_and_blade_warband, marzo_30_2010, conquista_de_calradia).
+saga_mount_and_blade(mount_and_blade_2_bannerlord, octubre_25_2022, caida_imperio_calradico).
+
+/* Hechos (saga frostpunk con fecha de lanzamiento y reto climatico)
+    saga_frostpunk(nombre juego, fecha lanzamiento, reto)*/
+saga_frostpunk(frostpunk_1, abril_24_2018, generador_de_carbon_hielo).
+saga_frostpunk(frostpunk_2, septiembre_20_2024, consejo_politico_petroleo).
+
+/* Hechos (saga darkest dungeon con fecha de lanzamiento y mecanica)
+    saga_darkest_dungeon(nombre juego, fecha lanzamiento, mecanica)*/
+saga_darkest_dungeon(darkest_dungeon_1, enero_19_2016, gestion_estres_mazmorra).
+saga_darkest_dungeon(darkest_dungeon_2, mayo_8_2023, viaje_en_diligencia_montana).
+
+/* Hechos (saga oxenfree con fecha de lanzamiento y misterio de radio)
+    saga_oxenfree(nombre juego, fecha lanzamiento, misterio)*/
+saga_oxenfree(oxenfree_1, enero_15_2016, alex_en_isla_edwards).
+saga_oxenfree(oxenfree_2_lost_signals, julio_12_2023, riley_senales_camena).
+
+/* Hechos (saga guacamelee con fecha de lanzamiento y tematica mexicana)
+    saga_guacamelee(nombre juego, fecha lanzamiento, tematica)*/
+saga_guacamelee(guacamelee_1, abril_9_2013, juan_aguacate_calaca).
+saga_guacamelee(guacamelee_2, agosto_21_2018, mexiverso_pollo_illuminati).
+
+/* Hechos (saga overcooked con fecha de lanzamiento y cocina cooperativa)
+    saga_overcooked(nombre juego, fecha lanzamiento, novedad)*/
+saga_overcooked(overcooked_1, agosto_3_2016, reino_cebolla_cocina_caos).
+saga_overcooked(overcooked_2, agosto_7_2018, lanzar_ingredientes_en_linea).
+
+/* Hechos (saga unravel con fecha de lanzamiento y estilo cooperativo)
+    saga_unravel(nombre juego, fecha lanzamiento, estilo)*/
+saga_unravel(unravel_1, febrero_9_2016, yarny_hilo_rojo_recuerdos).
+saga_unravel(unravel_two, junio_9_2018, dos_yarnys_cooperativos).
+
+/* Hechos (saga octopath traveler con fecha de lanzamiento, continente y precio)
+    saga_octopath_traveler(nombre juego, fecha lanzamiento, continente, precio)*/
+saga_octopath_traveler(octopath_traveler_1, julio_13_2018, continente_orsterra_hd2d, 1189).
+saga_octopath_traveler(octopath_traveler_2, febrero_24_2023, continente_solistia_dia_noche, 1318).
+
+/* Hechos (saga bravely default con fecha de lanzamiento y reino)
+    saga_bravely_default(nombre juego, fecha lanzamiento, reino)*/
+saga_bravely_default(bravely_default_1, octubre_11_2012, luxendarc_cuatro_cristales).
+saga_bravely_default(bravely_default_2, febrero_26_2021, continente_excillant_asteriscos).
+
+/* Hechos (saga dragons dogma con fecha de lanzamiento, mundo y precio)
+    saga_dragons_dogma(nombre juego, fecha lanzamiento, mundo, precio)*/
+saga_dragons_dogma(dragons_dogma_1, mayo_23_2012, gransys_dragon_grigori, 979).
+saga_dragons_dogma(dragons_dogma_2, marzo_22_2024, vermund_y_battahl_peones, 1374).
+
+/* Hechos (saga ni no kuni con fecha de lanzamiento y protagonista)
+    saga_ni_no_kuni(nombre juego, fecha lanzamiento, protagonista)*/
+saga_ni_no_kuni(ni_no_kuni_white_witch, noviembre_17_2011, oliver_y_drippy_ghibli).
+saga_ni_no_kuni(ni_no_kuni_2_revenant, marzo_23_2018, rey_evan_reino_estivania).
+
+/* Hechos (saga zone of the enders con fecha de lanzamiento y mecha)
+    saga_zone_of_the_enders(nombre juego, fecha lanzamiento, mecha)*/
+saga_zone_of_the_enders(zone_of_the_enders_1, marzo_1_2001, leo_stenbuck_jehuty).
+saga_zone_of_the_enders(zone_of_the_enders_2nd_runner, febrero_13_2003, dingo_egret_anubis).
+
+/* Hechos (saga medievil con fecha de lanzamiento y villano)
+    saga_medievil(nombre juego, fecha lanzamiento, villano)*/
+saga_medievil(medievil_1, octubre_1_1998, sir_daniel_contra_zarok).
+saga_medievil(medievil_2, abril_21_2000, londres_victoriano_palethorn).
+
+/* Hechos (saga dark cloud con fecha de lanzamiento y mecanica)
+    saga_dark_cloud(nombre juego, fecha lanzamiento, mecanica)*/
+saga_dark_cloud(dark_cloud_1, diciembre_14_2000, reconstruccion_georama_toan).
+saga_dark_cloud(dark_cloud_2_chronicle, noviembre_28_2002, max_y_monica_fotografia).
+
+
 
 /* CONSOLAS, MOTORES Y SERVICIOS DE LA TIENDA */
 /* Hechos (consolas portatiles de videojuegos)
@@ -2731,449 +2501,679 @@ preventa_juego(prev_13, cliente_ivan_f, witcher_4_apartado, futuro_tw4, 325).
 preventa_juego(prev_14, cliente_natalia_b, marvels_wolverine, otono_2026_wv, 335).
 preventa_juego(prev_15, cliente_hector_z, kingdom_hearts_4_apartado, futuro_kh4, 345).
 
+/*CONSOLAS*/
+/* Hechos (consolas de Nintendo con su año de lanzamiento y control con el que venia)
+    consola_nintendo_lanzamiento_control(nombre de la consola, año, nombre_control)*/
+consola_nintendo_lanzamiento_control(color_tv_game, 1977, diales_giratorios_integrados).
+consola_nintendo_lanzamiento_control(game_and_watch, 1980, cruceta_y_botones_integrados).
+consola_nintendo_lanzamiento_control(famicom_nes, 1983, nes_controller).
+consola_nintendo_lanzamiento_control(game_boy, 1989, controles_integrados_game_boy).
+consola_nintendo_lanzamiento_control(super_famicom_snes, 1990, snes_controller).
+consola_nintendo_lanzamiento_control(virtual_boy, 1995, virtual_boy_controller).
+consola_nintendo_lanzamiento_control(nintendo_64, 1996, nintendo_64_controller).
+consola_nintendo_lanzamiento_control(game_boy_pocket_light, 1996, controles_integrados_game_boy_pocket).
+consola_nintendo_lanzamiento_control(game_boy_color, 1998, controles_integrados_game_boy_color).
+consola_nintendo_lanzamiento_control(game_boy_advance, 2001, controles_integrados_gba).
+consola_nintendo_lanzamiento_control(nintendo_gamecube, 2001, gamecube_controller).
+consola_nintendo_lanzamiento_control(game_boy_advance_sp_micro, 2003, controles_integrados_gba_sp).
+consola_nintendo_lanzamiento_control(nintendo_ds, 2004, pantalla_tactil_y_stylus_ds).
+consola_nintendo_lanzamiento_control(nintendo_wii, 2006, wii_remote_y_nunchuk).
+consola_nintendo_lanzamiento_control(nintendo_3ds, 2011, circle_pad_y_stylus_3ds).
+consola_nintendo_lanzamiento_control(wii_u, 2012, wii_u_gamepad).
+consola_nintendo_lanzamiento_control(nintendo_switch, 2017, joy_con).
+consola_nintendo_lanzamiento_control(nintendo_switch_2, 2025, joy_con_2).
+
+/* Hechos (consolas de PlayStation de Sony con su año de lanzamiento y control con el que venia)
+    consola_playstation_lanzamiento_control(nombre de la consola, año en que salio, nombre control)*/
+consola_playstation_lanzamiento_control(playstation_1, 1994, playstation_controller_y_dualshock).
+consola_playstation_lanzamiento_control(playstation_2, 2000, dualshock_2).
+consola_playstation_lanzamiento_control(playstation_portable_psp, 2004, stick_analogico_nub_y_botones_psp).
+consola_playstation_lanzamiento_control(playstation_3, 2006, sixaxis_y_dualshock_3).
+consola_playstation_lanzamiento_control(playstation_vita, 2011, doble_stick_y_panel_tactil_ps_vita).
+consola_playstation_lanzamiento_control(playstation_4, 2013, dualshock_4).
+consola_playstation_lanzamiento_control(playstation_5, 2020, dualsense).
+consola_playstation_lanzamiento_control(playstation_portal, 2023, controles_dualsense_integrados).
+consola_playstation_lanzamiento_control(playstation_5_pro, 2024, dualsense).
+
+/* Hechos (consolas de Xbox de Microsoft con su año de lanzamiento y control con el que venia)
+    consola_xbox_lanzamiento_control(nombre de la consola, año lanzamiento, nombre control)*/
+consola_xbox_lanzamiento_control(xbox_original, 2001, mando_the_duke_y_controller_s).
+consola_xbox_lanzamiento_control(xbox_360, 2005, xbox_360_wireless_controller).
+consola_xbox_lanzamiento_control(xbox_one, 2013, xbox_one_wireless_controller_y_kinect_2).
+consola_xbox_lanzamiento_control(xbox_one_s, 2016, xbox_one_s_wireless_controller).
+consola_xbox_lanzamiento_control(xbox_one_x, 2017, xbox_one_wireless_controller_bluetooth).
+consola_xbox_lanzamiento_control(xbox_series_s, 2020, xbox_wireless_controller).
+consola_xbox_lanzamiento_control(xbox_series_x, 2020, xbox_wireless_controller).
+consola_xbox_lanzamiento_control(rog_xbox_ally, 2025, controles_estilo_xbox_integrados).
+
+/* Hechos de clasificacion de exclusivos (plataformas como playstation, nintendo, xbox)
+    Exclusivos de playstation */
+exclusivo_playstation(the_legend_of_dragon).
+exclusivo_playstation(rogue_galaxy).
+exclusivo_playstation(okage_shadow_king).
+exclusivo_playstation(shadow_of_the_colossus).
+exclusivo_playstation(god_of_war_1).
+exclusivo_playstation(god_of_war_2).
+exclusivo_playstation(god_of_war_3).
+exclusivo_playstation(uncharted_drakes_fortune).
+exclusivo_playstation(uncharted_2_among_thieves).
+exclusivo_playstation(uncharted_3_drakes_deception).
+exclusivo_playstation(siren_1).
+exclusivo_playstation(parasite_eve_1).
+exclusivo_playstation(haunting_ground).
+exclusivo_playstation(rule_of_rose).
+exclusivo_playstation(god_of_war_chains_of_olympus).
+exclusivo_playstation(god_of_war_ghost_of_sparta).
+exclusivo_playstation(uncharted_golden_abyss).
+exclusivo_playstation(the_last_of_us_1).
+exclusivo_playstation(the_last_of_us_1_remastered).
+exclusivo_playstation(the_last_of_us_2).
+
+/* Exclusivos de xbox */
+exclusivo_xbox(lost_odyssey).
+exclusivo_xbox(gears_of_war_2).
+exclusivo_xbox(gears_of_war_3).
+exclusivo_xbox(gears_of_war_judgment).
+exclusivo_xbox(halo_5_guardians).
+exclusivo_xbox(dino_crisis_3).
+exclusivo_xbox(fable_2).
+exclusivo_xbox(crackdown).
+
+/* Exclusivos de nintendo */
+exclusivo_nintendo(the_legend_of_zelda).
+exclusivo_nintendo(the_legend_of_zelda_a_link_to_the_past).
+exclusivo_nintendo(the_legend_of_zelda_ocarina_of_time).
+exclusivo_nintendo(the_legend_of_zelda_majoras_mask).
+exclusivo_nintendo(the_legend_of_zelda_the_wind_waker).
+exclusivo_nintendo(the_legend_of_zelda_twilight_princess).
+exclusivo_nintendo(the_legend_of_zelda_breath_of_the_wild).
+exclusivo_nintendo(the_legend_of_zelda_tears_of_the_kingdom).
+exclusivo_nintendo(the_legend_of_zelda_echoes_of_wisdom).
+exclusivo_nintendo(super_mario_bros).
+exclusivo_nintendo(super_mario_bros_3).
+exclusivo_nintendo(super_mario_world).
+exclusivo_nintendo(super_mario_64).
+exclusivo_nintendo(super_mario_sunshine).
+exclusivo_nintendo(super_mario_galaxy).
+exclusivo_nintendo(super_mario_odyssey).
+exclusivo_nintendo(super_mario_bros_wonder).
+exclusivo_nintendo(super_metroid).
+exclusivo_nintendo(metroid_prime).
+exclusivo_nintendo(metroid_dread).
+exclusivo_nintendo(radiant_historia).
+exclusivo_nintendo(pandoras_tower).
+exclusivo_nintendo(doshin_the_giant).
+exclusivo_nintendo(sweet_home).
+exclusivo_nintendo(nanashi_no_game_1).
+exclusivo_nintendo(the_legend_of_zelda_links_awakening).
+exclusivo_nintendo(the_legend_of_zelda_skyward_sword).
+exclusivo_nintendo(super_mario_galaxy_2).
+exclusivo_nintendo(super_mario_3d_world).
+exclusivo_nintendo(metroid_fusion).
+
+/* PRECUELAS Y SECUELAS */
+/* es_precuela_de(precuela del juego x, juego x)*/
+es_precuela_de(gears_of_war_e_day, gears_of_war_1).
+es_precuela_de(god_of_war_3, god_of_war_2018).
+es_precuela_de(gears_of_war_judgment, gears_of_war_1).
+es_precuela_de(gears_tactics, gears_of_war_1).
+es_precuela_de(god_of_war_ascension, god_of_war_1).
+es_precuela_de(resident_evil_zero, resident_evil_1).
+es_precuela_de(halo_reach, halo_combat_evolved).
+es_precuela_de(halo_wars, halo_combat_evolved).
+es_precuela_de(metal_gear_solid_3_snake_eater, metal_gear_solid).
+es_precuela_de(batman_arkham_origins, batman_arkham_asylum).
+es_precuela_de(uncharted_golden_abyss, uncharted_drakes_fortune).
+es_precuela_de(silent_hill_origins, silent_hill_1).
+es_precuela_de(devil_may_cry_3, devil_may_cry_1).
+es_precuela_de(doom_the_dark_ages, doom_2016).
+es_precuela_de(wolfenstein_the_old_blood, wolfenstein_the_new_order).
+es_precuela_de(spear_of_destiny, wolfenstein_3d).
+es_precuela_de(gta_liberty_city_stories, gta_3).
+es_precuela_de(gta_vice_city_stories, gta_vice_city).
+es_precuela_de(the_legend_of_zelda_skyward_sword, the_legend_of_zelda_ocarina_of_time).
+es_precuela_de(five_nights_at_freddys_2, five_nights_at_freddys_1).
+es_precuela_de(little_nightmares_2, little_nightmares_1).
+es_precuela_de(castlevania_lament_of_innocence, castlevania_1).
+es_precuela_de(street_fighter_alpha_1, street_fighter_2_world_warrior).
+es_precuela_de(super_mario_world_2_yoshis_island, super_mario_world).
+es_precuela_de(assassins_creed_mirage, assassins_creed_valhalla).
+
+/* es_secuela_de(secuela del juego x, juego x)*/
+es_secuela_de(god_of_war_ragnarok, god_of_war_2018).
+es_secuela_de(horizon_forbidden_west, horizon_zero_dawn).
+es_secuela_de(marvels_spider_man_2, marvels_spider_man_miles_morales).
+es_secuela_de(the_legend_of_zelda_tears_of_the_kingdom, the_legend_of_zelda_breath_of_the_wild).
+es_secuela_de(the_legend_of_zelda_majoras_mask, the_legend_of_zelda_ocarina_of_time).
+es_secuela_de(super_mario_galaxy_2, super_mario_galaxy).
+es_secuela_de(gears_5, gears_of_war_4).
+es_secuela_de(halo_3, halo_2).
+es_secuela_de(uncharted_4_a_thiefs_end, uncharted_3_drakes_deception).
+es_secuela_de(resident_evil_village, resident_evil_7_biohazard).
+es_secuela_de(batman_arkham_knight, batman_arkham_city).
+es_secuela_de(assassins_creed_brotherhood, assassins_creed_2).
+es_secuela_de(far_cry_new_dawn, far_cry_5).
+es_secuela_de(watch_dogs_2, watch_dogs_1).
+es_secuela_de(metal_gear_solid_v_the_phantom_pain, metal_gear_solid_v_ground_zeroes).
+es_secuela_de(metroid_dread, metroid_fusion).
+es_secuela_de(doom_eternal, doom_2016).
+es_secuela_de(wolfenstein_2_new_colossus, wolfenstein_the_new_order).
+es_secuela_de(dead_space_2, dead_space_1).
+es_secuela_de(alan_wake_2, alan_wake_1).
+es_secuela_de(the_evil_within_2, the_evil_within_1).
+es_secuela_de(silent_hill_3, silent_hill_1).
+es_secuela_de(final_fantasy_7_rebirth, final_fantasy_7_remake).
+es_secuela_de(final_fantasy_10_2, final_fantasy_10).
+es_secuela_de(castlevania_symphony_of_the_night, castlevania_rondo_of_blood).
+es_secuela_de(the_last_of_us_2_remastered, the_last_of_us_1_remastered).
+
+/* Hechos sobre expansiones o DLCs 
+    cuenta_con_dlc(juego, cantidad de DLCs)*/
+cuenta_con_dlc(the_last_of_us_1, 1).
+cuenta_con_dlc(dragon_ball_z_kakarot, 8).
+cuenta_con_dlc(db_sparking_zero, 5).
+cuenta_con_dlc(elden_ring, 1).
+cuenta_con_dlc(cyberpunk_2077, 1).
+cuenta_con_dlc(the_witcher_3, 2).
+cuenta_con_dlc(bloodborne, 1).
+cuenta_con_dlc(cuphead, 1).
+cuenta_con_dlc(horizon_zero_dawn, 1).
+cuenta_con_dlc(horizon_forbidden_west, 1).
+cuenta_con_dlc(the_legend_of_zelda_breath_of_the_wild, 2).
+cuenta_con_dlc(monster_hunter_world, 1).
+cuenta_con_dlc(monster_hunter_rise, 1).
+cuenta_con_dlc(resident_evil_4_remake, 1).
+cuenta_con_dlc(resident_evil_village, 1).
+cuenta_con_dlc(doom_eternal, 2).
+cuenta_con_dlc(outer_wilds, 1).
+cuenta_con_dlc(dark_souls_3, 2).
+cuenta_con_dlc(mario_kart_8_deluxe, 1).
+cuenta_con_dlc(marvels_spider_man, 3).
+
+/* Hechos sobre relacion de juego principal y su expancion (DLC)
+    es_dlc_de(dlc, juego principal)*/
+es_dlc_de(left_behind, the_last_of_us_1).
+es_dlc_de(a_new_power_awakens_part_1, dragon_ball_z_kakarot).
+es_dlc_de(a_new_power_awakens_part_2, dragon_ball_z_kakarot).
+es_dlc_de(trunks_the_warrior_of_hope, dragon_ball_z_kakarot).
+es_dlc_de(bardock_alone_against_fate, dragon_ball_z_kakarot).
+es_dlc_de(the_23rd_world_tournament, dragon_ball_z_kakarot).
+es_dlc_de(gokus_next_journey, dragon_ball_z_kakarot).
+es_dlc_de(daima_adventure_through_the_demon_realm_part_1, dragon_ball_z_kakarot).
+es_dlc_de(daima_adventure_through_the_demon_realm_part_2, dragon_ball_z_kakarot).
+es_dlc_de(hero_of_justice_pack, db_sparking_zero).
+es_dlc_de(dragon_ball_daima_character_pack_1, db_sparking_zero).
+es_dlc_de(dragon_ball_daima_character_pack_2, db_sparking_zero).
+es_dlc_de(shallot_dlc, db_sparking_zero).
+es_dlc_de(super_limit_breaking_neo, db_sparking_zero).
+es_dlc_de(shadow_of_the_erdtree, elden_ring).
+es_dlc_de(phantom_liberty, cyberpunk_2077).
+es_dlc_de(hearts_of_stone, the_witcher_3).
+es_dlc_de(blood_and_wine, the_witcher_3).
+es_dlc_de(the_old_hunters, bloodborne).
+es_dlc_de(the_delicious_last_course, cuphead).
+es_dlc_de(the_frozen_wilds, horizon_zero_dawn).
+es_dlc_de(burning_shores, horizon_forbidden_west).
+es_dlc_de(the_master_trials, the_legend_of_zelda_breath_of_the_wild).
+es_dlc_de(the_champions_ballad, the_legend_of_zelda_breath_of_the_wild).
+es_dlc_de(iceborne, monster_hunter_world).
+es_dlc_de(sunbreak, monster_hunter_rise).
+es_dlc_de(separate_ways, resident_evil_4_remake).
+es_dlc_de(winters_expansion, resident_evil_village).
+es_dlc_de(the_ancient_gods_part_one, doom_eternal).
+es_dlc_de(the_ancient_gods_part_two, doom_eternal).
+es_dlc_de(echoes_of_the_eye, outer_wilds).
+es_dlc_de(ashes_of_ariandel, dark_souls_3).
+es_dlc_de(the_ringed_city, dark_souls_3).
+es_dlc_de(booster_course_pass, mario_kart_8_deluxe).
+es_dlc_de(the_heist, marvels_spider_man).
+es_dlc_de(turf_wars, marvels_spider_man).
+es_dlc_de(silver_lining, marvels_spider_man).
+
+
+
+/* RELACION DE PERSONAJES Y VIDEOJUEGOS EN LOS QUE SALEN */
+/* Hechos sobre apariciones de personajes en juegos 
+    aparece_en(personaje, juego en el que aparece)*/
+aparece_en(vegeta, db_sparking_zero).
+aparece_en(son_goku, db_sparking_zero).
+aparece_en(krilin, db_sparking_zero).
+aparece_en(freezer, db_sparking_zero).
+aparece_en(maestro_roshi, db_sparking_zero).
+aparece_en(whis, db_sparking_zero).
+aparece_en(bills, db_sparking_zero).
+aparece_en(gohan, db_sparking_zero).
+aparece_en(bowser, super_mario_galaxy).
+aparece_en(bowser_jr, super_mario_galaxy).
+aparece_en(mario, super_mario_galaxy).
+aparece_en(batman, batman_arkham_knight).
+aparece_en(batman, batman_arkham_asylum).
+aparece_en(nightwing, batman_arkham_knight).
+aparece_en(robin, batman_arkham_knight).
+aparece_en(espantapajaros, batman_arkham_knight).
+aparece_en(el_pinguino, batman_arkham_knight).
+aparece_en(jason_tod, batman_arkham_knight).
+aparece_en(dos_caras, batman_arkham_knight).
+aparece_en(rasalgul, batman_arkham_knight).
+aparece_en(joker, batman_arkham_asylum).
+aparece_en(bane, batman_arkham_city).
+aparece_en(atreus, god_of_war_ragnarok).
+aparece_en(caliope, god_of_war_chains_of_olympus).
+aparece_en(kratos_espartano, god_of_war_ragnarok).
+aparece_en(kratos_espartano, god_of_war_chains_of_olympus).
+aparece_en(freya, god_of_war_ragnarok).
+aparece_en(mimir, god_of_war_ragnarok).
+aparece_en(thor, god_of_war_ragnarok).
+aparece_en(jormungandr, god_of_war_ragnarok).
+aparece_en(faye, god_of_war_ragnarok).
+aparece_en(heimdall, god_of_war_ragnarok).
+aparece_en(elie, the_last_of_us_2_remastered).
+aparece_en(dina, the_last_of_us_2_remastered).
+aparece_en(jesse, the_last_of_us_2_remastered).
+aparece_en(joel, the_last_of_us_2_remastered).
+aparece_en(tommy, the_last_of_us_2_remastered).
+aparece_en(abby, the_last_of_us_2_remastered).
+aparece_en(lev, the_last_of_us_2_remastered).
+aparece_en(logan, marvels_wolverine).
+aparece_en(jean, marvels_wolverine).
+aparece_en(mystique, marvels_wolverine).
+aparece_en(sabretooth, marvels_wolverine).
+aparece_en(essex, marvels_wolverine).
+aparece_en(omega_red, marvels_wolverine).
+aparece_en(deathstrike, marvels_wolverine).
+aparece_en(la_mano, marvels_wolverine).
+aparece_en(peter_parker, marvels_spider_man_2).
+aparece_en(miles_morales, marvels_spider_man_2).
+aparece_en(black_cat, marvels_spider_man_2).
+aparece_en(venom, marvels_spider_man_2).
+aparece_en(kraven, marvels_spider_man_2).
+aparece_en(scorpion, marvels_spider_man_2).
+aparece_en(sand_man, marvels_spider_man_2).
+aparece_en(norman_osborn, marvels_spider_man_2).
+aparece_en(harry_osborn, marvels_spider_man_2).
+aparece_en(mj, marvels_spider_man_2).
+
+/* Hechos sobre rivales
+    es_rival_de(rival, personaje)*/
+es_rival_de(vegeta, son_goku).
+es_rival_de(baldur, thor).
+es_rival_de(thor, jormungandr).
+es_rival_de(faye, thor).
+es_rival_de(elie, abby).
+es_rival_de(kratos, thor).
+es_rival_de(logan, sabretooth).
+
+/* Hechos sobre amistades y aliados 
+    es_amigo_de(amigo, personje)*/
+es_amigo_de(krilin, son_goku).
+es_amigo_de(freya, kratos_espartano).
+es_amigo_de(mimir, kratos_espartano).
+es_amigo_de(maestro_roshi, son_goku).
+es_amigo_de(maestro_roshi, krilin).
+es_amigo_de(mimir, atreus).
+es_amigo_de(freya, atreus).
+es_amigo_de(jesse, elie).
+es_amigo_de(dina, elie).
+es_amigo_de(lev, abby).
+es_amigo_de(jean, logan).
+es_amigo_de(mystique, logan).
+es_amigo_de(peter_parker, miles_morales).
+es_amigo_de(black_cat, peter_parker).
+es_amigo_de(harry_osborn, peter_parker).
+es_amigo_de(mj, harry_osborn).
+
+/* Hechos sobre maestros 
+    es_maestro_de(maestro, alumno)*/
+es_maestro_de(batman, robin).
+es_maestro_de(batman, nightwing).
+es_maestro_de(kratos_espartano, atreus).
+es_maestro_de(maestro_roshi, son_goku).
+es_maestro_de(maestro_roshi, krilin).
+es_maestro_de(whis, son_goku).
+es_maestro_de(whis, bills).
+es_maestro_de(bills, vegeta).
+es_maestro_de(peter_parker, miles_morales).
+
+/* relacion de paternidad o maternidad 
+    es_hijo_de(hijo, padre o madre)*/
+es_hijo_de(gohan, son_goku).
+es_hijo_de(atreus, kratos_espartano).
+es_hijo_de(caliope, kratos_espartano).
+es_hijo_de(baldur, odin).
+es_hijo_de(baldur, freya).
+es_hijo_de(thor, odin).
+es_hijo_de(atreus, faye).
+es_hijo_de(bowser_jr, bowser).
+
+/* relacion de hermandad 
+    es_hermano_de(hermano1, hermano2)*/
+es_hermano_de(joel, tommy).
+es_hermano_de(atreus, caliope).
+
+/* Hechos sobre enemigos
+    es_enemigo_de(enemigo, personaje)*/
+es_enemigo_de(bowser, mario).
+es_enemigo_de(espantapajaros, batman).
+es_enemigo_de(joker, batman).
+es_enemigo_de(el_pinguino, batman).
+es_enemigo_de(rasalgul, batman).
+es_enemigo_de(dos_caras, batman).
+es_enemigo_de(jason_tod, batman).
+es_enemigo_de(bane, batman).
+es_enemigo_de(odin, kratos_espartano).
+es_enemigo_de(baldur, kratos_espartano).
+es_enemigo_de(freezer, son_goku).
+es_enemigo_de(kratos_espartano, odin).
+es_enemigo_de(heimdall, atreus).
+es_enemigo_de(heimdall, kratos_espartano).
+es_enemigo_de(essex, logan).
+es_enemigo_de(essex, jean).
+es_enemigo_de(sabretooth, logan).
+es_enemigo_de(essex, mystique).
+es_enemigo_de(la_mano, logan).
+es_enemigo_de(la_mano, jean).
+es_enemigo_de(venom, peter_parker).
+es_enemigo_de(sand_man, peter_parker).
+es_enemigo_de(kraven, peter_parker).
+es_enemigo_de(scorpion, peter_parker).
+es_enemigo_de(venom, miles_morales).
+es_enemigo_de(sand_man, miles_morales).
+es_enemigo_de(kraven, miles_morales).
+es_enemigo_de(scorpion, miles_morales).
+
+/* Hechos sobre tipo de personaje 
+    se_considera(pesonaje, caracteristica)*/
+se_considera(bowser, villano).
+se_considera(joker, villano).
+se_considera(batman, heroe).
+se_considera(mario, heroe).
+se_considera(espantapajaros, villano).
+se_considera(kratos_espartano, villano_neutral).
+se_considera(odin, villano).
+se_considera(son_goku, heroe).
+se_considera(krilin, heroe).
+se_considera(baldur, villano).
+se_considera(nightwing, heroe).
+se_considera(robin, heroe).
+se_considera(freezer, villano).
+se_considera(jormungandr, neutral).
+se_considera(freya, heroe).
+se_considera(atreus, heroe).
+se_considera(thor, villano_neutral).
+se_considera(faye, heroe).
+se_considera(heimdall, villano).
+se_considera(essex, villano).
+se_considera(logan, heroe).
+se_considera(jean, heroe).
+se_considera(mystique, neutral).
+se_considera(sabretooth, villano_neutral).
+se_considera(deathstrike, villano).
+se_considera(bane, villano_neutral).
+se_considera(rasalgul, villano_neutral).
+se_considera(black_cat, villano_neutral).
+
+
+/* SERVICIOS DE SUSCRIPCION */
+/* Hechos (suscripciones de Xbox)
+    es_suscripcion_xbox_cuesta(nombre suscripcion, nivel, precio anual) */
+es_suscripcion_xbox_cuesta(xbox_game_pass_essential, basica, 2028).
+es_suscripcion_xbox_cuesta(pc_game_pass, solo_pc, 2508).
+es_suscripcion_xbox_cuesta(xbox_game_pass_premium, intermedia, 2628).
+es_suscripcion_xbox_cuesta(xbox_game_pass_ultimate, completa, 4068).
+
+/* Hechos (suscripciones de PlayStation)
+    es_suscripcion_playstation_cuesta(nombre suscripcion, nivel, precio anual) */
+es_suscripcion_playstation_cuesta(playstation_plus_essential, basica, 1120).
+es_suscripcion_playstation_cuesta(playstation_plus_extra, intermedia, 1861).
+es_suscripcion_playstation_cuesta(playstation_plus_deluxe, completa, 3348).
+
+/* Hechos (suscripciones de Nintendo)
+    es_suscripcion_nintendo_cuesta(nombre suscripcion, nivel, precio anual) */
+es_suscripcion_nintendo_cuesta(nintendo_switch_online_basico, basica, 409).
+es_suscripcion_nintendo_cuesta(nintendo_switch_online_paquete_expansion, completa, 1029).
+
+
+/* VIDEOJUEGOS INC */
+/* Sucursales */
+tiene_sucursales_en(videojuegos_inc, saltillo).
+
+ubicada_en(videojuegos_inc, centro_saltillo).
+ubicada_en(videojuegos_inc, sendero_sur).
+ubicada_en(videojuegos_inc, mirasierra).
+
+/* tiene_horario_de (sucursal, hora apertura, hora cerrar)*/
+tiene_horario_de(videojuegos_inc_centro, 9, 20).
+tiene_horario_de(videojuegos_inc_sendero_sur, 10, 21).
+tiene_horario_de(videojuegos_inc_mirasierra, 10, 21).
+/*Los domingos*/
+tiene_horario_de(videojuegos_inc_centro, 9, 18).
+
+esta_abierto_los_dias(videojuegos_inc_centro, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
+esta_abierto_los_dias(videojuegos_inc_sendero_sur, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
+esta_abierto_los_dias(videojuegos_inc_mirasierra, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
+
+
+/* HECHOS SOBRE INVENTARIO */
+/* Consolas xbox */
+vende_consolas_xbox(videojuegos_inc, xbox_360).
+vende_consolas_xbox(videojuegos_inc, xbox_one_s).
+vende_consolas_xbox(videojuegos_inc, xbox_series_s).
+vende_consolas_xbox(videojuegos_inc, xbox_series_x).
+
+/* Consolas playStation */
+vende_consolas_playstation(videojuegos_inc, playstation_1).
+vende_consolas_playstation(videojuegos_inc, playstation_2).
+vende_consolas_playstation(videojuegos_inc, playstation_3).
+vende_consolas_playstation(videojuegos_inc, playstation_4).
+vende_consolas_playstation(videojuegos_inc, playstation_5).
+
+/* Consolas nintendo */
+vende_consolas_nintendo(videojuegos_inc, nintendo_switch).
+vende_consolas_nintendo(videojuegos_inc, nintendo_switch_2).
+
+/* Controles xbox */
+vende_control_xbox(videojuegos_inc, xbox_360_wireless_controller).
+vende_control_xbox(videojuegos_inc, xbox_one_s_wireless_controller).
+vende_control_xbox(videojuegos_inc, xbox_wireless_controller).
+
+/* Controles playstation */
+vende_control_playstation(videojuegos_inc, playstation_controller_y_dualshock).
+vende_control_playstation(videojuegos_inc, dualshock_2).
+vende_control_playstation(videojuegos_inc, sixaxis_y_dualshock_3).
+vende_control_playstation(videojuegos_inc, dualshock_4).
+vende_control_playstation(videojuegos_inc, dualsense).
+
+/* Controles nintendo */
+vende_control_nintendo(videojuegos_inc, joy_con).
+vende_control_nintendo(videojuegos_inc, joy_con_2).
+
+
+/* Juegos fisicos que vende videojuegos inc 
+    vendido_en_videojuegosinc(nombre, juego, consola en la que se puede correr el juego, precio)*/
+vendido_en_videojuegosinc(marvels_wolverine, playstation_5, 1239).
+vendido_en_videojuegosinc(marvels_spider_man_2, playstation_5, 1199).
+vendido_en_videojuegosinc(marvels_spider_man_2, playstation_4, 1189).
+vendido_en_videojuegosinc(marvels_spider_man_miles_morales, playstation_5, 1099).
+vendido_en_videojuegosinc(marvels_spider_man, playstation_5, 799).
+vendido_en_videojuegosinc(marvels_spider_man, playstation_4, 699).
+vendido_en_videojuegosinc(db_sparking_zero, playstation_5, 1287).
+vendido_en_videojuegosinc(gears_5, xbox_series_x, 685).
+vendido_en_videojuegosinc(gears_of_war_1, xbox_series_x, 235).
+vendido_en_videojuegosinc(gears_of_war_2, xbox_series_x, 276).
+vendido_en_videojuegosinc(gears_of_war_3, xbox_series_x, 287).
+vendido_en_videojuegosinc(gears_of_war_4, xbox_series_x, 398).
+vendido_en_videojuegosinc(gears_of_war_judgment, xbox_one_s, 209).
+vendido_en_videojuegosinc(gears_of_war_e_day, xbox_series_x, 1499).
+vendido_en_videojuegosinc(batman_arkham_asylum, xbox_series_x, 239).
+vendido_en_videojuegosinc(batman_arkham_asylum, playstation_4, 287).
+vendido_en_videojuegosinc(batman_arkham_city, playstation_4, 509).
+vendido_en_videojuegosinc(batman_arkham_knight, playstation_4, 799).
+vendido_en_videojuegosinc(super_mario_galaxy, nintendo_switch_2, 1009).
+vendido_en_videojuegosinc(super_mario_galaxy_2, nintendo_switch_2, 1200).
+vendido_en_videojuegosinc(super_mario_kart, nintendo_switch_2, 1209).
+vendido_en_videojuegosinc(the_last_of_us_1_remake, playstation_5, 1299).
+vendido_en_videojuegosinc(the_last_of_us_2_remastered, playstation_5, 1399).
+vendido_en_videojuegosinc(the_last_of_us_1_remastered, playstation_5, 899).
+vendido_en_videojuegosinc(mortal_kombat_ii, playstation_4, 1121).
+vendido_en_videojuegosinc(elden_ring, playstation_5, 1099).
+
+/* Stock en sucursales */
+tiene_en_stock(videojuegos_inc_centro, playstation_4).
+tiene_en_stock(videojuegos_inc_centro, playstation_5).
+tiene_en_stock(videojuegos_inc_centro, xbox_series_x).
+tiene_en_stock(videojuegos_inc_centro, nintendo_switch).
+tiene_en_stock(videojuegos_inc_centro, nintendo_switch_2).
+tiene_en_stock(videojuegos_inc_centro, dualsense).
+tiene_en_stock(videojuegos_inc_centro, dualshock_4).
+tiene_en_stock(videojuegos_inc_centro, xbox_wireless_controller).
+tiene_en_stock(videojuegos_inc_centro, joy_con).
+tiene_en_stock(videojuegos_inc_centro, joy_con_2).
+
+tiene_en_stock(videojuegos_inc_mirasierra, playstation_5).
+tiene_en_stock(videojuegos_inc_mirasierra, xbox_series_s).
+tiene_en_stock(videojuegos_inc_mirasierra, xbox_series_x).
+tiene_en_stock(videojuegos_inc_mirasierra, nintendo_switch_2).
+tiene_en_stock(videojuegos_inc_mirasierra, dualsense).
+tiene_en_stock(videojuegos_inc_mirasierra, xbox_wireless_controller).
+tiene_en_stock(videojuegos_inc_mirasierra, joy_con_2).
+
+tiene_en_stock(videojuegos_inc_sendero_sur, playstation_1).
+tiene_en_stock(videojuegos_inc_sendero_sur, playstation_2).
+tiene_en_stock(videojuegos_inc_sendero_sur, playstation_3).
+tiene_en_stock(videojuegos_inc_sendero_sur, xbox_360).
+tiene_en_stock(videojuegos_inc_sendero_sur, xbox_one_s).
+tiene_en_stock(videojuegos_inc_sendero_sur, playstation_controller_y_dualshock).
+tiene_en_stock(videojuegos_inc_sendero_sur, dualshock_2).
+tiene_en_stock(videojuegos_inc_sendero_sur, sixaxis_y_dualshock_3).
+tiene_en_stock(videojuegos_inc_sendero_sur, xbox_360_wireless_controller).
+tiene_en_stock(videojuegos_inc_sendero_sur, xbox_one_s_wireless_controller).
+
+
+/* PRECIOS DE CONSOLAS, CONTROLES, ETC EN STOCK DE LAS SUCURSALES */
+/*  Hechos (precios de consolas en la sucursal centro en stock y si es nueva o seminueva)
+    precio_consola_centro(nombre consola, estado nueva-seminueva-etc, precio)*/
+precio_consola_centro(playstation_4, consola_nueva, 8999).
+precio_consola_centro(playstation_4, consola_seminueva, 6999).
+precio_consola_centro(playstation_5, consola_nueva, 11999).
+precio_consola_centro(playstation_5, consola_seminueva, 9999).
+precio_consola_centro(xbox_series_x, consola_nueva, 12499).
+precio_consola_centro(xbox_series_x, consola_seminueva, 10299).
+precio_consola_centro(nintendo_switch, consola_nueva, 6499).
+precio_consola_centro(nintendo_switch, consola_seminueva, 4999).
+precio_consola_centro(nintendo_switch_2, consola_nueva, 13499).
+precio_consola_centro(nintendo_switch_2, consola_seminueva, 11499).
+
+/*  Hechos (precios de consolas en la sucursal mirasierra en stock)
+    precio_consola_mirasierra(nombre consola, estado, precio)*/
+precio_consola_mirasierra(playstation_5, consola_nueva, 12199).
+precio_consola_mirasierra(playstation_5, consola_seminueva, 10199).
+precio_consola_mirasierra(xbox_series_s, consola_nueva, 6799).
+precio_consola_mirasierra(xbox_series_s, consola_seminueva, 5299).
+precio_consola_mirasierra(xbox_series_x, consola_nueva, 12699).
+precio_consola_mirasierra(xbox_series_x, consola_seminueva, 10499).
+precio_consola_mirasierra(nintendo_switch_2, consola_nueva, 13699).
+precio_consola_mirasierra(nintendo_switch_2, consola_seminueva, 11699).
+
+/*  Hechos (precios de consolas en la sucursal sendero sur en stock)
+    precio_consola_sendero(nombre consola, estado, precio)*/
+precio_consola_sendero(playstation_1, consola_seminueva, 1899).
+precio_consola_sendero(playstation_1, consola_reacondicionada, 2399).
+precio_consola_sendero(playstation_2, consola_seminueva, 2199).
+precio_consola_sendero(playstation_2, consola_reacondicionada, 2699).
+precio_consola_sendero(playstation_3, consola_seminueva, 2899).
+precio_consola_sendero(playstation_3, consola_reacondicionada, 3499).
+precio_consola_sendero(xbox_360, consola_seminueva, 2499).
+precio_consola_sendero(xbox_360, consola_reacondicionada, 2999).
+precio_consola_sendero(xbox_one_s, consola_seminueva, 4299).
+precio_consola_sendero(xbox_one_s, consola_reacondicionada, 4899).
+
+/*  Hechos (precios de controles en la sucursal centro en stock)
+    precio_control_centro(nombre control, estado, precio)*/
+precio_control_centro(dualsense, control_nuevo, 1599).
+precio_control_centro(dualsense, control_seminuevo, 1149).
+precio_control_centro(dualshock_4, control_nuevo, 1299).
+precio_control_centro(dualshock_4, control_seminuevo, 849).
+precio_control_centro(xbox_wireless_controller, control_nuevo, 1499).
+precio_control_centro(xbox_wireless_controller, control_seminuevo, 1049).
+precio_control_centro(joy_con, control_nuevo, 1799).
+precio_control_centro(joy_con, control_seminuevo, 1249).
+precio_control_centro(joy_con_2, control_nuevo, 2199).
+precio_control_centro(joy_con_2, control_seminuevo, 1699).
+
+/*  Hechos (precios de controles en la sucursal mirasierra en stock)
+    precio_control_mirasierra(nombre control, estado, precio)*/
+precio_control_mirasierra(dualsense, control_nuevo, 1649).
+precio_control_mirasierra(dualsense, control_seminuevo, 1199).
+precio_control_mirasierra(xbox_wireless_controller, control_nuevo, 1549).
+precio_control_mirasierra(xbox_wireless_controller, control_seminuevo, 1099).
+precio_control_mirasierra(joy_con_2, control_nuevo, 2249).
+precio_control_mirasierra(joy_con_2, control_seminuevo, 1749).
+
+/*  Hechos (precios de controles en la sucursal sendero sur en stock)
+    precio_control_sendero(nombre control, estado, precio)*/
+precio_control_sendero(playstation_controller_y_dualshock, control_seminuevo, 449).
+precio_control_sendero(playstation_controller_y_dualshock, control_reacondicionado, 599).
+precio_control_sendero(dualshock_2, control_seminuevo, 499).
+precio_control_sendero(dualshock_2, control_reacondicionado, 649).
+precio_control_sendero(sixaxis_y_dualshock_3, control_seminuevo, 599).
+precio_control_sendero(sixaxis_y_dualshock_3, control_reacondicionado, 749).
+precio_control_sendero(xbox_360_wireless_controller, control_seminuevo, 549).
+precio_control_sendero(xbox_360_wireless_controller, control_reacondicionado, 699).
+precio_control_sendero(xbox_one_s_wireless_controller, control_seminuevo, 799).
+precio_control_sendero(xbox_one_s_wireless_controller, control_reacondicionado, 949).
+
+/* ESPECIFICACION DE CONSOLAS */
+/* (almacenamiento de consolas en gb)
+    tiene_almacenamiento_de(nombre consola, capacidad en gb)*/
+tiene_almacenamiento_de(playstation_4, 500).
+tiene_almacenamiento_de(playstation_5, 825).
+tiene_almacenamiento_de(playstation_5_pro, 2048).
+tiene_almacenamiento_de(xbox_one, 500).
+tiene_almacenamiento_de(xbox_one_s, 1024).
+tiene_almacenamiento_de(xbox_one_x, 1024).
+tiene_almacenamiento_de(xbox_series_s, 512).
+tiene_almacenamiento_de(xbox_series_x, 1024).
+tiene_almacenamiento_de(rog_xbox_ally, 512).
+tiene_almacenamiento_de(wii_u, 32).
+tiene_almacenamiento_de(nintendo_switch, 32).
+tiene_almacenamiento_de(nintendo_switch_2, 256).
+tiene_almacenamiento_de(steam_deck, 512).
+tiene_almacenamiento_de(asus_rog_ally, 512).
+tiene_almacenamiento_de(lenovo_legion_go, 1024).
+
+
+/* EN DONDE SE PUEDE JUGAR */
+se_puede_jugar_en(god_of_war_1, playstation_2).
+se_puede_jugar_en(god_of_war_1, playstation_3).
+se_puede_jugar_en(god_of_war_2, playstation_2).
+se_puede_jugar_en(god_of_war_2, playstation_3).
+se_puede_jugar_en(god_of_war_chains_of_olympus, playstation_portable_psp).
+se_puede_jugar_en(god_of_war_chains_of_olympus, playstation_3).
+se_puede_jugar_en(god_of_war_3, playstation_3).
+se_puede_jugar_en(god_of_war_3, playstation_4).
+se_puede_jugar_en(god_of_war_3, playstation_5).
+se_puede_jugar_en(god_of_war_2018, playstation_4).
+se_puede_jugar_en(god_of_war_2018, playstation_5).
+se_puede_jugar_en(god_of_war_ragnarok, playstation_4).
+se_puede_jugar_en(god_of_war_ragnarok, playstation_5).
+se_puede_jugar_en(gears_of_war_1, xbox_360).
+se_puede_jugar_en(gears_of_war_1, xbox_one).
+se_puede_jugar_en(gears_of_war_1, xbox_series_s).
+se_puede_jugar_en(gears_of_war_1, xbox_series_x).
+se_puede_jugar_en(gears_of_war_4, xbox_one).
+se_puede_jugar_en(gears_5, xbox_one).
+se_puede_jugar_en(gears_5, xbox_series_s).
+se_puede_jugar_en(gears_5, xbox_series_x).
+se_puede_jugar_en(gears_of_war_e_day, xbox_series_s).
+se_puede_jugar_en(gears_of_war_e_day, xbox_series_x).
+se_puede_jugar_en(gears_of_war_2, xbox_series_x).
+se_puede_jugar_en(gears_of_war_2, xbox_series_s).
+se_puede_jugar_en(the_last_of_us_1, playstation_3).
+se_puede_jugar_en(the_last_of_us_1_remastered, playstation_4).
+se_puede_jugar_en(the_last_of_us_1_remake, playstation_5).
+se_puede_jugar_en(the_last_of_us_2, playstation_4).
+se_puede_jugar_en(the_last_of_us_2_remastered, playstation_5).
 
-/* SAGAS CORTAS (TRILOGIAS) */
-/* Hechos (saga dark souls con fecha de lanzamiento, jefe o reino y precio)
-    saga_dark_souls(nombre juego, fecha lanzamiento, jefe o reino, precio)*/
-saga_dark_souls(dark_souls_1, septiembre_22_2011, gwyn_senor_ceniza, 954).
-saga_dark_souls(dark_souls_2, marzo_11_2014, nashandra_drangleic, 1044).
-saga_dark_souls(dark_souls_3, abril_13_2016, alma_de_cenizas, 1134).
-
-/* Hechos (saga metro con fecha de lanzamiento, amenaza o zona y precio)
-    saga_metro(nombre juego, fecha lanzamiento, amenaza o zona, precio)*/
-saga_metro(metro_2033, marzo_17_2010, los_oscuros_moscu, 916).
-saga_metro(metro_last_light, mayo_14_2013, bunker_d6_korbut, 1026).
-saga_metro(metro_exodus, febrero_15_2019, tren_aurora_rusia, 1226).
-
-/* Hechos (saga crysis con fecha de lanzamiento, enemigo o escenario y precio)
-    saga_crysis(nombre juego, fecha lanzamiento, enemigo o escenario, precio)*/
-saga_crysis(crysis_1, noviembre_12_2007, islas_lingshan_ceph, 859).
-saga_crysis(crysis_2, marzo_23_2011, nueva_york_manhattan_ceph, 956).
-saga_crysis(crysis_3, febrero_19_2013, domo_libertad_alfa_ceph, 1034).
-
-/* Hechos (saga mafia con fecha de lanzamiento, ciudad o villano y precio)
-    saga_mafia(nombre juego, fecha lanzamiento, ciudad o villano, precio)*/
-saga_mafia(mafia_1, agosto_28_2002, lost_heaven_salieri, 690).
-saga_mafia(mafia_2, agosto_24_2010, empire_bay_falcone, 934).
-saga_mafia(mafia_3, octubre_8_2016, new_bordeaux_marcano, 1144).
-
-/* Hechos (saga sly cooper con fecha de lanzamiento y villano principal)
-    saga_sly_cooper(nombre juego, fecha lanzamiento, villano)*/
-saga_sly_cooper(sly_cooper_1, septiembre_23_2002, clockwerk_buho).
-saga_sly_cooper(sly_2_band_of_thieves, septiembre_15_2004, banda_klaww).
-saga_sly_cooper(sly_3_honor_among_thieves, septiembre_26_2005, doctor_m_isla).
-
-/* Hechos (saga jak and daxter con fecha de lanzamiento y villano principal)
-    saga_jak_and_daxter(nombre juego, fecha lanzamiento, villano)*/
-saga_jak_and_daxter(jak_and_daxter_1, diciembre_3_2001, gol_y_maia).
-saga_jak_and_daxter(jak_2_renegade, octubre_14_2003, baron_praxis_kor).
-saga_jak_and_daxter(jak_3, noviembre_10_2004, conde_veger_errol).
-
-/* Hechos (saga banjo kazooie con fecha de lanzamiento y novedad o jefe)
-    saga_banjo_kazooie(nombre juego, fecha lanzamiento, novedad o jefe)*/
-saga_banjo_kazooie(banjo_kazooie_1, junio_30_1998, guarida_de_gruntilda).
-saga_banjo_kazooie(banjo_tooie, noviembre_20_2000, isla_de_las_brujas).
-saga_banjo_kazooie(banjo_nuts_and_bolts, noviembre_11_2008, taller_de_vehiculos_l_o_g).
-
-/* Hechos (saga golden sun con fecha de lanzamiento y objetivo o villano)
-    saga_golden_sun(nombre juego, fecha lanzamiento, objetivo o villano)*/
-saga_golden_sun(golden_sun_1, agosto_2_2001, saturos_y_menardi).
-saga_golden_sun(golden_sun_lost_age, junio_28_2002, cuatro_faros_elementales).
-saga_golden_sun(golden_sun_dark_dawn, octubre_28_2010, eclipse_grave_blados).
-
-/* Hechos (saga luigis mansion con fecha de lanzamiento, ubicacion y precio)
-    saga_luigis_mansion(nombre juego, fecha lanzamiento, ubicacion, precio)*/
-saga_luigis_mansion(luigis_mansion_1, septiembre_14_2001, mansion_rey_boo, 665).
-saga_luigis_mansion(luigis_mansion_dark_moon, marzo_20_2013, valle_sombrio_luna, 884).
-saga_luigis_mansion(luigis_mansion_3, octubre_31_2019, hotel_el_descanso_final, 1234).
-
-/* Hechos (saga darksiders con fecha de lanzamiento, jinete protagonista y precio)
-    saga_darksiders(nombre juego, fecha lanzamiento, jinete, precio)*/
-saga_darksiders(darksiders_1, enero_5_2010, guerra_el_destructor, 924).
-saga_darksiders(darksiders_2, agosto_14_2012, muerte_el_segador, 996).
-saga_darksiders(darksiders_3, noviembre_27_2018, furia_siete_pecados, 1196).
-
-/* Hechos (saga infamous con fecha de lanzamiento, protagonista o poder y precio)
-    saga_infamous(nombre juego, fecha lanzamiento, protagonista o poder, precio)*/
-saga_infamous(infamous_1, mayo_26_2009, cole_macgrath_rayos, 896).
-saga_infamous(infamous_2, junio_7_2011, new_marais_la_bestia, 967).
-saga_infamous(infamous_second_son, marzo_21_2014, delsin_rowe_humo_neon, 1064).
-
-/* Hechos (saga killzone con fecha de lanzamiento, conflicto o villano y precio)
-    saga_killzone(nombre juego, fecha lanzamiento, conflicto o villano, precio)*/
-saga_killzone(killzone_1, noviembre_2_2004, general_lente_vekta, 759).
-saga_killzone(killzone_2, febrero_27_2009, coronel_radec_helghan, 902).
-saga_killzone(killzone_3, febrero_22_2011, jorhan_stahl_helghast, 959).
-
-/* Hechos (saga resistance con fecha de lanzamiento y escenario principal)
-    saga_resistance(nombre juego, fecha lanzamiento, escenario)*/
-saga_resistance(resistance_fall_of_man, noviembre_17_2006, reino_unido_quimeras).
-saga_resistance(resistance_2, noviembre_5_2008, estados_unidos_daedalus).
-saga_resistance(resistance_3, septiembre_6_2011, viaje_a_nueva_york_torre).
-
-/* Hechos (saga littlebigplanet con fecha de lanzamiento y novedad principal)
-    saga_littlebigplanet(nombre juego, fecha lanzamiento, novedad)*/
-saga_littlebigplanet(littlebigplanet_1, octubre_27_2008, creacion_niveles_sackboy).
-saga_littlebigplanet(littlebigplanet_2, enero_18_2011, creacion_minijuegos_negativitron).
-saga_littlebigplanet(littlebigplanet_3, noviembre_18_2014, odd_sock_swoop_toggle).
-
-/* Hechos (saga motorstorm con fecha de lanzamiento y escenario extremo)
-    saga_motorstorm(nombre juego, fecha lanzamiento, escenario)*/
-saga_motorstorm(motorstorm_1, diciembre_14_2006, monument_valley_lodo).
-saga_motorstorm(motorstorm_pacific_rift, octubre_29_2008, isla_volcanica_pacifico).
-saga_motorstorm(motorstorm_apocalypse, marzo_16_2011, ciudad_en_terremoto).
-
-/* Hechos (saga fear con fecha de lanzamiento y amenaza paranormal)
-    saga_fear(nombre juego, fecha lanzamiento, amenaza)*/
-saga_fear(fear_1, octubre_17_2005, paxton_fettel_y_alma).
-saga_fear(fear_2_project_origin, febrero_10_2009, armacham_proyecto_origen).
-saga_fear(fear_3, junio_21_2011, point_man_y_fettel_coop).
-
-/* Hechos (saga dead island con fecha de lanzamiento, lugar y precio)
-    saga_dead_island(nombre juego, fecha lanzamiento, lugar, precio)*/
-saga_dead_island(dead_island_1, septiembre_7_2011, isla_turistica_banoi, 976).
-saga_dead_island(dead_island_riptide, abril_23_2013, isla_inundada_palanai, 1014).
-saga_dead_island(dead_island_2, abril_21_2023, los_angeles_hell_a, 1334).
-
-/* Hechos (saga dying light con fecha de lanzamiento, ciudad y precio)
-    saga_dying_light(nombre juego, fecha lanzamiento, ciudad, precio)*/
-saga_dying_light(dying_light_1, enero_27_2015, ciudad_de_harran, 1084).
-saga_dying_light(dying_light_2_stay_human, febrero_4_2022, ciudad_villedor, 1314).
-saga_dying_light(dying_light_the_beast, agosto_22_2025, castor_woods_kyle_crane, 1384).
-
-/* Hechos (saga dead rising con fecha de lanzamiento, lugar y precio)
-    saga_dead_rising(nombre juego, fecha lanzamiento, lugar, precio)*/
-saga_dead_rising(dead_rising_1, agosto_8_2006, centro_comercial_willamette, 820).
-saga_dead_rising(dead_rising_2, septiembre_24_2010, casinos_fortune_city, 945).
-saga_dead_rising(dead_rising_3, noviembre_23_2013, ciudad_los_perdidos, 1074).
-
-/* Hechos (saga lost planet con fecha de lanzamiento y planeta o enemigo)
-    saga_lost_planet(nombre juego, fecha lanzamiento, enemigo)*/
-saga_lost_planet(lost_planet_1, diciembre_22_2006, akrids_planeta_helado).
-saga_lost_planet(lost_planet_2, mayo_11_2010, selvas_y_akrids_gigantes).
-saga_lost_planet(lost_planet_3, agosto_27_2013, jim_peyton_rig_minero).
-
-/* Hechos (saga just cause con fecha de lanzamiento, pais ficticio y precio)
-    saga_just_cause(nombre juego, fecha lanzamiento, pais ficticio, precio)*/
-saga_just_cause(just_cause_1, septiembre_22_2006, isla_san_esperito, 823).
-saga_just_cause(just_cause_2, marzo_23_2010, archipielago_panau, 947).
-saga_just_cause(just_cause_3, diciembre_2_2015, republica_de_medici, 1104).
-
-/* Hechos (saga saints row con fecha de lanzamiento, ciudad o banda y precio)
-    saga_saints_row(nombre juego, fecha lanzamiento, ciudad o banda, precio)*/
-saga_saints_row(saints_row_1, agosto_29_2006, stilwater_tercera_calle, 833).
-saga_saints_row(saints_row_2, octubre_14_2008, corporacion_ultor, 880).
-saga_saints_row(saints_row_the_third, noviembre_16_2011, steelport_sindicato, 987).
-
-/* Hechos (saga army of two con fecha de lanzamiento y escenario cooperativo)
-    saga_army_of_two(nombre juego, fecha lanzamiento, escenario)*/
-saga_army_of_two(army_of_two_1, marzo_4_2008, salem_y_rios_ssc).
-saga_army_of_two(army_of_two_40th_day, enero_12_2010, asedio_en_shanghai).
-saga_army_of_two(army_of_two_devils_cartel, marzo_26_2013, alpha_y_bravo_mexico).
-
-/* Hechos (saga syphon filter con fecha de lanzamiento y trama principal)
-    saga_syphon_filter(nombre juego, fecha lanzamiento, trama)*/
-saga_syphon_filter(syphon_filter_1, febrero_17_1999, erich_rhoemer_virus).
-saga_syphon_filter(syphon_filter_2, marzo_14_2000, dillon_morgan_agencia).
-saga_syphon_filter(syphon_filter_3, noviembre_6_2001, juicio_al_senado_gabe).
-
-/* Hechos (saga timesplitters con fecha de lanzamiento y concepto temporal)
-    saga_timesplitters(nombre juego, fecha lanzamiento, concepto)*/
-saga_timesplitters(timesplitters_1, octubre_28_2000, cristales_del_tiempo_ps2).
-saga_timesplitters(timesplitters_2, octubre_9_2002, sargento_cortez_epocas).
-saga_timesplitters(timesplitters_future_perfect, marzo_21_2005, jacob_crow_futuro).
-
-/* Hechos (saga brothers in arms con fecha de lanzamiento y batalla)
-    saga_brothers_in_arms(nombre juego, fecha lanzamiento, batalla)*/
-saga_brothers_in_arms(brothers_in_arms_hill_30, marzo_1_2005, carentan_colina_30).
-saga_brothers_in_arms(brothers_in_arms_earned_in_blood, octubre_4_2005, cabo_hartsock_normandia).
-saga_brothers_in_arms(brothers_in_arms_hells_highway, septiembre_23_2008, carretera_del_infierno).
-
-/* Hechos (saga company of heroes con fecha de lanzamiento, frente y precio)
-    saga_company_of_heroes(nombre juego, fecha lanzamiento, frente, precio)*/
-saga_company_of_heroes(company_of_heroes_1, septiembre_12_2006, desembarco_francia_rts, 836).
-saga_company_of_heroes(company_of_heroes_2, junio_25_2013, frente_oriental_invierno, 1053).
-saga_company_of_heroes(company_of_heroes_3, febrero_23_2023, mediterraneo_e_italia, 1324).
-
-/* Hechos (saga homeworld con fecha de lanzamiento y flota o destino)
-    saga_homeworld(nombre juego, fecha lanzamiento, destino)*/
-saga_homeworld(homeworld_1, septiembre_28_1999, regreso_a_hiigara).
-saga_homeworld(homeworld_2, septiembre_16_2003, flota_vaygr_makaan).
-saga_homeworld(homeworld_3, mayo_13_2024, anomalia_imogen_sjet).
-
-/* Hechos (saga xcom moderno con fecha de lanzamiento, amenaza y precio)
-    saga_xcom(nombre juego, fecha lanzamiento, amenaza, precio)*/
-saga_xcom(xcom_enemy_unknown, octubre_9_2012, invasion_sectoides_tierra, 997).
-saga_xcom(xcom_2, febrero_5_2016, regimen_advent_guerrilla, 1114).
-saga_xcom(xcom_chimera_squad, abril_24_2020, ciudad_31_escuadron_mixto, 414).
-
-/* Hechos (saga tropico moderna con fecha de lanzamiento y novedad)
-    saga_tropico(nombre juego, fecha lanzamiento, novedad)*/
-saga_tropico(tropico_4, agosto_26_2011, consejo_de_ministros_isla).
-saga_tropico(tropico_5, mayo_23_2014, dinastias_y_cuatro_eras).
-saga_tropico(tropico_6, marzo_29_2019, archipielagos_y_monumentos).
-
-/* Hechos (saga rollercoaster tycoon con fecha de lanzamiento y novedad)
-    saga_rollercoaster_tycoon(nombre juego, fecha lanzamiento, novedad)*/
-saga_rollercoaster_tycoon(rollercoaster_tycoon_1, marzo_31_1999, parques_isometricos_sawyer).
-saga_rollercoaster_tycoon(rollercoaster_tycoon_2, octubre_15_2002, parques_six_flags_editor).
-saga_rollercoaster_tycoon(rollercoaster_tycoon_3, noviembre_1_2004, camara_en_primera_persona_3d).
-
-/* Hechos (saga monkey island clasica con fecha de lanzamiento y villano o isla)
-    saga_monkey_island(nombre juego, fecha lanzamiento, isla o villano)*/
-saga_monkey_island(secret_of_monkey_island, octubre_15_1990, isla_melee_lechuck).
-saga_monkey_island(monkey_island_2_lechuck, diciembre_1_1991, tesoro_big_whoop).
-saga_monkey_island(curse_of_monkey_island, octubre_30_1997, anillo_maldito_plunder).
-
-/* Hechos (saga broken sword con fecha de lanzamiento y misterio)
-    saga_broken_sword(nombre juego, fecha lanzamiento, misterio)*/
-saga_broken_sword(broken_sword_1, septiembre_29_1996, sombra_de_los_templarios).
-saga_broken_sword(broken_sword_2, octubre_17_1997, espejo_humeante_maya).
-saga_broken_sword(broken_sword_3, noviembre_15_2003, sueno_del_dragon_3d).
-
-/* Hechos (saga syberia con fecha de lanzamiento y viaje de kate walker)
-    saga_syberia(nombre juego, fecha lanzamiento, viaje)*/
-saga_syberia(syberia_1, mayo_27_2002, automatas_de_valadilene).
-saga_syberia(syberia_2, marzo_30_2004, isla_de_los_mamuts).
-saga_syberia(syberia_3, abril_20_2017, tribu_youkol_migracion).
-
-/* Hechos (saga mother y earthbound con fecha de lanzamiento y protagonista)
-    saga_mother(nombre juego, fecha lanzamiento, protagonista)*/
-saga_mother(mother_1_beginnings, julio_27_1989, ninten_ocho_melodias).
-saga_mother(earthbound_mother_2, agosto_27_1994, ness_eagleland).
-saga_mother(mother_3, abril_20_2006, lucas_islas_ningun_lugar).
-
-/* Hechos (saga shenmue con fecha de lanzamiento y lugar de investigacion)
-    saga_shenmue(nombre juego, fecha lanzamiento, lugar)*/
-saga_shenmue(shenmue_1, diciembre_29_1999, yokosuka_lan_di).
-saga_shenmue(shenmue_2, septiembre_6_2001, hong_kong_y_kowloon).
-saga_shenmue(shenmue_3, noviembre_19_2019, aldea_bailu_y_niaowu).
-
-/* Hechos (saga no more heroes con fecha de lanzamiento y torneo o enemigo)
-    saga_no_more_heroes(nombre juego, fecha lanzamiento, enemigo)*/
-saga_no_more_heroes(no_more_heroes_1, diciembre_6_2007, ranking_asesinos_santa_destroy).
-saga_no_more_heroes(no_more_heroes_2, enero_26_2010, jasper_batt_venganza).
-saga_no_more_heroes(no_more_heroes_3, agosto_27_2021, principe_fu_extraterrestre).
-
-/* Hechos (saga patapon con fecha de lanzamiento y novedad de ritmo)
-    saga_patapon(nombre juego, fecha lanzamiento, novedad)*/
-saga_patapon(patapon_1, diciembre_21_2007, tambores_pata_pon_don_chaka).
-saga_patapon(patapon_2, noviembre_27_2008, patapon_heroe_multijugador).
-saga_patapon(patapon_3, abril_12_2011, uberheroes_y_mazmorras).
-
-/* Hechos (saga ape escape con fecha de lanzamiento y villano o gadget)
-    saga_ape_escape(nombre juego, fecha lanzamiento, villano o gadget)*/
-saga_ape_escape(ape_escape_1, mayo_30_1999, specter_casco_pico).
-saga_ape_escape(ape_escape_2, julio_18_2002, jimmy_y_cinco_monos_freaky).
-saga_ape_escape(ape_escape_3, julio_14_2005, transformaciones_de_cine).
-
-/* Hechos (saga onimusha con fecha de lanzamiento, samurai protagonista y precio)
-    saga_onimusha(nombre juego, fecha lanzamiento, protagonista, precio)*/
-saga_onimusha(onimusha_warlords, enero_25_2001, samanosuke_akechi, 644).
-saga_onimusha(onimusha_2_samurais_destiny, marzo_7_2002, jubei_yagyu, 685).
-saga_onimusha(onimusha_3_demon_siege, febrero_26_2004, jacques_blanc_paris, 765).
-
-
-/* SAGAS CORTAS (DUOLOGIAS) */
-/* Hechos (saga prototype con fecha de lanzamiento y protagonista)
-    saga_prototype(nombre juego, fecha lanzamiento, protagonista)*/
-saga_prototype(prototype_1, junio_9_2009, alex_mercer_virus_blacklight).
-saga_prototype(prototype_2, abril_24_2012, sargento_james_heller).
-
-/* Hechos (saga left 4 dead con fecha de lanzamiento y campana destacada)
-    saga_left_4_dead(nombre juego, fecha lanzamiento, campana)*/
-saga_left_4_dead(left_4_dead_1, noviembre_17_2008, hospital_no_mercy).
-saga_left_4_dead(left_4_dead_2, noviembre_18_2009, nueva_orleans_parroquia).
-
-/* Hechos (saga mirrors edge con fecha de lanzamiento y ciudad)
-    saga_mirrors_edge(nombre juego, fecha lanzamiento, ciudad)*/
-saga_mirrors_edge(mirrors_edge_1, noviembre_12_2008, faith_connors_ciudad_blanca).
-saga_mirrors_edge(mirrors_edge_catalyst, junio_7_2016, ciudad_de_glass_abierta).
-
-/* Hechos (saga hellblade con fecha de lanzamiento, ambientacion y precio)
-    saga_hellblade(nombre juego, fecha lanzamiento, ambientacion, precio)*/
-saga_hellblade(hellblade_senuas_sacrifice, agosto_8_2017, helheim_guerrera_senua, 615).
-saga_hellblade(senuas_saga_hellblade_2, mayo_21_2024, islandia_vikinga_gigantes, 1184).
-
-/* Hechos (saga gravity rush con fecha de lanzamiento y ciudad flotante)
-    saga_gravity_rush(nombre juego, fecha lanzamiento, ciudad)*/
-saga_gravity_rush(gravity_rush_1, febrero_9_2012, kat_en_hekseville).
-saga_gravity_rush(gravity_rush_2, enero_18_2017, jirga_para_lhao).
-
-/* Hechos (saga psychonauts con fecha de lanzamiento y escenario mental)
-    saga_psychonauts(nombre juego, fecha lanzamiento, escenario)*/
-saga_psychonauts(psychonauts_1, abril_19_2005, campamento_roca_susurrante).
-saga_psychonauts(psychonauts_2, agosto_25_2021, cuartel_motherlobe_maligula).
-
-/* Hechos (saga knack con fecha de lanzamiento y villano o novedad)
-    saga_knack(nombre juego, fecha lanzamiento, novedad)*/
-saga_knack(knack_1, noviembre_15_2013, reliquias_contra_duendes).
-saga_knack(knack_2, septiembre_5_2017, cooperativo_knack_azul).
-
-/* Hechos (saga remnant con fecha de lanzamiento, enemigo y precio)
-    saga_remnant(nombre juego, fecha lanzamiento, enemigo, precio)*/
-saga_remnant(remnant_from_the_ashes, agosto_20_2019, la_raiz_en_la_tierra, 837).
-saga_remnant(remnant_2, julio_25_2023, mundos_procedimentales_raiz, 1148).
-
-/* Hechos (saga nioh con fecha de lanzamiento, epoca y precio)
-    saga_nioh(nombre juego, fecha lanzamiento, epoca, precio)*/
-saga_nioh(nioh_1, febrero_7_2017, william_adams_sekigahara, 1154).
-saga_nioh(nioh_2, marzo_12_2020, hide_mitad_yokai, 1254).
-
-/* Hechos (saga star wars jedi con fecha de lanzamiento, planeta o villano y precio)
-    saga_star_wars_jedi(nombre juego, fecha lanzamiento, villano o planeta, precio)*/
-saga_star_wars_jedi(star_wars_jedi_fallen_order, noviembre_15_2019, cal_kestis_segunda_hermana, 1244).
-saga_star_wars_jedi(star_wars_jedi_survivor, abril_28_2023, planeta_koboh_dagan_gera, 1365).
-
-/* Hechos (saga star wars the force unleashed con fecha de lanzamiento y trama)
-    saga_force_unleashed(nombre juego, fecha lanzamiento, trama)*/
-saga_force_unleashed(force_unleashed_1, septiembre_16_2008, starkiller_aprendiz_vader).
-saga_force_unleashed(force_unleashed_2, octubre_26_2010, clon_kamino_juno_eclipse).
-
-/* Hechos (saga knights of the old republic con fecha de lanzamiento y sith)
-    saga_kotor(nombre juego, fecha lanzamiento, sith)*/
-saga_kotor(kotor_1, julio_15_2003, darth_malak_forja_estelar).
-saga_kotor(kotor_2_sith_lords, diciembre_5_2004, darth_traya_y_nihilus).
-
-/* Hechos (saga middle earth con fecha de lanzamiento, villano y precio)
-    saga_middle_earth(nombre juego, fecha lanzamiento, villano, precio)*/
-saga_middle_earth(shadow_of_mordor, septiembre_30_2014, talion_sistema_nemesis, 1075).
-saga_middle_earth(shadow_of_war, octubre_10_2017, asedio_fortalezas_mordor, 1174).
-
-/* Hechos (saga injustice con fecha de lanzamiento, conflicto y precio)
-    saga_injustice(nombre juego, fecha lanzamiento, conflicto, precio)*/
-saga_injustice(injustice_gods_among_us, abril_16_2013, regimen_de_superman, 1025).
-saga_injustice(injustice_2, mayo_16_2017, invasion_de_brainiac, 1164).
-
-/* Hechos (saga manhunt con fecha de lanzamiento y protagonista)
-    saga_manhunt(nombre juego, fecha lanzamiento, protagonista)*/
-saga_manhunt(manhunt_1, noviembre_18_2003, james_earl_cash_carcer).
-saga_manhunt(manhunt_2, octubre_29_2007, daniel_lamb_proyecto).
-
-/* Hechos (saga midnight club con fecha de lanzamiento y ciudad)
-    saga_midnight_club(nombre juego, fecha lanzamiento, ciudad)*/
-saga_midnight_club(midnight_club_3_dub_edition, abril_11_2005, san_diego_atlanta_detroit).
-saga_midnight_club(midnight_club_los_angeles, octubre_20_2008, carreras_nocturnas_la).
-
-/* Hechos (saga driver con fecha de lanzamiento y protagonista o ciudad)
-    saga_driver(nombre juego, fecha lanzamiento, ciudad)*/
-saga_driver(driver_1, junio_30_1999, tanner_infiltrado_miami).
-saga_driver(driver_san_francisco, septiembre_5_2011, salto_entre_autos_shift).
-
-/* Hechos (saga true crime con fecha de lanzamiento y policia protagonista)
-    saga_true_crime(nombre juego, fecha lanzamiento, protagonista)*/
-saga_true_crime(true_crime_streets_of_la, noviembre_4_2003, nick_kang_los_angeles).
-saga_true_crime(true_crime_new_york_city, noviembre_16_2005, marcus_reed_manhattan).
-
-/* Hechos (saga kane and lynch con fecha de lanzamiento y escenario)
-    saga_kane_and_lynch(nombre juego, fecha lanzamiento, escenario)*/
-saga_kane_and_lynch(kane_and_lynch_dead_men, noviembre_15_2007, los_siete_rescate_tokio).
-saga_kane_and_lynch(kane_and_lynch_2_dog_days, agosto_17_2010, camara_documental_shanghai).
-
-/* Hechos (saga mercenaries con fecha de lanzamiento y zona de conflicto)
-    saga_mercenaries(nombre juego, fecha lanzamiento, zona)*/
-saga_mercenaries(mercenaries_1, enero_11_2005, baraja_de_52_corea).
-saga_mercenaries(mercenaries_2_world_in_flames, agosto_31_2008, destruccion_en_venezuela).
-
-/* Hechos (saga homefront con fecha de lanzamiento y trama)
-    saga_homefront(nombre juego, fecha lanzamiento, trama)*/
-saga_homefront(homefront_1, marzo_14_2011, resistencia_en_colorado).
-saga_homefront(homefront_the_revolution, mayo_17_2016, guerrilla_en_filadelfia).
-
-/* Hechos (saga rage con fecha de lanzamiento y yermo o novedad)
-    saga_rage(nombre juego, fecha lanzamiento, novedad)*/
-saga_rage(rage_1, octubre_4_2011, asteroide_apophis_wingstick).
-saga_rage(rage_2, mayo_14_2019, poderes_nanotritos_abierto).
-
-/* Hechos (saga the division con fecha de lanzamiento, ciudad y precio)
-    saga_the_division(nombre juego, fecha lanzamiento, ciudad, precio)*/
-saga_the_division(the_division_1, marzo_8_2016, manhattan_invierno_virus, 1126).
-saga_the_division(the_division_2, marzo_15_2019, washington_dc_verano, 1235).
-
-/* Hechos (saga the crew con fecha de lanzamiento, mapa y precio)
-    saga_the_crew(nombre juego, fecha lanzamiento, mapa, precio)*/
-saga_the_crew(the_crew_1, diciembre_2_2014, mapa_completo_eeuu, 1066).
-saga_the_crew(the_crew_motorfest, septiembre_15_2023, isla_oahu_hawai, 1344).
-
-/* Hechos (saga helldivers con fecha de lanzamiento, faccion enemiga y precio)
-    saga_helldivers(nombre juego, fecha lanzamiento, enemigo, precio)*/
-saga_helldivers(helldivers_1, marzo_3_2015, vista_aerea_super_tierra, 435).
-saga_helldivers(helldivers_2, febrero_8_2024, terminidos_y_automatas, 866).
-
-/* Hechos (saga chivalry con fecha de lanzamiento y combate medieval)
-    saga_chivalry(nombre juego, fecha lanzamiento, combate)*/
-saga_chivalry(chivalry_medieval_warfare, octubre_16_2012, agatha_contra_masones).
-saga_chivalry(chivalry_2, junio_8_2021, asedios_sesenta_y_cuatro_jugadores).
-
-/* Hechos (saga mount and blade con fecha de lanzamiento y reino)
-    saga_mount_and_blade(nombre juego, fecha lanzamiento, reino)*/
-saga_mount_and_blade(mount_and_blade_warband, marzo_30_2010, conquista_de_calradia).
-saga_mount_and_blade(mount_and_blade_2_bannerlord, octubre_25_2022, caida_imperio_calradico).
-
-/* Hechos (saga frostpunk con fecha de lanzamiento y reto climatico)
-    saga_frostpunk(nombre juego, fecha lanzamiento, reto)*/
-saga_frostpunk(frostpunk_1, abril_24_2018, generador_de_carbon_hielo).
-saga_frostpunk(frostpunk_2, septiembre_20_2024, consejo_politico_petroleo).
-
-/* Hechos (saga darkest dungeon con fecha de lanzamiento y mecanica)
-    saga_darkest_dungeon(nombre juego, fecha lanzamiento, mecanica)*/
-saga_darkest_dungeon(darkest_dungeon_1, enero_19_2016, gestion_estres_mazmorra).
-saga_darkest_dungeon(darkest_dungeon_2, mayo_8_2023, viaje_en_diligencia_montana).
-
-/* Hechos (saga oxenfree con fecha de lanzamiento y misterio de radio)
-    saga_oxenfree(nombre juego, fecha lanzamiento, misterio)*/
-saga_oxenfree(oxenfree_1, enero_15_2016, alex_en_isla_edwards).
-saga_oxenfree(oxenfree_2_lost_signals, julio_12_2023, riley_senales_camena).
-
-/* Hechos (saga guacamelee con fecha de lanzamiento y tematica mexicana)
-    saga_guacamelee(nombre juego, fecha lanzamiento, tematica)*/
-saga_guacamelee(guacamelee_1, abril_9_2013, juan_aguacate_calaca).
-saga_guacamelee(guacamelee_2, agosto_21_2018, mexiverso_pollo_illuminati).
-
-/* Hechos (saga overcooked con fecha de lanzamiento y cocina cooperativa)
-    saga_overcooked(nombre juego, fecha lanzamiento, novedad)*/
-saga_overcooked(overcooked_1, agosto_3_2016, reino_cebolla_cocina_caos).
-saga_overcooked(overcooked_2, agosto_7_2018, lanzar_ingredientes_en_linea).
-
-/* Hechos (saga unravel con fecha de lanzamiento y estilo cooperativo)
-    saga_unravel(nombre juego, fecha lanzamiento, estilo)*/
-saga_unravel(unravel_1, febrero_9_2016, yarny_hilo_rojo_recuerdos).
-saga_unravel(unravel_two, junio_9_2018, dos_yarnys_cooperativos).
-
-/* Hechos (saga octopath traveler con fecha de lanzamiento, continente y precio)
-    saga_octopath_traveler(nombre juego, fecha lanzamiento, continente, precio)*/
-saga_octopath_traveler(octopath_traveler_1, julio_13_2018, continente_orsterra_hd2d, 1189).
-saga_octopath_traveler(octopath_traveler_2, febrero_24_2023, continente_solistia_dia_noche, 1318).
-
-/* Hechos (saga bravely default con fecha de lanzamiento y reino)
-    saga_bravely_default(nombre juego, fecha lanzamiento, reino)*/
-saga_bravely_default(bravely_default_1, octubre_11_2012, luxendarc_cuatro_cristales).
-saga_bravely_default(bravely_default_2, febrero_26_2021, continente_excillant_asteriscos).
-
-/* Hechos (saga dragons dogma con fecha de lanzamiento, mundo y precio)
-    saga_dragons_dogma(nombre juego, fecha lanzamiento, mundo, precio)*/
-saga_dragons_dogma(dragons_dogma_1, mayo_23_2012, gransys_dragon_grigori, 979).
-saga_dragons_dogma(dragons_dogma_2, marzo_22_2024, vermund_y_battahl_peones, 1374).
-
-/* Hechos (saga ni no kuni con fecha de lanzamiento y protagonista)
-    saga_ni_no_kuni(nombre juego, fecha lanzamiento, protagonista)*/
-saga_ni_no_kuni(ni_no_kuni_white_witch, noviembre_17_2011, oliver_y_drippy_ghibli).
-saga_ni_no_kuni(ni_no_kuni_2_revenant, marzo_23_2018, rey_evan_reino_estivania).
-
-/* Hechos (saga zone of the enders con fecha de lanzamiento y mecha)
-    saga_zone_of_the_enders(nombre juego, fecha lanzamiento, mecha)*/
-saga_zone_of_the_enders(zone_of_the_enders_1, marzo_1_2001, leo_stenbuck_jehuty).
-saga_zone_of_the_enders(zone_of_the_enders_2nd_runner, febrero_13_2003, dingo_egret_anubis).
-
-/* Hechos (saga medievil con fecha de lanzamiento y villano)
-    saga_medievil(nombre juego, fecha lanzamiento, villano)*/
-saga_medievil(medievil_1, octubre_1_1998, sir_daniel_contra_zarok).
-saga_medievil(medievil_2, abril_21_2000, londres_victoriano_palethorn).
-
-/* Hechos (saga dark cloud con fecha de lanzamiento y mecanica)
-    saga_dark_cloud(nombre juego, fecha lanzamiento, mecanica)*/
-saga_dark_cloud(dark_cloud_1, diciembre_14_2000, reconstruccion_georama_toan).
-saga_dark_cloud(dark_cloud_2_chronicle, noviembre_28_2002, max_y_monica_fotografia).
 
 
 /* PREGUNTAS GENERALES */
@@ -3288,7 +3288,83 @@ mundo_abierto_japones_desarrollado_personaje(X, Y, _).
 
 37. ¿Enemigos de batman?
 es_enemigo_de(X, batman).
+
+38. ¿Que juegos tienen dlc o expancion?
+cuenta_con_dlc(X, _).
+
+39. ¿cuantos dlc tiene cada uno?
+cuenta_con_dlc(X, Y).
+
+40. ¿Que juegos tienen preventa registrada?
+preventa_juego(_, _, X, _, _).
+
+41. ¿Quienes son algunos compositores?
+compositor_de(_, X).
+
+42. ¿Que tema compuso cada compositor?
+compositor_de(Y, X).
+
+43. ¿Que accesorios se venden en videojuegos inc?
+vende_accesorio(X, _).
+
+44. ¿Que consolas vende videojuegos inc?
+vende_consolas_xbox(videojuegos_inc, X); vende_consolas_playstation(videojuegos_inc, X); vende_consolas_nintendo(videojuegos_inc, X).
+
+45. ¿Que controles vende videojuegos inc?
+vende_control_xbox(videojuegos_inc, X); vende_control_playstation(videojuegos_inc, X); vende_control_nintendo(videojuegos_inc, X).
+
+46. ¿Que videojuegos vende vinc?
+vendido_en_videojuegosinc(X).
+
+47. ¿Que consolas o controles tienen en stock videojuegos inc?
+tiene_en_stock(videojuegos_inc_centro, X); tiene_en_stock(videojuegos_inc_mirasierra, X); tiene_en_stock(videojuegos_inc_sendero_sur, X).
+
+48. ¿Que consolas son de nintendo?
+consola_nintendo_lanzamiento_control(X, _, _).
+
+49. ¿Con que control viene cada consola nintendo?
+consola_nintendo_lanzamiento_control(X, _, Y).
+
+50. ¿En que año salio cada consola de nintendo?
+consola_nintendo_lanzamiento_control(X, Y, _).
+
+51. ¿Que consolas son de playstation?
+consola_playstation_lanzamiento_control(X, _, _).
+
+52. ¿Con que control venia cada consola playstation?
+consola_playstation_lanzamiento_control(X, _, Y).
+
+53. ¿En que año salio cada consola playstation?
+consola_playstation_lanzamiento_control(X, Y, _).
+
+54. ¿Que consolas son de xbox?
+consola_xbox_lanzamiento_control(X, _, _).
+
+55. ¿Con que control venia cada consola xbox?
+consola_xbox_lanzamiento_control(X, _, Y).
+
+56. ¿En que año salio cada consola xbox?
+consola_xbox_lanzamiento_control(X, Y, _).
+
+57. ¿Cuanto almacenamiento tiene cada consola (gb)?
+tiene_almacenamiento_de(X, Y).
+
+58. ¿Juegos que pertenecen a la coleccion o saga mario party?
+saga_mario_party(X, _, _, _).
+
+59. ¿Fecha de lanzamiento de cada mario party?
+saga_mario_party(X, Y, _, _).
+
+60. ¿Cuantos minijuegos tiene cada mario party?
+saga_mario_party(X, _, Y, _).
+
+61. ¿Caules son terminos gamers y su significado?
+termino_gamer(X, Y).
+
+62. ¿De las desarrolladores de videojuegos cuales es su juego mas popular o conocido de cada una?
+
 */
+
 
 
 

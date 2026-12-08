@@ -2,12 +2,12 @@ RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)
 Total de hechos (todos): 2333 / 2300 (META CUMPLIDA)
   - Hechos de 2 o más argumentos: 2215 / 2300 (faltan 85)
   - Hechos de 1 argumento: 118
-  - Distribución por argumentos (hechos): 1 arg(s): 118 | 2 arg(s): 488 | 3 arg(s): 669 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
+  - Distribución por argumentos (hechos): 1 arg(s): 118 | 2 arg(s): 487 | 3 arg(s): 670 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
   - Hechos repetidos exactos: 0
 Total de cláusulas de Horn: 1 / 150 (faltan 149)
   - Distribución por argumentos en cabeza: 2 arg(s): 1
   - Cláusulas repetidas exactas: 0
-Preguntas generales: 37 / 100 (faltan 63) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas generales: 62 / 100 (faltan 38) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Preguntas específicas: 17 / 100 (faltan 83) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Argumentos en umbral de riesgo (>= 40 repeticiones): 0
 
@@ -343,7 +343,6 @@ consola_nueva - 10
 marvels_wolverine - 10
 playstation_3 - 10
 son_goku - 10
-villano - 10
 xbox_series_s - 10
 1994 - 9
 atreus - 9
@@ -351,6 +350,7 @@ dualsense - 9
 gears_of_war_1 - 9
 peter_parker - 9
 videojuegos_inc_mirasierra - 9
+villano - 9
 xbox_wireless_controller - 9
 1992 - 8
 1993 - 8
@@ -367,6 +367,7 @@ playstation_2 - 7
 super_mario_galaxy - 7
 thor - 7
 xbox_one_s - 7
+1099 - 6
 1991 - 6
 baldur - 6
 batman_arkham_asylum - 6
@@ -378,8 +379,8 @@ nintendo_switch - 6
 noviembre_15 - 6
 odin - 6
 the_legend_of_zelda_breath_of_the_wild - 6
+villano_neutral - 6
 xbox_360 - 6
-1099 - 5
 1249 - 5
 1988 - 5
 1990 - 5
@@ -414,7 +415,6 @@ playstation_controller_y_dualshock - 5
 sixaxis_y_dualshock_3 - 5
 the_last_of_us_1 - 5
 the_last_of_us_1_remastered - 5
-villano_neutral - 5
 xbox_360_wireless_controller - 5
 xbox_one - 5
 xbox_one_s_wireless_controller - 5
