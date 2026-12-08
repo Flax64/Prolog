@@ -1,21 +1,21 @@
 RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)
-Total de hechos (todos): 2316 / 2300 (META CUMPLIDA)
-  - Hechos de 2 o más argumentos: 2198 / 2300 (faltan 102)
+Total de hechos (todos): 2320 / 2300 (META CUMPLIDA)
+  - Hechos de 2 o más argumentos: 2202 / 2300 (faltan 98)
   - Hechos de 1 argumento: 118
-  - Distribución por argumentos (hechos): 1 arg(s): 118 | 2 arg(s): 471 | 3 arg(s): 669 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
+  - Distribución por argumentos (hechos): 1 arg(s): 118 | 2 arg(s): 475 | 3 arg(s): 669 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
   - Hechos repetidos exactos: 0
 Total de cláusulas de Horn: 1 / 150 (faltan 149)
   - Distribución por argumentos en cabeza: 2 arg(s): 1
   - Cláusulas repetidas exactas: 0
-Preguntas generales: 1 / 100 (faltan 99) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
-Preguntas específicas: 2 / 100 (faltan 98) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas generales: 11 / 100 (faltan 89) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas específicas: 16 / 100 (faltan 84) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Argumentos en umbral de riesgo (>= 40 repeticiones): 0
 
 Predicados de cláusulas de Horn (1):
 padre_de_en_sparking - 1
 
 Predicados de hechos (267):
-aparece_en - 51
+aparece_en - 55
 madden_lanza_equi_precio - 38
 es_dlc_de - 37
 nhl_lanza_equi_precio - 36
@@ -332,6 +332,7 @@ god_of_war_ragnarok - 12
 nintendo_switch_2 - 12
 videojuegos_inc_sendero_sur - 12
 2026 - 11
+batman_arkham_knight - 11
 dragon_ball_z_kakarot - 11
 heroe - 11
 the_last_of_us_2_remastered - 11
@@ -356,7 +357,6 @@ control_nuevo - 8
 joy_con_2 - 8
 villano - 8
 batman - 7
-batman_arkham_knight - 7
 equipos_122 - 7
 equipos_20 - 7
 equipos_28 - 7
