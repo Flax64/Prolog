@@ -3362,8 +3362,32 @@ saga_mario_party(X, _, Y, _).
 termino_gamer(X, Y).
 
 62. ¿De las desarrolladores de videojuegos cuales es su juego mas popular o conocido de cada una?
+estudio_videojuegos(X, _, Y).
 
+63. ¿Que consolas son portatiles?
+es_consola_portatil(X).
+
+64. ¿Cuales titulos son dlcs?
+es_dlc_de(X, _).
+
+65. ¿De que juegos son dlc cada uno?
+es_dlc_de(X, Y).
+
+66. ¿Que juegos pertenecen a la saga battlefield?
+saga_battlefield(X, _, _, _, _).
+
+67. ¿En que fecha se lanzo cada entrega battlefield?
+saga_battlefield(X, Y, _, _, _).
+
+68. ¿Que servicios ofrece videojuegos inc?
+servicio_tienda(X).
+
+69. ¿Que metodos de pago acepta videojuegos inc?
+metodo_pago_tienda(X).
+
+70. ¿?
 */
+
 
 
 
