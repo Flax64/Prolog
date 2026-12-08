@@ -1305,6 +1305,10 @@ aparece_en(batman, batman_arkham_asylum).
 aparece_en(nightwing, batman_arkham_knight).
 aparece_en(robin, batman_arkham_knight).
 aparece_en(espantapajaros, batman_arkham_knight).
+aparece_en(el_pinguino, batman_arkham_knight).
+aparece_en(jason_tod, batman_arkham_knight).
+aparece_en(dos_caras, batman_arkham_knight).
+aparece_en(rasalgul, batman_arkham_knight).
 aparece_en(joker, batman_arkham_asylum).
 aparece_en(atreus, god_of_war_ragnarok).
 aparece_en(caliope, god_of_war_chains_of_olympus).
@@ -1523,6 +1527,36 @@ vende_control_playstation(videojuegos_inc, dualsense).
 /* Controles nintendo */
 vende_control_nintendo(videojuegos_inc, joy_con).
 vende_control_nintendo(videojuegos_inc, joy_con_2).
+
+
+/* Juegos fisicos que vende videojuegos inc 
+    vendido_en_videojuegosinc(nombre, juego, consola en la que se puede correr el juego, precio)*/
+vendido_en_videojuegosinc(marvels_wolverine, playstation_5, 1239).
+vendido_en_videojuegosinc(marvels_spider_man_2, playstation_5, 1199).
+vendido_en_videojuegosinc(marvels_spider_man_2, playstation_4, 1189).
+vendido_en_videojuegosinc(marvels_spider_man_miles_morales, playstation_5, 1099).
+vendido_en_videojuegosinc(marvels_spider_man, playstation_5, 799).
+vendido_en_videojuegosinc(marvels_spider_man, playstation_4, 699).
+vendido_en_videojuegosinc(db_sparking_zero, playstation_5, 1287).
+vendido_en_videojuegosinc(gears_5, xbox_series_x, 685).
+vendido_en_videojuegosinc(gears_of_war_1, xbox_series_x, 235).
+vendido_en_videojuegosinc(gears_of_war_2, xbox_series_x, 276).
+vendido_en_videojuegosinc(gears_of_war_3, xbox_series_x, 287).
+vendido_en_videojuegosinc(gears_of_war_4, xbox_series_x, 398).
+vendido_en_videojuegosinc(gears_of_war_judgment, xbox_one_s, 209).
+vendido_en_videojuegosinc(gears_of_war_e_day, xbox_series_x, 1499).
+vendido_en_videojuegosinc(batman_arkham_asylum, xbox_series_x, 239).
+vendido_en_videojuegosinc(batman_arkham_asylum, playstation_4, 287).
+vendido_en_videojuegosinc(batman_arkham_city, playstation_4, 509).
+vendido_en_videojuegosinc(batman_arkham_knight, playstation_4, 799).
+vendido_en_videojuegosinc(super_mario_galaxy, nintendo_switch_2, 1009).
+vendido_en_videojuegosinc(super_mario_galaxy_2, nintendo_switch_2, 1200).
+vendido_en_videojuegosinc(super_mario_kart, nintendo_switch_2, 1209).
+vendido_en_videojuegosinc(the_last_of_us_1_remake, playstation_5, 1299).
+vendido_en_videojuegosinc(the_last_of_us_2_remastered, playstation_5, 1399).
+vendido_en_videojuegosinc(the_last_of_us_1_remastered, playstation_5, 899).
+vendido_en_videojuegosinc(mortal_kombat_ii, playstation_4, 1121).
+vendido_en_videojuegosinc(elden_ring, playstation_5).
 
 /* Stock en sucursales */
 tiene_en_stock(videojuegos_inc_centro, playstation_4).
@@ -3132,7 +3166,37 @@ saga_dark_cloud(dark_cloud_2_chronicle, noviembre_28_2002, max_y_monica_fotograf
 /* PREGUNTAS GENERALES */
 /* 
 1. ¿Cuales juegos son exclusivos de playstation?
-exclusivo_playstation(J).
+exclusivo_playstation(X).
+
+2. ¿Cuales juegos son exclusivos de nintendo?
+exclusivo_nintendo(X).
+
+3. ¿Cuales juegos son exclusivos de xbox?
+exclusivo_xbox(X).
+
+4. ¿Cual son consolas retro?
+consola_retro(X, _, _).
+
+5. ¿Cuales juegos pertenecen a la saga mortal kombar?
+saga_mk_lanzamiento_villano(X, _, _, _).
+
+6. ¿Caules juegos pertenecen o son parte de la saga o historia de dragon ball?
+saga_dragon_ball(X, _, _, _).
+
+7. ¿Que personajes aparecene en el sparking zero?
+aparece_en(X, db_sparking_zero).
+
+8. ¿Que personajes aparecene en the last of us 2 remastered?
+aparece_en(X, the_last_of_us_2_remastered).
+
+9. ¿Que personajes aparecen en god of war ragnarok?
+aparece_en(X, god_of_war_ragnarok).
+
+10. ¿quienes son villanos?
+se_considera(X, villano).
+
+11. ¿Que personajes salen en batman arkham knight?
+aparece_en(X, batman_arkham_knight).
 */
 
 
@@ -3143,7 +3207,52 @@ es_hijo_de(gohan, P), aparece_en(P, db_sparking_zero).
 
 2. ¿Quien es el enemigo de kratos en el juego god of war ragnarok?
 aparece_en(E, god_of_war_ragnarok), es_enemigo_de(E, kratos_espartano).
+
+3. ¿Cuales son los dlcs de marvels spiderman 1?
+es_dlc_de(X, marvels_spider_man).
+
+4. ¿Cual es el dlc de el the last of us?
+es_dlc_de(X, the_last_of_us_1).
+
+5. ¿Caules son las sucursales de videojuegos inc en saltillo?
+ubicada_en(videojuegos_inc, X).
+
+6. ¿Cuanto cuestan las suscripciones a game pass anualmente?
+es_suscripcion_xbox_cuesta(X, _, P).
+
+7. ¿Cuanto cuestan las suscripciones a playstation anualmente?
+es_suscripcion_playstation_cuesta(X, _, P).
+
+8. ¿Cuanto cuestan las suscripciones de nintendo anualmente?
+es_suscripcion_nintendo_cuesta(X, _, P).
+
+9. ¿Cuales juegos pertenecen a la saga overcooked?
+saga_overcooked(X, _, _).
+
+10. ¿En que fecha salio the last of us parte II el remaster?
+saga_the_last_of_us_lanzamiento_villano(the_last_of_us_2_remastered, X, Y, _).
+
+11. ¿En que año salo el mortal kombat 11?
+saga_mk_lanzamiento_villano(mortal_kombat_11, _, X, _).
+
+12. ¿Fecha en la que salio dragon ball budokai tenkaichi 3?
+saga_dragon_ball(dbz_budokai_tenkaichi_3, X, _, _).
+
+13. ¿Cuanto costo en ese entonces el tenkaichi 3?
+saga_dragon_ball(dbz_budokai_tenkaichi_3, _, _, X).
+
+14. ¿Cuantos personajes disponibles hay disponibles en el db sparking zero?
+saga_dragon_ball(db_sparking_zero, _, X, _).
+
+15. ¿Cuantos personajes tenia el tenkaichi 3?
+saga_dragon_ball(dbz_budokai_tenkaichi_3, _, X, _).
+
+16. ¿Quien es el enemigo de batman que aparece en el juego batman arkham knight?
+es_enemigo_de(X, batman), aparece_en(X, batman_arkham_knight).
+
+17. 
 */
+
 
 /* CLAUSULAS */
 /* goku de sparking zero es el padre de gohan si aparece en sparking zero */
