@@ -1310,6 +1310,7 @@ aparece_en(jason_tod, batman_arkham_knight).
 aparece_en(dos_caras, batman_arkham_knight).
 aparece_en(rasalgul, batman_arkham_knight).
 aparece_en(joker, batman_arkham_asylum).
+aparece_en(bane, batman_arkham_city).
 aparece_en(atreus, god_of_war_ragnarok).
 aparece_en(caliope, god_of_war_chains_of_olympus).
 aparece_en(kratos_espartano, god_of_war_ragnarok).
@@ -1334,6 +1335,7 @@ aparece_en(sabretooth, marvels_wolverine).
 aparece_en(essex, marvels_wolverine).
 aparece_en(omega_red, marvels_wolverine).
 aparece_en(deathstrike, marvels_wolverine).
+aparece_en(la_mano, marvels_wolverine).
 aparece_en(peter_parker, marvels_spider_man_2).
 aparece_en(miles_morales, marvels_spider_man_2).
 aparece_en(black_cat, marvels_spider_man_2).
@@ -1407,6 +1409,11 @@ es_hermano_de(atreus, caliope).
 es_enemigo_de(bowser, mario).
 es_enemigo_de(espantapajaros, batman).
 es_enemigo_de(joker, batman).
+es_enemigo_de(el_pinguino, batman).
+es_enemigo_de(rasalgul, batman).
+es_enemigo_de(dos_caras, batman).
+es_enemigo_de(jason_tod, batman).
+es_enemigo_de(bane, batman).
 es_enemigo_de(odin, kratos_espartano).
 es_enemigo_de(baldur, kratos_espartano).
 es_enemigo_de(freezer, son_goku).
@@ -1417,6 +1424,8 @@ es_enemigo_de(essex, logan).
 es_enemigo_de(essex, jean).
 es_enemigo_de(sabretooth, logan).
 es_enemigo_de(essex, mystique).
+es_enemigo_de(la_mano, logan).
+es_enemigo_de(la_mano, jean).
 es_enemigo_de(venom, peter_parker).
 es_enemigo_de(sand_man, peter_parker).
 es_enemigo_de(kraven, peter_parker).
@@ -1452,6 +1461,10 @@ se_considera(logan, heroe).
 se_considera(jean, heroe).
 se_considera(mystique, neutral).
 se_considera(sabretooth, villano_neutral).
+se_considera(deathstrike, villano).
+se_considera(bane, villano_neutral).
+se_considera(rasalgul, villano_neutral).
+se_considera(black_cat, villano).
 
 
 /* SERVICIOS DE SUSCRIPCION */
@@ -3197,7 +3210,86 @@ se_considera(X, villano).
 
 11. ¿Que personajes salen en batman arkham knight?
 aparece_en(X, batman_arkham_knight).
+
+12. ¿Quienes son heroes?
+se_considera(X, heroe).
+
+13. ¿Quienes son neutrales?
+se_considera(X, neutral); se_considera(X, villano_neutral).
+
+14. ¿Quienes son empleados de la tienda videojuegos inc?
+empleado_tienda(_, X, _).
+
+15. ¿Quienes aparecene en marvels wolverine?
+aparece_en(X, marvels_wolverine).
+
+16. ¿Que personajes aparecene en marvels spiderman 2?
+aparece_en(X, marvels_spider_man_2).
+
+17. ¿Cuales fueron los torneos de videojuegos inc y sobre que juego eran?
+torneo_local_tienda(_, X, Y, _, _).
+
+18. ¿Consolas que fueron reparadas en videojuegos inc?
+reparacion_consola(_, X, _, _).
+
+19. ¿Que problema precentaba cada consola?
+reparacion_consola(_, X, Y, _).
+
+20. ¿Torneos de esports?
+torneo_esports(X, _, _, _).
+
+21. ¿Cuales son algunos desarrolladores de videojuegos?
+estudio_videojuegos(X, _, _).
+
+22. ¿Que juegos pertenecen a la saga uncharted?
+saga_uncharted_lanzamiento_villano(X, _, _, _).
+
+23. ¿Que juegos son indies?
+juego_indie(X, _, _, _).
+
+24. ¿Quien los desarrollo?
+juego_indie(X, Y, _, _).
+
+25. ¿Cuales son ediciones coleccionistas?
+edicion_coleccionista(_, X, _, _, _).
+
+26. ¿Que precio tiene cada edicion coleccionista?
+edicion_coleccionista(_, X, _, _, Y).
+
+27. ¿Que incluye cada edicion coleccionista?
+edicion_coleccionista(_, X, Y, Z, _).
+
+28. ¿Cuales jefes son dificiles?
+jefe_dificil(X, _, _).
+
+29. ¿Que debilidad tiene cada jefe dificil?
+jefe_dificil(X, _, Y).
+
+30. ¿Que puesto tiene cada empleado de videojuegos inc?
+empleado_tienda(_, X, Y).
+
+31. ¿Cuanto costo cada reparacion de consola?
+reparacion_consola(_, X, _, Y).
+
+32. ¿Cual fue la sede de cada torneo de esports?
+torneo_esports(X, _, _, Y).
+
+33. ¿Que juegos se jugaron en cada torneo de esports?
+torneo_esports(X, Y, _, _).
+
+34. ¿En donde tiene su sede cada desarrolladora de videojuegos?
+estudio_videojuegos(X, Y, _).
+
+35. ¿Cuales son algunos juegos japoneses de mundo abierto?
+mundo_abierto_japones_desarrollado_personaje(X, _, _).
+
+36. ¿Quien desarrollo cada juego japones de mundo abierto?
+mundo_abierto_japones_desarrollado_personaje(X, Y, _).
+
+37. ¿Enemigos de batman?
+es_enemigo_de(X, batman).
 */
+
 
 
 /* PREGUNTAS ESPECIFICAS */
@@ -3250,7 +3342,8 @@ saga_dragon_ball(dbz_budokai_tenkaichi_3, _, X, _).
 16. ¿Quien es el enemigo de batman que aparece en el juego batman arkham knight?
 es_enemigo_de(X, batman), aparece_en(X, batman_arkham_knight).
 
-17. 
+17. ¿Quien es el enemigo de batman que aparece en el juego batman arkham asylum?
+es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
 */
 
 
