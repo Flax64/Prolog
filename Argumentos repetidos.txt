@@ -1,20 +1,32 @@
 RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)
-Total de hechos (todos): 4457 / 2300 (META CUMPLIDA)
-  - Hechos de 2 o más argumentos: 2518 / 2300 (META CUMPLIDA)
-  - Hechos de 1 argumento: 1939
-  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 791 | 3 arg(s): 669 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
+Total de hechos (todos): 4501 / 2300 (META CUMPLIDA)
+  - Hechos de 2 o más argumentos: 2555 / 2300 (META CUMPLIDA)
+  - Hechos de 1 argumento: 1946
+  - Distribución por argumentos (hechos): 1 arg(s): 1946 | 2 arg(s): 797 | 3 arg(s): 680 | 4 arg(s): 1008 | 5 arg(s): 67 | 8 arg(s): 3
   - Hechos repetidos exactos: 0
-Total de cláusulas de Horn: 1 / 150 (faltan 149)
-  - Distribución por argumentos en cabeza: 2 arg(s): 1
+Total de cláusulas de Horn: 31 / 150 (faltan 119)
+  - Distribución por argumentos en cabeza: 1 arg(s): 30 | 2 arg(s): 1
   - Cláusulas repetidas exactas: 0
-Preguntas generales: 86 / 100 (faltan 14) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas generales: 117 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Preguntas específicas: 17 / 100 (faltan 83) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Argumentos en umbral de riesgo (>= 40 repeticiones): 0
 
-Predicados de cláusulas de Horn (1):
+ALERTAS (ELEMENTOS REPETIDOS O NO RECONOCIDOS)
+Sentencias o líneas no reconocidas (6):
+  Línea 5615: reparacion_consola(Folio, Consola, _, Costo), Costo =< 500.
+  Línea 5621: edicion_coleccionista(_, Juego, _, _, Precio), Precio > 5000.
+  Línea 5627: torneo_local_tienda(_, Evento, Juego, _, Inscripcion), Inscripcion =< 130.
+  Línea 5696: saga_dragon_ball(Juego, _, _, Precio), Precio =< 600.
+  Línea 5702: saga_gran_turismo(Juego, _, Autos, Precio), Precio > 900.
+  Línea 5723: saga_doom(Juego, _, Elemento, Precio), Precio < 1000.
+
+Predicados de cláusulas de Horn (4):
+juegos_rpg - 13
+juegos_carrera - 10
+juegos_pelea - 7
 padre_de_en_sparking - 1
 
-Predicados de hechos (277):
+Predicados de hechos (278):
 es_accion_aventura - 270
 es_shooter - 218
 es_de_deportes - 211
@@ -22,8 +34,8 @@ es_de_plataformas - 201
 es_estilo_rpg - 200
 es_mundo_abierto - 186
 es_terror_survival - 180
+protagonista_de - 132
 es_de_peleas - 131
-protagonista_de - 130
 es_de_carreras - 112
 es_de_estrategia_simulacion_y_party - 112
 es_arma_del_personaje - 100
@@ -42,73 +54,74 @@ nba_2k_lanza_equi_precio - 28
 tiene_en_stock - 27
 wwe_2k_lanza_lucha_precio - 27
 es_secuela_de - 26
+estudio_videojuegos - 26
+juego_indie - 26
+mundo_del_juego - 26
+saga_need_for_speed - 26
 vendido_en_videojuegosinc - 26
 es_precuela_de - 25
-estudio_videojuegos - 25
-juego_indie - 25
-mundo_del_juego - 25
-saga_need_for_speed - 25
+saga_street_fighter - 23
+empleado_tienda - 22
 saga_mario_bros_lanzamiento_villano - 22
-saga_street_fighter - 22
+compositor_de - 21
+edicion_coleccionista - 21
+jefe_dificil - 21
+reparacion_consola - 21
 saga_zelda_lanzamiento_villano - 21
-compositor_de - 20
+torneo_esports - 21
+vende_accesorio - 21
 cuenta_con_dlc - 20
-edicion_coleccionista - 20
-empleado_tienda - 20
 exclusivo_playstation - 20
-jefe_dificil - 20
-reparacion_consola - 20
 saga_sonic_lanzamiento_villano - 20
-torneo_esports - 20
-vende_accesorio - 20
 rpg_japones_desarrolladora_personaje - 19
+saga_castlevania - 19
 saga_dragon_ball - 19
 saga_final_fantasy_lanzamiento_villano - 19
 consola_nintendo_lanzamiento_control - 18
 f1_lanza_equi_precio - 18
-saga_castlevania - 18
-saga_king_of_fighters - 16
-saga_kirby - 16
-consola_retro - 15
+saga_king_of_fighters - 17
+saga_kirby - 17
+consola_retro - 16
+preventa_juego - 16
+termino_gamer - 16
+torneo_local_tienda - 16
 mundo_abierto_coreano_desarrolladora_personaje - 15
 mundo_abierto_japones_desarrollado_personaje - 15
-preventa_juego - 15
 rpg_coreano_desarrolladora_personaje - 15
 saga_cod_lanzamiento_villano - 15
 saga_mario_party - 15
+saga_mega_man - 15
 saga_resident_evil_lanzamiento_villano - 15
-termino_gamer - 15
+saga_tekken - 15
 tiene_almacenamiento_de - 15
-torneo_local_tienda - 15
 saga_assassins_creed_lanzamiento_villano - 14
+saga_battlefield - 14
 saga_donkey_kong - 14
-saga_mega_man - 14
-saga_tekken - 14
-saga_battlefield - 13
+es_consola_portatil - 13
+es_genero_juego - 13
 saga_crash_bandicoot - 13
 saga_fnaf_lanzamiento_villano - 13
+saga_mario_kart - 13
 saga_metroid_lanzamiento_villano - 13
 saga_silent_hill_lanzamiento_villano - 13
-es_consola_portatil - 12
-es_genero_juego - 12
 es_maestro_de - 12
 saga_contra - 12
-saga_mario_kart - 12
 saga_mk_lanzamiento_villano - 12
 saga_sims_y_simcity - 12
 es_hijo_de - 11
+es_motor_grafico - 11
 es_rival_de - 11
 saga_dragon_quest_lanzamiento_villano - 11
 saga_gran_turismo - 11
-es_motor_grafico - 10
+saga_metal_slug - 11
 mundo_abierto_eu_desarrollado_personaje - 10
 precio_consola_centro - 10
 precio_consola_sendero - 10
 precio_control_centro - 10
 precio_control_sendero - 10
 rpg_chino_desarrolladora_personaje - 10
+saga_civilization - 10
 saga_mega_man_x - 10
-saga_metal_slug - 10
 saga_mgs_lanzamiento_villano - 10
 saga_naruto - 10
 saga_rayman - 10
@@ -119,37 +132,36 @@ saga_yakuza_like_a_dragon_lanzamiento_villano - 10
 shooter_multijugador_eu_desarrolladora_personaje - 10
 consola_playstation_lanzamiento_control - 9
 saga_age_of_empires - 9
-saga_civilization - 9
 saga_doom - 9
 saga_farcry_lanzamiento_villano - 9
 saga_forza_horizon_y_motorsport_lanzamiento_villano - 9
 saga_halo_lanzamiento_villano - 9
 saga_monster_hunter_lanzamiento_villano - 9
+servicio_tienda - 9
 terror_survival_japones_desarrolladora_personaje - 9
 consola_xbox_lanzamiento_control - 8
 exclusivo_xbox - 8
 precio_consola_mirasierra - 8
 saga_burnout - 8
+saga_devil_may_cry - 8
 saga_gears_of_war_lanzamiento_villano - 8
 saga_god_of_war_lanzamiento_villano - 8
 saga_gta_lanzamiento_villano - 8
 saga_hitman_lanzamiento_villano - 8
 saga_marvel_vs_capcom - 8
 saga_twisted_metal - 8
-servicio_tienda - 8
 shooter_multijugador_chino_desarrolladora_personaje - 8
 shooter_multijugador_coreano_desarrolladora_personaje - 8
 shooter_multijugador_japones_desarrolladora_personaje - 8
-saga_devil_may_cry - 7
+clasificacion_esrb - 7
+metodo_pago_tienda - 7
+premio_industria - 7
 saga_f_zero - 7
 saga_fallout_lanzamiento_villano - 7
 saga_kingdom_hearts_lanzamiento_villano - 7
 saga_quake - 7
 saga_splinter_cell - 7
-clasificacion_esrb - 6
-metodo_pago_tienda - 6
 precio_control_mirasierra - 6
-premio_industria - 6
 saga_alone_in_the_dark_lanzamiento_villano - 6
 saga_darkpictanth_lanzamiento_villano - 6
 saga_sniper_elite - 6
@@ -157,6 +169,7 @@ saga_uncharted_lanzamiento_villano - 6
 es_hermano_de - 5
 mundo_abierto_chino_desarrollado_personaje - 5
 mundo_abierto_mexicano_desarrolladora_personaje - 5
+red_social_tienda - 5
 saga_batman_arkham_lanzamiento_villano - 5
 saga_diablo_lanzamiento_villano - 5
 saga_fatal_frame_lanzamiento_villano - 5
@@ -165,22 +178,24 @@ saga_the_last_of_us_lanzamiento_villano - 5
 shooter_multijugador_mexicano_desarrolladora_personaje - 5
 vende_consolas_playstation - 5
 vende_control_playstation - 5
+descuento_cliente - 4
 es_suscripcion_xbox_cuesta - 4
-red_social_tienda - 4
+politica_garantia - 4
 saga_amnesia_lanzamiento_villano - 4
 saga_clock_tower_lanzamiento_villano - 4
 saga_corpse_party_lanzamiento_villano - 4
+saga_dark_souls - 4
 saga_dead_space_lanzamiento_villano - 4
+saga_dying_light - 4
 saga_little_nightmares_lanzamiento_villano - 4
+saga_metro - 4
 terror_survival_chino_desarrolladora_personaje - 4
 terror_survival_colomb_desarrolladora_personaje - 4
 terror_survival_mexicano_desarrolladora_personaje - 4
 tiene_horario_de - 4
 vende_consolas_xbox - 4
-descuento_cliente - 3
 es_suscripcion_playstation_cuesta - 3
 esta_abierto_los_dias - 3
-politica_garantia - 3
 saga_alan_wake_lanzamiento_villano - 3
 saga_ape_escape - 3
 saga_army_of_two - 3
@@ -189,12 +204,10 @@ saga_broken_sword - 3
 saga_brothers_in_arms - 3
 saga_company_of_heroes - 3
 saga_crysis - 3
-saga_dark_souls - 3
 saga_darksiders - 3
 saga_dead_island - 3
 saga_dead_rising - 3
 saga_dino_crisis_lanzamiento_villano - 3
-saga_dying_light - 3
 saga_echo_night_lanzamiento_villano - 3
 saga_evil_dead_lanzamiento_villano - 3
 saga_fear - 3
@@ -209,11 +222,11 @@ saga_littlebigplanet - 3
 saga_lost_planet - 3
 saga_luigis_mansion - 3
 saga_mafia - 3
-saga_metro - 3
 saga_monkey_island - 3
 saga_mother - 3
 saga_motorstorm - 3
 saga_no_more_heroes - 3
+saga_octopath_traveler - 3
 saga_onimusha - 3
 saga_outlast_lanzamiento_villano - 3
 saga_parasite_eve_lanzamiento_villano - 3
@@ -271,7 +284,6 @@ saga_nanashi_no_game_lanzamiento_villano - 2
 saga_ni_no_kuni - 2
 saga_nioh - 2
 saga_obscure_lanzamiento_villano - 2
-saga_octopath_traveler - 2
 saga_overcooked - 2
 saga_oxenfree - 2
 saga_phantasmagoria_lanzamiento_villano - 2
@@ -291,9 +303,10 @@ saga_unravel - 2
 saga_zone_of_the_enders - 2
 vende_consolas_nintendo - 2
 vende_control_nintendo - 2
+arma_del_personaje - 1
 tiene_sucursales_en - 1
 
-Argumentos repetidos en hechos (1914):
+Argumentos repetidos en hechos (1932):
 heroe - 28
 2004 - 27
 2023 - 27
@@ -302,6 +315,7 @@ heroe - 28
 2017 - 25
 videojuegos_inc - 25
 2009 - 24
+Juego - 24
 2001 - 23
 2010 - 23
 playstation_5 - 23
@@ -339,6 +353,7 @@ gears_5 - 15
 2022 - 14
 batman_arkham_knight - 14
 consola_seminueva - 14
+Fecha - 14
 god_of_war_ragnarok - 14
 horizon_forbidden_west - 14
 the_last_of_us_2_remastered - 14
@@ -353,6 +368,7 @@ nathan_drake - 13
 videojuegos_inc_centro - 13
 marvels_wolverine - 12
 nintendo_switch_2 - 12
+Precio - 12
 videojuegos_inc_sendero_sur - 12
 2026 - 11
 gears_of_war_1 - 11
@@ -513,6 +529,7 @@ watch_dogs_2 - 5
 xbox_360_wireless_controller - 5
 xbox_one - 5
 xbox_one_s_wireless_controller - 5
+_ - 4
 1024 - 4
 1986 - 4
 2 - 4
@@ -577,6 +594,7 @@ heimdall - 4
 infamous_2 - 4
 infamous_second_son - 4
 jak_3 - 4
+Jefe - 4
 julio_19 - 4
 junio_23 - 4
 kingdom_hearts_1 - 4
@@ -661,6 +679,7 @@ castlevania_rondo_of_blood - 3
 chilangazo - 3
 chrono_odyssey - 3
 completa - 3
+Consola - 3
 contra_3_alien_wars - 3
 contra_4 - 3
 contra_arcade - 3
@@ -774,6 +793,7 @@ hard_corps_uprising - 3
 harry_osborn - 3
 haunting_ground - 3
 hitman_3 - 3
+hollow_knight - 3
 homefront_the_revolution - 3
 infamous_1 - 3
 inscryption - 3
@@ -908,6 +928,7 @@ operation_c - 3
 phantom_blade_zero - 3
 pokemon_escarlata - 3
 princesa_peach - 3
+Protagonista - 3
 protagonista_personalizable - 3
 psychonauts_2 - 3
 radiant_historia - 3
@@ -1217,6 +1238,7 @@ celeste - 2
 chivalry_2 - 2
 chivalry_medieval_warfare - 2
 chrono_trigger - 2
+Ciudad - 2
 civilization_1 - 2
 civilization_2 - 2
 civilization_3 - 2
@@ -1226,6 +1248,7 @@ civilization_6 - 2
 civilization_7 - 2
 civilization_beyond_earth - 2
 civilization_revolution - 2
+Clave - 2
 clock_tower_1 - 2
 clock_tower_2 - 2
 clock_tower_2_the_struggle_within - 2
@@ -1347,6 +1370,7 @@ echo_night_1 - 2
 echo_night_2_the_lord_of_nightmares - 2
 echo_night_beyond - 2
 el_pinguino - 2
+emp_01 - 2
 enemy_territory_quake_wars - 2
 enero_25 - 2
 enter_the_gungeon - 2
@@ -1364,6 +1388,7 @@ equipos_45 - 2
 equipos_66 - 2
 espn_nba_2k5 - 2
 espn_nba_basketball - 2
+Estudio - 2
 eternal_sonata - 2
 eve - 2
 evil_dead_a_fistful_of_boomstick - 2
@@ -1448,6 +1473,7 @@ fnaf_security_breach - 2
 fnaf_security_breach_ruin - 2
 fnaf_sister_location - 2
 foamstars - 2
+Folio - 2
 forbidden_siren_2 - 2
 force_unleashed_1 - 2
 force_unleashed_2 - 2
@@ -1506,7 +1532,6 @@ hitman_blood_money - 2
 hitman_codename_47 - 2
 hitman_contracts - 2
 hollow_cocoon - 2
-hollow_knight - 2
 homefront_1 - 2
 homeworld_1 - 2
 homeworld_2 - 2
@@ -1766,6 +1791,7 @@ mortal_kombat_deception - 2
 mortal_kombat_vs_dc_universe - 2
 mother_1_beginnings - 2
 mother_3 - 2
+Motor - 2
 motorstorm_1 - 2
 motorstorm_apocalypse - 2
 motorstorm_pacific_rift - 2
@@ -1870,7 +1896,9 @@ ninja_gaiden_2_black - 2
 no_more_heroes_1 - 2
 no_more_heroes_2 - 2
 no_more_heroes_3 - 2
+Nombre - 2
 nostalgia - 2
+Novedad - 2
 noviembre_14 - 2
 noviembre_22 - 2
 noviembre_27 - 2
@@ -1910,6 +1938,7 @@ patapon_2 - 2
 patapon_3 - 2
 pathless_woods - 2
 pearl_abyss - 2
+Peleadores - 2
 persona_3_reload - 2
 persona_4_golden - 2
 persona_5_royal - 2
@@ -1922,8 +1951,10 @@ pokemon_oro - 2
 pokemon_rojo - 2
 pokemon_rubi - 2
 portal_2 - 2
+Premio - 2
 protagonista_anonimo - 2
 psychonauts_1 - 2
+Puesto - 2
 puyo_puyo_tetris - 2
 pyramid_head - 2
 quake_1 - 2
