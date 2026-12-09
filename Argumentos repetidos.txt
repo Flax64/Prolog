@@ -1,8 +1,8 @@
 RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)
-Total de hechos (todos): 4457 / 2300 (META CUMPLIDA)
-  - Hechos de 2 o más argumentos: 2518 / 2300 (META CUMPLIDA)
+Total de hechos (todos): 4461 / 2300 (META CUMPLIDA)
+  - Hechos de 2 o más argumentos: 2522 / 2300 (META CUMPLIDA)
   - Hechos de 1 argumento: 1939
-  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 791 | 3 arg(s): 669 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
+  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 795 | 3 arg(s): 669 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
   - Hechos repetidos exactos: 0
 Total de cláusulas de Horn: 37 / 150 (faltan 113)
   - Distribución por argumentos en cabeza: 1 arg(s): 37
@@ -15,7 +15,7 @@ Predicados de cláusulas de Horn (4):
 juegos_rpg - 13
 juegos_carrera - 10
 juegos_pelea - 7
-personajes_videojuegos - 7
+personajes_juegos_batman - 7
 
 Predicados de hechos (277):
 es_accion_aventura - 270
@@ -30,8 +30,8 @@ protagonista_de - 130
 es_de_carreras - 112
 es_de_estrategia_simulacion_y_party - 112
 es_arma_del_personaje - 100
-aparece_en - 94
-se_considera - 60
+aparece_en - 95
+se_considera - 61
 es_enemigo_de - 55
 madden_lanza_equi_precio - 38
 es_dlc_de - 37
@@ -94,13 +94,13 @@ saga_metroid_lanzamiento_villano - 13
 saga_silent_hill_lanzamiento_villano - 13
 es_consola_portatil - 12
 es_genero_juego - 12
+es_hijo_de - 12
 es_maestro_de - 12
+es_rival_de - 12
 saga_contra - 12
 saga_mario_kart - 12
 saga_mk_lanzamiento_villano - 12
 saga_sims_y_simcity - 12
-es_hijo_de - 11
-es_rival_de - 11
 saga_dragon_quest_lanzamiento_villano - 11
 saga_gran_turismo - 11
 es_motor_grafico - 10
@@ -296,7 +296,7 @@ vende_consolas_nintendo - 2
 vende_control_nintendo - 2
 tiene_sucursales_en - 1
 
-Argumentos repetidos en hechos (1914):
+Argumentos repetidos en hechos (1915):
 heroe - 28
 2004 - 27
 2023 - 27
@@ -334,13 +334,14 @@ villano - 17
 2003 - 15
 2019 - 15
 2025 - 15
+batman - 15
+batman_arkham_knight - 15
 gears_5 - 15
 1299 - 14
 1399 - 14
 1998 - 14
 1999 - 14
 2022 - 14
-batman_arkham_knight - 14
 consola_seminueva - 14
 god_of_war_ragnarok - 14
 horizon_forbidden_west - 14
@@ -348,7 +349,6 @@ the_last_of_us_2_remastered - 14
 1 - 13
 1996 - 13
 aloy_nora - 13
-batman - 13
 control_seminuevo - 13
 dragon_ball_z_kakarot - 13
 leon_kennedy - 13
@@ -369,6 +369,7 @@ peter_parker - 10
 playstation_3 - 10
 super_mario_galaxy - 10
 uncharted_4_a_thiefs_end - 10
+villano_neutral - 10
 xbox_series_s - 10
 1994 - 9
 atreus - 9
@@ -377,7 +378,6 @@ logan - 9
 marvels_spider_man - 9
 reina_reyna - 9
 videojuegos_inc_mirasierra - 9
-villano_neutral - 9
 xbox_wireless_controller - 9
 1992 - 8
 1993 - 8
@@ -595,6 +595,7 @@ mirrors_edge_catalyst - 4
 monster_hunter_wilds - 4
 mystique - 4
 nadine_ross - 4
+nightwing - 4
 noviembre_1 - 4
 noviembre_17 - 4
 noviembre_6 - 4
@@ -661,6 +662,7 @@ caliope - 3
 capcom - 3
 castlevania_lament_of_innocence - 3
 castlevania_rondo_of_blood - 3
+cat_woman - 3
 chilangazo - 3
 chrono_odyssey - 3
 completa - 3
@@ -887,7 +889,6 @@ neo_contra - 3
 neon_white - 3
 nier_automata - 3
 night_crows - 3
-nightwing - 3
 nioh_1 - 3
 nioh_2 - 3
 noviembre_12 - 3

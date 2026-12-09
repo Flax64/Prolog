@@ -4776,6 +4776,7 @@ aparece_en(dos_caras, batman_arkham_knight).
 aparece_en(rasalgul, batman_arkham_knight).
 aparece_en(joker, batman_arkham_asylum).
 aparece_en(bane, batman_arkham_city).
+aparece_en(cat_woman, batman_arkham_knight).
 aparece_en(atreus, god_of_war_ragnarok).
 aparece_en(caliope, god_of_war_chains_of_olympus).
 aparece_en(kratos_espartano, god_of_war_ragnarok).
@@ -4860,6 +4861,7 @@ es_rival_de(jack_krauser, leon_kennedy).
 es_rival_de(nadine_ross, nathan_drake).
 es_rival_de(nadine_ross, sam_drake).
 es_rival_de(sylens, aloy_nora).
+es_rival_de(cat_woman, batman).
 
 /* Hechos sobre amistades y aliados 
     es_amigo_de(amigo, personje)*/
@@ -4928,6 +4930,7 @@ es_hijo_de(bowser_jr, bowser).
 es_hijo_de(jd_fenix, marcus_fenix).
 es_hijo_de(kait_diaz, reina_reyna).
 es_hijo_de(reina_reyna, reina_myrrah).
+es_hijo_de(nightwing, batman).
 
 /* relacion de hermandad 
     es_hermano_de(hermano1, hermano2)*/
@@ -5009,6 +5012,7 @@ se_considera(krilin, heroe).
 se_considera(baldur, villano).
 se_considera(nightwing, heroe).
 se_considera(robin, heroe).
+se_considera(cat_woman, villano_neutral).
 se_considera(freezer, villano).
 se_considera(jormungandr, neutral).
 se_considera(freya, heroe).
@@ -5801,14 +5805,21 @@ es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
 
 
 /* CLAUSULAS */
-/* personajes de videojuegos y sus relacion (amistad, enemistad, hermandad, paternidad, alumno-maestro, rivalidad, y su clasificacion heroe o villano) con cada personaje*/
-personajes_videojuegos(X) :- es_amigo_de(X, _); es_amigo_de(_, X).
-personajes_videojuegos(X) :- es_maestro_de(X, _); es_maestro_de(_, X).
-personajes_videojuegos(X) :- es_enemigo_de(X, _); es_enemigo_de(_, X).
-personajes_videojuegos(X) :- es_hijo_de(X, _); es_hijo_de(_, X).
-personajes_videojuegos(X) :- es_hermano_de(X, _); es_hermano_de(_, X).
-personajes_videojuegos(X) :- es_rival_de(X, _); es_rival_de(_, X).
-personajes_videojuegos(X) :- se_considera(X, _).
+/* personajes de los videojuegos de batman */
+/* personajes de los videojuegos de batman, son amigos de batman*/
+personajes_juegos_batman(X) :- es_amigo_de(X, batman); es_amigo_de(batman, X).
+/* personajes de los videojuegos de batman, son maestros de batman o alumnos de batman*/
+personajes_juegos_batman(X) :- es_maestro_de(X, batman); es_maestro_de(batman, X).
+/* personajes de los videojuegos de batman, son enemigos de batman*/
+personajes_juegos_batman(X) :- es_enemigo_de(X, batman); es_enemigo_de(batman, X).
+/* personajes de los videojuegos de batman, son hijos de batman*/
+personajes_juegos_batman(X) :- es_hijo_de(X, batman).
+/* personajes de los videojuegos de batman, son hermanos de batman*/
+personajes_juegos_batman(X) :- es_hermano_de(X, batman); es_hermano_de(batman, X).
+/* personajes de los videojuegos de batman, son rivales de batman*/
+personajes_juegos_batman(X) :- es_rival_de(X, batman); es_rival_de(batman, X).
+/*Personajes que aparecene en juegos de batman*/
+personajes_juegos_batman(X) :- aparece_en(X, batman_arkham_asylum); aparece_en(X, batman_arkham_shadow); aparece_en(X, batman_arkham_origins); aparece_en(X, batman_arkham_city); aparece_en(X, batman_arkham_knight).
 
 /* juegos de pelea por saga
 saga_street_fighter(nombre juego, fecha lanzamiento, cantidad peleadores, jefe o novedad)
