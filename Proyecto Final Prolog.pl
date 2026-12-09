@@ -5560,6 +5560,27 @@ es_estilo_rpg(X).
 
 79. ¿Juegos de mundo abierto en general?
 es_mundo_abierto(X).
+
+80. ¿Que videojuegos son de plataformas?
+es_de_plataformas(X).
+
+81. ¿Videojuegos que son de deportes?
+es_de_deportes(X).
+
+82. ¿Videojuegos que son de carreras?
+es_de_carreras(X).
+
+83. ¿Videojuegos que son de estrategia, simulacion y party?
+es_de_estrategia_simulacion_y_party(X).
+
+84. ¿Cuales son de tipo shooter?
+es_shooter(X).
+
+85. ¿Que videojuegos son de peleas?
+es_de_peleas(X).
+
+86. ¿Videojuegos de accion y aventura?
+es_accion_aventura(X).
 */
 
 
