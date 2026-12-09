@@ -4,8 +4,8 @@ Total de hechos (todos): 4457 / 2300 (META CUMPLIDA)
   - Hechos de 1 argumento: 1939
   - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 791 | 3 arg(s): 669 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
   - Hechos repetidos exactos: 0
-Total de cláusulas de Horn: 31 / 150 (faltan 119)
-  - Distribución por argumentos en cabeza: 1 arg(s): 30 | 2 arg(s): 1
+Total de cláusulas de Horn: 37 / 150 (faltan 113)
+  - Distribución por argumentos en cabeza: 1 arg(s): 37
   - Cláusulas repetidas exactas: 0
 Preguntas generales: 136 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Preguntas específicas: 17 / 100 (faltan 83) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
@@ -15,7 +15,7 @@ Predicados de cláusulas de Horn (4):
 juegos_rpg - 13
 juegos_carrera - 10
 juegos_pelea - 7
-padre_de_en_sparking - 1
+personajes_videojuegos - 7
 
 Predicados de hechos (277):
 es_accion_aventura - 270

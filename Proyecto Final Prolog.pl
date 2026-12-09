@@ -5801,14 +5801,20 @@ es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
 
 
 /* CLAUSULAS */
-/* goku de sparking zero es el padre de gohan si aparece en sparking zero */
-padre_de_en_sparking(son_goku, gohan) :- aparece_en(son_goku, db_sparking_zero).
+/* personajes de videojuegos y sus relacion (amistad, enemistad, hermandad, paternidad, alumno-maestro, rivalidad, y su clasificacion heroe o villano) con cada personaje*/
+personajes_videojuegos(X) :- es_amigo_de(X, _); es_amigo_de(_, X).
+personajes_videojuegos(X) :- es_maestro_de(X, _); es_maestro_de(_, X).
+personajes_videojuegos(X) :- es_enemigo_de(X, _); es_enemigo_de(_, X).
+personajes_videojuegos(X) :- es_hijo_de(X, _); es_hijo_de(_, X).
+personajes_videojuegos(X) :- es_hermano_de(X, _); es_hermano_de(_, X).
+personajes_videojuegos(X) :- es_rival_de(X, _); es_rival_de(_, X).
+personajes_videojuegos(X) :- se_considera(X, _).
 
 /* juegos de pelea por saga
 saga_street_fighter(nombre juego, fecha lanzamiento, cantidad peleadores, jefe o novedad)
 saga_tekken, saga_king_of_fighters, saga_marvel_vs_capcom, saga_naruto, saga_dragon_ball, saga_injustice */
 
-juegos_pelea(X):- saga_street_fighter(X, _, _, _).
+juegos_pelea(X) :- saga_street_fighter(X, _, _, _).
 juegos_pelea(X) :- saga_tekken(X, _, _, _).
 juegos_pelea(X) :- saga_king_of_fighters(X, _, _, _).
 juegos_pelea(X) :- saga_marvel_vs_capcom(X, _, _).
