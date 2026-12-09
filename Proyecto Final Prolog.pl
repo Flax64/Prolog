@@ -4788,6 +4788,8 @@ aparece_en(jormungandr, god_of_war_ragnarok).
 aparece_en(faye, god_of_war_ragnarok).
 aparece_en(odin, god_of_war_ragnarok).
 aparece_en(heimdall, god_of_war_ragnarok).
+aparece_en(zeus, god_of_war_3).
+aparece_en(deimos, god_of_war_ghost_of_sparta).
 aparece_en(elie, the_last_of_us_2_remastered).
 aparece_en(dina, the_last_of_us_2_remastered).
 aparece_en(jesse, the_last_of_us_2_remastered).
@@ -4940,6 +4942,7 @@ es_hermano_de(atreus, caliope).
 es_hermano_de(luigi, mario).
 es_hermano_de(nathan_drake, sam_drake).
 es_hermano_de(aloy_nora, beta_clon).
+es_hermano_de(deimos, kratos_espartano).
 
 /* Hechos sobre enemigos
     es_enemigo_de(enemigo, personaje)*/
@@ -4952,6 +4955,7 @@ es_enemigo_de(rasalgul, batman).
 es_enemigo_de(dos_caras, batman).
 es_enemigo_de(jason_tod, batman).
 es_enemigo_de(bane, batman).
+es_enemigo_de(zeus, kratos_espartano).
 es_enemigo_de(odin, kratos_espartano).
 es_enemigo_de(baldur, kratos_espartano).
 es_enemigo_de(freezer, son_goku).
@@ -5829,7 +5833,7 @@ es_hijo_de(X, kratos_espartano), aparece_en(X, god_of_war_ragnarok).
 ¿Enemigo de kratos que aparece en god of war 3?
 
 */
-
+es_enemigo_de().
 
 /* CLAUSULAS */
 /* personajes de los videojuegos de batman */
