@@ -5581,7 +5581,164 @@ es_de_peleas(X).
 
 86. ¿Videojuegos de accion y aventura?
 es_accion_aventura(X).
-*/
+
+/* Tienda */
+
+% 87. Que metodos de pago acepta la tienda?
+metodo_pago_tienda(Metodo).
+
+% 88. Que servicios adicionales ofrece la tienda?
+servicio_tienda(Servicio).
+
+% 89. Que accesorios gamer se venden y para que sirve cada uno?
+vende_accesorio(Accesorio, Uso).
+
+% 90. Quienes son todos los empleados de la tienda, su clave y puesto?
+empleado_tienda(Clave, Nombre, Puesto).
+
+% 91. Cual es el nombre y puesto del empleado con clave emp_01?
+empleado_tienda(emp_01, Nombre, Puesto).
+
+% 92. Cuales son las politicas de garantia, su cobertura y condicion?
+politica_garantia(Tipo, Cobertura, Condicion).
+
+% 93. Que niveles de membresia, descuento y beneficio existen?
+descuento_cliente(Nivel, Descuento, Beneficio).
+
+% 94. Cuales son las redes sociales oficiales de la tienda, su usuario y contenido?
+red_social_tienda(Red, Usuario, Contenido).
+
+% 95. Que reparaciones hay registradas en el taller con falla y costo?
+reparacion_consola(Folio, Consola, Falla, Costo).
+
+% 96. Que reparaciones cuestan 500 pesos o menos?
+reparacion_consola(Folio, Consola, _, Costo), Costo =< 500.
+
+% 97. Que ediciones coleccionista hay disponibles, que objeto fisico traen y su precio?
+edicion_coleccionista(Codigo, Juego, Objeto, _, Precio).
+
+% 98. Que ediciones coleccionista cuestan mas de 5000 pesos?
+edicion_coleccionista(_, Juego, _, _, Precio), Precio > 5000.
+
+% 99. Que torneos locales organiza la tienda, de que juego, premio e inscripcion?
+torneo_local_tienda(Clave, Evento, Juego, Premio, Inscripcion).
+
+% 100. Que torneos locales tienen inscripcion de 130 pesos o menos?
+torneo_local_tienda(_, Evento, Juego, _, Inscripcion), Inscripcion =< 130.
+
+% 101. Que preventas estan registradas, para que cliente, juego, entrega y anticipo?
+preventa_juego(Folio, Cliente, Juego, Entrega, Anticipo).
+
+/* Hardware, motores, industria y cultura gamer */
+
+% 102. Que consolas portatiles estan registradas?
+es_consola_portatil(Consola).
+
+% 103. Que consolas retro existen, quien las fabrico y que formato usan?
+consola_retro(Consola, Fabricante, Formato).
+
+% 104. Que motores graficos estan registrados?
+es_motor_grafico(Motor).
+
+% 105. Que generos y subgeneros de videojuegos maneja la tienda?
+es_genero_juego(Genero).
+
+% 106. Cuales son las clasificaciones ESRB registradas?
+clasificacion_esrb(Clasificacion).
+
+% 107. Que premios importantes de la industria existen?
+premio_industria(Premio).
+
+% 108. Que terminos gamer hay en el glosario y que significa cada uno?
+termino_gamer(Termino, Significado).
+
+% 109. Que estudios de videojuegos estan registrados, en que ciudad y con que juego?
+estudio_videojuegos(Estudio, Ciudad, Juego).
+
+% 110. Que juegos indie hay, quien los creo, con que motor y de que estilo?
+juego_indie(Juego, Estudio, Motor, Estilo).
+
+% 111. Que torneos internacionales de esports existen, su juego, campeon y sede?
+torneo_esports(Torneo, Juego, Campeon, Sede).
+
+/* Lore */
+
+% 112. Quien es el protagonista de cada juego registrado?
+protagonista_de(Juego, Protagonista).
+
+% 113. Quien es el protagonista de hollow_knight?
+protagonista_de(hollow_knight, Protagonista).
+
+% 114. Que arma principal usa cada personaje famoso?
+arma_del_personaje(Personaje, Arma).
+
+% 115. Quien compuso cada tema musical famoso de videojuegos?
+compositor_de(Tema, Compositor).
+
+% 116. En que mundo y lugar clave se desarrolla cada juego?
+mundo_del_juego(Juego, Mundo, Lugar).
+
+% 117. Que jefes dificiles hay, cual es su ataque y su punto debil?
+jefe_dificil(Jefe, Ataque, Debilidad).
+
+/* Sagas de videojuegos */
+
+% 118. Que juegos de Street Fighter hay con fecha, peleadores y jefe o novedad?
+saga_street_fighter(Juego, Fecha, Peleadores, Jefe).
+
+% 119. Que juegos de Tekken hay con fecha y jefe o novedad?
+saga_tekken(Juego, Fecha, _, Jefe).
+
+% 120. Que juegos de King of Fighters existen con cantidad de peleadores y jefe?
+saga_king_of_fighters(Juego, _, Peleadores, Jefe).
+
+% 121. Que juegos de Dragon Ball cuestan 600 pesos o menos?
+saga_dragon_ball(Juego, _, _, Precio), Precio =< 600.
+
+% 122. Que juegos de Need for Speed hay con fecha, autos y precio?
+saga_need_for_speed(Juego, Fecha, Autos, Precio).
+
+% 123. Que juegos de Gran Turismo cuestan mas de 900 pesos?
+saga_gran_turismo(Juego, _, Autos, Precio), Precio > 900.
+
+% 124. Que juegos de Mario Kart existen con fecha, pistas y precio?
+saga_mario_kart(Juego, Fecha, Pistas, Precio).
+
+% 125. Que juegos de Mega Man hay con robot master destacado y precio?
+saga_mega_man(Juego, _, RobotMaster, Precio).
+
+% 126. Que juegos de Castlevania hay con fecha, protagonista o zona y precio?
+saga_castlevania(Juego, Fecha, Protagonista, Precio).
+
+% 127. Que juegos de Kirby existen con fecha y habilidad o jefe?
+saga_kirby(Juego, Fecha, HabilidadOJefe).
+
+% 128. Que juegos de Metal Slug hay con fecha y jefe o vehiculo?
+saga_metal_slug(Juego, Fecha, JefeOVehiculo).
+
+% 129. Que juegos de Battlefield existen con fecha, conflicto, mapas y precio?
+saga_battlefield(Juego, Fecha, Conflicto, Mapas, Precio).
+
+% 130. Que juegos de Doom cuestan menos de 1000 pesos?
+saga_doom(Juego, _, Elemento, Precio), Precio < 1000.
+
+% 131. Que juegos de Metro existen con fecha, amenaza y precio?
+saga_metro(Juego, Fecha, Amenaza, Precio).
+
+% 132. Que juegos de Devil May Cry hay con fecha, jefe o novedad y precio?
+saga_devil_may_cry(Juego, Fecha, Novedad, Precio).
+
+% 133. Que juegos de Dying Light existen con fecha, ciudad y precio?
+saga_dying_light(Juego, Fecha, Ciudad, Precio).
+
+% 134. Que juegos de Dark Souls hay con fecha, jefe o reino y precio?
+saga_dark_souls(Juego, Fecha, JefeOReino, Precio).
+
+% 135. Que juegos de Octopath Traveler existen con fecha, continente y precio?
+saga_octopath_traveler(Juego, Fecha, Continente, Precio).
+
+% 136. Que juegos de Civilization hay con fecha, novedad y precio?
+saga_civilization(Juego, Fecha, Novedad, Precio).
 
 
 
@@ -5645,3 +5802,45 @@ es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
 /* CLAUSULAS */
 /* goku de sparking zero es el padre de gohan si aparece en sparking zero */
 padre_de_en_sparking(son_goku, gohan) :- aparece_en(son_goku, db_sparking_zero).
+
+/* juegos de pelea por saga
+saga_street_fighter(nombre juego, fecha lanzamiento, cantidad peleadores, jefe o novedad)
+saga_tekken, saga_king_of_fighters, saga_marvel_vs_capcom, saga_naruto, saga_dragon_ball, saga_injustice */
+
+juegos_pelea(Juego):- saga_street_fighter(Juego, _, _, _).
+juegos_pelea(Juego) :- saga_tekken(Juego, _, _, _).
+juegos_pelea(Juego) :- saga_king_of_fighters(Juego, _, _, _).
+juegos_pelea(Juego) :- saga_marvel_vs_capcom(Juego, _, _).
+juegos_pelea(Juego) :- saga_naruto(Juego, _, _, _).
+juegos_pelea(Juego) :- saga_dragon_ball(Juego, _, _, _).
+juegos_pelea(Juego) :- saga_injustice(Juego, _, _, _).
+
+/* juegos de carreras por saga saga_need_for_speed(nombre juego, fecha lanzamiento, cantidad autos, precio) */
+
+juegos_carrera(Juego) :- saga_need_for_speed(Juego, _, _, _).
+juegos_carrera(Juego) :- saga_gran_turismo(Juego, _, _, _).
+juegos_carrera(Juego) :- saga_mario_kart(Juego, _, _, _).
+juegos_carrera(Juego) :- saga_burnout(Juego, _, _, _).
+juegos_carrera(Juego) :- saga_twisted_metal(Juego, _, _).
+juegos_carrera(Juego) :- saga_f_zero(Juego, _, _).
+juegos_carrera(Juego) :- saga_motorstorm(Juego, _, _).
+juegos_carrera(Juego) :- saga_midnight_club(Juego, _, _).
+juegos_carrera(Juego) :- saga_driver(Juego, _, _).
+juegos_carrera(Juego) :- saga_the_crew(Juego, _, _, _).
+
+/* juegos RPG tema 9 */
+
+juegos_rpg(Juego) :- saga_dark_souls(Juego, _, _, _).
+juegos_rpg(Juego) :- saga_golden_sun(Juego, _, _).
+juegos_rpg(Juego) :- saga_mother(Juego, _, _).
+juegos_rpg(Juego) :- saga_remnant(Juego, _, _, _).
+juegos_rpg(Juego) :- saga_nioh(Juego, _, _, _).
+juegos_rpg(Juego) :- saga_kotor(Juego, _, _).
+juegos_rpg(Juego) :- saga_mount_and_blade(Juego, _, _).
+juegos_rpg(Juego) :- saga_darkest_dungeon(Juego, _, _).
+juegos_rpg(Juego) :- saga_octopath_traveler(Juego, _, _, _).
+juegos_rpg(Juego) :- saga_bravely_default(Juego, _, _).
+juegos_rpg(Juego) :- saga_dragons_dogma(Juego, _, _, _).
+juegos_rpg(Juego) :- saga_ni_no_kuni(Juego, _, _).
+juegos_rpg(Juego) :- saga_dark_cloud(Juego, _, _).
+
