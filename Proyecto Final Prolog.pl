@@ -5328,417 +5328,405 @@ se_puede_jugar_en(the_last_of_us_2_remastered, playstation_5).
 
 /* PREGUNTAS GENERALES */
 /* 
-1. ¿Cuales juegos son exclusivos de playstation?
+¿Cuales juegos son exclusivos de playstation?
 exclusivo_playstation(X).
 
-2. ¿Cuales juegos son exclusivos de nintendo?
+¿Cuales juegos son exclusivos de nintendo?
 exclusivo_nintendo(X).
 
-3. ¿Cuales juegos son exclusivos de xbox?
+¿Cuales juegos son exclusivos de xbox?
 exclusivo_xbox(X).
 
-4. ¿Cual son consolas retro?
+¿Cual son consolas retro?
 consola_retro(X, _, _).
 
-5. ¿Cuales juegos pertenecen a la saga mortal kombar?
+¿Cuales juegos pertenecen a la saga mortal kombar?
 saga_mk_lanzamiento_villano(X, _, _, _).
 
-6. ¿Caules juegos pertenecen o son parte de la saga o historia de dragon ball?
+¿Caules juegos pertenecen o son parte de la saga o historia de dragon ball?
 saga_dragon_ball(X, _, _, _).
 
-7. ¿Que personajes aparecene en el sparking zero?
+¿Que personajes aparecene en el sparking zero?
 aparece_en(X, db_sparking_zero).
 
-8. ¿Que personajes aparecene en the last of us 2 remastered?
+¿Que personajes aparecene en the last of us 2 remastered?
 aparece_en(X, the_last_of_us_2_remastered).
 
-9. ¿Que personajes aparecen en god of war ragnarok?
+¿Que personajes aparecen en god of war ragnarok?
 aparece_en(X, god_of_war_ragnarok).
 
-10. ¿quienes son villanos?
+¿quienes son villanos?
 se_considera(X, villano).
 
-11. ¿Que personajes salen en batman arkham knight?
+¿Que personajes salen en batman arkham knight?
 aparece_en(X, batman_arkham_knight).
 
-12. ¿Quienes son heroes?
+¿Quienes son heroes?
 se_considera(X, heroe).
 
-13. ¿Quienes son neutrales?
+¿Quienes son neutrales?
 se_considera(X, neutral); se_considera(X, villano_neutral).
 
-14. ¿Quienes son empleados de la tienda videojuegos inc?
+¿Quienes son empleados de la tienda videojuegos inc?
 empleado_tienda(_, X, _).
 
-15. ¿Quienes aparecene en marvels wolverine?
+¿Quienes aparecene en marvels wolverine?
 aparece_en(X, marvels_wolverine).
 
-16. ¿Que personajes aparecene en marvels spiderman 2?
+¿Que personajes aparecene en marvels spiderman 2?
 aparece_en(X, marvels_spider_man_2).
 
-17. ¿Cuales fueron los torneos de videojuegos inc y sobre que juego eran?
+¿Cuales fueron los torneos de videojuegos inc y sobre que juego eran?
 torneo_local_tienda(_, X, Y, _, _).
 
-18. ¿Consolas que fueron reparadas en videojuegos inc?
+¿Consolas que fueron reparadas en videojuegos inc?
 reparacion_consola(_, X, _, _).
 
-19. ¿Que problema precentaba cada consola?
+¿Que problema precentaba cada consola?
 reparacion_consola(_, X, Y, _).
 
-20. ¿Torneos de esports?
+¿Torneos de esports?
 torneo_esports(X, _, _, _).
 
-21. ¿Cuales son algunos desarrolladores de videojuegos?
+¿Cuales son algunos desarrolladores de videojuegos?
 estudio_videojuegos(X, _, _).
 
-22. ¿Que juegos pertenecen a la saga uncharted?
+¿Que juegos pertenecen a la saga uncharted?
 saga_uncharted_lanzamiento_villano(X, _, _, _).
 
-23. ¿Que juegos son indies?
+¿Que juegos son indies?
 juego_indie(X, _, _, _).
 
-24. ¿Quien los desarrollo?
+¿Quien los desarrollo?
 juego_indie(X, Y, _, _).
 
-25. ¿Cuales son ediciones coleccionistas?
+¿Cuales son ediciones coleccionistas?
 edicion_coleccionista(_, X, _, _, _).
 
-26. ¿Que precio tiene cada edicion coleccionista?
+¿Que precio tiene cada edicion coleccionista?
 edicion_coleccionista(_, X, _, _, Y).
 
-27. ¿Que incluye cada edicion coleccionista?
+¿Que incluye cada edicion coleccionista?
 edicion_coleccionista(_, X, Y, Z, _).
 
-28. ¿Cuales jefes son dificiles?
+¿Cuales jefes son dificiles?
 jefe_dificil(X, _, _).
 
-29. ¿Que debilidad tiene cada jefe dificil?
+¿Que debilidad tiene cada jefe dificil?
 jefe_dificil(X, _, Y).
 
-30. ¿Que puesto tiene cada empleado de videojuegos inc?
+¿Que puesto tiene cada empleado de videojuegos inc?
 empleado_tienda(_, X, Y).
 
-31. ¿Cuanto costo cada reparacion de consola?
+¿Cuanto costo cada reparacion de consola?
 reparacion_consola(_, X, _, Y).
 
-32. ¿Cual fue la sede de cada torneo de esports?
+¿Cual fue la sede de cada torneo de esports?
 torneo_esports(X, _, _, Y).
 
-33. ¿Que juegos se jugaron en cada torneo de esports?
+¿Que juegos se jugaron en cada torneo de esports?
 torneo_esports(X, Y, _, _).
 
-34. ¿En donde tiene su sede cada desarrolladora de videojuegos?
+¿En donde tiene su sede cada desarrolladora de videojuegos?
 estudio_videojuegos(X, Y, _).
 
-35. ¿Cuales son algunos juegos japoneses de mundo abierto?
+¿Cuales son algunos juegos japoneses de mundo abierto?
 mundo_abierto_japones_desarrollado_personaje(X, _, _).
 
-36. ¿Quien desarrollo cada juego japones de mundo abierto?
+¿Quien desarrollo cada juego japones de mundo abierto?
 mundo_abierto_japones_desarrollado_personaje(X, Y, _).
 
-37. ¿Enemigos de batman?
+¿Enemigos de batman?
 es_enemigo_de(X, batman).
 
-38. ¿Que juegos tienen dlc o expancion?
+¿Que juegos tienen dlc o expancion?
 cuenta_con_dlc(X, _).
 
-39. ¿cuantos dlc tiene cada uno?
+¿cuantos dlc tiene cada uno?
 cuenta_con_dlc(X, Y).
 
-40. ¿Que juegos tienen preventa registrada?
+¿Que juegos tienen preventa registrada?
 preventa_juego(_, _, X, _, _).
 
-41. ¿Quienes son algunos compositores?
+¿Quienes son algunos compositores?
 compositor_de(_, X).
 
-42. ¿Que tema compuso cada compositor?
+¿Que tema compuso cada compositor?
 compositor_de(Y, X).
 
-43. ¿Que accesorios se venden en videojuegos inc?
+¿Que accesorios se venden en videojuegos inc?
 vende_accesorio(X, _).
 
-44. ¿Que consolas vende videojuegos inc?
+¿Que consolas vende videojuegos inc?
 vende_consolas_xbox(videojuegos_inc, X); vende_consolas_playstation(videojuegos_inc, X); vende_consolas_nintendo(videojuegos_inc, X).
 
-45. ¿Que controles vende videojuegos inc?
+¿Que controles vende videojuegos inc?
 vende_control_xbox(videojuegos_inc, X); vende_control_playstation(videojuegos_inc, X); vende_control_nintendo(videojuegos_inc, X).
 
-46. ¿Que videojuegos vende vinc?
+¿Que videojuegos vende vinc?
 vendido_en_videojuegosinc(X).
 
-47. ¿Que consolas o controles tienen en stock videojuegos inc?
+¿Que consolas o controles tienen en stock videojuegos inc?
 tiene_en_stock(videojuegos_inc_centro, X); tiene_en_stock(videojuegos_inc_mirasierra, X); tiene_en_stock(videojuegos_inc_sendero_sur, X).
 
-48. ¿Que consolas son de nintendo?
+¿Que consolas son de nintendo?
 consola_nintendo_lanzamiento_control(X, _, _).
 
-49. ¿Con que control viene cada consola nintendo?
+¿Con que control viene cada consola nintendo?
 consola_nintendo_lanzamiento_control(X, _, Y).
 
-50. ¿En que año salio cada consola de nintendo?
+¿En que año salio cada consola de nintendo?
 consola_nintendo_lanzamiento_control(X, Y, _).
 
-51. ¿Que consolas son de playstation?
+¿Que consolas son de playstation?
 consola_playstation_lanzamiento_control(X, _, _).
 
-52. ¿Con que control venia cada consola playstation?
+¿Con que control venia cada consola playstation?
 consola_playstation_lanzamiento_control(X, _, Y).
 
-53. ¿En que año salio cada consola playstation?
+¿En que año salio cada consola playstation?
 consola_playstation_lanzamiento_control(X, Y, _).
 
-54. ¿Que consolas son de xbox?
+¿Que consolas son de xbox?
 consola_xbox_lanzamiento_control(X, _, _).
 
-55. ¿Con que control venia cada consola xbox?
+¿Con que control venia cada consola xbox?
 consola_xbox_lanzamiento_control(X, _, Y).
 
-56. ¿En que año salio cada consola xbox?
+¿En que año salio cada consola xbox?
 consola_xbox_lanzamiento_control(X, Y, _).
 
-57. ¿Cuanto almacenamiento tiene cada consola (gb)?
+¿Cuanto almacenamiento tiene cada consola (gb)?
 tiene_almacenamiento_de(X, Y).
 
-58. ¿Juegos que pertenecen a la coleccion o saga mario party?
+¿Juegos que pertenecen a la coleccion o saga mario party?
 saga_mario_party(X, _, _, _).
 
-59. ¿Fecha de lanzamiento de cada mario party?
+¿Fecha de lanzamiento de cada mario party?
 saga_mario_party(X, Y, _, _).
 
-60. ¿Cuantos minijuegos tiene cada mario party?
+¿Cuantos minijuegos tiene cada mario party?
 saga_mario_party(X, _, Y, _).
 
-61. ¿Caules son terminos gamers y su significado?
+¿Caules son terminos gamers y su significado?
 termino_gamer(X, Y).
 
-62. ¿De las desarrolladores de videojuegos cuales es su juego mas popular o conocido de cada una?
+¿De las desarrolladores de videojuegos cuales es su juego mas popular o conocido de cada una?
 estudio_videojuegos(X, _, Y).
 
-63. ¿Que consolas son portatiles?
+¿Que consolas son portatiles?
 es_consola_portatil(X).
 
-64. ¿Cuales titulos son dlcs?
+¿Cuales titulos son dlcs?
 es_dlc_de(X, _).
 
-65. ¿De que juegos son dlc cada uno?
+¿De que juegos son dlc cada uno?
 es_dlc_de(X, Y).
 
-66. ¿Que juegos pertenecen a la saga battlefield?
+¿Que juegos pertenecen a la saga battlefield?
 saga_battlefield(X, _, _, _, _).
 
-67. ¿En que fecha se lanzo cada entrega battlefield?
+¿En que fecha se lanzo cada entrega battlefield?
 saga_battlefield(X, Y, _, _, _).
 
-68. ¿Que servicios ofrece videojuegos inc?
+¿Que servicios ofrece videojuegos inc?
 servicio_tienda(X).
 
-69. ¿Que metodos de pago acepta videojuegos inc?
+¿Que metodos de pago acepta videojuegos inc?
 metodo_pago_tienda(X).
 
-70. ¿Que juegos pertenecen a la saga doom?
+¿Que juegos pertenecen a la saga doom?
 saga_doom(X, _, _, _).
 
-71. ¿En que año salio cada entrega doom?
+¿En que año salio cada entrega doom?
 saga_doom(X, Y, _, _).
 
-72. ¿Que juegos pertenecen a la saga don king kong?
+¿Que juegos pertenecen a la saga don king kong?
 saga_donkey_kong(X, _, _).
 
-73. ¿En que año salio cada donkey kong?
+¿En que año salio cada donkey kong?
 saga_donkey_kong(X, Y, _).
 
-74. ¿Cuales son algunos mundos de videojuegos y a cual pertenece cada uno?
+¿Cuales son algunos mundos de videojuegos y a cual pertenece cada uno?
 mundo_del_juego(X, Y, _).
 
-75. ¿Quienes son protagonistas de su juego y a que juego pertenecen?
+¿Quienes son protagonistas de su juego y a que juego pertenecen?
 protagonista_de(X, Y).
 
-76. ¿Cuales son algunos motores graficos para crear videojuegos?
+¿Cuales son algunos motores graficos para crear videojuegos?
 es_motor_grafico(X).
 
-77. ¿Cuales son los juegos de terror survival?
+¿Cuales son los juegos de terror survival?
 es_terror_survival(X).
 
-78. ¿Cuales son los juegos rpg?
+¿Cuales son los juegos rpg?
 es_estilo_rpg(X).
 
-79. ¿Juegos de mundo abierto en general?
+¿Juegos de mundo abierto en general?
 es_mundo_abierto(X).
 
-80. ¿Que videojuegos son de plataformas?
+¿Que videojuegos son de plataformas?
 es_de_plataformas(X).
 
-81. ¿Videojuegos que son de deportes?
+¿Videojuegos que son de deportes?
 es_de_deportes(X).
 
-82. ¿Videojuegos que son de carreras?
+¿Videojuegos que son de carreras?
 es_de_carreras(X).
 
-83. ¿Videojuegos que son de estrategia, simulacion y party?
+¿Videojuegos que son de estrategia, simulacion y party?
 es_de_estrategia_simulacion_y_party(X).
 
-84. ¿Cuales son de tipo shooter?
+¿Cuales son de tipo shooter?
 es_shooter(X).
 
-85. ¿Que videojuegos son de peleas?
+¿Que videojuegos son de peleas?
 es_de_peleas(X).
 
-86. ¿Videojuegos de accion y aventura?
+¿Videojuegos de accion y aventura?
 es_accion_aventura(X).
 
 --- Tienda ---
 
-87. ¿Que metodos de pago acepta la tienda?
-metodo_pago_tienda(Metodo).
+¿Para que sirve cada accesorio gamer que vende videojuegos inc?
+vende_accesorio(X, Y).
 
-88. ¿Que servicios adicionales ofrece la tienda?
-servicio_tienda(Servicio).
+¿Cuales son las politicas de garantia, su cobertura y condicion tiene videojuegos inc?
+politica_garantia(X, Y, Z).
 
-89. ¿Que accesorios gamer se venden y para que sirve cada uno?
-vende_accesorio(Accesorio, Uso).
+¿Que niveles de membresia, descuento y beneficio existen?
+descuento_cliente(X, Y, Z).
 
-90. ¿Quienes son todos los empleados de la tienda, su clave y puesto?
-empleado_tienda(Clave, Nombre, Puesto).
-
-91. ¿Cuales son las politicas de garantia, su cobertura y condicion?
-politica_garantia(Tipo, Cobertura, Condicion).
-
-92. ¿Que niveles de membresia, descuento y beneficio existen?
-descuento_cliente(Nivel, Descuento, Beneficio).
-
-93. ¿Cuales son las redes sociales oficiales de la tienda, su usuario y contenido?
+¿Cuales son las redes sociales oficiales de la tienda, su usuario y contenido?
 red_social_tienda(Red, Usuario, Contenido).
 
-94. ¿Que reparaciones hay registradas en el taller con falla y costo?
-reparacion_consola(Folio, Consola, Falla, Costo).
-
-95. ¿Que reparaciones cuestan 500 pesos o menos?
+¿Que reparaciones cuestan 500 pesos o menos?
 reparacion_consola(Folio, Consola, _, Costo), Costo =< 500.
 
-96. ¿Que ediciones coleccionista hay disponibles, que objeto fisico traen y su precio?
+¿Que ediciones coleccionista hay disponibles, que objeto fisico traen y su precio?
 edicion_coleccionista(Codigo, Juego, Objeto, _, Precio).
 
-97. ¿Que ediciones coleccionista cuestan mas de 5000 pesos?
+¿Que ediciones coleccionista cuestan mas de 5000 pesos?
 edicion_coleccionista(_, Juego, _, _, Precio), Precio > 5000.
 
-98. ¿Que torneos locales organiza la tienda, de que juego, premio e inscripcion?
+¿Que torneos locales organiza la tienda, de que juego, premio e inscripcion?
 torneo_local_tienda(Clave, Evento, Juego, Premio, Inscripcion).
 
-99. ¿Que torneos locales tienen inscripcion de 130 pesos o menos?
+¿Que torneos locales tienen inscripcion de 130 pesos o menos?
 torneo_local_tienda(_, Evento, Juego, _, Inscripcion), Inscripcion =< 130.
 
-100. ¿Que preventas estan registradas, para que cliente, juego, entrega y anticipo?
+¿Que preventas estan registradas, para que cliente, juego, entrega y anticipo?
 preventa_juego(Folio, Cliente, Juego, Entrega, Anticipo).
 
 --- Hardware, motores, industria y cultura gamer ---
 
-101. ¿Que consolas portatiles estan registradas?
+¿Que consolas portatiles estan registradas?
 es_consola_portatil(Consola).
 
-102. ¿Que consolas retro existen, quien las fabrico y que formato usan?
+¿Que consolas retro existen, quien las fabrico y que formato usan?
 consola_retro(Consola, Fabricante, Formato).
 
-103. ¿Que motores graficos estan registrados?
+¿Que motores graficos estan registrados?
 es_motor_grafico(Motor).
 
-104. ¿Que generos y subgeneros de videojuegos maneja la tienda?
+¿Que generos y subgeneros de videojuegos maneja la tienda?
 es_genero_juego(Genero).
 
-105. ¿Cuales son las clasificaciones ESRB registradas?
+¿Cuales son las clasificaciones ESRB registradas?
 clasificacion_esrb(Clasificacion).
 
-106. ¿Que premios importantes de la industria existen?
+¿Que premios importantes de la industria existen?
 premio_industria(Premio).
 
-107. ¿Que terminos gamer hay en el glosario y que significa cada uno?
+¿Que terminos gamer hay en el glosario y que significa cada uno?
 termino_gamer(Termino, Significado).
 
-108. ¿Que estudios de videojuegos estan registrados, en que ciudad y con que juego?
+¿Que estudios de videojuegos estan registrados, en que ciudad y con que juego?
 estudio_videojuegos(Estudio, Ciudad, Juego).
 
-109. ¿Que juegos indie hay, quien los creo, con que motor y de que estilo?
+¿Que juegos indie hay, quien los creo, con que motor y de que estilo?
 juego_indie(X, Estudio, Motor, Estilo).
 
-110. ¿Que torneos internacionales de esports existen, su juego, campeon y sede?
+¿Que torneos internacionales de esports existen, su juego, campeon y sede?
 torneo_esports(Torneo, Juego, Campeon, Sede).
 
 --- Lore ---
 
-111. ¿Quien es el protagonista de cada juego registrado?
-protagonista_de(X, Protagonista).
+¿Quien es el protagonista de cada juego registrado?
+protagonista_de(Protagonista, X).
 
-112. ¿Quien es el protagonista de hollow_knight?
+¿Quien es el protagonista de hollow_knight?
 protagonista_de(hollow_knight, Protagonista).
 
-113. ¿Que arma principal usa cada personaje famoso?
+¿Que arma principal usa cada personaje famoso?
 arma_del_personaje(Personaje, Arma).
 
-114. ¿Quien compuso cada tema musical famoso de videojuegos?
+¿Quien compuso cada tema musical famoso de videojuegos?
 compositor_de(Tema, Compositor).
 
-115. ¿En que mundo y lugar clave se desarrolla cada juego?
+¿En que mundo y lugar clave se desarrolla cada juego?
 mundo_del_juego(X, Mundo, Lugar).
 
-116. ¿Que jefes dificiles hay, cual es su ataque y su punto debil?
+¿Que jefes dificiles hay, cual es su ataque y su punto debil?
 jefe_dificil(Jefe, Ataque, Debilidad).
 
 --- Sagas de videojuegos ---
 
-117. ¿Que juegos de Street Fighter hay con fecha, peleadores y jefe o novedad?
+¿Que juegos de Street Fighter hay con fecha, peleadores y jefe o novedad?
 saga_street_fighter(X, Fecha, Peleadores, Jefe).
 
-118. ¿Que juegos de Tekken hay con fecha y jefe o novedad?
+¿Que juegos de Tekken hay con fecha y jefe o novedad?
 saga_tekken(X, Fecha, _, Jefe).
 
-119. ¿Que juegos de King of Fighters existen con cantidad de peleadores y jefe?
+¿Que juegos de King of Fighters existen con cantidad de peleadores y jefe?
 saga_king_of_fighters(X, _, Peleadores, Jefe).
 
-120. ¿Que juegos de Dragon Ball cuestan 600 pesos o menos?
+¿Que juegos de Dragon Ball cuestan 600 pesos o menos?
 saga_dragon_ball(X, _, _, Precio), Precio =< 600.
 
-121. ¿Que juegos de Need for Speed hay con fecha, autos y precio?
+¿Que juegos de Need for Speed hay con fecha, autos y precio?
 saga_need_for_speed(X, Fecha, Autos, Precio).
 
-122. ¿Que juegos de Gran Turismo cuestan mas de 900 pesos?
+¿Que juegos de Gran Turismo cuestan mas de 900 pesos?
 saga_gran_turismo(X, _, Autos, Precio), Precio > 900.
 
-123. ¿Que juegos de Mario Kart existen con fecha, pistas y precio?
+¿Que juegos de Mario Kart existen con fecha, pistas y precio?
 saga_mario_kart(X, Fecha, Pistas, Precio).
 
-124. ¿Que juegos de Mega Man hay con robot master destacado y precio?
+¿Que juegos de Mega Man hay con robot master destacado y precio?
 saga_mega_man(X, _, RobotMaster, Precio).
 
-125. ¿Que juegos de Castlevania hay con fecha, protagonista o zona y precio?
+¿Que juegos de Castlevania hay con fecha, protagonista o zona y precio?
 saga_castlevania(X, Fecha, Protagonista, Precio).
 
-126. ¿Que juegos de Kirby existen con fecha y habilidad o jefe?
+¿Que juegos de Kirby existen con fecha y habilidad o jefe?
 saga_kirby(X, Fecha, HabilidadOJefe).
 
-127. ¿Que juegos de Metal Slug hay con fecha y jefe o vehiculo?
+¿Que juegos de Metal Slug hay con fecha y jefe o vehiculo?
 saga_metal_slug(X, Fecha, JefeOVehiculo).
 
-128. ¿Que juegos de Battlefield existen con fecha, conflicto, mapas y precio?
+¿Que juegos de Battlefield existen con fecha, conflicto, mapas y precio?
 saga_battlefield(X, Fecha, Conflicto, Mapas, Precio).
 
-129. ¿Que juegos de Doom cuestan menos de 1000 pesos?
+¿Que juegos de Doom cuestan menos de 1000 pesos?
 saga_doom(X, _, Elemento, Precio), Precio < 1000.
 
-130. ¿Que juegos de Metro existen con fecha, amenaza y precio?
+¿Que juegos de Metro existen con fecha, amenaza y precio?
 saga_metro(X, Fecha, Amenaza, Precio).
 
-131. ¿Que juegos de Devil May Cry hay con fecha, jefe o novedad y precio?
+¿Que juegos de Devil May Cry hay con fecha, jefe o novedad y precio?
 saga_devil_may_cry(X, Fecha, Novedad, Precio).
 
-132. ¿Que juegos de Dying Light existen con fecha, ciudad y precio?
+¿Que juegos de Dying Light existen con fecha, ciudad y precio?
 saga_dying_light(X, Fecha, Ciudad, Precio).
 
-133. ¿Que juegos de Dark Souls hay con fecha, jefe o reino y precio?
+¿Que juegos de Dark Souls hay con fecha, jefe o reino y precio?
 saga_dark_souls(X, Fecha, JefeOReino, Precio).
 
-134. ¿Que juegos de Octopath Traveler existen con fecha, continente y precio?
+¿Que juegos de Octopath Traveler existen con fecha, continente y precio?
 saga_octopath_traveler(X, Fecha, Continente, Precio).
 
-135. ¿Que juegos de Civilization hay con fecha, novedad y precio?
+¿Que juegos de Civilization hay con fecha, novedad y precio?
 saga_civilization(X, Fecha, Novedad, Precio).
 */
 
@@ -5748,59 +5736,83 @@ saga_civilization(X, Fecha, Novedad, Precio).
 
 /* PREGUNTAS ESPECIFICAS */
 /*
-1. ¿Quien es el padre de gohan en el videojuego dragon ball sparking zero?
+¿Quien es el padre de gohan en el videojuego dragon ball sparking zero?
 es_hijo_de(gohan, P), aparece_en(P, db_sparking_zero).
 
-2. ¿Quien es el enemigo de kratos en el juego god of war ragnarok?
+¿Quien es el enemigo de kratos en el juego god of war ragnarok?
 aparece_en(E, god_of_war_ragnarok), es_enemigo_de(E, kratos_espartano).
 
-3. ¿Cuales son los dlcs de marvels spiderman 1?
+¿Cuales son los dlcs de marvels spiderman 1?
 es_dlc_de(X, marvels_spider_man).
 
-4. ¿Cual es el dlc de el the last of us?
+¿Cual es el dlc de el the last of us?
 es_dlc_de(X, the_last_of_us_1).
 
-5. ¿Caules son las sucursales de videojuegos inc en saltillo?
+¿Caules son las sucursales de videojuegos inc en saltillo?
 ubicada_en(videojuegos_inc, X).
 
-6. ¿Cuanto cuestan las suscripciones a game pass anualmente?
+¿Cuanto cuestan las suscripciones a game pass anualmente?
 es_suscripcion_xbox_cuesta(X, _, P).
 
-7. ¿Cuanto cuestan las suscripciones a playstation anualmente?
+¿Cuanto cuestan las suscripciones a playstation anualmente?
 es_suscripcion_playstation_cuesta(X, _, P).
 
-8. ¿Cuanto cuestan las suscripciones de nintendo anualmente?
+¿Cuanto cuestan las suscripciones de nintendo anualmente?
 es_suscripcion_nintendo_cuesta(X, _, P).
 
-9. ¿Cuales juegos pertenecen a la saga overcooked?
+¿Cuales juegos pertenecen a la saga overcooked?
 saga_overcooked(X, _, _).
 
-10. ¿En que fecha salio the last of us parte II el remaster?
+¿En que fecha salio the last of us parte II el remaster?
 saga_the_last_of_us_lanzamiento_villano(the_last_of_us_2_remastered, X, Y, _).
 
-11. ¿En que año salo el mortal kombat 11?
+¿En que año salo el mortal kombat 11?
 saga_mk_lanzamiento_villano(mortal_kombat_11, _, X, _).
 
-12. ¿Fecha en la que salio dragon ball budokai tenkaichi 3?
+¿Fecha en la que salio dragon ball budokai tenkaichi 3?
 saga_dragon_ball(dbz_budokai_tenkaichi_3, X, _, _).
 
-13. ¿Cuanto costo en ese entonces el tenkaichi 3?
+¿Cuanto costo en ese entonces el tenkaichi 3?
 saga_dragon_ball(dbz_budokai_tenkaichi_3, _, _, X).
 
-14. ¿Cuantos personajes disponibles hay disponibles en el db sparking zero?
+¿Cuantos personajes disponibles hay disponibles en el db sparking zero?
 saga_dragon_ball(db_sparking_zero, _, X, _).
 
-15. ¿Cuantos personajes tenia el tenkaichi 3?
+¿Cuantos personajes tenia el tenkaichi 3?
 saga_dragon_ball(dbz_budokai_tenkaichi_3, _, X, _).
 
-16. ¿Quien es el enemigo de batman que aparece en el juego batman arkham knight?
+¿Quien es el enemigo de batman que aparece en el juego batman arkham knight?
 es_enemigo_de(X, batman), aparece_en(X, batman_arkham_knight).
 
-17. ¿Quien es el enemigo de batman que aparece en el juego batman arkham asylum?
+¿Quien es el enemigo de batman que aparece en el juego batman arkham asylum?
 es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
 
-18. ¿Cual es el nombre y puesto del empleado con clave emp_01?
+¿Cual es el nombre y puesto del empleado con clave emp_01?
 empleado_tienda(emp_01, Nombre, Puesto).
+
+¿Quien es el protagonista de cuphead?
+protagonista_de(X, cuphead).
+
+¿Quien es el protagonista de the witcher 3?
+protagonista_de(X, the_witcher_3).
+
+¿Quien es el protagonista de red dead redemtion 2?
+protagonista_de(X, red_dead_redemption_2).
+
+¿Quien es el protagonista de luigis mansion 3?
+protagonista_de(X, luigis_mansion_3).
+
+¿Quien es el hermano de el protagonista de luigis mansion 3?
+protagonista_de(X, luigis_mansion_3), (es_hermano_de(X, Y); es_hermano_de(Y, X)).
+
+¿Quien es el protagonista de batman arkham knight?
+protagonista_de(X, batman_arkham_knight).
+
+¿Quien es el alumno de batman que sale en batman arkham knight?
+es_maestro_de(batman, X), aparece_en(X, batman_arkham_knight).
+
+¿Enemigos de batman  que aparece en batman arkham asylum?
+es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
 */
 
 
@@ -5820,6 +5832,9 @@ personajes_juegos_batman(X) :- es_hermano_de(X, batman); es_hermano_de(batman, X
 personajes_juegos_batman(X) :- es_rival_de(X, batman); es_rival_de(batman, X).
 /*Personajes que aparecene en juegos de batman*/
 personajes_juegos_batman(X) :- aparece_en(X, batman_arkham_asylum); aparece_en(X, batman_arkham_shadow); aparece_en(X, batman_arkham_origins); aparece_en(X, batman_arkham_city); aparece_en(X, batman_arkham_knight).
+
+/* Personajes de los juegos de god of war */
+
 
 /* juegos de pelea por saga
 saga_street_fighter(nombre juego, fecha lanzamiento, cantidad peleadores, jefe o novedad)
