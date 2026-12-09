@@ -1845,7 +1845,7 @@ es_de_estrategia_simulacion_y_party(faster_than_light).
 es_de_estrategia_simulacion_y_party(valheim).
 
 /* JUEGOS RPG */
-/* Primeros 20 Hechos (Xs sin saga japoneses con su desarrolladora y personaje principal)
+/* Primeros 20 Hechos (juegos sin saga japoneses con su desarrolladora y personaje principal)
     juego_rpg_japones_desarrolladora_personaje(Nombre juego, desarrolladora, personaje principal) */
 rpg_japones_desarrolladora_personaje(the_legend_of_dragon, japan_studio, dart_feld).
 rpg_japones_desarrolladora_personaje(skies_of_arcadia, overworks, vyse).
@@ -1867,7 +1867,7 @@ rpg_japones_desarrolladora_personaje(the_alliance_alive, cattle_call, galil).
 rpg_japones_desarrolladora_personaje(lost_dimension, lancarse, sho_kasugai).
 rpg_japones_desarrolladora_personaje(okage_shadow_king, zener_works, ari).
 
-/* Hechos (Xs rpg coreanos con su desarrolladora y personaje principal)
+/* Hechos (juegos rpg coreanos con su desarrolladora y personaje principal)
     rpg_coreano_desarrolladora_personaje(Nombre juego, desarrolladora, personaje principal)*/
 rpg_coreano_desarrolladora_personaje(lies_of_p, round8_studio, pinocho).
 rpg_coreano_desarrolladora_personaje(the_first_berserker_khazan, neople, khazan).
@@ -1885,7 +1885,7 @@ rpg_coreano_desarrolladora_personaje(brown_dust_2, gamfsn, lathel).
 rpg_coreano_desarrolladora_personaje(gran_saga, npixel, lars).
 rpg_coreano_desarrolladora_personaje(seven_knights, netmarble_nexus, evan).
 
-/* Hechos (Xs rpg chinos con desarrolladora y personaje principal) 
+/* Hechos (juegos rpg chinos con desarrolladora y personaje principal) 
     rpg_chino_desarrolladora_personaje(nombre, desarro, personaje principal)*/
 rpg_chino_desarrolladora_personaje(black_myth_wukong, game_science, the_destined_one).
 rpg_chino_desarrolladora_personaje(phantom_blade_zero, s_game, soul).
@@ -1900,7 +1900,7 @@ rpg_chino_desarrolladora_personaje(where_winds_meet, everstone_studio, espadachi
 
 
 /*JUEGOS MUNDO ABIERTO*/
-/* Hechos (Xs de mundo abierto japoneses con su desarrolladora y personaje)
+/* Hechos (juegos de mundo abierto japoneses con su desarrolladora y personaje)
     mundo_abierto_japones_desarrollado_personaje(Nombre juego, desarrolladora, personaje principal)*/
 mundo_abierto_japones_desarrollado_personaje(shadow_of_the_colossus, team_ico, wander).
 mundo_abierto_japones_desarrollado_personaje(ghostwire_tokyo, tango_gameworks, akito_izuki).
@@ -1918,7 +1918,7 @@ mundo_abierto_japones_desarrollado_personaje(fist_of_the_north_star_lost_paradis
 mundo_abierto_japones_desarrollado_personaje(dragon_ball_z_kakarot, cyberconnect2, son_goku).
 mundo_abierto_japones_desarrollado_personaje(golvellius_valley_of_doom, compile, kelesis).
 
-/*15 Hechos (Xs de mundo abierto coreanos con su desarrolladora y personaje principal)
+/*15 Hechos (juegos de mundo abierto coreanos con su desarrolladora y personaje principal)
     mundo_abierto_coreano_desarrolladora_personaje(Nombre juego, desarrolladora, personaje principal)*/
 mundo_abierto_coreano_desarrolladora_personaje(crimson_desert, pearl_abyss, kliff).
 mundo_abierto_coreano_desarrolladora_personaje(black_desert_online, pearl_abyss, descendiente_de_edana).
@@ -1936,7 +1936,7 @@ mundo_abierto_coreano_desarrolladora_personaje(night_crows, madngine, cuervo_noc
 mundo_abierto_coreano_desarrolladora_personaje(chrono_odyssey, chrono_studio, portador_del_cronotector).
 mundo_abierto_coreano_desarrolladora_personaje(inzoi, inzoi_studio, pasante_de_ar_company).
 
-/* 5 (Xs de mundo abierto mexicanos con su desarrolladora y personaje principal)
+/* 5 (juegos de mundo abierto mexicanos con su desarrolladora y personaje principal)
     mundo_abierto_mexicano_desarrolladora_personaje(Nombre juego,, desarrolladora, personaje principal)*/
 mundo_abierto_mexicano_desarrolladora_personaje(aztech_forgotten_gods, lienzo, achtli).
 mundo_abierto_mexicano_desarrolladora_personaje(mulaka, lienzo, sukuruame_mulaka).
@@ -1944,7 +1944,7 @@ mundo_abierto_mexicano_desarrolladora_personaje(chilangazo, jontheflame, policia
 mundo_abierto_mexicano_desarrolladora_personaje(neo_city_riders, mecha_studios, rick).
 mundo_abierto_mexicano_desarrolladora_personaje(mictlan_an_ancient_mythical_tale, meta_studios_creative_agency, ik).
 
-/* Hechos (Xs de mundo abierto chinos con su desarrolladora y personaje principal)
+/* Hechos (juegos de mundo abierto chinos con su desarrolladora y personaje principal)
     mundo_abierto_chino_desarrollado_personaje(Nombre juego, desarrolladora, personaje principal)*/
 mundo_abierto_chino_desarrollado_personaje(tower_of_fantasy, hotta_studio, nomada_personalizable).
 mundo_abierto_chino_desarrollado_personaje(infinity_nikki, papergames, nikki).
@@ -1952,7 +1952,7 @@ mundo_abierto_chino_desarrollado_personaje(the_scroll_of_taiwu, conchship_games,
 mundo_abierto_chino_desarrollado_personaje(pathless_woods, aniya_games, explorador_personalizable).
 mundo_abierto_chino_desarrollado_personaje(sands_of_salzaar, han_squirrel_studio, nameless).
 
-/* Hechos (Xs de mundo abierto estadounidenses con su desarrolladora y personaje principal)
+/* Hechos (juegos de mundo abierto estadounidenses con su desarrolladora y personaje principal)
     mundo_abierto_eu_desarrollado_personaje(Nombre juego, desarrolladora, personaje principal)*/
 mundo_abierto_eu_desarrollado_personaje(days_gone, bend_studio, deacon_st_john).
 mundo_abierto_eu_desarrollado_personaje(ghost_of_tsushima, sucker_punch_productions, jin_sakai).
@@ -1967,7 +1967,7 @@ mundo_abierto_eu_desarrollado_personaje(the_saboteur, pandemic_studios, sean_dev
 
 
 /* JUEGOS TERROR SURVIVAL*/
-/* (Xs de terror survival japoneses)
+/* (juegos de terror survival japoneses)
     terror_survival_japones_desarrolladora_personaje(nombre, desarrolladora, protagonista o personaje principal)*/
 terror_survival_japones_desarrolladora_personaje(sweet_home, capcom, kazuo_hoshino).
 terror_survival_japones_desarrolladora_personaje(carrier, jaleco, jack_ingles).
@@ -1979,33 +1979,33 @@ terror_survival_japones_desarrolladora_personaje(calling, hudson_soft, rin_kagur
 terror_survival_japones_desarrolladora_personaje(nightcry, nude_maker, monica_flores).
 terror_survival_japones_desarrolladora_personaje(hollow_cocoon, nayuta_studio, minato_jinba).
 
-/* (Xs de terror survival mexicanos)
+/* (juegos de terror survival mexicanos)
     terror_survival_mexicano_desarrolladora_personaje */
 terror_survival_mexicano_desarrolladora_personaje(dark_tales_from_mexico_prelude, bitall_force, alma_guerrero).
 terror_survival_mexicano_desarrolladora_personaje(the_overlap, octavio_romo, sobreviviente_personalizable).
 terror_survival_mexicano_desarrolladora_personaje(hapervil, brian_camacho, protagonista_anonimo).
 terror_survival_mexicano_desarrolladora_personaje(blacknoise, yamir_rogriguez, protagonista_anonimo).
 
-/* (Xs de terror survival coreanos)
+/* (juegos de terror survival coreanos)
     terror_survival_coreano_desarrolladora_personaje */
 terror_survival_coreano_desarrolladora_personaje(mystic_nights, n_log_soft, shinji).
 terror_survival_coreano_desarrolladora_personaje(kwaidan, gudako_team, yuka).
 terror_survival_coreano_desarrolladora_personaje(the_bridge_curse_road_to_salvation, malformation_games, seo_yeon).
 
-/* (Xs de terror survival colombianos)
+/* (juegos de terror survival colombianos)
     terror_survival_colomb_desarrolladora_personaje(nombre juego, desarrollador, protagonista)*/
 terror_survival_colomb_desarrolladora_personaje(vultures_scavangers_of_death, team_vultures, unidad_tactica_vultures).
 terror_survival_colomb_desarrolladora_personaje(the_dinner, goat_studios, dunner).
 terror_survival_colomb_desarrolladora_personaje(dreamers_a_dark_tale, darkest_dream_studio, protagonista_infantil).
 terror_survival_colomb_desarrolladora_personaje(crying_is_not_enough, storyline_team, jacob_helten).
 
-/* (Xs de terror surv estadounidenses (eu))
+/* (juegos de terror surv estadounidenses (eu))
     terror_survival_eu_desarrolladora_personaje(nombre, desarr, protagonista) */
 terror_survival_eu_desarrolladora_personaje(sanitarium, dreamforge_intertainment, max_laughton).
 terror_survival_eu_desarrolladora_personaje(extermination, deep_space, dennis_riley).
 terror_survival_eu_desarrolladora_personaje(faith_the_unholy_trinity, airdorf_games, john_ward).
 
-/* (Xs de ts chinos)
+/* (juegos de ts chinos)
     terror_survival_chino_desarrolladora_personaje(nombre, desarr, prota)*/
 terror_survival_chino_desarrolladora_personaje(sevendays_salvation, dingoo_games, ken).
 terror_survival_chino_desarrolladora_personaje(fireworks, shiying_studio, lin_lixun).
@@ -3942,7 +3942,7 @@ premio_industria(independent_games_festival).
 
 
 /* PROTAGONISTAS, ARMAS, MUSICA Y ACCESORIOS */
-/* Hechos (Xs populares con su protagonista principal)
+/* Hechos (juegos populares con su protagonista principal)
     protagonista_de(protagonista, nombre juego)*/
 protagonista_de(el_caballero_hueco, hollow_knight).
 protagonista_de(madeline, celeste).
@@ -4367,8 +4367,8 @@ consola_retro(ordenador_msx2, ascii_japon, cartucho_msx).
 /* Hechos (politicas de garantia de videojuegos inc)
     politica_garantia(tipo producto, cobertura, condicion)*/
 politica_garantia(consola_nueva, un_ano_garantia, con_ticket_y_caja).
-politica_garantia(X_nuevo, treinta_dias_garantia, disco_sin_rayones).
-politica_garantia(X_seminuevo, quince_dias_cambio, garantia_de_lectura).
+politica_garantia(juego_nuevo, treinta_dias_garantia, disco_sin_rayones).
+politica_garantia(juego_seminuevo, quince_dias_cambio, garantia_de_lectura).
 
 /* Hechos (niveles de membresia y descuentos para clientes)
     descuento_cliente(nivel, descuento, beneficio)*/
@@ -4408,7 +4408,7 @@ reparacion_consola(rep_18, gamecube_cliente_18, calibracion_laser_optico, 580).
 reparacion_consola(rep_19, xbox_series_s_cliente_19, limpieza_polvo_profunda, 470).
 reparacion_consola(rep_20, steam_deck_cliente_20, cambio_ventilador_interno, 1180).
 
-/* Hechos (Xs independientes destacados con creador, motor y estilo)
+/* Hechos (juegos independientes destacados con creador, motor y estilo)
     juego_indie(nombre juego, estudio, motor, estilo)*/
 juego_indie(dead_cells, motion_twin, heaps_motor, accion_celulas_2d).
 juego_indie(slay_the_spire, mega_crit, libgdx_java, cartas_mazmorras).
