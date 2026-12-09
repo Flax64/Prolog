@@ -4786,6 +4786,7 @@ aparece_en(mimir, god_of_war_ragnarok).
 aparece_en(thor, god_of_war_ragnarok).
 aparece_en(jormungandr, god_of_war_ragnarok).
 aparece_en(faye, god_of_war_ragnarok).
+aparece_en(odin, god_of_war_ragnarok).
 aparece_en(heimdall, god_of_war_ragnarok).
 aparece_en(elie, the_last_of_us_2_remastered).
 aparece_en(dina, the_last_of_us_2_remastered).
@@ -4954,7 +4955,6 @@ es_enemigo_de(bane, batman).
 es_enemigo_de(odin, kratos_espartano).
 es_enemigo_de(baldur, kratos_espartano).
 es_enemigo_de(freezer, son_goku).
-es_enemigo_de(kratos_espartano, odin).
 es_enemigo_de(heimdall, atreus).
 es_enemigo_de(heimdall, kratos_espartano).
 es_enemigo_de(essex, logan).
@@ -5813,6 +5813,21 @@ es_maestro_de(batman, X), aparece_en(X, batman_arkham_knight).
 
 ¿Enemigos de batman  que aparece en batman arkham asylum?
 es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
+
+¿Rivales de batman?
+es_rival_de(X, batman); es_rival_de(batman, X).
+
+¿Quien es el protagonista de god of war ragnarok?
+protagonista_de(X, god_of_war_ragnarok).
+
+¿Quien es el hijo de kratos que aparece en gow ragnarok?
+es_hijo_de(X, kratos_espartano), aparece_en(X, god_of_war_ragnarok).
+
+¿Enemigo de kratos en god of war ragnarok?
+(es_enemigo_de(X, kratos_espartano); es_enemigo_de(kratos_espartano, X)), aparece_en(X, god_of_war_ragnarok).
+
+¿Enemigo de kratos que aparece en god of war 3?
+
 */
 
 

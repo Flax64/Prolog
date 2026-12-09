@@ -7,8 +7,8 @@ Total de hechos (todos): 4461 / 2300 (META CUMPLIDA)
 Total de cláusulas de Horn: 37 / 150 (faltan 113)
   - Distribución por argumentos en cabeza: 1 arg(s): 37
   - Cláusulas repetidas exactas: 0
-Preguntas generales: 0 / 100 (faltan 100) (consultas ?-: 0, repetidas: 0)
-Preguntas específicas: 0 / 100 (faltan 100) (consultas ?-: 0, repetidas: 0)
+Preguntas generales: 131 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas específicas: 31 / 100 (faltan 69) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Argumentos en umbral de riesgo (>= 40 repeticiones): 0
 
 Predicados de cláusulas de Horn (4):
@@ -30,9 +30,9 @@ protagonista_de - 130
 es_de_carreras - 112
 es_de_estrategia_simulacion_y_party - 112
 es_arma_del_personaje - 100
-aparece_en - 95
+aparece_en - 96
 se_considera - 61
-es_enemigo_de - 55
+es_enemigo_de - 54
 madden_lanza_equi_precio - 38
 es_dlc_de - 37
 es_amigo_de - 36
@@ -324,10 +324,10 @@ xbox_series_x - 20
 2021 - 18
 db_sparking_zero - 18
 equipos_34 - 18
-kratos_espartano - 18
 marcus_fenix - 18
 2007 - 17
 2018 - 17
+kratos_espartano - 17
 marvels_spider_man_2 - 17
 playstation_4 - 17
 villano - 17
@@ -337,13 +337,13 @@ villano - 17
 batman - 15
 batman_arkham_knight - 15
 gears_5 - 15
+god_of_war_ragnarok - 15
 1299 - 14
 1399 - 14
 1998 - 14
 1999 - 14
 2022 - 14
 consola_seminueva - 14
-god_of_war_ragnarok - 14
 horizon_forbidden_west - 14
 the_last_of_us_2_remastered - 14
 1 - 13
