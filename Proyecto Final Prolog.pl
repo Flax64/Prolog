@@ -4777,6 +4777,7 @@ aparece_en(rasalgul, batman_arkham_knight).
 aparece_en(joker, batman_arkham_asylum).
 aparece_en(bane, batman_arkham_city).
 aparece_en(cat_woman, batman_arkham_knight).
+aparece_en(talia_algul, batman_arkham_city).
 aparece_en(atreus, god_of_war_ragnarok).
 aparece_en(caliope, god_of_war_chains_of_olympus).
 aparece_en(kratos_espartano, god_of_war_ragnarok).
@@ -4789,6 +4790,8 @@ aparece_en(faye, god_of_war_ragnarok).
 aparece_en(odin, god_of_war_ragnarok).
 aparece_en(heimdall, god_of_war_ragnarok).
 aparece_en(zeus, god_of_war_3).
+aparece_en(baldur, god_of_war_2018).
+aparece_en(lysandra, god_of_war_chains_of_olympus).
 aparece_en(deimos, god_of_war_ghost_of_sparta).
 aparece_en(elie, the_last_of_us_2_remastered).
 aparece_en(dina, the_last_of_us_2_remastered).
@@ -4864,7 +4867,6 @@ es_rival_de(jack_krauser, leon_kennedy).
 es_rival_de(nadine_ross, nathan_drake).
 es_rival_de(nadine_ross, sam_drake).
 es_rival_de(sylens, aloy_nora).
-es_rival_de(cat_woman, batman).
 
 /* Hechos sobre amistades y aliados 
     es_amigo_de(amigo, personje)*/
@@ -4876,9 +4878,8 @@ es_amigo_de(maestro_roshi, krilin).
 es_amigo_de(mimir, atreus).
 es_amigo_de(freya, atreus).
 es_amigo_de(jesse, elie).
-es_amigo_de(dina, elie).
+es_amigo_de(dina, jesse).
 es_amigo_de(lev, abby).
-es_amigo_de(jean, logan).
 es_amigo_de(mystique, logan).
 es_amigo_de(peter_parker, miles_morales).
 es_amigo_de(black_cat, peter_parker).
@@ -4905,10 +4906,21 @@ es_amigo_de(varl, aloy_nora).
 es_amigo_de(erend, aloy_nora).
 es_amigo_de(varl, erend).
 
+/*Hechos sobre parejas 
+    es_pareja_de(pareja, pareja 2)*/
+es_pareja_de(dina, elie).
+es_pareja_de(faye, kratos_espartano).
+es_pareja_de(lysandra, kratos_espartano).
+es_pareja_de(mj, peter_parker).
+es_pareja_de(jean, logan).
+es_pareja_de(cat_woman, batman).
+es_pareja_de(talia_algul, batman).
+
 /* Hechos sobre maestros 
     es_maestro_de(maestro, alumno)*/
 es_maestro_de(batman, robin).
 es_maestro_de(batman, nightwing).
+es_maestro_de(rasalgul, batman).
 es_maestro_de(kratos_espartano, atreus).
 es_maestro_de(maestro_roshi, son_goku).
 es_maestro_de(maestro_roshi, krilin).
@@ -4924,11 +4936,12 @@ es_maestro_de(aloy_nora, beta_clon).
     es_hijo_de(hijo, padre o madre)*/
 es_hijo_de(gohan, son_goku).
 es_hijo_de(atreus, kratos_espartano).
+es_hijo_de(atreus, faye).
 es_hijo_de(caliope, kratos_espartano).
+es_hijo_de(caliope, lysandra).
 es_hijo_de(baldur, odin).
 es_hijo_de(baldur, freya).
 es_hijo_de(thor, odin).
-es_hijo_de(atreus, faye).
 es_hijo_de(bowser_jr, bowser).
 es_hijo_de(jd_fenix, marcus_fenix).
 es_hijo_de(kait_diaz, reina_reyna).
@@ -5831,9 +5844,32 @@ es_hijo_de(X, kratos_espartano), aparece_en(X, god_of_war_ragnarok).
 (es_enemigo_de(X, kratos_espartano); es_enemigo_de(kratos_espartano, X)), aparece_en(X, god_of_war_ragnarok).
 
 ¿Enemigo de kratos que aparece en god of war 3?
+(es_enemigo_de(X, kratos_espartano); es_enemigo_de(kratos_espartano, X)), aparece_en(X, god_of_war_3).
 
+¿Quien es el hermano de kratos?
+es_hermano_de(X, kratos_espartano).
+
+¿Hijo de kratos que aparece en god of war chains of olimpus?
+es_hijo_de(X, kratos_espartano), aparece_en(X, god_of_war_chains_of_olympus).
+
+¿Hermana de atreus?
+es_hermano_de(X, atreus); es_hermano_de(atreus, X).
+
+¿Hijo de freya y odin?
+es_hijo_de(X, freya), es_hijo_de(X, odin).
+
+¿Hijo de faye y kratos?
+es_hijo_de(X, faye), es_hijo_de(X, kratos_espartano).
+
+¿Pareja de kratos en gow ragnarok?
+es_pareja_de(X, kratos_espartano), aparece_en(X, god_of_war_ragnarok).
+
+¿Pareja de kratos en gow chains of olimpus?
+es_pareja_de(X, kratos_espartano), aparece_en(X, god_of_war_chains_of_olympus).
+
+¿?
 */
-es_enemigo_de().
+
 
 /* CLAUSULAS */
 /* personajes de los videojuegos de batman */
@@ -5849,6 +5885,8 @@ personajes_juegos_batman(X) :- es_hijo_de(X, batman).
 personajes_juegos_batman(X) :- es_hermano_de(X, batman); es_hermano_de(batman, X).
 /* personajes de los videojuegos de batman, son rivales de batman*/
 personajes_juegos_batman(X) :- es_rival_de(X, batman); es_rival_de(batman, X).
+/* personajes de los videojueos de batman, son pareja de batman*/
+personajes_juegos_batman(X) :- es_pareja_de(X, batman); es_pareja_de(batman, X).
 /*Personajes que aparecene en juegos de batman*/
 personajes_juegos_batman(X) :- aparece_en(X, batman_arkham_asylum); aparece_en(X, batman_arkham_shadow); aparece_en(X, batman_arkham_origins); aparece_en(X, batman_arkham_city); aparece_en(X, batman_arkham_knight).
 

@@ -1,27 +1,23 @@
 RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)
-Total de hechos (todos): 4465 / 2300 (META CUMPLIDA)
-  - Hechos de 2 o más argumentos: 2526 / 2300 (META CUMPLIDA)
+Total de hechos (todos): 4475 / 2300 (META CUMPLIDA)
+  - Hechos de 2 o más argumentos: 2536 / 2300 (META CUMPLIDA)
   - Hechos de 1 argumento: 1939
-  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 799 | 3 arg(s): 669 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
+  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 809 | 3 arg(s): 669 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
   - Hechos repetidos exactos: 0
-Total de cláusulas de Horn: 37 / 150 (faltan 113)
-  - Distribución por argumentos en cabeza: 1 arg(s): 37
+Total de cláusulas de Horn: 38 / 150 (faltan 112)
+  - Distribución por argumentos en cabeza: 1 arg(s): 38
   - Cláusulas repetidas exactas: 0
 Preguntas generales: 131 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
-Preguntas específicas: 31 / 100 (faltan 69) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas específicas: 39 / 100 (faltan 61) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Argumentos en umbral de riesgo (>= 40 repeticiones): 0
-
-ALERTAS (ELEMENTOS REPETIDOS O NO RECONOCIDOS)
-Sentencias o líneas no reconocidas (1):
-  Línea 5836: es_enemigo_de().
 
 Predicados de cláusulas de Horn (4):
 juegos_rpg - 13
 juegos_carrera - 10
+personajes_juegos_batman - 8
 juegos_pelea - 7
-personajes_juegos_batman - 7
 
-Predicados de hechos (277):
+Predicados de hechos (278):
 es_accion_aventura - 270
 es_shooter - 218
 es_de_deportes - 211
@@ -33,14 +29,14 @@ es_de_peleas - 131
 protagonista_de - 130
 es_de_carreras - 112
 es_de_estrategia_simulacion_y_party - 112
+aparece_en - 101
 es_arma_del_personaje - 100
-aparece_en - 98
 se_considera - 61
 es_enemigo_de - 55
 madden_lanza_equi_precio - 38
 es_dlc_de - 37
-es_amigo_de - 36
 nhl_lanza_equi_precio - 36
+es_amigo_de - 35
 fifa_lanza_equi_precio - 34
 exclusivo_nintendo - 30
 mlb_lanza_equi_precio - 30
@@ -91,6 +87,8 @@ saga_assassins_creed_lanzamiento_villano - 14
 saga_donkey_kong - 14
 saga_mega_man - 14
 saga_tekken - 14
+es_hijo_de - 13
+es_maestro_de - 13
 saga_battlefield - 13
 saga_crash_bandicoot - 13
 saga_fnaf_lanzamiento_villano - 13
@@ -98,13 +96,11 @@ saga_metroid_lanzamiento_villano - 13
 saga_silent_hill_lanzamiento_villano - 13
 es_consola_portatil - 12
 es_genero_juego - 12
-es_hijo_de - 12
-es_maestro_de - 12
-es_rival_de - 12
 saga_contra - 12
 saga_mario_kart - 12
 saga_mk_lanzamiento_villano - 12
 saga_sims_y_simcity - 12
+es_rival_de - 11
 saga_dragon_quest_lanzamiento_villano - 11
 saga_gran_turismo - 11
 es_motor_grafico - 10
@@ -147,6 +143,7 @@ servicio_tienda - 8
 shooter_multijugador_chino_desarrolladora_personaje - 8
 shooter_multijugador_coreano_desarrolladora_personaje - 8
 shooter_multijugador_japones_desarrolladora_personaje - 8
+es_pareja_de - 7
 saga_devil_may_cry - 7
 saga_f_zero - 7
 saga_fallout_lanzamiento_villano - 7
@@ -300,7 +297,7 @@ vende_consolas_nintendo - 2
 vende_control_nintendo - 2
 tiene_sucursales_en - 1
 
-Argumentos repetidos en hechos (1916):
+Argumentos repetidos en hechos (1918):
 heroe - 28
 2004 - 27
 2023 - 27
@@ -318,13 +315,13 @@ playstation_5 - 23
 2006 - 21
 2014 - 21
 bowser - 21
+kratos_espartano - 21
 2015 - 20
 2020 - 20
 2024 - 20
 xbox_series_x - 20
 2005 - 19
 2016 - 19
-kratos_espartano - 19
 2000 - 18
 2021 - 18
 db_sparking_zero - 18
@@ -332,13 +329,13 @@ equipos_34 - 18
 marcus_fenix - 18
 2007 - 17
 2018 - 17
+batman - 17
 marvels_spider_man_2 - 17
 playstation_4 - 17
 villano - 17
 2003 - 15
 2019 - 15
 2025 - 15
-batman - 15
 batman_arkham_knight - 15
 gears_5 - 15
 god_of_war_ragnarok - 15
@@ -363,13 +360,13 @@ nintendo_switch_2 - 12
 videojuegos_inc_sendero_sur - 12
 2026 - 11
 gears_of_war_1 - 11
+peter_parker - 11
 resident_evil_4_remake - 11
 son_goku - 11
 1199 - 10
 1995 - 10
 consola_nueva - 10
 gears_of_war_e_day - 10
-peter_parker - 10
 playstation_3 - 10
 super_mario_galaxy - 10
 uncharted_4_a_thiefs_end - 10
@@ -389,18 +386,21 @@ xbox_wireless_controller - 9
 control_nuevo - 8
 dom_santiago - 8
 god_of_war_3 - 8
+god_of_war_chains_of_olympus - 8
 jefe_maestro - 8
 joy_con_2 - 8
 miles_morales - 8
 reina_myrrah - 8
 the_legend_of_zelda_breath_of_the_wild - 8
+baldur - 7
 batman_arkham_asylum - 7
+batman_arkham_city - 7
 equipos_122 - 7
 equipos_20 - 7
 equipos_28 - 7
 gears_of_war_2 - 7
 gears_of_war_3 - 7
-god_of_war_chains_of_olympus - 7
+god_of_war_2018 - 7
 horizon_zero_dawn - 7
 kait_diaz - 7
 osmund_saddler - 7
@@ -415,13 +415,10 @@ xbox_one_s - 7
 1099 - 6
 1991 - 6
 assassins_creed_valhalla - 6
-baldur - 6
-batman_arkham_city - 6
 doom_eternal - 6
 elden_ring - 6
 equipos_120 - 6
 god_of_war_1 - 6
-god_of_war_2018 - 6
 halo_infinite - 6
 jack_krauser - 6
 jd_fenix - 6
@@ -470,6 +467,7 @@ equipos_32 - 5
 equipos_36 - 5
 essex - 5
 ezio_auditore - 5
+faye - 5
 final_fantasy_7_rebirth - 5
 final_fantasy_7_remake - 5
 freya - 5
@@ -533,6 +531,7 @@ assassins_creed_brotherhood - 4
 assassins_creed_revelations - 4
 assassins_creed_shadows - 4
 batman_arkham_origins - 4
+caliope - 4
 castlevania_1 - 4
 castlevania_symphony_of_the_night - 4
 cortana - 4
@@ -566,7 +565,6 @@ far_cry_3 - 4
 far_cry_5 - 4
 far_cry_6 - 4
 far_cry_new_dawn - 4
-faye - 4
 final_fantasy_10 - 4
 final_fantasy_14 - 4
 final_fantasy_15 - 4
@@ -612,6 +610,7 @@ parasite_eve_1 - 4
 parasite_eve_2 - 4
 prototype_1 - 4
 prototype_2 - 4
+rasalgul - 4
 sable - 4
 sabretooth - 4
 sephiroth_soldado - 4
@@ -664,7 +663,6 @@ bowser_jr - 3
 brutal_legend - 3
 bully - 3
 burnout_paradise - 3
-caliope - 3
 capcom - 3
 castlevania_lament_of_innocence - 3
 castlevania_rondo_of_blood - 3
@@ -704,6 +702,7 @@ devil_may_cry_5 - 3
 diablo_2 - 3
 diablo_4 - 3
 diciembre_17 - 3
+dina - 3
 dino_crisis_2 - 3
 dino_crisis_3 - 3
 domingo - 3
@@ -791,6 +790,7 @@ inside_juego - 3
 inzoi - 3
 it_takes_two - 3
 jak_2_renegade - 3
+jesse - 3
 joel - 3
 jormungandr - 3
 jueves - 3
@@ -818,6 +818,7 @@ lost_odyssey - 3
 lost_soul_aside - 3
 luigis_mansion_3 - 3
 lunes - 3
+lysandra - 3
 mabinogi - 3
 mafia_1 - 3
 manhunt_1 - 3
@@ -864,6 +865,7 @@ miercoles - 3
 mimir - 3
 minecraft - 3
 mir4 - 3
+mj - 3
 monster_hunter_1 - 3
 monster_hunter_4_ultimate - 3
 monster_hunter_dos - 3
@@ -921,7 +923,6 @@ protagonista_personalizable - 3
 psychonauts_2 - 3
 radiant_historia - 3
 rage_2 - 3
-rasalgul - 3
 rayman_legends - 3
 red_dead_redemption_2 - 3
 remnant_2 - 3
@@ -1312,7 +1313,6 @@ diciembre_22 - 2
 diciembre_5 - 2
 diciembre_6 - 2
 diciembre_7 - 2
-dina - 2
 dino_crisis_1 - 2
 directive_8020 - 2
 dishonored_1 - 2
@@ -1533,7 +1533,6 @@ ironsight - 2
 isaac - 2
 jak_and_daxter_1 - 2
 jason_tod - 2
-jesse - 2
 john_madden_football_1988 - 2
 john_madden_football_1990 - 2
 john_madden_football_92 - 2
@@ -1733,7 +1732,6 @@ metroid_zero_mission - 2
 microvolts - 2
 mirrors_edge_1 - 2
 mizzurna_falls - 2
-mj - 2
 mlb_06_the_show - 2
 mlb_07_the_show - 2
 mlb_08_the_show - 2
@@ -2109,6 +2107,7 @@ syberia_3 - 2
 synced - 2
 synduality_echo_of_ada - 2
 tale_of_immortal - 2
+talia_algul - 2
 tekken_1 - 2
 tekken_2 - 2
 tekken_3 - 2
