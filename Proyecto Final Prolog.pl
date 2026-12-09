@@ -5600,148 +5600,145 @@ vende_accesorio(Accesorio, Uso).
 90. ¿Quienes son todos los empleados de la tienda, su clave y puesto?
 empleado_tienda(Clave, Nombre, Puesto).
 
-91. ¿Cual es el nombre y puesto del empleado con clave emp_01?
-empleado_tienda(emp_01, Nombre, Puesto).
-
-92. ¿Cuales son las politicas de garantia, su cobertura y condicion?
+91. ¿Cuales son las politicas de garantia, su cobertura y condicion?
 politica_garantia(Tipo, Cobertura, Condicion).
 
-93. ¿Que niveles de membresia, descuento y beneficio existen?
+92. ¿Que niveles de membresia, descuento y beneficio existen?
 descuento_cliente(Nivel, Descuento, Beneficio).
 
-94. ¿Cuales son las redes sociales oficiales de la tienda, su usuario y contenido?
+93. ¿Cuales son las redes sociales oficiales de la tienda, su usuario y contenido?
 red_social_tienda(Red, Usuario, Contenido).
 
-95. ¿Que reparaciones hay registradas en el taller con falla y costo?
+94. ¿Que reparaciones hay registradas en el taller con falla y costo?
 reparacion_consola(Folio, Consola, Falla, Costo).
 
-96. ¿Que reparaciones cuestan 500 pesos o menos?
+95. ¿Que reparaciones cuestan 500 pesos o menos?
 reparacion_consola(Folio, Consola, _, Costo), Costo =< 500.
 
-97. ¿Que ediciones coleccionista hay disponibles, que objeto fisico traen y su precio?
+96. ¿Que ediciones coleccionista hay disponibles, que objeto fisico traen y su precio?
 edicion_coleccionista(Codigo, Juego, Objeto, _, Precio).
 
-98. ¿Que ediciones coleccionista cuestan mas de 5000 pesos?
+97. ¿Que ediciones coleccionista cuestan mas de 5000 pesos?
 edicion_coleccionista(_, Juego, _, _, Precio), Precio > 5000.
 
-99. ¿Que torneos locales organiza la tienda, de que juego, premio e inscripcion?
+98. ¿Que torneos locales organiza la tienda, de que juego, premio e inscripcion?
 torneo_local_tienda(Clave, Evento, Juego, Premio, Inscripcion).
 
-100. ¿Que torneos locales tienen inscripcion de 130 pesos o menos?
+99. ¿Que torneos locales tienen inscripcion de 130 pesos o menos?
 torneo_local_tienda(_, Evento, Juego, _, Inscripcion), Inscripcion =< 130.
 
-101. ¿Que preventas estan registradas, para que cliente, juego, entrega y anticipo?
+100. ¿Que preventas estan registradas, para que cliente, juego, entrega y anticipo?
 preventa_juego(Folio, Cliente, Juego, Entrega, Anticipo).
 
 --- Hardware, motores, industria y cultura gamer ---
 
-102. ¿Que consolas portatiles estan registradas?
+101. ¿Que consolas portatiles estan registradas?
 es_consola_portatil(Consola).
 
-103. ¿Que consolas retro existen, quien las fabrico y que formato usan?
+102. ¿Que consolas retro existen, quien las fabrico y que formato usan?
 consola_retro(Consola, Fabricante, Formato).
 
-104. ¿Que motores graficos estan registrados?
+103. ¿Que motores graficos estan registrados?
 es_motor_grafico(Motor).
 
-105. ¿Que generos y subgeneros de videojuegos maneja la tienda?
+104. ¿Que generos y subgeneros de videojuegos maneja la tienda?
 es_genero_juego(Genero).
 
-106. ¿Cuales son las clasificaciones ESRB registradas?
+105. ¿Cuales son las clasificaciones ESRB registradas?
 clasificacion_esrb(Clasificacion).
 
-107. ¿Que premios importantes de la industria existen?
+106. ¿Que premios importantes de la industria existen?
 premio_industria(Premio).
 
-108. ¿Que terminos gamer hay en el glosario y que significa cada uno?
+107. ¿Que terminos gamer hay en el glosario y que significa cada uno?
 termino_gamer(Termino, Significado).
 
-109. ¿Que estudios de videojuegos estan registrados, en que ciudad y con que juego?
+108. ¿Que estudios de videojuegos estan registrados, en que ciudad y con que juego?
 estudio_videojuegos(Estudio, Ciudad, Juego).
 
-110. ¿Que juegos indie hay, quien los creo, con que motor y de que estilo?
+109. ¿Que juegos indie hay, quien los creo, con que motor y de que estilo?
 juego_indie(X, Estudio, Motor, Estilo).
 
-111. ¿Que torneos internacionales de esports existen, su juego, campeon y sede?
+110. ¿Que torneos internacionales de esports existen, su juego, campeon y sede?
 torneo_esports(Torneo, Juego, Campeon, Sede).
 
 --- Lore ---
 
-112. ¿Quien es el protagonista de cada juego registrado?
+111. ¿Quien es el protagonista de cada juego registrado?
 protagonista_de(X, Protagonista).
 
-113. ¿Quien es el protagonista de hollow_knight?
+112. ¿Quien es el protagonista de hollow_knight?
 protagonista_de(hollow_knight, Protagonista).
 
-114. ¿Que arma principal usa cada personaje famoso?
+113. ¿Que arma principal usa cada personaje famoso?
 arma_del_personaje(Personaje, Arma).
 
-115. ¿Quien compuso cada tema musical famoso de videojuegos?
+114. ¿Quien compuso cada tema musical famoso de videojuegos?
 compositor_de(Tema, Compositor).
 
-116. ¿En que mundo y lugar clave se desarrolla cada juego?
+115. ¿En que mundo y lugar clave se desarrolla cada juego?
 mundo_del_juego(X, Mundo, Lugar).
 
-117. ¿Que jefes dificiles hay, cual es su ataque y su punto debil?
+116. ¿Que jefes dificiles hay, cual es su ataque y su punto debil?
 jefe_dificil(Jefe, Ataque, Debilidad).
 
 --- Sagas de videojuegos ---
 
-118. ¿Que juegos de Street Fighter hay con fecha, peleadores y jefe o novedad?
+117. ¿Que juegos de Street Fighter hay con fecha, peleadores y jefe o novedad?
 saga_street_fighter(X, Fecha, Peleadores, Jefe).
 
-119. ¿Que juegos de Tekken hay con fecha y jefe o novedad?
+118. ¿Que juegos de Tekken hay con fecha y jefe o novedad?
 saga_tekken(X, Fecha, _, Jefe).
 
-120. ¿Que juegos de King of Fighters existen con cantidad de peleadores y jefe?
+119. ¿Que juegos de King of Fighters existen con cantidad de peleadores y jefe?
 saga_king_of_fighters(X, _, Peleadores, Jefe).
 
-121. ¿Que juegos de Dragon Ball cuestan 600 pesos o menos?
+120. ¿Que juegos de Dragon Ball cuestan 600 pesos o menos?
 saga_dragon_ball(X, _, _, Precio), Precio =< 600.
 
-122. ¿Que juegos de Need for Speed hay con fecha, autos y precio?
+121. ¿Que juegos de Need for Speed hay con fecha, autos y precio?
 saga_need_for_speed(X, Fecha, Autos, Precio).
 
-123. ¿Que juegos de Gran Turismo cuestan mas de 900 pesos?
+122. ¿Que juegos de Gran Turismo cuestan mas de 900 pesos?
 saga_gran_turismo(X, _, Autos, Precio), Precio > 900.
 
-124. ¿Que juegos de Mario Kart existen con fecha, pistas y precio?
+123. ¿Que juegos de Mario Kart existen con fecha, pistas y precio?
 saga_mario_kart(X, Fecha, Pistas, Precio).
 
-125. ¿Que juegos de Mega Man hay con robot master destacado y precio?
+124. ¿Que juegos de Mega Man hay con robot master destacado y precio?
 saga_mega_man(X, _, RobotMaster, Precio).
 
-126. ¿Que juegos de Castlevania hay con fecha, protagonista o zona y precio?
+125. ¿Que juegos de Castlevania hay con fecha, protagonista o zona y precio?
 saga_castlevania(X, Fecha, Protagonista, Precio).
 
-127. ¿Que juegos de Kirby existen con fecha y habilidad o jefe?
+126. ¿Que juegos de Kirby existen con fecha y habilidad o jefe?
 saga_kirby(X, Fecha, HabilidadOJefe).
 
-128. ¿Que juegos de Metal Slug hay con fecha y jefe o vehiculo?
+127. ¿Que juegos de Metal Slug hay con fecha y jefe o vehiculo?
 saga_metal_slug(X, Fecha, JefeOVehiculo).
 
-129. ¿Que juegos de Battlefield existen con fecha, conflicto, mapas y precio?
+128. ¿Que juegos de Battlefield existen con fecha, conflicto, mapas y precio?
 saga_battlefield(X, Fecha, Conflicto, Mapas, Precio).
 
-130. ¿Que juegos de Doom cuestan menos de 1000 pesos?
+129. ¿Que juegos de Doom cuestan menos de 1000 pesos?
 saga_doom(X, _, Elemento, Precio), Precio < 1000.
 
-131. ¿Que juegos de Metro existen con fecha, amenaza y precio?
+130. ¿Que juegos de Metro existen con fecha, amenaza y precio?
 saga_metro(X, Fecha, Amenaza, Precio).
 
-132. ¿Que juegos de Devil May Cry hay con fecha, jefe o novedad y precio?
+131. ¿Que juegos de Devil May Cry hay con fecha, jefe o novedad y precio?
 saga_devil_may_cry(X, Fecha, Novedad, Precio).
 
-133. ¿Que juegos de Dying Light existen con fecha, ciudad y precio?
+132. ¿Que juegos de Dying Light existen con fecha, ciudad y precio?
 saga_dying_light(X, Fecha, Ciudad, Precio).
 
-134. ¿Que juegos de Dark Souls hay con fecha, jefe o reino y precio?
+133. ¿Que juegos de Dark Souls hay con fecha, jefe o reino y precio?
 saga_dark_souls(X, Fecha, JefeOReino, Precio).
 
-135. ¿Que juegos de Octopath Traveler existen con fecha, continente y precio?
+134. ¿Que juegos de Octopath Traveler existen con fecha, continente y precio?
 saga_octopath_traveler(X, Fecha, Continente, Precio).
 
-136. ¿Que juegos de Civilization hay con fecha, novedad y precio?
+135. ¿Que juegos de Civilization hay con fecha, novedad y precio?
 saga_civilization(X, Fecha, Novedad, Precio).
 */
 
@@ -5801,6 +5798,9 @@ es_enemigo_de(X, batman), aparece_en(X, batman_arkham_knight).
 
 17. ¿Quien es el enemigo de batman que aparece en el juego batman arkham asylum?
 es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
+
+18. ¿Cual es el nombre y puesto del empleado con clave emp_01?
+empleado_tienda(emp_01, Nombre, Puesto).
 */
 
 

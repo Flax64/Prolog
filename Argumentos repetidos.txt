@@ -7,8 +7,8 @@ Total de hechos (todos): 4461 / 2300 (META CUMPLIDA)
 Total de cláusulas de Horn: 37 / 150 (faltan 113)
   - Distribución por argumentos en cabeza: 1 arg(s): 37
   - Cláusulas repetidas exactas: 0
-Preguntas generales: 136 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
-Preguntas específicas: 17 / 100 (faltan 83) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas generales: 135 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas específicas: 18 / 100 (faltan 82) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Argumentos en umbral de riesgo (>= 40 repeticiones): 0
 
 Predicados de cláusulas de Horn (4):
