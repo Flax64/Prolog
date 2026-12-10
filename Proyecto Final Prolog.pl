@@ -5637,14 +5637,8 @@ preventa_juego(Folio, Cliente, Juego, Entrega, Anticipo).
 
 --- Hardware, motores, industria y cultura gamer ---
 
-¿Que consolas portatiles estan registradas?
-es_consola_portatil(Consola).
-
 ¿Que consolas retro existen, quien las fabrico y que formato usan?
 consola_retro(Consola, Fabricante, Formato).
-
-¿Que motores graficos estan registrados?
-es_motor_grafico(Motor).
 
 ¿Que generos y subgeneros de videojuegos maneja la tienda?
 es_genero_juego(Genero).
@@ -5654,9 +5648,6 @@ clasificacion_esrb(Clasificacion).
 
 ¿Que premios importantes de la industria existen?
 premio_industria(Premio).
-
-¿Que terminos gamer hay en el glosario y que significa cada uno?
-termino_gamer(Termino, Significado).
 
 ¿Que estudios de videojuegos estan registrados, en que ciudad y con que juego?
 estudio_videojuegos(Estudio, Ciudad, Juego).
@@ -5669,17 +5660,11 @@ torneo_esports(Torneo, Juego, Campeon, Sede).
 
 --- Lore ---
 
-¿Quien es el protagonista de cada juego registrado?
-protagonista_de(Protagonista, X).
-
 ¿Quien es el protagonista de hollow_knight?
 protagonista_de(hollow_knight, Protagonista).
 
 ¿Que arma principal usa cada personaje famoso?
 arma_del_personaje(Personaje, Arma).
-
-¿Quien compuso cada tema musical famoso de videojuegos?
-compositor_de(Tema, Compositor).
 
 ¿En que mundo y lugar clave se desarrolla cada juego?
 mundo_del_juego(X, Mundo, Lugar).
