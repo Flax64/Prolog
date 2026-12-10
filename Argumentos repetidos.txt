@@ -1,8 +1,8 @@
 RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)
-Total de hechos (todos): 4475 / 2300 (META CUMPLIDA)
-  - Hechos de 2 o más argumentos: 2536 / 2300 (META CUMPLIDA)
+Total de hechos (todos): 4502 / 2300 (META CUMPLIDA)
+  - Hechos de 2 o más argumentos: 2563 / 2300 (META CUMPLIDA)
   - Hechos de 1 argumento: 1939
-  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 809 | 3 arg(s): 669 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
+  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 836 | 3 arg(s): 669 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
   - Hechos repetidos exactos: 0
 Total de cláusulas de Horn: 38 / 150 (faltan 112)
   - Distribución por argumentos en cabeza: 1 arg(s): 38
@@ -27,16 +27,16 @@ es_mundo_abierto - 186
 es_terror_survival - 180
 es_de_peleas - 131
 protagonista_de - 130
+aparece_en - 112
 es_de_carreras - 112
 es_de_estrategia_simulacion_y_party - 112
-aparece_en - 101
 es_arma_del_personaje - 100
+es_enemigo_de - 62
 se_considera - 61
-es_enemigo_de - 55
+es_amigo_de - 38
 madden_lanza_equi_precio - 38
 es_dlc_de - 37
 nhl_lanza_equi_precio - 36
-es_amigo_de - 35
 fifa_lanza_equi_precio - 34
 exclusivo_nintendo - 30
 mlb_lanza_equi_precio - 30
@@ -70,6 +70,7 @@ saga_final_fantasy_lanzamiento_villano - 19
 consola_nintendo_lanzamiento_control - 18
 f1_lanza_equi_precio - 18
 saga_castlevania - 18
+es_maestro_de - 16
 saga_king_of_fighters - 16
 saga_kirby - 16
 consola_retro - 15
@@ -83,12 +84,12 @@ saga_resident_evil_lanzamiento_villano - 15
 termino_gamer - 15
 tiene_almacenamiento_de - 15
 torneo_local_tienda - 15
+es_hijo_de - 14
 saga_assassins_creed_lanzamiento_villano - 14
 saga_donkey_kong - 14
 saga_mega_man - 14
 saga_tekken - 14
-es_hijo_de - 13
-es_maestro_de - 13
+es_rival_de - 13
 saga_battlefield - 13
 saga_crash_bandicoot - 13
 saga_fnaf_lanzamiento_villano - 13
@@ -100,7 +101,6 @@ saga_contra - 12
 saga_mario_kart - 12
 saga_mk_lanzamiento_villano - 12
 saga_sims_y_simcity - 12
-es_rival_de - 11
 saga_dragon_quest_lanzamiento_villano - 11
 saga_gran_turismo - 11
 es_motor_grafico - 10
@@ -297,7 +297,8 @@ vende_consolas_nintendo - 2
 vende_control_nintendo - 2
 tiene_sucursales_en - 1
 
-Argumentos repetidos en hechos (1918):
+Argumentos repetidos en hechos (1929):
+batman - 28
 heroe - 28
 2004 - 27
 2023 - 27
@@ -322,21 +323,20 @@ kratos_espartano - 21
 xbox_series_x - 20
 2005 - 19
 2016 - 19
+marcus_fenix - 19
 2000 - 18
 2021 - 18
 db_sparking_zero - 18
 equipos_34 - 18
-marcus_fenix - 18
 2007 - 17
 2018 - 17
-batman - 17
+batman_arkham_knight - 17
 marvels_spider_man_2 - 17
 playstation_4 - 17
 villano - 17
 2003 - 15
 2019 - 15
 2025 - 15
-batman_arkham_knight - 15
 gears_5 - 15
 god_of_war_ragnarok - 15
 1299 - 14
@@ -350,6 +350,7 @@ the_last_of_us_2_remastered - 14
 1 - 13
 1996 - 13
 aloy_nora - 13
+batman_arkham_city - 13
 control_seminuevo - 13
 dragon_ball_z_kakarot - 13
 leon_kennedy - 13
@@ -383,23 +384,23 @@ xbox_wireless_controller - 9
 1992 - 8
 1993 - 8
 1997 - 8
+batman_arkham_asylum - 8
 control_nuevo - 8
 dom_santiago - 8
+gears_of_war_3 - 8
 god_of_war_3 - 8
 god_of_war_chains_of_olympus - 8
+jd_fenix - 8
 jefe_maestro - 8
 joy_con_2 - 8
 miles_morales - 8
 reina_myrrah - 8
 the_legend_of_zelda_breath_of_the_wild - 8
 baldur - 7
-batman_arkham_asylum - 7
-batman_arkham_city - 7
 equipos_122 - 7
 equipos_20 - 7
 equipos_28 - 7
 gears_of_war_2 - 7
-gears_of_war_3 - 7
 god_of_war_2018 - 7
 horizon_zero_dawn - 7
 kait_diaz - 7
@@ -421,7 +422,6 @@ equipos_120 - 6
 god_of_war_1 - 6
 halo_infinite - 6
 jack_krauser - 6
-jd_fenix - 6
 mario - 6
 marvels_spider_man_miles_morales - 6
 monster_hunter_rise - 6
@@ -449,6 +449,7 @@ assassins_creed_mirage - 5
 assassins_creed_odyssey - 5
 assassins_creed_origins - 5
 barret_wallace - 5
+batman_arkham_origins - 5
 beta_clon - 5
 bloodborne - 5
 consola_reacondicionada - 5
@@ -492,6 +493,7 @@ luigi - 5
 luis_sera - 5
 maestro_roshi - 5
 metroid_dread - 5
+nightwing - 5
 noviembre_10 - 5
 noviembre_11 - 5
 noviembre_13 - 5
@@ -501,6 +503,7 @@ noviembre_9 - 5
 outer_wilds - 5
 playstation_1 - 5
 playstation_controller_y_dualshock - 5
+robin - 5
 rock_mega_man - 5
 ryu_hayabusa - 5
 samus_aran - 5
@@ -530,7 +533,7 @@ assassins_creed_2 - 4
 assassins_creed_brotherhood - 4
 assassins_creed_revelations - 4
 assassins_creed_shadows - 4
-batman_arkham_origins - 4
+batwoman - 4
 caliope - 4
 castlevania_1 - 4
 castlevania_symphony_of_the_night - 4
@@ -583,6 +586,7 @@ heimdall - 4
 infamous_2 - 4
 infamous_second_son - 4
 jak_3 - 4
+jason_tod - 4
 julio_19 - 4
 junio_23 - 4
 kingdom_hearts_1 - 4
@@ -598,7 +602,6 @@ mirrors_edge_catalyst - 4
 monster_hunter_wilds - 4
 mystique - 4
 nadine_ross - 4
-nightwing - 4
 noviembre_1 - 4
 noviembre_17 - 4
 noviembre_6 - 4
@@ -644,6 +647,7 @@ zeus - 4
 abby - 3
 agosto_27 - 3
 albert_wesker - 3
+alfred - 3
 archeage - 3
 assassins_creed_1 - 3
 assassins_creed_3 - 3
@@ -933,7 +937,6 @@ resident_evil_5 - 3
 resident_evil_7_biohazard - 3
 resident_evil_zero - 3
 rise_of_the_ronin - 3
-robin - 3
 rogue_galaxy - 3
 rule_of_rose - 3
 sabado - 3
@@ -1126,6 +1129,7 @@ amnesia_rebirth - 2
 amnesia_the_bunker - 2
 amnesia_the_dark_descent - 2
 animal_crossing_nh - 2
+anya_stroud - 2
 ape_escape_1 - 2
 ape_escape_2 - 2
 ape_escape_3 - 2
@@ -1296,6 +1300,8 @@ dbz_super_butoden - 2
 dbz_super_butoden_2 - 2
 dbz_ultimate_battle_22 - 2
 deadlock - 2
+deadshoot - 2
+deadstroke - 2
 deathloop - 2
 deathstrike - 2
 deep_fear - 2
@@ -1335,6 +1341,7 @@ doom_3 - 2
 doom_3_resurrection_of_evil - 2
 doom_64 - 2
 dos_caras - 2
+dr_freeze - 2
 dragon_age_origins - 2
 dragon_quest_1 - 2
 dragon_quest_10 - 2
@@ -1501,6 +1508,7 @@ half_life_2 - 2
 halo_4 - 2
 halo_wars_2 - 2
 hapervil - 2
+harley_quinn - 2
 hawken - 2
 hellblade_senuas_sacrifice - 2
 helldivers_1 - 2
@@ -1523,6 +1531,7 @@ homeworld_2 - 2
 homeworld_3 - 2
 hotline_miami - 2
 house_of_ashes - 2
+hugo_strange - 2
 illbleed - 2
 infinite_space - 2
 infinity_nikki - 2
@@ -1532,7 +1541,6 @@ intermedia - 2
 ironsight - 2
 isaac - 2
 jak_and_daxter_1 - 2
-jason_tod - 2
 john_madden_football_1988 - 2
 john_madden_football_1990 - 2
 john_madden_football_92 - 2
@@ -1549,6 +1557,7 @@ kane_and_lynch_2_dog_days - 2
 kane_and_lynch_dead_men - 2
 karma_the_dark_world - 2
 katana_zero - 2
+killercroc - 2
 killzone_1 - 2
 killzone_2 - 2
 killzone_3 - 2
@@ -1967,6 +1976,7 @@ resogun - 2
 resonance_of_fate - 2
 return_to_castle_wolfenstein - 2
 returnal - 2
+riddler - 2
 ring_of_elysium - 2
 riot_games - 2
 risk_of_rain_2 - 2
@@ -2030,6 +2040,7 @@ sniper_elite_5 - 2
 sniper_elite_resistance - 2
 sniper_elite_v2 - 2
 solo_leveling_arise - 2
+sombrero_loco - 2
 sonic_3_and_knuckles - 2
 sonic_adventure - 2
 sonic_adventure_2 - 2

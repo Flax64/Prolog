@@ -4769,15 +4769,25 @@ aparece_en(batman, batman_arkham_knight).
 aparece_en(batman, batman_arkham_asylum).
 aparece_en(nightwing, batman_arkham_knight).
 aparece_en(robin, batman_arkham_knight).
+aparece_en(batwoman, batman_arkham_knight).
+aparece_en(jason_tod, batman_arkham_knight).
+aparece_en(alfred, batman_arkham_knight).
 aparece_en(espantapajaros, batman_arkham_knight).
 aparece_en(el_pinguino, batman_arkham_knight).
-aparece_en(jason_tod, batman_arkham_knight).
 aparece_en(dos_caras, batman_arkham_knight).
 aparece_en(rasalgul, batman_arkham_knight).
 aparece_en(joker, batman_arkham_asylum).
 aparece_en(bane, batman_arkham_city).
 aparece_en(cat_woman, batman_arkham_knight).
 aparece_en(talia_algul, batman_arkham_city).
+aparece_en(deadstroke, batman_arkham_origins).
+aparece_en(deadshoot, batman_arkham_city).
+aparece_en(hugo_strange, batman_arkham_city).
+aparece_en(killercroc, batman_arkham_asylum).
+aparece_en(sombrero_loco, batman_arkham_city).
+aparece_en(riddler, batman_arkham_city).
+aparece_en(harley_quinn, batman_arkham_city).
+aparece_en(dr_freeze, batman_arkham_city).
 aparece_en(atreus, god_of_war_ragnarok).
 aparece_en(caliope, god_of_war_chains_of_olympus).
 aparece_en(kratos_espartano, god_of_war_ragnarok).
@@ -4826,6 +4836,7 @@ aparece_en(krav_vraahk, gears_of_war_e_day).
 aparece_en(general_raam, gears_of_war_1).
 aparece_en(skorge, gears_of_war_2).
 aparece_en(reina_myrrah, gears_of_war_3).
+aparece_en(anya_stroud, gears_of_war_3).
 aparece_en(marcus_fenix, gears_of_war_3).
 aparece_en(tren_cole, gears_of_war_3).
 aparece_en(kait_diaz, gears_5).
@@ -4867,6 +4878,8 @@ es_rival_de(jack_krauser, leon_kennedy).
 es_rival_de(nadine_ross, nathan_drake).
 es_rival_de(nadine_ross, sam_drake).
 es_rival_de(sylens, aloy_nora).
+es_rival_de(robin, jason_tod).
+es_rival_de(nightwing, jason_tod).
 
 /* Hechos sobre amistades y aliados 
     es_amigo_de(amigo, personje)*/
@@ -4905,6 +4918,9 @@ es_amigo_de(victor_sullivan, elena_fisher).
 es_amigo_de(varl, aloy_nora).
 es_amigo_de(erend, aloy_nora).
 es_amigo_de(varl, erend).
+es_amigo_de(alfred, batman).
+es_amigo_de(batwoman, batman).
+es_amigo_de(batwoman, robin).
 
 /*Hechos sobre parejas 
     es_pareja_de(pareja, pareja 2)*/
@@ -4920,7 +4936,9 @@ es_pareja_de(talia_algul, batman).
     es_maestro_de(maestro, alumno)*/
 es_maestro_de(batman, robin).
 es_maestro_de(batman, nightwing).
+es_maestro_de(batman, batwoman).
 es_maestro_de(rasalgul, batman).
+es_maestro_de(alfred, batman).
 es_maestro_de(kratos_espartano, atreus).
 es_maestro_de(maestro_roshi, son_goku).
 es_maestro_de(maestro_roshi, krilin).
@@ -4931,6 +4949,7 @@ es_maestro_de(peter_parker, miles_morales).
 es_maestro_de(jack_krauser, leon_kennedy).
 es_maestro_de(victor_sullivan, nathan_drake).
 es_maestro_de(aloy_nora, beta_clon).
+es_maestro_de(marcus_fenix, jd_fenix).
 
 /* relacion de paternidad o maternidad 
     es_hijo_de(hijo, padre o madre)*/
@@ -4944,6 +4963,7 @@ es_hijo_de(baldur, freya).
 es_hijo_de(thor, odin).
 es_hijo_de(bowser_jr, bowser).
 es_hijo_de(jd_fenix, marcus_fenix).
+es_hijo_de(jd_fenix, anya_stroud).
 es_hijo_de(kait_diaz, reina_reyna).
 es_hijo_de(reina_reyna, reina_myrrah).
 es_hijo_de(nightwing, batman).
@@ -4968,6 +4988,13 @@ es_enemigo_de(rasalgul, batman).
 es_enemigo_de(dos_caras, batman).
 es_enemigo_de(jason_tod, batman).
 es_enemigo_de(bane, batman).
+es_enemigo_de(killercroc, batman).
+es_enemigo_de(riddler, batman).
+es_enemigo_de(dr_freeze, batman).
+es_enemigo_de(sombrero_loco, batman).
+es_enemigo_de(harley_quinn, batman).
+es_enemigo_de(deadshoot, batman).
+es_enemigo_de(deadstroke, batman).
 es_enemigo_de(zeus, kratos_espartano).
 es_enemigo_de(odin, kratos_espartano).
 es_enemigo_de(baldur, kratos_espartano).
