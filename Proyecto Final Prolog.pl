@@ -4755,16 +4755,24 @@ es_dlc_de(silver_lining, marvels_spider_man).
 aparece_en(vegeta, db_sparking_zero).
 aparece_en(son_goku, db_sparking_zero).
 aparece_en(krilin, db_sparking_zero).
-aparece_en(freezer, db_sparking_zero).
 aparece_en(maestro_roshi, db_sparking_zero).
+aparece_en(gohan, db_sparking_zero).
+aparece_en(goten, db_fighterz).
+aparece_en(trunks, db_fighterz).
+aparece_en(milk, dragon_ball_z_kakarot).
+aparece_en(bulma, dragon_ball_z_kakarot).
+aparece_en(tenshinhan, dragon_ball_z_kakarot).
+aparece_en(yancha, dragon_ball_z_kakarot).
 aparece_en(whis, db_sparking_zero).
 aparece_en(bills, db_sparking_zero).
-aparece_en(gohan, db_sparking_zero).
+aparece_en(freezer, db_sparking_zero).
+
 aparece_en(bowser, super_mario_galaxy).
 aparece_en(bowser_jr, super_mario_galaxy).
 aparece_en(mario, super_mario_galaxy).
 aparece_en(luigi, super_mario_galaxy).
 aparece_en(princesa_peach, super_mario_galaxy).
+
 aparece_en(batman, batman_arkham_knight).
 aparece_en(batman, batman_arkham_asylum).
 aparece_en(nightwing, batman_arkham_knight).
@@ -4788,6 +4796,7 @@ aparece_en(sombrero_loco, batman_arkham_city).
 aparece_en(riddler, batman_arkham_city).
 aparece_en(harley_quinn, batman_arkham_city).
 aparece_en(dr_freeze, batman_arkham_city).
+
 aparece_en(atreus, god_of_war_ragnarok).
 aparece_en(caliope, god_of_war_chains_of_olympus).
 aparece_en(kratos_espartano, god_of_war_ragnarok).
@@ -4803,6 +4812,7 @@ aparece_en(zeus, god_of_war_3).
 aparece_en(baldur, god_of_war_2018).
 aparece_en(lysandra, god_of_war_chains_of_olympus).
 aparece_en(deimos, god_of_war_ghost_of_sparta).
+
 aparece_en(elie, the_last_of_us_2_remastered).
 aparece_en(dina, the_last_of_us_2_remastered).
 aparece_en(jesse, the_last_of_us_2_remastered).
@@ -4810,6 +4820,7 @@ aparece_en(joel, the_last_of_us_2_remastered).
 aparece_en(tommy, the_last_of_us_2_remastered).
 aparece_en(abby, the_last_of_us_2_remastered).
 aparece_en(lev, the_last_of_us_2_remastered).
+
 aparece_en(logan, marvels_wolverine).
 aparece_en(jean, marvels_wolverine).
 aparece_en(mystique, marvels_wolverine).
@@ -4818,6 +4829,7 @@ aparece_en(essex, marvels_wolverine).
 aparece_en(omega_red, marvels_wolverine).
 aparece_en(deathstrike, marvels_wolverine).
 aparece_en(la_mano, marvels_wolverine).
+
 aparece_en(peter_parker, marvels_spider_man_2).
 aparece_en(miles_morales, marvels_spider_man_2).
 aparece_en(black_cat, marvels_spider_man_2).
@@ -4828,8 +4840,10 @@ aparece_en(sand_man, marvels_spider_man_2).
 aparece_en(norman_osborn, marvels_spider_man_2).
 aparece_en(harry_osborn, marvels_spider_man_2).
 aparece_en(mj, marvels_spider_man_2).
+
 aparece_en(jefe_maestro, halo_infinite).
 aparece_en(cortana, halo_infinite).
+
 aparece_en(marcus_fenix, gears_of_war_e_day).
 aparece_en(dom_santiago, gears_of_war_e_day).
 aparece_en(krav_vraahk, gears_of_war_e_day).
@@ -4846,18 +4860,21 @@ aparece_en(del_walker, gears_5).
 aparece_en(damon_baird, gears_5).
 aparece_en(tren_cole, gears_5).
 aparece_en(reina_reyna, gears_5).
+
 aparece_en(leon_kennedy, resident_evil_4_remake).
 aparece_en(ashley_graham, resident_evil_4_remake).
 aparece_en(ada_wong, resident_evil_4_remake).
 aparece_en(luis_sera, resident_evil_4_remake).
 aparece_en(jack_krauser, resident_evil_4_remake).
 aparece_en(osmund_saddler, resident_evil_4_remake).
+
 aparece_en(nathan_drake, uncharted_4_a_thiefs_end).
 aparece_en(sam_drake, uncharted_4_a_thiefs_end).
 aparece_en(elena_fisher, uncharted_4_a_thiefs_end).
 aparece_en(victor_sullivan, uncharted_4_a_thiefs_end).
 aparece_en(rafe_adler, uncharted_4_a_thiefs_end).
 aparece_en(nadine_ross, uncharted_4_a_thiefs_end).
+
 aparece_en(aloy_nora, horizon_forbidden_west).
 aparece_en(varl, horizon_forbidden_west).
 aparece_en(erend, horizon_forbidden_west).
@@ -4871,8 +4888,8 @@ es_rival_de(vegeta, son_goku).
 es_rival_de(baldur, thor).
 es_rival_de(thor, jormungandr).
 es_rival_de(faye, thor).
+es_rival_de(kratos_espartano, thor).
 es_rival_de(elie, abby).
-es_rival_de(kratos, thor).
 es_rival_de(logan, sabretooth).
 es_rival_de(jack_krauser, leon_kennedy).
 es_rival_de(nadine_ross, nathan_drake).
@@ -4880,14 +4897,24 @@ es_rival_de(nadine_ross, sam_drake).
 es_rival_de(sylens, aloy_nora).
 es_rival_de(robin, jason_tod).
 es_rival_de(nightwing, jason_tod).
+es_rival_de(batwoman, jason_tod).
 
 /* Hechos sobre amistades y aliados 
     es_amigo_de(amigo, personje)*/
 es_amigo_de(krilin, son_goku).
-es_amigo_de(freya, kratos_espartano).
-es_amigo_de(mimir, kratos_espartano).
 es_amigo_de(maestro_roshi, son_goku).
 es_amigo_de(maestro_roshi, krilin).
+es_amigo_de(tenshinhan, krilin).
+es_amigo_de(tenshinhan, yancha).
+es_amigo_de(yancha, krilin).
+es_amigo_de(tenshinhan, son_goku).
+es_amigo_de(yancha, son_goku).
+es_amigo_de(maestro_roshi, yancha).
+es_amigo_de(maestro_roshi, tenshinhan).
+es_amigo_de(whis, bulma).
+es_amigo_de(goten, trunks).
+es_amigo_de(freya, kratos_espartano).
+es_amigo_de(mimir, kratos_espartano).
 es_amigo_de(mimir, atreus).
 es_amigo_de(freya, atreus).
 es_amigo_de(jesse, elie).
@@ -4911,7 +4938,6 @@ es_amigo_de(del_walker, kait_diaz).
 es_amigo_de(kait_diaz, jd_fenix).
 es_amigo_de(ashley_graham, leon_kennedy).
 es_amigo_de(luis_sera, leon_kennedy).
-es_amigo_de(elena_fisher, nathan_drake).
 es_amigo_de(victor_sullivan, nathan_drake).
 es_amigo_de(victor_sullivan, sam_drake).
 es_amigo_de(victor_sullivan, elena_fisher).
@@ -4921,9 +4947,12 @@ es_amigo_de(varl, erend).
 es_amigo_de(alfred, batman).
 es_amigo_de(batwoman, batman).
 es_amigo_de(batwoman, robin).
+es_amigo_de(batwoman, nightwing).
 
 /*Hechos sobre parejas 
     es_pareja_de(pareja, pareja 2)*/
+es_pareja_de(milk, son_goku).
+es_pareja_de(bulma, vegeta).
 es_pareja_de(dina, elie).
 es_pareja_de(faye, kratos_espartano).
 es_pareja_de(lysandra, kratos_espartano).
@@ -4931,6 +4960,7 @@ es_pareja_de(mj, peter_parker).
 es_pareja_de(jean, logan).
 es_pareja_de(cat_woman, batman).
 es_pareja_de(talia_algul, batman).
+es_pareja_de(elena_fisher, nathan_drake).
 
 /* Hechos sobre maestros 
     es_maestro_de(maestro, alumno)*/
@@ -4954,6 +4984,11 @@ es_maestro_de(marcus_fenix, jd_fenix).
 /* relacion de paternidad o maternidad 
     es_hijo_de(hijo, padre o madre)*/
 es_hijo_de(gohan, son_goku).
+es_hijo_de(gohan, milk).
+es_hijo_de(goten, son_goku).
+es_hijo_de(goten, milk).
+es_hijo_de(trunks, vegeta).
+es_hijo_de(trunks, bulma).
 es_hijo_de(atreus, kratos_espartano).
 es_hijo_de(atreus, faye).
 es_hijo_de(caliope, kratos_espartano).
@@ -4970,6 +5005,7 @@ es_hijo_de(nightwing, batman).
 
 /* relacion de hermandad 
     es_hermano_de(hermano1, hermano2)*/
+es_hermano_de(goten, gohan).
 es_hermano_de(joel, tommy).
 es_hermano_de(atreus, caliope).
 es_hermano_de(luigi, mario).
@@ -5757,6 +5793,9 @@ saga_octopath_traveler(X, Fecha, Continente, Precio).
 
 ¿Que juegos de Civilization hay con fecha, novedad y precio?
 saga_civilization(X, Fecha, Novedad, Precio).
+
+¿Enemigos de batman?
+es_enemigo_de(X, batman); es_enemigo_de(batman, X).
 */
 
 
@@ -5843,8 +5882,11 @@ es_maestro_de(batman, X), aparece_en(X, batman_arkham_knight).
 ¿Enemigos de batman  que aparece en batman arkham asylum?
 es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
 
-¿Enemigos de batman?
-es_enemigo_de(X, batman); es_enemigo_de(batman, X).
+¿Enemigo de batman que fue su maestro?
+es_enemigo_de(X, batman), es_maestro_de(X, batman).
+
+¿Maestros de batman?
+es_maestro_de(X, batman).
 
 ¿Quien es el protagonista de god of war ragnarok?
 protagonista_de(X, god_of_war_ragnarok).
@@ -5879,7 +5921,8 @@ es_pareja_de(X, kratos_espartano), aparece_en(X, god_of_war_ragnarok).
 ¿Pareja de kratos en gow chains of olimpus?
 es_pareja_de(X, kratos_espartano), aparece_en(X, god_of_war_chains_of_olympus).
 
-¿?
+
+
 */
 
 
