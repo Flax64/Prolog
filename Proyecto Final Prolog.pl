@@ -3974,7 +3974,7 @@ protagonista_de(ryley_robinson, subnautica).
 protagonista_de(el_sinluz, elden_ring).
 protagonista_de(lobo_shinobi, sekiro_juego).
 protagonista_de(cazador_yharnam, bloodborne).
-protagonista_de(kratos_espartano, god_of_war_ragnarok).
+protagonista_de(kratos, god_of_war_ragnarok).
 protagonista_de(link_heroe, the_legend_of_zelda_tears_of_the_kingdom).
 protagonista_de(samus_aran, metroid_dread).
 protagonista_de(jefe_maestro, halo_infinite).
@@ -4077,11 +4077,11 @@ protagonista_de(princesa_zelda, the_legend_of_zelda_echoes_of_wisdom).
 
 /* Hechos (armas de personajes famosos)
     es_arma_del_personaje(arma, personaje) */
-es_arma_del_personaje(espadas_del_caos, kratos_espartano).
-es_arma_del_personaje(hacha_leviatan, kratos_espartano).
-es_arma_del_personaje(lanza_draupnir, kratos_espartano).
-es_arma_del_personaje(espada_del_olimpo, kratos_espartano).
-es_arma_del_personaje(cestus_de_nemea, kratos_espartano).
+es_arma_del_personaje(espadas_del_caos, kratos).
+es_arma_del_personaje(hacha_leviatan, kratos).
+es_arma_del_personaje(lanza_draupnir, kratos).
+es_arma_del_personaje(espada_del_olimpo, kratos).
+es_arma_del_personaje(cestus_de_nemea, kratos).
 es_arma_del_personaje(espada_maestra, link_heroe).
 es_arma_del_personaje(escudo_hyliano, link_heroe).
 es_arma_del_personaje(arco_de_luz, link_heroe).
@@ -4765,7 +4765,18 @@ aparece_en(tenshinhan, dragon_ball_z_kakarot).
 aparece_en(yancha, dragon_ball_z_kakarot).
 aparece_en(whis, db_sparking_zero).
 aparece_en(bills, db_sparking_zero).
+aparece_en(trunks_futuro, dragon_ball_z_kakarot).
 aparece_en(freezer, db_sparking_zero).
+aparece_en(cell, db_xenoverse_2).
+aparece_en(majin_buu_bueno, db_xenoverse_2).
+aparece_en(jiren, db_sparking_zero).
+aparece_en(hit, db_sparking_zero).
+aparece_en(black_goku, db_sparking_zero).
+aparece_en(zamazu, db_sparking_zero).
+aparece_en(majin_buu_malo, db_xenoverse_2).
+aparece_en(numero_17, db_sparking_zero).
+aparece_en(numero_18, db_sparking_zero).
+aparece_en(piccolo, db_fighterz).
 
 aparece_en(bowser, super_mario_galaxy).
 aparece_en(bowser_jr, super_mario_galaxy).
@@ -4788,6 +4799,7 @@ aparece_en(joker, batman_arkham_asylum).
 aparece_en(bane, batman_arkham_city).
 aparece_en(cat_woman, batman_arkham_knight).
 aparece_en(talia_algul, batman_arkham_city).
+aparece_en(nisa_algul, batman_arkham_knight).
 aparece_en(deadstroke, batman_arkham_origins).
 aparece_en(deadshoot, batman_arkham_city).
 aparece_en(hugo_strange, batman_arkham_city).
@@ -4799,8 +4811,8 @@ aparece_en(dr_freeze, batman_arkham_city).
 
 aparece_en(atreus, god_of_war_ragnarok).
 aparece_en(caliope, god_of_war_chains_of_olympus).
-aparece_en(kratos_espartano, god_of_war_ragnarok).
-aparece_en(kratos_espartano, god_of_war_chains_of_olympus).
+aparece_en(kratos, god_of_war_ragnarok).
+aparece_en(kratos, god_of_war_chains_of_olympus).
 aparece_en(freya, god_of_war_ragnarok).
 aparece_en(mimir, god_of_war_ragnarok).
 aparece_en(thor, god_of_war_ragnarok).
@@ -4885,10 +4897,13 @@ aparece_en(tilda_van_der_meer, horizon_forbidden_west).
 /* Hechos sobre rivales
     es_rival_de(rival, personaje)*/
 es_rival_de(vegeta, son_goku).
+es_rival_de(jiren, son_goku).
+es_rival_de(jiren, vegeta).
+es_rival_de(hit, son_goku).
 es_rival_de(baldur, thor).
 es_rival_de(thor, jormungandr).
 es_rival_de(faye, thor).
-es_rival_de(kratos_espartano, thor).
+es_rival_de(kratos, thor).
 es_rival_de(elie, abby).
 es_rival_de(logan, sabretooth).
 es_rival_de(jack_krauser, leon_kennedy).
@@ -4913,8 +4928,11 @@ es_amigo_de(maestro_roshi, yancha).
 es_amigo_de(maestro_roshi, tenshinhan).
 es_amigo_de(whis, bulma).
 es_amigo_de(goten, trunks).
-es_amigo_de(freya, kratos_espartano).
-es_amigo_de(mimir, kratos_espartano).
+es_amigo_de(majin_buu_bueno, son_goku).
+es_amigo_de(piccolo, son_goku).
+es_amigo_de(piccolo, gohan).
+es_amigo_de(freya, kratos).
+es_amigo_de(mimir, kratos).
 es_amigo_de(mimir, atreus).
 es_amigo_de(freya, atreus).
 es_amigo_de(jesse, elie).
@@ -4953,9 +4971,10 @@ es_amigo_de(batwoman, nightwing).
     es_pareja_de(pareja, pareja 2)*/
 es_pareja_de(milk, son_goku).
 es_pareja_de(bulma, vegeta).
+es_pareja_de(numero_18, krilin).
 es_pareja_de(dina, elie).
-es_pareja_de(faye, kratos_espartano).
-es_pareja_de(lysandra, kratos_espartano).
+es_pareja_de(faye, kratos).
+es_pareja_de(lysandra, kratos).
 es_pareja_de(mj, peter_parker).
 es_pareja_de(jean, logan).
 es_pareja_de(cat_woman, batman).
@@ -4969,12 +4988,13 @@ es_maestro_de(batman, nightwing).
 es_maestro_de(batman, batwoman).
 es_maestro_de(rasalgul, batman).
 es_maestro_de(alfred, batman).
-es_maestro_de(kratos_espartano, atreus).
+es_maestro_de(kratos, atreus).
 es_maestro_de(maestro_roshi, son_goku).
 es_maestro_de(maestro_roshi, krilin).
 es_maestro_de(whis, son_goku).
 es_maestro_de(whis, bills).
 es_maestro_de(bills, vegeta).
+es_maestro_de(piccolo, gohan).
 es_maestro_de(peter_parker, miles_morales).
 es_maestro_de(jack_krauser, leon_kennedy).
 es_maestro_de(victor_sullivan, nathan_drake).
@@ -4989,9 +5009,9 @@ es_hijo_de(goten, son_goku).
 es_hijo_de(goten, milk).
 es_hijo_de(trunks, vegeta).
 es_hijo_de(trunks, bulma).
-es_hijo_de(atreus, kratos_espartano).
+es_hijo_de(atreus, kratos).
 es_hijo_de(atreus, faye).
-es_hijo_de(caliope, kratos_espartano).
+es_hijo_de(caliope, kratos).
 es_hijo_de(caliope, lysandra).
 es_hijo_de(baldur, odin).
 es_hijo_de(baldur, freya).
@@ -5002,21 +5022,43 @@ es_hijo_de(jd_fenix, anya_stroud).
 es_hijo_de(kait_diaz, reina_reyna).
 es_hijo_de(reina_reyna, reina_myrrah).
 es_hijo_de(nightwing, batman).
+es_hijo_de(nisa_algul, rasalgul).
+es_hijo_de(talia_algul, rasalgul).
 
 /* relacion de hermandad 
     es_hermano_de(hermano1, hermano2)*/
 es_hermano_de(goten, gohan).
+es_hermano_de(numero_17, numero_18).
 es_hermano_de(joel, tommy).
 es_hermano_de(atreus, caliope).
 es_hermano_de(luigi, mario).
 es_hermano_de(nathan_drake, sam_drake).
 es_hermano_de(aloy_nora, beta_clon).
-es_hermano_de(deimos, kratos_espartano).
+es_hermano_de(deimos, kratos).
+es_hermano_de(talia_algul, nisa_algul).
 
 /* Hechos sobre enemigos
     es_enemigo_de(enemigo, personaje)*/
+es_enemigo_de(freezer, son_goku).
+es_enemigo_de(freezer, vegeta).
+es_enemigo_de(freezer, gohan).
+es_enemigo_de(freezer, krilin).
+es_enemigo_de(cell, son_goku).
+es_enemigo_de(cell, vegeta).
+es_enemigo_de(cell, gohan).
+es_enemigo_de(majin_buu_malo, son_goku).
+es_enemigo_de(majin_buu_malo, vegeta).
+es_enemigo_de(majin_buu_malo, gohan).
+es_enemigo_de(black_goku, son_goku).
+es_enemigo_de(black_goku, vegeta).
+es_enemigo_de(black_goku, trunks_futuro).
+es_enemigo_de(zamazu, son_goku).
+es_enemigo_de(zamazu, vegeta).
+es_enemigo_de(zamazu, trunks_futuro).
+
 es_enemigo_de(bowser, mario).
 es_enemigo_de(bowser, luigi).
+
 es_enemigo_de(espantapajaros, batman).
 es_enemigo_de(joker, batman).
 es_enemigo_de(el_pinguino, batman).
@@ -5031,12 +5073,11 @@ es_enemigo_de(sombrero_loco, batman).
 es_enemigo_de(harley_quinn, batman).
 es_enemigo_de(deadshoot, batman).
 es_enemigo_de(deadstroke, batman).
-es_enemigo_de(zeus, kratos_espartano).
-es_enemigo_de(odin, kratos_espartano).
-es_enemigo_de(baldur, kratos_espartano).
-es_enemigo_de(freezer, son_goku).
+es_enemigo_de(zeus, kratos).
+es_enemigo_de(odin, kratos).
+es_enemigo_de(baldur, kratos).
 es_enemigo_de(heimdall, atreus).
-es_enemigo_de(heimdall, kratos_espartano).
+es_enemigo_de(heimdall, kratos).
 es_enemigo_de(essex, logan).
 es_enemigo_de(essex, jean).
 es_enemigo_de(sabretooth, logan).
@@ -5085,7 +5126,7 @@ se_considera(joker, villano).
 se_considera(batman, heroe).
 se_considera(mario, heroe).
 se_considera(espantapajaros, villano).
-se_considera(kratos_espartano, villano_neutral).
+se_considera(kratos, villano_neutral).
 se_considera(odin, villano).
 se_considera(son_goku, heroe).
 se_considera(krilin, heroe).
@@ -5793,9 +5834,6 @@ saga_octopath_traveler(X, Fecha, Continente, Precio).
 
 ¿Que juegos de Civilization hay con fecha, novedad y precio?
 saga_civilization(X, Fecha, Novedad, Precio).
-
-¿Enemigos de batman?
-es_enemigo_de(X, batman); es_enemigo_de(batman, X).
 */
 
 
@@ -5808,7 +5846,7 @@ es_enemigo_de(X, batman); es_enemigo_de(batman, X).
 es_hijo_de(gohan, P), aparece_en(P, db_sparking_zero).
 
 ¿Quien es el enemigo de kratos en el juego god of war ragnarok?
-aparece_en(E, god_of_war_ragnarok), es_enemigo_de(E, kratos_espartano).
+aparece_en(E, god_of_war_ragnarok), es_enemigo_de(E, kratos).
 
 ¿Cuales son los dlcs de marvels spiderman 1?
 es_dlc_de(X, marvels_spider_man).
@@ -5888,23 +5926,32 @@ es_enemigo_de(X, batman), es_maestro_de(X, batman).
 ¿Maestros de batman?
 es_maestro_de(X, batman).
 
+¿Pareja de batman en arkham city?
+(es_pareja_de(X, batman); es_pareja_de(batman, X)), aparece_en(X, batman_arkham_city).
+
+¿Pareja de batman en arkham knight?
+(es_pareja_de(X, batman); es_pareja_de(batman, X)), aparece_en(X, batman_arkham_knight).
+
+¿Pareja de batman cuyo padre es su enemigo?
+(es_pareja_de(X, batman); es_pareja_de(batman, X)), es_hijo_de(X, _Y), es_enemigo_de(_Y, batman).
+
 ¿Quien es el protagonista de god of war ragnarok?
 protagonista_de(X, god_of_war_ragnarok).
 
 ¿Quien es el hijo de kratos que aparece en gow ragnarok?
-es_hijo_de(X, kratos_espartano), aparece_en(X, god_of_war_ragnarok).
+es_hijo_de(X, kratos), aparece_en(X, god_of_war_ragnarok).
 
 ¿Enemigo de kratos en god of war ragnarok?
-(es_enemigo_de(X, kratos_espartano); es_enemigo_de(kratos_espartano, X)), aparece_en(X, god_of_war_ragnarok).
+(es_enemigo_de(X, kratos); es_enemigo_de(kratos, X)), aparece_en(X, god_of_war_ragnarok).
 
 ¿Enemigo de kratos que aparece en god of war 3?
-(es_enemigo_de(X, kratos_espartano); es_enemigo_de(kratos_espartano, X)), aparece_en(X, god_of_war_3).
+(es_enemigo_de(X, kratos); es_enemigo_de(kratos, X)), aparece_en(X, god_of_war_3).
 
 ¿Quien es el hermano de kratos?
-es_hermano_de(X, kratos_espartano).
+es_hermano_de(X, kratos).
 
 ¿Hijo de kratos que aparece en god of war chains of olimpus?
-es_hijo_de(X, kratos_espartano), aparece_en(X, god_of_war_chains_of_olympus).
+es_hijo_de(X, kratos), aparece_en(X, god_of_war_chains_of_olympus).
 
 ¿Hermana de atreus?
 es_hermano_de(X, atreus); es_hermano_de(atreus, X).
@@ -5913,17 +5960,93 @@ es_hermano_de(X, atreus); es_hermano_de(atreus, X).
 es_hijo_de(X, freya), es_hijo_de(X, odin).
 
 ¿Hijo de faye y kratos?
-es_hijo_de(X, faye), es_hijo_de(X, kratos_espartano).
+es_hijo_de(X, faye), es_hijo_de(X, kratos).
 
 ¿Pareja de kratos en gow ragnarok?
-es_pareja_de(X, kratos_espartano), aparece_en(X, god_of_war_ragnarok).
+es_pareja_de(X, kratos), aparece_en(X, god_of_war_ragnarok).
 
 ¿Pareja de kratos en gow chains of olimpus?
-es_pareja_de(X, kratos_espartano), aparece_en(X, god_of_war_chains_of_olympus).
+es_pareja_de(X, kratos), aparece_en(X, god_of_war_chains_of_olympus).
 
+¿Hijo de kratos y su pareja en gow ragnarok?
+(es_pareja_de(_Y, kratos); es_pareja_de(kratos, _Y)), aparece_en(_Y, god_of_war_ragnarok), (es_hijo_de(X, kratos), es_hijo_de(X, _Y)).
 
+¿Hijo de kratos y su pareja en gow chains of olimpus?
+(es_pareja_de(_Y, kratos); es_pareja_de(kratos, _Y)), aparece_en(_Y, god_of_war_chains_of_olympus), (es_hijo_de(X, kratos), es_hijo_de(X, _Y)).
 
+¿Protagonista de dragon ball sparking zero?
+protagonista_de(X, db_sparking_zero).
+
+¿Pareja de goku?
+es_pareja_de(X, son_goku).
+
+¿Rival de goku?
+es_rival_de(X, son_goku); es_rival_de(son_goku, X).
+
+¿Quien es el hijo de goku y milk?
+es_hijo_de(X, son_goku), es_hijo_de(X, milk).
+
+¿Hermano de gohan?
+es_hermano_de(X, gohan); es_hermano_de(gohan, X).
+
+¿MAestros de goku?
+es_maestro_de(X, son_goku).
+
+¿MAestors de vegeta?
+es_maestro_de(X, vegeta).
+
+¿Enemigos de vegeta en el juego db xenoverse 2?
+(es_enemigo_de(X, vegeta); es_enemigo_de(vegeta, X)), aparece_en(X, db_xenoverse_2).
+
+¿Quien es la pareja de krilin?
+es_pareja_de(X, krilin); es_pareja_de(krilin, X).
+
+¿HErmano de num 18?
+es_hermano_de(X, numero_18); es_hermano_de(numero_18, X).
+
+¿Amigo de goten?
+es_amigo_de(X, goten); es_amigo_de(goten, X).
+
+¿Amigos de goku que aparecen en dbz kakarot?
+(es_amigo_de(X, son_goku); es_amigo_de(son_goku, X)), aparece_en(X, dragon_ball_z_kakarot).
+
+¿Pareja de vegeta?
+es_pareja_de(X, vegeta); es_pareja_de(vegeta, X).
+
+¿Quien es el hhijo de vegeta y bulma?
+es_hijo_de(X, vegeta), es_hijo_de(X, bulma).
+
+¿Enemigos de gohan que salen en db sparking zero?
+(es_enemigo_de(X, gohan); es_enemigo_de(gohan, X)), aparece_en(X, db_sparking_zero).
+
+¿Amigo del hermano de gohan?
+(es_hermano_de(_Y, gohan); es_hermano_de(gohan, _Y)), (es_amigo_de(X, _Y); es_amigo_de(_Y, X)).
+
+¿Enemigo de trunks del futuro en sparking zero?
+(es_enemigo_de(X, trunks_futuro); es_enemigo_de(trunks_futuro, X)), aparece_en(X, db_sparking_zero).
+
+¿Maestro del hijo de goku que sale en dbz fighters?
+es_hijo_de(_Y, son_goku), es_maestro_de(X, _Y), aparece_en(X, db_fighterz).
+
+¿Amigo de son goku que tambien su maestro?
+(es_amigo_de(X, son_goku); es_amigo_de(son_goku, X)), es_maestro_de(X, son_goku).
+
+¿Pareja del amigo de goku, el cual comparte su mismo maestro?
+(es_amigo_de(_Y, son_goku); es_amigo_de(son_goku, _Y)), es_maestro_de(_Z, son_goku), es_maestro_de(_Z, _Y), (es_pareja_de(X, _Y); es_pareja_de(_Y, X)).
+
+¿Maestro de el maestro de vegeta?
+es_maestro_de(_Y, vegeta), es_maestro_de(X, _Y).
+
+¿Hijo del rival de goku?
+es_hijo_de(X, _Y), (es_rival_de(_Y, son_goku); es_rival_de(son_goku, _Y)).
+
+¿Rival del enemigo de freezer cuyo hijo tambien es su enemigo?
+(es_rival_de(X, _Y); es_rival_de(_Y, X)), (es_enemigo_de(_Y, freezer); es_enemigo_de(freezer, _Y)), es_hijo_de(_Z, _Y), (es_enemigo_de(_Z, freezer); es_enemigo_de(freezer, _Z)).
+
+¿Enemigo de cell cuyo hermano es amigo del hijo de vegeta?
+(es_enemigo_de(X, cell); es_enemigo_de(cell, X)), es_hijo_de(_Z, vegeta), (es_amigo_de(_Z, _Y); es_amigo_de(_Y, _Z)), (es_hermano_de(X, _Y); es_hermano_de(_Y, X)).
 */
+
 
 
 /* CLAUSULAS */
@@ -5936,12 +6059,10 @@ personajes_juegos_batman(X) :- es_maestro_de(X, batman); es_maestro_de(batman, X
 personajes_juegos_batman(X) :- es_enemigo_de(X, batman); es_enemigo_de(batman, X).
 /* personajes de los videojuegos de batman, son hijos de batman*/
 personajes_juegos_batman(X) :- es_hijo_de(X, batman).
-/* personajes de los videojuegos de batman, son hermanos de batman*/
-personajes_juegos_batman(X) :- es_hermano_de(X, batman); es_hermano_de(batman, X).
+/* personajes de los videojuegos de batman, son pareja de batman*/
+personajes_juegos_batman(X) :- es_pareja_de(X, batman); es_pareja_de(batman, X).
 /* personajes de los videojuegos de batman, son rivales de batman*/
 personajes_juegos_batman(X) :- es_rival_de(X, batman); es_rival_de(batman, X).
-/* personajes de los videojueos de batman, son pareja de batman*/
-personajes_juegos_batman(X) :- es_pareja_de(X, batman); es_pareja_de(batman, X).
 /*Personajes que aparecene en juegos de batman*/
 personajes_juegos_batman(X) :- aparece_en(X, batman_arkham_asylum); aparece_en(X, batman_arkham_shadow); aparece_en(X, batman_arkham_origins); aparece_en(X, batman_arkham_city); aparece_en(X, batman_arkham_knight).
 
