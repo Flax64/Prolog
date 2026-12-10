@@ -4082,6 +4082,8 @@ es_arma_del_personaje(hacha_leviatan, kratos).
 es_arma_del_personaje(lanza_draupnir, kratos).
 es_arma_del_personaje(espada_del_olimpo, kratos).
 es_arma_del_personaje(cestus_de_nemea, kratos).
+es_arma_del_personaje(hacha_leviatan, faye).
+es_arma_del_personaje(miolnir, thor).
 es_arma_del_personaje(espada_maestra, link_heroe).
 es_arma_del_personaje(escudo_hyliano, link_heroe).
 es_arma_del_personaje(arco_de_luz, link_heroe).
@@ -4706,6 +4708,10 @@ cuenta_con_dlc(outer_wilds, 1).
 cuenta_con_dlc(dark_souls_3, 2).
 cuenta_con_dlc(mario_kart_8_deluxe, 1).
 cuenta_con_dlc(marvels_spider_man, 3).
+cuenta_con_dlc(batman_arkham_asylum, 2).
+cuenta_con_dlc(batman_arkham_city, 2).
+cuenta_con_dlc(batman_arkham_origins, 2).
+cuenta_con_dlc(batman_arkham_knight, 7).
 
 /* Hechos sobre relacion de juego principal y su expancion (DLC)
     es_dlc_de(dlc, juego principal)*/
@@ -4746,6 +4752,19 @@ es_dlc_de(booster_course_pass, mario_kart_8_deluxe).
 es_dlc_de(the_heist, marvels_spider_man).
 es_dlc_de(turf_wars, marvels_spider_man).
 es_dlc_de(silver_lining, marvels_spider_man).
+es_dlc_de(insane_night_map_pack, batman_arkham_asylum).
+es_dlc_de(prey_in_the_darkness, batman_arkham_asylum).
+es_dlc_de(harley_quinns_revenge, batman_arkham_city).
+es_dlc_de(catwoman_bundle_pack, batman_arkham_city).
+es_dlc_de(cold_cold_heart, batman_arkham_origins).
+es_dlc_de(initiation_dlc, batman_arkham_origins).
+es_dlc_de(a_matter_of_family, batman_arkham_knight).
+es_dlc_de(season_of_infamy, batman_arkham_knight).
+es_dlc_de(harley_quinn_story_pack, batman_arkham_knight).
+es_dlc_de(red_hood_story_pack, batman_arkham_knight).
+es_dlc_de(catwomans_revenge, batman_arkham_knight).
+es_dlc_de(a_flip_of_a_coin, batman_arkham_knight).
+es_dlc_de(gcpd_lockdown, batman_arkham_knight).
 
 
 
@@ -4810,6 +4829,7 @@ aparece_en(harley_quinn, batman_arkham_city).
 aparece_en(dr_freeze, batman_arkham_city).
 
 aparece_en(atreus, god_of_war_ragnarok).
+aparece_en(atreus, god_of_war_2018).
 aparece_en(caliope, god_of_war_chains_of_olympus).
 aparece_en(kratos, god_of_war_ragnarok).
 aparece_en(kratos, god_of_war_chains_of_olympus).
@@ -5834,6 +5854,9 @@ saga_octopath_traveler(X, Fecha, Continente, Precio).
 
 ¿Que juegos de Civilization hay con fecha, novedad y precio?
 saga_civilization(X, Fecha, Novedad, Precio).
+
+¿Armas de kratos?
+es_arma_del_personaje(X, kratos).
 */
 
 
@@ -5950,6 +5973,9 @@ es_hijo_de(X, kratos), aparece_en(X, god_of_war_ragnarok).
 ¿Quien es el hermano de kratos?
 es_hermano_de(X, kratos).
 
+¿Arma en comun entre kratos y faye?
+es_arma_del_personaje(X, kratos), es_arma_del_personaje(X, faye).
+
 ¿Hijo de kratos que aparece en god of war chains of olimpus?
 es_hijo_de(X, kratos), aparece_en(X, god_of_war_chains_of_olympus).
 
@@ -6045,6 +6071,44 @@ es_hijo_de(X, _Y), (es_rival_de(_Y, son_goku); es_rival_de(son_goku, _Y)).
 
 ¿Enemigo de cell cuyo hermano es amigo del hijo de vegeta?
 (es_enemigo_de(X, cell); es_enemigo_de(cell, X)), es_hijo_de(_Z, vegeta), (es_amigo_de(_Z, _Y); es_amigo_de(_Y, _Z)), (es_hermano_de(X, _Y); es_hermano_de(_Y, X)).
+
+¿Maestro de goku que tambien es amigo de la pareja de vegeta?
+es_maestro_de(X, son_goku), (es_pareja_de(_Y, vegeta); es_pareja_de(vegeta, _Y)), (es_amigo_de(X, _Y); es_amigo_de(_Y, X)).
+
+¿Quien es el rival en comun de goku y vegeta?
+(es_rival_de(X, son_goku); es_rival_de(son_goku, X)), (es_rival_de(X, vegeta); es_rival_de(vegeta, X)).
+
+¿Que amigo de goku aparece en dragon ball xenoverse 2?
+(es_amigo_de(X, son_goku); es_amigo_de(son_goku, X)), aparece_en(X, db_xenoverse_2).
+
+¿Quien es el hermano de la pareja del amigo de goku que tambien es enemigo de freezer?
+(es_amigo_de(_Y, son_goku); es_amigo_de(son_goku, _Y)), (es_enemigo_de(freezer, _Y); es_enemigo_de(_Y, freezer)), (es_pareja_de(_Z, _Y); es_pareja_de(_Y, _Z)), (es_hermano_de(X, _Z); es_hermano_de(_Z, X)).
+
+¿Maestro de miles morales?
+es_maestro_de(X, miles_morales).
+
+¿Pareja de peter parker?
+es_pareja_de(X, peter_parker); es_pareja_de(peter_parker, X).
+
+¿Amigo en comun de peter parker y su pareja?
+(es_pareja_de(_Y, peter_parker); es_pareja_de(peter_parker, _Y)), (es_amigo_de(peter_parker, X); es_amigo_de(X, peter_parker)), (es_amigo_de(_Y, X); es_amigo_de(X, _Y)).
+
+¿Villano neutral de spiderman el cual es su amigo?
+(es_amigo_de(X, peter_parker); es_amigo_de(peter_parker, X)), se_considera(X, villano_neutral).
+
+¿Amigo de peter el cual es protagonista del juego cuya secuela es spiderman 2?
+(es_amigo_de(X, peter_parker); es_amigo_de(peter_parker, X)), es_secuela_de(marvels_spider_man_2, _Y), protagonista_de(X, _Y).
+
+¿Enemigo en comun de peter y miles, ademas es el villano principal de la entrega marvels spiderman 2?
+saga_spiderman_lanzamiento_villano(marvels_spider_man_2, _, _, X), (es_enemigo_de(X, peter_parker); es_enemigo_de(peter_parker, X)), (es_enemigo_de(X, miles_morales); es_enemigo_de(miles_morales, X)).
+
+¿Juego con 5 dlcs?
+cuenta_con_dlc(X, 5).
+
+¿Juego el cual es secuela de the last of us 1?
+es_secuela_de(X, the_last_of_us_1_remastered).
+
+¿Padre de elie?
 */
 
 

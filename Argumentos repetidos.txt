@@ -1,14 +1,14 @@
 RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)
-Total de hechos (todos): 4566 / 2300 (META CUMPLIDA)
-  - Hechos de 2 o más argumentos: 2627 / 2300 (META CUMPLIDA)
+Total de hechos (todos): 4586 / 2300 (META CUMPLIDA)
+  - Hechos de 2 o más argumentos: 2647 / 2300 (META CUMPLIDA)
   - Hechos de 1 argumento: 1939
-  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 900 | 3 arg(s): 669 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
+  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 920 | 3 arg(s): 669 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
   - Hechos repetidos exactos: 0
 Total de cláusulas de Horn: 37 / 150 (faltan 113)
   - Distribución por argumentos en cabeza: 1 arg(s): 37
   - Cláusulas repetidas exactas: 0
-Preguntas generales: 126 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
-Preguntas específicas: 68 / 100 (faltan 32) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas generales: 127 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas específicas: 82 / 100 (faltan 18) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Argumentos en umbral de riesgo (>= 40 repeticiones): 0
 
 Predicados de cláusulas de Horn (4):
@@ -25,17 +25,17 @@ es_de_plataformas - 201
 es_estilo_rpg - 200
 es_mundo_abierto - 186
 es_terror_survival - 180
+aparece_en - 131
 es_de_peleas - 131
-aparece_en - 130
 protagonista_de - 130
 es_de_carreras - 112
 es_de_estrategia_simulacion_y_party - 112
-es_arma_del_personaje - 100
+es_arma_del_personaje - 102
 es_enemigo_de - 77
 se_considera - 61
 es_amigo_de - 50
+es_dlc_de - 50
 madden_lanza_equi_precio - 38
-es_dlc_de - 37
 nhl_lanza_equi_precio - 36
 fifa_lanza_equi_precio - 34
 exclusivo_nintendo - 30
@@ -51,12 +51,12 @@ estudio_videojuegos - 25
 juego_indie - 25
 mundo_del_juego - 25
 saga_need_for_speed - 25
+cuenta_con_dlc - 24
 saga_mario_bros_lanzamiento_villano - 22
 saga_street_fighter - 22
 es_hijo_de - 21
 saga_zelda_lanzamiento_villano - 21
 compositor_de - 20
-cuenta_con_dlc - 20
 edicion_coleccionista - 20
 empleado_tienda - 20
 exclusivo_playstation - 20
@@ -297,11 +297,12 @@ vende_consolas_nintendo - 2
 vende_control_nintendo - 2
 tiene_sucursales_en - 1
 
-Argumentos repetidos en hechos (1947):
+Argumentos repetidos en hechos (1948):
 batman - 28
 heroe - 28
 2004 - 27
 2023 - 27
+batman_arkham_knight - 26
 2012 - 25
 2013 - 25
 2017 - 25
@@ -328,7 +329,6 @@ xbox_series_x - 20
 marcus_fenix - 19
 2000 - 18
 2021 - 18
-batman_arkham_knight - 18
 dragon_ball_z_kakarot - 18
 equipos_34 - 18
 2007 - 17
@@ -336,6 +336,7 @@ equipos_34 - 18
 marvels_spider_man_2 - 17
 playstation_4 - 17
 villano - 17
+batman_arkham_city - 16
 2003 - 15
 2019 - 15
 2025 - 15
@@ -352,7 +353,6 @@ the_last_of_us_2_remastered - 14
 1 - 13
 1996 - 13
 aloy_nora - 13
-batman_arkham_city - 13
 control_seminuevo - 13
 leon_kennedy - 13
 nathan_drake - 13
@@ -361,12 +361,14 @@ marvels_wolverine - 12
 nintendo_switch_2 - 12
 videojuegos_inc_sendero_sur - 12
 2026 - 11
+batman_arkham_asylum - 11
 gears_of_war_1 - 11
 peter_parker - 11
 resident_evil_4_remake - 11
 vegeta - 11
 1199 - 10
 1995 - 10
+atreus - 10
 consola_nueva - 10
 gears_of_war_e_day - 10
 playstation_3 - 10
@@ -375,7 +377,6 @@ uncharted_4_a_thiefs_end - 10
 villano_neutral - 10
 xbox_series_s - 10
 1994 - 9
-atreus - 9
 dualsense - 9
 gohan - 9
 krilin - 9
@@ -387,10 +388,11 @@ xbox_wireless_controller - 9
 1992 - 8
 1993 - 8
 1997 - 8
-batman_arkham_asylum - 8
+batman_arkham_origins - 8
 control_nuevo - 8
 dom_santiago - 8
 gears_of_war_3 - 8
+god_of_war_2018 - 8
 god_of_war_3 - 8
 god_of_war_chains_of_olympus - 8
 jd_fenix - 8
@@ -399,12 +401,13 @@ joy_con_2 - 8
 miles_morales - 8
 reina_myrrah - 8
 the_legend_of_zelda_breath_of_the_wild - 8
+thor - 8
+2 - 7
 baldur - 7
 equipos_122 - 7
 equipos_20 - 7
 equipos_28 - 7
 gears_of_war_2 - 7
-god_of_war_2018 - 7
 horizon_zero_dawn - 7
 kait_diaz - 7
 maestro_roshi - 7
@@ -413,7 +416,6 @@ playstation_2 - 7
 rafe_adler - 7
 the_last_of_us_1 - 7
 the_last_of_us_1_remastered - 7
-thor - 7
 tren_cole - 7
 victor_sullivan - 7
 xbox_one_s - 7
@@ -424,6 +426,7 @@ batwoman - 6
 doom_eternal - 6
 elden_ring - 6
 equipos_120 - 6
+faye - 6
 freezer - 6
 god_of_war_1 - 6
 halo_infinite - 6
@@ -457,7 +460,6 @@ assassins_creed_mirage - 5
 assassins_creed_odyssey - 5
 assassins_creed_origins - 5
 barret_wallace - 5
-batman_arkham_origins - 5
 beta_clon - 5
 bloodborne - 5
 consola_reacondicionada - 5
@@ -478,7 +480,6 @@ equipos_32 - 5
 equipos_36 - 5
 essex - 5
 ezio_auditore - 5
-faye - 5
 final_fantasy_7_rebirth - 5
 final_fantasy_7_remake - 5
 freya - 5
@@ -534,7 +535,6 @@ xbox_one_s_wireless_controller - 5
 yancha - 5
 1024 - 4
 1986 - 4
-2 - 4
 799 - 4
 999 - 4
 abril_28 - 4
@@ -1519,6 +1519,7 @@ guacamelee_2 - 2
 guanteletes_beowulf - 2
 gundam_evolution - 2
 gwent_card_game - 2
+hacha_leviatan - 2
 hades_juego - 2
 half_life_2 - 2
 halo_4 - 2
