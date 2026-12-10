@@ -5508,7 +5508,7 @@ vende_consolas_xbox(videojuegos_inc, X); vende_consolas_playstation(videojuegos_
 vende_control_xbox(videojuegos_inc, X); vende_control_playstation(videojuegos_inc, X); vende_control_nintendo(videojuegos_inc, X).
 
 ¿Que videojuegos vende vinc?
-vendido_en_videojuegosinc(X).
+vendido_en_videojuegosinc(X, _, _).
 
 ¿Que consolas o controles tienen en stock videojuegos inc?
 tiene_en_stock(videojuegos_inc_centro, X); tiene_en_stock(videojuegos_inc_mirasierra, X); tiene_en_stock(videojuegos_inc_sendero_sur, X).
@@ -5664,14 +5664,8 @@ preventa_juego(Folio, Cliente, Juego, Entrega, Anticipo).
 
 --- Hardware, motores, industria y cultura gamer ---
 
-¿Que consolas portatiles estan registradas?
-es_consola_portatil(Consola).
-
 ¿Que consolas retro existen, quien las fabrico y que formato usan?
 consola_retro(Consola, Fabricante, Formato).
-
-¿Que motores graficos estan registrados?
-es_motor_grafico(Motor).
 
 ¿Que generos y subgeneros de videojuegos maneja la tienda?
 es_genero_juego(Genero).
@@ -5681,9 +5675,6 @@ clasificacion_esrb(Clasificacion).
 
 ¿Que premios importantes de la industria existen?
 premio_industria(Premio).
-
-¿Que terminos gamer hay en el glosario y que significa cada uno?
-termino_gamer(Termino, Significado).
 
 ¿Que estudios de videojuegos estan registrados, en que ciudad y con que juego?
 estudio_videojuegos(Estudio, Ciudad, Juego).
@@ -5696,17 +5687,11 @@ torneo_esports(Torneo, Juego, Campeon, Sede).
 
 --- Lore ---
 
-¿Quien es el protagonista de cada juego registrado?
-protagonista_de(Protagonista, X).
-
 ¿Quien es el protagonista de hollow_knight?
-protagonista_de(hollow_knight, Protagonista).
+protagonista_de(Protagonista, hollow_knight).
 
 ¿Que arma principal usa cada personaje famoso?
-arma_del_personaje(Personaje, Arma).
-
-¿Quien compuso cada tema musical famoso de videojuegos?
-compositor_de(Tema, Compositor).
+es_arma_del_personaje(Arma, Personaje).
 
 ¿En que mundo y lugar clave se desarrolla cada juego?
 mundo_del_juego(X, Mundo, Lugar).
@@ -5858,8 +5843,8 @@ es_maestro_de(batman, X), aparece_en(X, batman_arkham_knight).
 ¿Enemigos de batman  que aparece en batman arkham asylum?
 es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
 
-¿Rivales de batman?
-es_rival_de(X, batman); es_rival_de(batman, X).
+¿Enemigos de batman?
+es_enemigo_de(X, batman); es_enemigo_de(batman, X).
 
 ¿Quien es el protagonista de god of war ragnarok?
 protagonista_de(X, god_of_war_ragnarok).
