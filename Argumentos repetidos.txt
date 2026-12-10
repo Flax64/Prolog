@@ -1,19 +1,20 @@
 RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)
-Total de hechos (todos): 4586 / 2300 (META CUMPLIDA)
-  - Hechos de 2 o más argumentos: 2647 / 2300 (META CUMPLIDA)
+Total de hechos (todos): 4589 / 2300 (META CUMPLIDA)
+  - Hechos de 2 o más argumentos: 2650 / 2300 (META CUMPLIDA)
   - Hechos de 1 argumento: 1939
-  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 920 | 3 arg(s): 669 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
+  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 923 | 3 arg(s): 669 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
   - Hechos repetidos exactos: 0
-Total de cláusulas de Horn: 37 / 150 (faltan 113)
-  - Distribución por argumentos en cabeza: 1 arg(s): 37
+Total de cláusulas de Horn: 47 / 150 (faltan 103)
+  - Distribución por argumentos en cabeza: 1 arg(s): 47
   - Cláusulas repetidas exactas: 0
-Preguntas generales: 127 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
-Preguntas específicas: 82 / 100 (faltan 18) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas generales: 130 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas específicas: 89 / 100 (faltan 11) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Argumentos en umbral de riesgo (>= 40 repeticiones): 0
 
-Predicados de cláusulas de Horn (4):
+Predicados de cláusulas de Horn (5):
 juegos_rpg - 13
 juegos_carrera - 10
+tema_god_of_war - 10
 juegos_pelea - 7
 personajes_juegos_batman - 7
 
@@ -30,7 +31,7 @@ es_de_peleas - 131
 protagonista_de - 130
 es_de_carreras - 112
 es_de_estrategia_simulacion_y_party - 112
-es_arma_del_personaje - 102
+es_arma_del_personaje - 104
 es_enemigo_de - 77
 se_considera - 61
 es_amigo_de - 50
@@ -52,9 +53,9 @@ juego_indie - 25
 mundo_del_juego - 25
 saga_need_for_speed - 25
 cuenta_con_dlc - 24
+es_hijo_de - 22
 saga_mario_bros_lanzamiento_villano - 22
 saga_street_fighter - 22
-es_hijo_de - 21
 saga_zelda_lanzamiento_villano - 21
 compositor_de - 20
 edicion_coleccionista - 20
@@ -357,6 +358,7 @@ control_seminuevo - 13
 leon_kennedy - 13
 nathan_drake - 13
 videojuegos_inc_centro - 13
+atreus - 12
 marvels_wolverine - 12
 nintendo_switch_2 - 12
 videojuegos_inc_sendero_sur - 12
@@ -368,7 +370,6 @@ resident_evil_4_remake - 11
 vegeta - 11
 1199 - 10
 1995 - 10
-atreus - 10
 consola_nueva - 10
 gears_of_war_e_day - 10
 playstation_3 - 10
@@ -475,6 +476,7 @@ doom_slayer - 5
 dualshock_2 - 5
 dualshock_4 - 5
 elena_fisher - 5
+elie - 5
 ellie_williams - 5
 equipos_32 - 5
 equipos_36 - 5
@@ -565,7 +567,6 @@ doshin_the_giant - 4
 dr_eggman - 4
 dying_light_2_stay_human - 4
 dying_light_the_beast - 4
-elie - 4
 enero_26 - 4
 equipos_10 - 4
 equipos_30 - 4
@@ -599,6 +600,7 @@ heimdall - 4
 infamous_2 - 4
 infamous_second_son - 4
 jak_3 - 4
+joel - 4
 julio_19 - 4
 junio_23 - 4
 kingdom_hearts_1 - 4
@@ -813,7 +815,6 @@ it_takes_two - 3
 jak_2_renegade - 3
 jesse - 3
 jiren - 3
-joel - 3
 jormungandr - 3
 jueves - 3
 julio_28 - 3

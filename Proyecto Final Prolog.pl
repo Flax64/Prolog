@@ -4083,6 +4083,8 @@ es_arma_del_personaje(lanza_draupnir, kratos).
 es_arma_del_personaje(espada_del_olimpo, kratos).
 es_arma_del_personaje(cestus_de_nemea, kratos).
 es_arma_del_personaje(hacha_leviatan, faye).
+es_arma_del_personaje(arco_sonico, atreus).
+es_arma_del_personaje(arco_igneo, atreus).
 es_arma_del_personaje(miolnir, thor).
 es_arma_del_personaje(espada_maestra, link_heroe).
 es_arma_del_personaje(escudo_hyliano, link_heroe).
@@ -5044,6 +5046,7 @@ es_hijo_de(reina_reyna, reina_myrrah).
 es_hijo_de(nightwing, batman).
 es_hijo_de(nisa_algul, rasalgul).
 es_hijo_de(talia_algul, rasalgul).
+es_hijo_de(elie, joel).
 
 /* relacion de hermandad 
     es_hermano_de(hermano1, hermano2)*/
@@ -5855,8 +5858,18 @@ saga_octopath_traveler(X, Fecha, Continente, Precio).
 ¿Que juegos de Civilization hay con fecha, novedad y precio?
 saga_civilization(X, Fecha, Novedad, Precio).
 
+--- Otras ---
 ¿Armas de kratos?
 es_arma_del_personaje(X, kratos).
+
+¿Padres?
+es_hijo_de(_Y, X).
+
+¿Hijos?
+es_hijo_de(X, _Y).
+
+¿MAestros?
+es_maestro_de(X, _Y).
 */
 
 
@@ -6000,6 +6013,15 @@ es_pareja_de(X, kratos), aparece_en(X, god_of_war_chains_of_olympus).
 ¿Hijo de kratos y su pareja en gow chains of olimpus?
 (es_pareja_de(_Y, kratos); es_pareja_de(kratos, _Y)), aparece_en(_Y, god_of_war_chains_of_olympus), (es_hijo_de(X, kratos), es_hijo_de(X, _Y)).
 
+¿Protagonista considerado villano neutral?
+protagonista_de(X, _Y), se_considera(X, villano_neutral).
+
+¿Amigo en comun de atreus y kratos?
+(es_amigo_de(X, kratos); es_amigo_de(kratos, X)), (es_amigo_de(X, atreus); es_amigo_de(atreus, X)).
+
+¿Enemigo de kratos cuya madre es su amiga?
+(es_enemigo_de(X, kratos); es_enemigo_de(kratos, X)), (es_amigo_de(_Y, kratos); es_amigo_de(kratos, _Y)), es_hijo_de(X, _Y).
+
 ¿Protagonista de dragon ball sparking zero?
 protagonista_de(X, db_sparking_zero).
 
@@ -6109,6 +6131,19 @@ cuenta_con_dlc(X, 5).
 es_secuela_de(X, the_last_of_us_1_remastered).
 
 ¿Padre de elie?
+es_hijo_de(elie, X).
+
+¿Hermano del padre de elie?
+es_hijo_de(elie, _Y), (es_hermano_de(_Y, X); es_hermano_de(X, _Y)).
+
+¿Amigo del rival de elie?
+(es_rival_de(_Y, elie); es_rival_de(elie, _Y)), (es_amigo_de(_Y, X); es_amigo_de(X, _Y)).
+
+¿Quien es el hermano del protagonista de the last of us 1 remake que aparece en the last of us 2 remastered?
+protagonista_de(_Y, the_last_of_us_1_remake), (es_hermano_de(X, _Y); es_hermano_de(_Y, X)), aparece_en(X, the_last_of_us_2_remastered).
+
+¿Que juegos de la saga the last of us se venden en videojuegos inc para playstation 5?
+saga_the_last_of_us_lanzamiento_villano(X, _, _, _), vendido_en_videojuegosinc(X, playstation_5, _).
 */
 
 
@@ -6131,7 +6166,16 @@ personajes_juegos_batman(X) :- es_rival_de(X, batman); es_rival_de(batman, X).
 personajes_juegos_batman(X) :- aparece_en(X, batman_arkham_asylum); aparece_en(X, batman_arkham_shadow); aparece_en(X, batman_arkham_origins); aparece_en(X, batman_arkham_city); aparece_en(X, batman_arkham_knight).
 
 /* Personajes de los juegos de god of war */
-
+tema_god_of_war(X) :- es_arma_del_personaje(X, kratos).
+tema_god_of_war(X) :- es_arma_del_personaje(X, thor).
+tema_god_of_war(X) :- es_arma_del_personaje(X, faye).
+tema_god_of_war(X) :- es_arma_del_personaje(X, atreus).
+tema_god_of_war(X) :- es_amigo_de(X, atreus); es_amigo_de(atreus, X).
+tema_god_of_war(X) :- es_amigo_de(X, mimir); es_amigo_de(mimir, X).
+tema_god_of_war(X) :- es_hijo_de(X, kratos), es_hijo_de(X, lysandra).
+tema_god_of_war(X) :- es_hijo_de(X, kratos), es_hijo_de(X, faye).
+tema_god_of_war(X) :- es_hijo_de(X, odin), es_hijo_de(X, freya).
+tema_god_of_war(X) :- es_enemigo_de(X, atreus); es_enemigo_de(atreus, X).
 
 /* juegos de pelea por saga
 saga_street_fighter(nombre juego, fecha lanzamiento, cantidad peleadores, jefe o novedad)
