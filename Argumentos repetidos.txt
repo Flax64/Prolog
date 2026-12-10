@@ -8,7 +8,7 @@ Total de cláusulas de Horn: 47 / 150 (faltan 103)
   - Distribución por argumentos en cabeza: 1 arg(s): 47
   - Cláusulas repetidas exactas: 0
 Preguntas generales: 130 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
-Preguntas específicas: 89 / 100 (faltan 11) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas específicas: 92 / 100 (faltan 8) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Argumentos en umbral de riesgo (>= 40 repeticiones): 0
 
 Predicados de cláusulas de Horn (5):

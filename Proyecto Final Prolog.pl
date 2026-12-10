@@ -6019,6 +6019,15 @@ protagonista_de(X, _Y), se_considera(X, villano_neutral).
 ¿Amigo en comun de atreus y kratos?
 (es_amigo_de(X, kratos); es_amigo_de(kratos, X)), (es_amigo_de(X, atreus); es_amigo_de(atreus, X)).
 
+¿Cual es el arma de thor?
+es_arma_del_personaje(X, thor).
+
+¿Cual es el arma de atreus?
+es_arma_del_personaje(X, atreus).
+
+¿Arma de faye?
+es_arma_del_personaje(X, faye).
+
 ¿Enemigo de kratos cuya madre es su amiga?
 (es_enemigo_de(X, kratos); es_enemigo_de(kratos, X)), (es_amigo_de(_Y, kratos); es_amigo_de(kratos, _Y)), es_hijo_de(X, _Y).
 
@@ -6144,6 +6153,8 @@ protagonista_de(_Y, the_last_of_us_1_remake), (es_hermano_de(X, _Y); es_hermano_
 
 ¿Que juegos de la saga the last of us se venden en videojuegos inc para playstation 5?
 saga_the_last_of_us_lanzamiento_villano(X, _, _, _), vendido_en_videojuegosinc(X, playstation_5, _).
+
+
 */
 
 
