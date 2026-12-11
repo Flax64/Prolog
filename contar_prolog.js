@@ -10,7 +10,7 @@ const METAS = {
 };
 
 /**
-- Normaliza texto eliminando diacríticos y pasando a minúsculas para comparaciones de encabezados.
+ * Normaliza texto eliminando diacríticos y pasando a minúsculas para comparaciones de encabezados.
  */
 function normalizarEtiqueta(texto) {
   return texto
@@ -20,8 +20,8 @@ function normalizarEtiqueta(texto) {
 }
 
 /**
-- Elimina comentarios /* ... * / y % ... conservando exactamente los saltos de línea
-- y preservando cadenas/átomos entre comillas simples o dobles.
+ * Elimina comentarios /* ... * / y % ... conservando exactamente los saltos de línea
+ * y preservando cadenas/átomos entre comillas simples o dobles.
  */
 function eliminarComentariosPreservandoLineas(texto) {
   let resultado = '';
@@ -90,7 +90,7 @@ function eliminarComentariosPreservandoLineas(texto) {
 }
 
 /**
-- Avanza un carácter considerando comillas y escapes; devuelve el nuevo índice y estado de comilla.
+ * Avanza un carácter considerando comillas y escapes; devuelve el nuevo índice y estado de comilla.
  */
 function consumirCaracterProlog(texto, i, comillaActual) {
   const c = texto[i];
@@ -107,7 +107,7 @@ function consumirCaracterProlog(texto, i, comillaActual) {
 }
 
 /**
-- Divide `texto` por `operador` (ej. ',' o ':-') únicamente en profundidad 0 y fuera de comillas.
+ * Divide `texto` por `operador` (ej. ',' o ':-') únicamente en profundidad 0 y fuera de comillas.
  */
 function dividirNivelSuperior(texto, operador) {
   const partes = [];
@@ -154,7 +154,75 @@ function dividirNivelSuperior(texto, operador) {
 }
 
 /**
-- Extrae sentencias Prolog terminadas en '.' en profundidad 0 (soporta una o varias líneas).
+ * Extrae todos los argumentos de cualquier expresión Prolog (hechos, cabezas y cuerpos de reglas,
+ * consultas, directivas y términos anidados).
+ */
+function extraerArgumentosDeExpresion(texto) {
+  const argumentos = [];
+  let i = 0;
+  let comilla = null;
+
+  while (i < texto.length) {
+    const c = texto[i];
+
+    if (comilla || c === "'" || c === '"') {
+      const res = consumirCaracterProlog(texto, i, comilla);
+      i = res.next;
+      comilla = res.comilla;
+      continue;
+    }
+
+    // Detectar inicio de término compuesto: predicado(...)
+    if (/[a-z]/.test(c) && (i === 0 || !/[a-zA-Z0-9_]/.test(texto[i - 1]))) {
+      let j = i;
+      while (j < texto.length && /[a-zA-Z0-9_]/.test(texto[j])) {
+        j++;
+      }
+
+      if (texto[j] === '(') {
+        let prof = 1;
+        let k = j + 1;
+        let comillaInterna = null;
+
+        while (k < texto.length && prof > 0) {
+          const ch = texto[k];
+          if (comillaInterna || ch === "'" || ch === '"') {
+            const res = consumirCaracterProlog(texto, k, comillaInterna);
+            k = res.next;
+            comillaInterna = res.comilla;
+            continue;
+          }
+          if (ch === '(' || ch === '[' || ch === '{') prof++;
+          else if (ch === ')' || ch === ']' || ch === '}') prof--;
+          k++;
+        }
+
+        if (prof === 0) {
+          const interior = texto.slice(j + 1, k - 1);
+          const args = dividirNivelSuperior(interior, ',').filter(Boolean);
+          for (const arg of args) {
+            argumentos.push(arg);
+            if (arg.includes('(')) {
+              argumentos.push(...extraerArgumentosDeExpresion(arg));
+            }
+          }
+          i = k;
+          continue;
+        }
+      }
+
+      i = j;
+      continue;
+    }
+
+    i++;
+  }
+
+  return argumentos;
+}
+
+/**
+ * Extrae sentencias Prolog terminadas en '.' en profundidad 0 (soporta una o varias líneas).
  */
 function extraerSentenciasProlog(textoSinComentarios) {
   const sentencias = [];
@@ -235,7 +303,7 @@ function extraerSentenciasProlog(textoSinComentarios) {
 }
 
 /**
-- Verifica que un término (sin punto final) sea `predicado(arg1, ..., argN)` o átomo simple.
+ * Verifica que un término (sin punto final) sea `predicado(arg1, ..., argN)` o átomo simple.
  */
 function parsearTermino(terminoSinPunto) {
   const s = terminoSinPunto.trim();
@@ -279,7 +347,7 @@ function parsearTermino(terminoSinPunto) {
 }
 
 /**
-- Normaliza espacios fuera de comillas para detectar duplicados exactos aunque cambie indentación.
+ * Normaliza espacios fuera de comillas para detectar duplicados exactos aunque cambie indentación.
  */
 function normalizarSentenciaProlog(texto) {
   let out = '';
@@ -305,7 +373,7 @@ function normalizarSentenciaProlog(texto) {
 }
 
 /**
-- Detecta si una línea define un encabezado de sección de preguntas generales o específicas.
+ * Detecta si una línea define un encabezado de sección de preguntas generales o específicas.
  */
 function detectarSeccionPregunta(linea, esArchivoProlog) {
   const norm = normalizarEtiqueta(linea.trim());
@@ -335,8 +403,8 @@ function detectarSeccionPregunta(linea, esArchivoProlog) {
 }
 
 /**
-- Detecta preguntas generales y específicas dentro de `Proyecto Final Prolog.pl` (comentadas o activas)
-- y en archivos dedicados `Preguntas*.*` o `Consultas*.*` de la raíz del proyecto.
+ * Detecta preguntas generales y específicas dentro de `Proyecto Final Prolog.pl` (comentadas o activas)
+ * y en archivos dedicados `Preguntas*.*` o `Consultas*.*` de la raíz del proyecto.
  */
 function contarPreguntas(contenidoPl, directorioRaiz, archivoPlNombre) {
   const fuentes = [{ archivo: archivoPlNombre, texto: contenidoPl, esPl: true }];
@@ -491,7 +559,7 @@ function contarPreguntas(contenidoPl, directorioRaiz, archivoPlNombre) {
 }
 
 /**
-- Analiza la base de conocimientos Prolog y archivos de preguntas, y opcionalmente escribe el reporte.
+ * Analiza la base de conocimientos Prolog y archivos de preguntas, y opcionalmente escribe el reporte.
  */
 function analizarProyecto(directorioRaiz = __dirname, opciones = {}) {
   const nombrePl = opciones.nombrePl || 'Proyecto Final Prolog.pl';
@@ -510,17 +578,22 @@ function analizarProyecto(directorioRaiz = __dirname, opciones = {}) {
   let hechos1Arg = 0;
   let hechos0Args = 0;
   const hechosPorAridad = new Map();
-  const conteoPredicadosHechos = new Map();
-  const conteoArgumentosHechos = new Map();
+  const conteoArgumentos = new Map();
   const ocurrenciasHechos = new Map();
 
   let totalClausulasHorn = 0;
   const clausulasPorAridad = new Map();
-  const conteoPredicadosClausulas = new Map();
   const ocurrenciasClausulas = new Map();
 
   let totalConsultasEnPl = 0;
   const lineasNoReconocidas = [...noReconocidas];
+
+  const registrarArgumentos = (expresion) => {
+    const args = extraerArgumentosDeExpresion(expresion);
+    for (const arg of args) {
+      conteoArgumentos.set(arg, (conteoArgumentos.get(arg) || 0) + 1);
+    }
+  };
 
   for (const sent of sentencias) {
     const sinPunto = sent.texto.slice(0, -1).trim();
@@ -529,6 +602,7 @@ function analizarProyecto(directorioRaiz = __dirname, opciones = {}) {
     // Consulta en el código (?- ...)
     if (sinPunto.startsWith('?-')) {
       totalConsultasEnPl++;
+      registrarArgumentos(sinPunto.slice(2));
       continue;
     }
 
@@ -548,14 +622,7 @@ function analizarProyecto(directorioRaiz = __dirname, opciones = {}) {
       else hechos0Args++;
 
       hechosPorAridad.set(hecho.aridad, (hechosPorAridad.get(hecho.aridad) || 0) + 1);
-      conteoPredicadosHechos.set(
-        hecho.predicado,
-        (conteoPredicadosHechos.get(hecho.predicado) || 0) + 1
-      );
-
-      for (const arg of hecho.argumentos) {
-        conteoArgumentosHechos.set(arg, (conteoArgumentosHechos.get(arg) || 0) + 1);
-      }
+      registrarArgumentos(sinPunto);
 
       const norm = normalizarSentenciaProlog(sent.texto);
       if (!ocurrenciasHechos.has(norm)) ocurrenciasHechos.set(norm, []);
@@ -565,6 +632,7 @@ function analizarProyecto(directorioRaiz = __dirname, opciones = {}) {
 
     // Directiva (:- encoding(utf8).)
     if (partesImplicacion[0] === '') {
+      registrarArgumentos(partesImplicacion.slice(1).join(':-'));
       continue;
     }
 
@@ -580,10 +648,8 @@ function analizarProyecto(directorioRaiz = __dirname, opciones = {}) {
 
       totalClausulasHorn++;
       clausulasPorAridad.set(cabeza.aridad, (clausulasPorAridad.get(cabeza.aridad) || 0) + 1);
-      conteoPredicadosClausulas.set(
-        cabeza.predicado,
-        (conteoPredicadosClausulas.get(cabeza.predicado) || 0) + 1
-      );
+      registrarArgumentos(cabezaStr);
+      registrarArgumentos(cuerpoStr);
 
       const norm = normalizarSentenciaProlog(sent.texto);
       if (!ocurrenciasClausulas.has(norm)) ocurrenciasClausulas.set(norm, []);
@@ -601,9 +667,7 @@ function analizarProyecto(directorioRaiz = __dirname, opciones = {}) {
       .map(([aridad, cant]) => `${aridad} arg(s): ${cant}`)
       .join(' | ');
 
-  const predicadosHechosOrd = [...conteoPredicadosHechos.entries()].sort(ordenarDesc);
-  const predicadosClausulasOrd = [...conteoPredicadosClausulas.entries()].sort(ordenarDesc);
-  const argumentosRepetidos = [...conteoArgumentosHechos.entries()]
+  const argumentosRepetidos = [...conteoArgumentos.entries()]
     .filter(([, cant]) => cant > 1)
     .sort(ordenarDesc);
   const argumentosSobreLimite = argumentosRepetidos.filter(
@@ -691,15 +755,7 @@ function analizarProyecto(directorioRaiz = __dirname, opciones = {}) {
 
   bloquesSalida.push(
     '',
-    `Predicados de cláusulas de Horn (${predicadosClausulasOrd.length}):`,
-    ...(predicadosClausulasOrd.length > 0
-      ? predicadosClausulasOrd.map(([pred, cant]) => `${pred} - ${cant}`)
-      : ['(ninguna cláusula aún)']),
-    '',
-    `Predicados de hechos (${predicadosHechosOrd.length}):`,
-    ...predicadosHechosOrd.map(([pred, cant]) => `${pred} - ${cant}`),
-    '',
-    `Argumentos repetidos en hechos (${argumentosRepetidos.length}):`,
+    `Argumentos repetidos (${argumentosRepetidos.length}):`,
     ...argumentosRepetidos.map(([arg, cant]) => `${arg} - ${cant}`),
     ''
   );
@@ -721,8 +777,6 @@ function analizarProyecto(directorioRaiz = __dirname, opciones = {}) {
     clausulasPorAridad,
     clausulasRepetidas,
     preguntas,
-    predicadosHechosOrd,
-    predicadosClausulasOrd,
     argumentosRepetidos,
     argumentosSobreLimite,
     lineasNoReconocidas,
@@ -740,8 +794,7 @@ if (require.main === module) {
   console.log(`  - Cláusulas repetidas exactas: ${res.clausulasRepetidas.length}`);
   console.log(`Preguntas generales: ${res.preguntas.general.total} / ${METAS.preguntasGenerales}`);
   console.log(`Preguntas específicas: ${res.preguntas.especifica.total} / ${METAS.preguntasEspecificas}`);
-  console.log(`Predicados distintos (hechos): ${res.predicadosHechosOrd.length}`);
-  console.log(`Argumentos repetidos (hechos): ${res.argumentosRepetidos.length}`);
+  console.log(`Argumentos repetidos: ${res.argumentosRepetidos.length}`);
   console.log(`Archivo actualizado: ${res.archivoSalida}`);
 
   if (res.hechosRepetidos.length > 0) {
@@ -777,6 +830,7 @@ module.exports = {
   eliminarComentariosPreservandoLineas,
   extraerSentenciasProlog,
   dividirNivelSuperior,
+  extraerArgumentosDeExpresion,
   parsearTermino,
   contarPreguntas,
   analizarProyecto,

@@ -4829,6 +4829,8 @@ aparece_en(sombrero_loco, batman_arkham_city).
 aparece_en(riddler, batman_arkham_city).
 aparece_en(harley_quinn, batman_arkham_city).
 aparece_en(dr_freeze, batman_arkham_city).
+aparece_en(dr_freeze, batman_arkham_knight).
+aparece_en(jim_gordon, batman_arkham_asylum).
 
 aparece_en(atreus, god_of_war_ragnarok).
 aparece_en(atreus, god_of_war_2018).
@@ -4857,12 +4859,17 @@ aparece_en(lev, the_last_of_us_2_remastered).
 
 aparece_en(logan, marvels_wolverine).
 aparece_en(jean, marvels_wolverine).
+aparece_en(leech, marvels_wolverine).
+aparece_en(calisto, marvels_wolverine).
 aparece_en(mystique, marvels_wolverine).
 aparece_en(sabretooth, marvels_wolverine).
 aparece_en(essex, marvels_wolverine).
+aparece_en(trask, marvels_wolverine).
 aparece_en(omega_red, marvels_wolverine).
 aparece_en(deathstrike, marvels_wolverine).
 aparece_en(la_mano, marvels_wolverine).
+aparece_en(reavers, marvels_wolverine).
+aparece_en(centinelas, marvels_wolverine).
 
 aparece_en(peter_parker, marvels_spider_man_2).
 aparece_en(miles_morales, marvels_spider_man_2).
@@ -4928,6 +4935,7 @@ es_rival_de(faye, thor).
 es_rival_de(kratos, thor).
 es_rival_de(elie, abby).
 es_rival_de(logan, sabretooth).
+es_rival_de(jean, mystique).
 es_rival_de(jack_krauser, leon_kennedy).
 es_rival_de(nadine_ross, nathan_drake).
 es_rival_de(nadine_ross, sam_drake).
@@ -4961,6 +4969,10 @@ es_amigo_de(jesse, elie).
 es_amigo_de(dina, jesse).
 es_amigo_de(lev, abby).
 es_amigo_de(mystique, logan).
+es_amigo_de(leech, logan).
+es_amigo_de(leech, jean).
+es_amigo_de(leech, calisto).
+es_amigo_de(calisto, jean).
 es_amigo_de(peter_parker, miles_morales).
 es_amigo_de(black_cat, peter_parker).
 es_amigo_de(harry_osborn, peter_parker).
@@ -4988,6 +5000,10 @@ es_amigo_de(alfred, batman).
 es_amigo_de(batwoman, batman).
 es_amigo_de(batwoman, robin).
 es_amigo_de(batwoman, nightwing).
+es_amigo_de(dr_freeze, espantapajaros).
+es_amigo_de(dr_freeze, joker).
+es_amigo_de(dr_freeze, dos_caras).
+es_amigo_de(riddler, dos_caras).
 
 /*Hechos sobre parejas 
     es_pareja_de(pareja, pareja 2)*/
@@ -4999,6 +5015,7 @@ es_pareja_de(faye, kratos).
 es_pareja_de(lysandra, kratos).
 es_pareja_de(mj, peter_parker).
 es_pareja_de(jean, logan).
+es_pareja_de(harley_quinn, joker).
 es_pareja_de(cat_woman, batman).
 es_pareja_de(talia_algul, batman).
 es_pareja_de(elena_fisher, nathan_drake).
@@ -5023,6 +5040,11 @@ es_maestro_de(victor_sullivan, nathan_drake).
 es_maestro_de(aloy_nora, beta_clon).
 es_maestro_de(marcus_fenix, jd_fenix).
 
+/* Subordinados */
+es_subordinado_de(la_mano, deathstrike).
+es_subordinado_de(reavers, trask).
+es_subordinado_de(centinelas, essex).
+
 /* relacion de paternidad o maternidad 
     es_hijo_de(hijo, padre o madre)*/
 es_hijo_de(gohan, son_goku).
@@ -5043,6 +5065,7 @@ es_hijo_de(jd_fenix, marcus_fenix).
 es_hijo_de(jd_fenix, anya_stroud).
 es_hijo_de(kait_diaz, reina_reyna).
 es_hijo_de(reina_reyna, reina_myrrah).
+es_hijo_de(batwoman, jim_gordon).
 es_hijo_de(nightwing, batman).
 es_hijo_de(nisa_algul, rasalgul).
 es_hijo_de(talia_algul, rasalgul).
@@ -5093,20 +5116,34 @@ es_enemigo_de(killercroc, batman).
 es_enemigo_de(riddler, batman).
 es_enemigo_de(dr_freeze, batman).
 es_enemigo_de(sombrero_loco, batman).
+es_enemigo_de(sombrero_loco, jim_gordon).
 es_enemigo_de(harley_quinn, batman).
 es_enemigo_de(deadshoot, batman).
 es_enemigo_de(deadstroke, batman).
+es_enemigo_de(hugo_strange, batman).
+es_enemigo_de(deadshoot, robin).
+es_enemigo_de(dos_caras, robin).
+es_enemigo_de(el_pinguino, nightwing).
+es_enemigo_de(riddler, nightwing).
+
 es_enemigo_de(zeus, kratos).
 es_enemigo_de(odin, kratos).
 es_enemigo_de(baldur, kratos).
 es_enemigo_de(heimdall, atreus).
 es_enemigo_de(heimdall, kratos).
+
 es_enemigo_de(essex, logan).
 es_enemigo_de(essex, jean).
 es_enemigo_de(sabretooth, logan).
 es_enemigo_de(essex, mystique).
 es_enemigo_de(la_mano, logan).
 es_enemigo_de(la_mano, jean).
+es_enemigo_de(omega_red, logan).
+es_enemigo_de(omega_red, mystique).
+es_enemigo_de(omega_red, sabretooth).
+es_enemigo_de(trask, logan).
+es_enemigo_de(trask, essex).
+
 es_enemigo_de(venom, peter_parker).
 es_enemigo_de(sand_man, peter_parker).
 es_enemigo_de(kraven, peter_parker).
@@ -5115,6 +5152,7 @@ es_enemigo_de(venom, miles_morales).
 es_enemigo_de(sand_man, miles_morales).
 es_enemigo_de(kraven, miles_morales).
 es_enemigo_de(scorpion, miles_morales).
+
 es_enemigo_de(krav_vraahk, marcus_fenix).
 es_enemigo_de(krav_vraahk, dom_santiago).
 es_enemigo_de(general_raam, marcus_fenix).
@@ -5129,15 +5167,18 @@ es_enemigo_de(reina_reyna, kait_diaz).
 es_enemigo_de(reina_reyna, jd_fenix).
 es_enemigo_de(reina_reyna, del_walker).
 es_enemigo_de(reina_reyna, marcus_fenix).
+
 es_enemigo_de(osmund_saddler, leon_kennedy).
 es_enemigo_de(osmund_saddler, ashley_graham).
 es_enemigo_de(osmund_saddler, luis_sera).
 es_enemigo_de(jack_krauser, leon_kennedy).
 es_enemigo_de(jack_krauser, luis_sera).
+
 es_enemigo_de(rafe_adler, nathan_drake).
 es_enemigo_de(rafe_adler, sam_drake).
 es_enemigo_de(rafe_adler, elena_fisher).
 es_enemigo_de(rafe_adler, victor_sullivan).
+
 es_enemigo_de(tilda_van_der_meer, aloy_nora).
 es_enemigo_de(tilda_van_der_meer, beta_clon).
 es_enemigo_de(tilda_van_der_meer, varl).
@@ -5493,17 +5534,20 @@ saga_dragon_ball(X, _, _, _).
 ¿Que personajes aparecene en el sparking zero?
 aparece_en(X, db_sparking_zero).
 
-¿Que personajes aparecene en the last of us 2 remastered?
-aparece_en(X, the_last_of_us_2_remastered).
+¿Personajes que aparecene en cualquier juego de dragon ball?
+aparece_en(X, _Y), saga_dragon_ball(_Y, _, _, _). 
 
-¿Que personajes aparecen en god of war ragnarok?
-aparece_en(X, god_of_war_ragnarok).
+¿Que personajes aparecene en the last of us la saga?
+aparece_en(X, _Y), saga_the_last_of_us_lanzamiento_villano(_Y, _, _, _).
+
+¿Que personajes aparecen en god of war?
+aparece_en(X, _Y), saga_god_of_war_lanzamiento_villano(_Y, _, _, _).
 
 ¿quienes son villanos?
 se_considera(X, villano).
 
-¿Que personajes salen en batman arkham knight?
-aparece_en(X, batman_arkham_knight).
+¿Que personajes salen en la saga batman arkham?
+aparece_en(X, _Y), saga_batman_arkham_lanzamiento_villano(_Y, _, _, _).
 
 ¿Quienes son heroes?
 se_considera(X, heroe).
@@ -5870,6 +5914,9 @@ es_hijo_de(X, _Y).
 
 ¿MAestros?
 es_maestro_de(X, _Y).
+
+¿Aparece en marvels wolverine?
+aparece_en(X, marvels_wolverine).
 */
 
 
@@ -5923,12 +5970,6 @@ saga_dragon_ball(db_sparking_zero, _, X, _).
 ¿Cuantos personajes tenia el tenkaichi 3?
 saga_dragon_ball(dbz_budokai_tenkaichi_3, _, X, _).
 
-¿Quien es el enemigo de batman que aparece en el juego batman arkham knight?
-es_enemigo_de(X, batman), aparece_en(X, batman_arkham_knight).
-
-¿Quien es el enemigo de batman que aparece en el juego batman arkham asylum?
-es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
-
 ¿Cual es el nombre y puesto del empleado con clave emp_01?
 empleado_tienda(emp_01, Nombre, Puesto).
 
@@ -5950,6 +5991,12 @@ protagonista_de(X, luigis_mansion_3), (es_hermano_de(X, Y); es_hermano_de(Y, X))
 ¿Quien es el protagonista de batman arkham knight?
 protagonista_de(X, batman_arkham_knight).
 
+¿Quien es el enemigo de batman que aparece en el juego batman arkham knight?
+es_enemigo_de(X, batman), aparece_en(X, batman_arkham_knight).
+
+¿Quien es el enemigo de batman que aparece en el juego batman arkham asylum?
+es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
+
 ¿Quien es el alumno de batman que sale en batman arkham knight?
 es_maestro_de(batman, X), aparece_en(X, batman_arkham_knight).
 
@@ -5958,6 +6005,18 @@ es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
 
 ¿Enemigo de batman que fue su maestro?
 es_enemigo_de(X, batman), es_maestro_de(X, batman).
+
+¿Enemigos de robin?
+es_enemigo_de(X, robin).
+
+¿Enemigos de nightwing?
+es_enemigo_de(X, nightwing).
+
+¿Enemigos de batman en arkham origins?
+es_enemigo_de(X, batman), aparece_en(X, batman_arkham_origins).
+
+¿Pareja del joker?
+es_pareja_de(X, joker).
 
 ¿Maestros de batman?
 es_maestro_de(X, batman).
@@ -5970,6 +6029,33 @@ es_maestro_de(X, batman).
 
 ¿Pareja de batman cuyo padre es su enemigo?
 (es_pareja_de(X, batman); es_pareja_de(batman, X)), es_hijo_de(X, _Y), es_enemigo_de(_Y, batman).
+
+¿Hermana de talia?
+(es_hermano_de(X, talia_algul); es_hermano_de(talia_algul, X)).
+
+¿Enegimo de batman que son villanos neutrales?
+es_enemigo_de(X, batman), se_considera(X, villano_neutral), aparece_en(X, batman_arkham_city).
+
+¿Rival de nightwing?
+es_rival_de(X, nightwing); es_rival_de(nightwing, X).
+
+¿Amigo del joker?
+es_amigo_de(X, joker).
+
+¿Antagonista de batman arkham city?
+saga_batman_arkham_lanzamiento_villano(batman_arkham_city, _, _, X).
+
+¿Enemigo de jim gordon?
+es_enemigo_de(X, jim_gordon).
+
+¿Padre de batwoman?
+es_hijo_de(batwoman, X).
+
+¿Antagonista de batman arkham shadow?
+saga_batman_arkham_lanzamiento_villano(batman_arkham_shadow, _, _, X).
+
+¿Antagonista del juego de batman de 2015?
+saga_batman_arkham_lanzamiento_villano(_, _, 2015, X).
 
 ¿Quien es el protagonista de god of war ragnarok?
 protagonista_de(X, god_of_war_ragnarok).
@@ -6161,20 +6247,26 @@ saga_the_last_of_us_lanzamiento_villano(X, _, _, _), vendido_en_videojuegosinc(X
 
 /* CLAUSULAS */
 /* personajes de los videojuegos de batman */
-/* personajes de los videojuegos de batman, son amigos de batman*/
-personajes_juegos_batman(X) :- es_amigo_de(X, batman); es_amigo_de(batman, X).
-/* personajes de los videojuegos de batman, son maestros de batman o alumnos de batman*/
-personajes_juegos_batman(X) :- es_maestro_de(X, batman); es_maestro_de(batman, X).
-/* personajes de los videojuegos de batman, son enemigos de batman*/
-personajes_juegos_batman(X) :- es_enemigo_de(X, batman); es_enemigo_de(batman, X).
-/* personajes de los videojuegos de batman, son hijos de batman*/
-personajes_juegos_batman(X) :- es_hijo_de(X, batman).
-/* personajes de los videojuegos de batman, son pareja de batman*/
-personajes_juegos_batman(X) :- es_pareja_de(X, batman); es_pareja_de(batman, X).
-/* personajes de los videojuegos de batman, son rivales de batman*/
-personajes_juegos_batman(X) :- es_rival_de(X, batman); es_rival_de(batman, X).
-/*Personajes que aparecene en juegos de batman*/
-personajes_juegos_batman(X) :- aparece_en(X, batman_arkham_asylum); aparece_en(X, batman_arkham_shadow); aparece_en(X, batman_arkham_origins); aparece_en(X, batman_arkham_city); aparece_en(X, batman_arkham_knight).
+personajes_juegos_batman(X) :- protagonista_de(X, batman_arkham_knight).
+personajes_juegos_batman(X) :- es_hijo_de(batwoman, X).
+personajes_juegos_batman(X) :- protagonista_de(Y, batman_arkham_knight), es_maestro_de(Y, X).
+personajes_juegos_batman(X) :- es_amigo_de(X, batman), es_maestro_de(X, batman).
+personajes_juegos_batman(X) :- protagonista_de(Y, batman_arkham_knight), (es_pareja_de(X, Y); es_pareja_de(Y, X)), aparece_en(X, batman_arkham_city).
+personajes_juegos_batman(X) :- protagonista_de(Y, batman_arkham_knight), (es_pareja_de(X, Y); es_pareja_de(Y, X)), aparece_en(X, batman_arkham_knight).
+personajes_juegos_batman(X) :- protagonista_de(Y, batman_arkham_knight), (es_enemigo_de(X, Y), aparece_en(X, batman_arkham_asylum)).
+personajes_juegos_batman(X) :- es_enemigo_de(X, robin).
+personajes_juegos_batman(X) :- es_enemigo_de(X, nightwing).
+personajes_juegos_batman(X) :- es_enemigo_de(X, batman), es_maestro_de(X, batman).
+personajes_juegos_batman(X) :- es_enemigo_de(X, batman), aparece_en(X, batman_arkham_origins).
+personajes_juegos_batman(X) :- (es_hermano_de(X, talia_algul); es_hermano_de(talia_algul, X)).
+personajes_juegos_batman(X) :- protagonista_de(Y, batman_arkham_knight), (es_enemigo_de(X, Y), se_considera(X, villano_neutral), aparece_en(X, batman_arkham_city)).
+personajes_juegos_batman(X) :- es_rival_de(X, nightwing); es_rival_de(nightwing, X).
+personajes_juegos_batman(X) :- es_pareja_de(X, joker).
+personajes_juegos_batman(X) :- es_amigo_de(X, joker).
+personajes_juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(batman_arkham_city, _, _, X).
+personajes_juegos_batman(X) :- es_enemigo_de(X, jim_gordon).
+personajes_juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(batman_arkham_shadow, _, _, X).
+personajes_juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(_, _, 2015, X).
 
 /* Personajes de los juegos de god of war */
 tema_god_of_war(X) :- es_arma_del_personaje(X, kratos).
