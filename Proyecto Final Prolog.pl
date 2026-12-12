@@ -4671,6 +4671,7 @@ es_precuela_de(castlevania_lament_of_innocence, castlevania_1).
 es_precuela_de(street_fighter_alpha_1, street_fighter_2_world_warrior).
 es_precuela_de(super_mario_world_2_yoshis_island, super_mario_world).
 es_precuela_de(assassins_creed_mirage, assassins_creed_valhalla).
+es_precuela_de(marvels_spider_man, marvels_spider_man_miles_morales).
 
 /* es_secuela_de(secuela del juego x, juego x)*/
 es_secuela_de(god_of_war_ragnarok, god_of_war_2018).
@@ -4893,6 +4894,8 @@ aparece_en(peter_parker, marvels_spider_man_2).
 aparece_en(miles_morales, marvels_spider_man_2).
 aparece_en(black_cat, marvels_spider_man_2).
 aparece_en(venom, marvels_spider_man_2).
+aparece_en(doctor_octopus, marvels_spider_man).
+aparece_en(tinkerer, marvels_spider_man_miles_morales).
 aparece_en(kraven, marvels_spider_man_2).
 aparece_en(scorpion, marvels_spider_man_2).
 aparece_en(sand_man, marvels_spider_man_2).
@@ -4961,6 +4964,7 @@ es_rival_de(sylens, aloy_nora).
 es_rival_de(robin, jason_tod).
 es_rival_de(nightwing, jason_tod).
 es_rival_de(batwoman, jason_tod).
+es_rival_de(mj, black_cat).
 
 /* Hechos sobre amistades y aliados 
     es_amigo_de(amigo, personje)*/
@@ -5099,6 +5103,7 @@ es_hijo_de(nightwing, batman).
 es_hijo_de(nisa_algul, rasalgul).
 es_hijo_de(talia_algul, rasalgul).
 es_hijo_de(elie, joel).
+es_hijo_de(harry_osborn, norman_osborn).
 
 /* relacion de hermandad 
     es_hermano_de(hermano1, hermano2)*/
@@ -5181,10 +5186,12 @@ es_enemigo_de(venom, peter_parker).
 es_enemigo_de(sand_man, peter_parker).
 es_enemigo_de(kraven, peter_parker).
 es_enemigo_de(scorpion, peter_parker).
+es_enemigo_de(doctor_octopus, peter_parker).
 es_enemigo_de(venom, miles_morales).
 es_enemigo_de(sand_man, miles_morales).
 es_enemigo_de(kraven, miles_morales).
 es_enemigo_de(scorpion, miles_morales).
+es_enemigo_de(tinkerer, miles_morales).
 
 es_enemigo_de(krav_vraahk, marcus_fenix).
 es_enemigo_de(krav_vraahk, dom_santiago).
@@ -5591,8 +5598,8 @@ se_considera(X, neutral); se_considera(X, villano_neutral).
 ¿Quienes son empleados de la tienda videojuegos inc?
 empleado_tienda(_, X, _).
 
-¿Que personajes aparecene en marvels spiderman 2?
-aparece_en(X, marvels_spider_man_2).
+¿Que personajes aparecene en marvels spiderman la saga?
+saga_spiderman_lanzamiento_villano(_Y, _, _, _), aparece_en(X, _Y).
 
 ¿Cuales fueron los torneos de videojuegos inc y sobre que juego eran?
 torneo_local_tienda(_, X, Y, _, _).
@@ -6173,27 +6180,6 @@ es_maestro_de(X, son_goku), (es_pareja_de(_Y, vegeta); es_pareja_de(vegeta, _Y))
 ¿Quien es el hermano de la pareja del amigo de goku que tambien es enemigo de freezer?
 (es_amigo_de(_Y, son_goku); es_amigo_de(son_goku, _Y)), (es_enemigo_de(freezer, _Y); es_enemigo_de(_Y, freezer)), (es_pareja_de(_Z, _Y); es_pareja_de(_Y, _Z)), (es_hermano_de(X, _Z); es_hermano_de(_Z, X)).
 
-¿Maestro de miles morales?
-es_maestro_de(X, miles_morales).
-
-¿Pareja de peter parker?
-es_pareja_de(X, peter_parker); es_pareja_de(peter_parker, X).
-
-¿Amigo en comun de peter parker y su pareja?
-(es_pareja_de(_Y, peter_parker); es_pareja_de(peter_parker, _Y)), (es_amigo_de(peter_parker, X); es_amigo_de(X, peter_parker)), (es_amigo_de(_Y, X); es_amigo_de(X, _Y)).
-
-¿Villano neutral de spiderman el cual es su amigo?
-(es_amigo_de(X, peter_parker); es_amigo_de(peter_parker, X)), se_considera(X, villano_neutral).
-
-¿Amigo de peter el cual es protagonista del juego cuya secuela es spiderman 2?
-(es_amigo_de(X, peter_parker); es_amigo_de(peter_parker, X)), es_secuela_de(marvels_spider_man_2, _Y), protagonista_de(X, _Y).
-
-¿Enemigo en comun de peter y miles, ademas es el villano principal de la entrega marvels spiderman 2?
-saga_spiderman_lanzamiento_villano(marvels_spider_man_2, _, _, X), (es_enemigo_de(X, peter_parker); es_enemigo_de(peter_parker, X)), (es_enemigo_de(X, miles_morales); es_enemigo_de(miles_morales, X)).
-
-¿Juego con 5 dlcs?
-cuenta_con_dlc(X, 5).
-
 ¿Juego el cual es secuela de the last of us 1?
 es_secuela_de(X, the_last_of_us_1_remastered).
 
@@ -6368,11 +6354,81 @@ es_arma_del_personaje(X, ares).
 
 ¿Arma de tanatos?
 es_arma_del_personaje(X, tanatos).
+
+-- spiderman --
+¿Maestro de miles morales?
+es_maestro_de(X, miles_morales).
+
+¿Pareja de peter parker?
+es_pareja_de(X, peter_parker); es_pareja_de(peter_parker, X).
+
+¿Amigo en comun de peter parker y su pareja?
+(es_pareja_de(_Y, peter_parker); es_pareja_de(peter_parker, _Y)), (es_amigo_de(peter_parker, X); es_amigo_de(X, peter_parker)), (es_amigo_de(_Y, X); es_amigo_de(X, _Y)).
+
+¿Villano neutral de spiderman el cual es su amigo?
+(es_amigo_de(X, peter_parker); es_amigo_de(peter_parker, X)), se_considera(X, villano_neutral).
+
+¿Amigo de peter el cual es protagonista del juego cuya secuela es spiderman 2?
+(es_amigo_de(X, peter_parker); es_amigo_de(peter_parker, X)), es_secuela_de(marvels_spider_man_2, _Y), protagonista_de(X, _Y).
+
+¿Enemigo en comun de peter y miles, ademas es el villano principal de la entrega marvels spiderman 2?
+saga_spiderman_lanzamiento_villano(marvels_spider_man_2, _, _, X), (es_enemigo_de(X, peter_parker); es_enemigo_de(peter_parker, X)), (es_enemigo_de(X, miles_morales); es_enemigo_de(miles_morales, X)).
+
+¿Juego con 3 dlcs?
+cuenta_con_dlc(X, 3).
+
+¿Antagonista principal del juego con 3 dlcs?
+cuenta_con_dlc(_Y, 3), saga_spiderman_lanzamiento_villano(_Y, _, _, X).
+
+¿Enemigo de miles pero no de peter?
+(es_enemigo_de(miles_morales, X); es_enemigo_de(X, miles_morales)), \+(es_enemigo_de(peter_parker, X); es_enemigo_de(X, peter_parker)).
+
+¿Es enemigo del protagonista de spiderman 2, pero no es el villano principal de ninguna entrega de spiderman?
+protagonista_de(_Y, marvels_spider_man_2), (es_enemigo_de(X, _Y); es_enemigo_de(_Y, X)), \+saga_spiderman_lanzamiento_villano(_, _, _, X).
+
+¿Amigo de mj?
+es_amigo_de(mj, X); es_amigo_de(X, mj).
+
+¿Rival de mj?
+es_rival_de(mj, X).
+
+¿Padre de harry osborn?
+es_hijo_de(harry_osborn, X).
+
+¿dlc de la saga spiderman?
+es_dlc_de(X, _Y), saga_spiderman_lanzamiento_villano(_Y, _, _, _).
+
+¿precuela spiderman 2?
+es_precuela_de(X, marvels_spider_man_2); es_secuela_de(marvels_spider_man_2, X).
+
+¿Juego secuela del juego donde el protagonista es miles morales?
+protagonista_de(miles_morales, _Y), (es_secuela_de(X, _Y); es_precuela_de(_Y, X)).
+
+¿Juego de spiderman que tiene dlc?
+saga_spiderman_lanzamiento_villano(X, _, _, _), cuenta_con_dlc(X, _).
 */
 
 
 
 /* CLAUSULAS */
+/* personajes de los juegos de spiderman */
+personajes_juegos_spiderman(X) :- es_maestro_de(X, miles_morales).
+personajes_juegos_spiderman(X) :- (es_amigo_de(X, peter_parker); es_amigo_de(peter_parker, X)), es_secuela_de(marvels_spider_man_2, Y), protagonista_de(X, Y).
+personajes_juegos_spiderman(X) :- es_pareja_de(X, peter_parker); es_pareja_de(peter_parker, X).
+personajes_juegos_spiderman(X) :- es_amigo_de(mj, X); es_amigo_de(X, mj).
+personajes_juegos_spiderman(X) :- es_hijo_de(harry_osborn, X).
+personajes_juegos_spiderman(X) :- saga_spiderman_lanzamiento_villano(marvels_spider_man_2, _, _, X).
+personajes_juegos_spiderman(X) :- cuenta_con_dlc(Y, 3), saga_spiderman_lanzamiento_villano(Y, _, _, X).
+personajes_juegos_spiderman(X) :- (es_enemigo_de(miles_morales, X); es_enemigo_de(X, miles_morales)), \+(es_enemigo_de(peter_parker, X); es_enemigo_de(X, peter_parker)).
+personajes_juegos_spiderman(X) :- protagonista_de(Y, marvels_spider_man_2), (es_enemigo_de(X, Y); es_enemigo_de(Y, X)), \+saga_spiderman_lanzamiento_villano(_, _, _, X).
+personajes_juegos_spiderman(X) :- es_rival_de(mj, X).
+
+/* juegos de spiderman y sus dlc */
+juegos_spiderman(X) :- saga_spiderman_lanzamiento_villano(X, _, _, _), cuenta_con_dlc(X, _).
+juegos_spiderman(X) :- es_precuela_de(X, marvels_spider_man_2); es_secuela_de(marvels_spider_man_2, X).
+juegos_spiderman(X) :- protagonista_de(miles_morales, Y), (es_secuela_de(X, Y); es_precuela_de(Y, X)).
+juegos_spiderman(X) :- es_dlc_de(X, Y), saga_spiderman_lanzamiento_villano(Y, _, _, _).
+
 /* personajes de los videojuegos de batman */
 personajes_juegos_batman(X) :- protagonista_de(X, batman_arkham_knight).
 personajes_juegos_batman(X) :- es_hijo_de(batwoman, X).
@@ -6394,6 +6450,8 @@ personajes_juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(batman_ark
 personajes_juegos_batman(X) :- es_enemigo_de(X, jim_gordon).
 personajes_juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(batman_arkham_shadow, _, _, X).
 personajes_juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(_, _, 2015, X).
+
+/* */
 
 /* Clausulas juego wolverine */
 personajes_juegos_wolverine(X) :- protagonista_de(X, marvels_wolverine).

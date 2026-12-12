@@ -1,24 +1,25 @@
 RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)
-Total de hechos (todos): 4651 / 2300 (META CUMPLIDA)
-  - Hechos de 2 o más argumentos: 2712 / 2300 (META CUMPLIDA)
+Total de hechos (todos): 4658 / 2300 (META CUMPLIDA)
+  - Hechos de 2 o más argumentos: 2719 / 2300 (META CUMPLIDA)
   - Hechos de 1 argumento: 1939
-  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 984 | 3 arg(s): 669 | 4 arg(s): 993 | 5 arg(s): 63 | 8 arg(s): 3
+  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 991 | 3 arg(s): 669 | 4 arg(s): 993 | 5 arg(s): 63 | 8 arg(s): 3
   - Hechos repetidos exactos: 0
-Total de cláusulas de Horn: 91 / 150 (faltan 59)
-  - Distribución por argumentos en cabeza: 1 arg(s): 91
+Total de cláusulas de Horn: 105 / 150 (faltan 45)
+  - Distribución por argumentos en cabeza: 1 arg(s): 105
   - Cláusulas repetidas exactas: 0
 Preguntas generales: 132 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
-Preguntas específicas: 135 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas específicas: 145 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Argumentos en umbral de riesgo (>= 40 repeticiones): 2
 
 ALERTAS (ELEMENTOS REPETIDOS O NO RECONOCIDOS)
 Argumentos con >= 40 repeticiones (2):
-  X - 229
-  _ - 96
+  X - 269
+  _ - 110
 
-Argumentos repetidos (1968):
-X - 229
-_ - 96
+Argumentos repetidos (1972):
+X - 269
+_ - 110
+Y - 38
 batman - 34
 batman_arkham_knight - 34
 kratos - 30
@@ -26,7 +27,6 @@ heroe - 28
 2004 - 27
 2023 - 27
 2013 - 26
-Y - 26
 2012 - 25
 2017 - 25
 videojuegos_inc - 25
@@ -39,6 +39,7 @@ playstation_5 - 23
 son_goku - 23
 2008 - 22
 2011 - 22
+marvels_spider_man_2 - 22
 2002 - 21
 2006 - 21
 2014 - 21
@@ -58,9 +59,9 @@ marcus_fenix - 19
 dragon_ball_z_kakarot - 18
 equipos_34 - 18
 god_of_war_ragnarok - 18
+peter_parker - 18
 2007 - 17
 2018 - 17
-marvels_spider_man_2 - 17
 playstation_4 - 17
 villano - 17
 2003 - 15
@@ -82,6 +83,7 @@ aloy_nora - 13
 batman_arkham_asylum - 13
 control_seminuevo - 13
 leon_kennedy - 13
+miles_morales - 13
 nathan_drake - 13
 videojuegos_inc_centro - 13
 2026 - 12
@@ -90,8 +92,8 @@ nintendo_switch_2 - 12
 videojuegos_inc_sendero_sur - 12
 gears_of_war_1 - 11
 jean - 11
+marvels_spider_man - 11
 nightwing - 11
-peter_parker - 11
 resident_evil_4_remake - 11
 thor - 11
 vegeta - 11
@@ -115,7 +117,6 @@ gohan - 9
 joker - 9
 krilin - 9
 la_mano - 9
-marvels_spider_man - 9
 odin - 9
 reina_reyna - 9
 videojuegos_inc_mirasierra - 9
@@ -130,7 +131,7 @@ gears_of_war_3 - 8
 jd_fenix - 8
 jefe_maestro - 8
 joy_con_2 - 8
-miles_morales - 8
+marvels_spider_man_miles_morales - 8
 reina_myrrah - 8
 robin - 8
 the_legend_of_zelda_breath_of_the_wild - 8
@@ -147,6 +148,7 @@ god_of_war_1 - 7
 horizon_zero_dawn - 7
 kait_diaz - 7
 maestro_roshi - 7
+mj - 7
 osmund_saddler - 7
 playstation_2 - 7
 rafe_adler - 7
@@ -170,7 +172,6 @@ halo_infinite - 6
 heimdall - 6
 jack_krauser - 6
 mario - 6
-marvels_spider_man_miles_morales - 6
 monster_hunter_rise - 6
 monster_hunter_world - 6
 neutral - 6
@@ -228,6 +229,7 @@ god_of_war_2 - 5
 goten - 5
 gta_vice_city - 5
 hanzo_scorpion - 5
+harry_osborn - 5
 isaac_clarke - 5
 jason_tod - 5
 joy_con - 5
@@ -283,6 +285,7 @@ assassins_creed_2 - 4
 assassins_creed_brotherhood - 4
 assassins_creed_revelations - 4
 assassins_creed_shadows - 4
+black_cat - 4
 black_goku - 4
 bulma - 4
 caliope - 4
@@ -420,7 +423,6 @@ bane - 3
 basica - 3
 batman_arkham_shadow - 3
 bills - 3
-black_cat - 3
 black_desert_online - 3
 black_myth_wukong - 3
 blade_and_soul - 3
@@ -473,6 +475,7 @@ diciembre_17 - 3
 dina - 3
 dino_crisis_2 - 3
 dino_crisis_3 - 3
+doctor_octopus - 3
 domingo - 3
 donkey_kong_tropical_freeze - 3
 dragon_quest_11 - 3
@@ -549,7 +552,6 @@ halo_reach - 3
 halo_wars - 3
 hard_corps_uprising - 3
 harley_quinn - 3
-harry_osborn - 3
 haunting_ground - 3
 hitman_3 - 3
 homefront_the_revolution - 3
@@ -632,7 +634,6 @@ miercoles - 3
 mimir - 3
 minecraft - 3
 mir4 - 3
-mj - 3
 monster_hunter_1 - 3
 monster_hunter_4_ultimate - 3
 monster_hunter_dos - 3
@@ -777,6 +778,7 @@ the_saboteur - 3
 the_scroll_of_taiwu - 3
 the_seven_deadly_sins_origin - 3
 throne_and_liberty - 3
+tinkerer - 3
 tower_of_fantasy - 3
 triangle_strategy - 3
 troubleshooter_abandoned_children - 3
@@ -848,6 +850,7 @@ wwf_smackdown_just_bring_it - 3
 2199 - 2
 235 - 2
 287 - 2
+3 - 2
 32 - 2
 599 - 2
 685 - 2
@@ -1645,6 +1648,7 @@ ninja_gaiden_2_black - 2
 no_more_heroes_1 - 2
 no_more_heroes_2 - 2
 no_more_heroes_3 - 2
+norman_osborn - 2
 nostalgia - 2
 noviembre_14 - 2
 noviembre_22 - 2
