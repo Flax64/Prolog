@@ -1,43 +1,45 @@
 RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)
-Total de hechos (todos): 4669 / 2300 (META CUMPLIDA)
-  - Hechos de 2 o más argumentos: 2730 / 2300 (META CUMPLIDA)
+Total de hechos (todos): 4671 / 2300 (META CUMPLIDA)
+  - Hechos de 2 o más argumentos: 2732 / 2300 (META CUMPLIDA)
   - Hechos de 1 argumento: 1939
-  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 1002 | 3 arg(s): 669 | 4 arg(s): 993 | 5 arg(s): 63 | 8 arg(s): 3
+  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 1004 | 3 arg(s): 669 | 4 arg(s): 993 | 5 arg(s): 63 | 8 arg(s): 3
   - Hechos repetidos exactos: 0
-Total de cláusulas de Horn: 120 / 150 (faltan 30)
-  - Distribución por argumentos en cabeza: 1 arg(s): 120
+Total de cláusulas de Horn: 142 / 150 (faltan 8)
+  - Distribución por argumentos en cabeza: 1 arg(s): 142
   - Cláusulas repetidas exactas: 0
 Preguntas generales: 132 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
-Preguntas específicas: 159 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas específicas: 175 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 1, fuentes: Proyecto Final Prolog.pl)
 Argumentos en umbral de riesgo (>= 40 repeticiones): 3
 
 ALERTAS (ELEMENTOS REPETIDOS O NO RECONOCIDOS)
+Preguntas específicas repetidas (1):
+  [x2] Proyecto Final Prolog.pl:6428, Proyecto Final Prolog.pl:6467: ¿Amigo del hermano de gohan?
 Argumentos con >= 40 repeticiones (3):
-  X - 307
-  _ - 122
-  Y - 40
+  X - 384
+  _ - 130
+  Y - 66
 
 Argumentos repetidos (1980):
-X - 307
-_ - 122
-Y - 40
+X - 384
+_ - 130
+Y - 66
 batman - 34
 batman_arkham_knight - 34
 kratos - 30
+son_goku - 29
 heroe - 28
 2004 - 27
 2013 - 27
 2023 - 27
 2012 - 25
 2017 - 25
+db_sparking_zero - 25
 videojuegos_inc - 25
 2009 - 24
-db_sparking_zero - 24
 marvels_wolverine - 24
 2001 - 23
 2010 - 23
 playstation_5 - 23
-son_goku - 23
 2008 - 22
 2011 - 22
 2015 - 22
@@ -59,16 +61,18 @@ marcus_fenix - 19
 2021 - 18
 dragon_ball_z_kakarot - 18
 equipos_34 - 18
-god_of_war_ragnarok - 18
 peter_parker - 18
 2007 - 17
 2018 - 17
+god_of_war_ragnarok - 17
 playstation_4 - 17
 villano - 17
+gohan - 16
 2003 - 15
 2019 - 15
 2025 - 15
 gears_5 - 15
+vegeta - 15
 1299 - 14
 1399 - 14
 1998 - 14
@@ -90,16 +94,17 @@ nightwing - 13
 videojuegos_inc_centro - 13
 2026 - 12
 god_of_war_2018 - 12
+krilin - 12
 nintendo_switch_2 - 12
 videojuegos_inc_sendero_sur - 12
+villano_neutral - 12
+Z - 12
 gears_of_war_1 - 11
 jean - 11
 marvels_spider_man - 11
 resident_evil_4_remake - 11
 robin - 11
 thor - 11
-vegeta - 11
-villano_neutral - 11
 1199 - 10
 1995 - 10
 batman_arkham_origins - 10
@@ -116,9 +121,7 @@ xbox_series_s - 10
 dualsense - 9
 freya - 9
 god_of_war_3 - 9
-gohan - 9
 joker - 9
-krilin - 9
 la_mano - 9
 odin - 9
 reina_reyna - 9
@@ -130,15 +133,16 @@ xbox_wireless_controller - 9
 control_nuevo - 8
 dom_santiago - 8
 dr_freeze - 8
+freezer - 8
 gears_of_war_3 - 8
 jd_fenix - 8
 jefe_maestro - 8
 joy_con_2 - 8
+maestro_roshi - 8
 marvels_spider_man_miles_morales - 8
 reina_myrrah - 8
 the_legend_of_zelda_breath_of_the_wild - 8
 walter - 8
-Z - 8
 2 - 7
 baldur - 7
 dos_caras - 7
@@ -148,10 +152,11 @@ equipos_28 - 7
 faye - 7
 gears_of_war_2 - 7
 god_of_war_1 - 7
+goten - 7
 horizon_zero_dawn - 7
 jason_tod - 7
 kait_diaz - 7
-maestro_roshi - 7
+majin_buu_bueno - 7
 mj - 7
 osmund_saddler - 7
 playstation_2 - 7
@@ -168,14 +173,16 @@ xbox_one_s - 7
 1099 - 6
 1991 - 6
 assassins_creed_valhalla - 6
+black_goku - 6
+db_xenoverse_2 - 6
 doom_eternal - 6
 elden_ring - 6
 equipos_120 - 6
-freezer - 6
 god_of_war_ghost_of_sparta - 6
 halo_infinite - 6
 heimdall - 6
 jack_krauser - 6
+jiren - 6
 mario - 6
 monster_hunter_rise - 6
 monster_hunter_world - 6
@@ -190,6 +197,7 @@ the_legend_of_zelda_tears_of_the_kingdom - 6
 the_witcher_3 - 6
 tilda_van_der_meer - 6
 xbox_360 - 6
+zamazu - 6
 1249 - 5
 1988 - 5
 1990 - 5
@@ -202,6 +210,7 @@ assassins_creed_odyssey - 5
 assassins_creed_origins - 5
 barret_wallace - 5
 beta_clon - 5
+bills - 5
 bloodborne - 5
 cat_woman - 5
 consola_reacondicionada - 5
@@ -211,7 +220,6 @@ damon_baird - 5
 dante_cazador - 5
 dark_souls_3 - 5
 db_fighterz - 5
-db_xenoverse_2 - 5
 del_walker - 5
 doom_slayer - 5
 dualshock_2 - 5
@@ -229,7 +237,6 @@ gears_of_war_4 - 5
 gears_of_war_judgment - 5
 general_raam - 5
 god_of_war_2 - 5
-goten - 5
 gta_vice_city - 5
 hanzo_scorpion - 5
 harley_quinn - 5
@@ -244,6 +251,7 @@ little_nightmares_1 - 5
 little_nightmares_2 - 5
 luigi - 5
 luis_sera - 5
+majin_buu_malo - 5
 metroid_dread - 5
 noviembre_10 - 5
 noviembre_11 - 5
@@ -251,6 +259,7 @@ noviembre_13 - 5
 noviembre_18 - 5
 noviembre_21 - 5
 noviembre_9 - 5
+numero_18 - 5
 octubre_25 - 5
 outer_wilds - 5
 playstation_1 - 5
@@ -268,10 +277,12 @@ tenshinhan - 5
 the_legend_of_zelda_ocarina_of_time - 5
 tifa_lockhart - 5
 trask - 5
+trunks_futuro - 5
 varl - 5
 vergil_sparda - 5
 watch_dogs_1 - 5
 watch_dogs_2 - 5
+whis - 5
 xbox_360_wireless_controller - 5
 xbox_one - 5
 xbox_one_s_wireless_controller - 5
@@ -290,7 +301,6 @@ assassins_creed_brotherhood - 4
 assassins_creed_revelations - 4
 assassins_creed_shadows - 4
 black_cat - 4
-black_goku - 4
 bulma - 4
 caliope - 4
 castlevania_1 - 4
@@ -355,7 +365,6 @@ leech - 4
 lysandra - 4
 mafia_2 - 4
 mafia_3 - 4
-majin_buu_malo - 4
 mario_kart_8_deluxe - 4
 metal_gear_solid_v_the_phantom_pain - 4
 metro_exodus - 4
@@ -368,6 +377,7 @@ nadine_ross - 4
 noviembre_1 - 4
 noviembre_17 - 4
 noviembre_6 - 4
+numero_17 - 4
 octubre_27 - 4
 octubre_29 - 4
 omega_red - 4
@@ -401,10 +411,8 @@ uncharted_3_drakes_deception - 4
 uncharted_drakes_fortune - 4
 uncharted_golden_abyss - 4
 venom - 4
-whis - 4
 wolfenstein_2_new_colossus - 4
 wolfenstein_the_new_order - 4
-zamazu - 4
 1149 - 3
 1499 - 3
 1987 - 3
@@ -430,7 +438,6 @@ aztech_forgotten_gods - 3
 bane - 3
 basica - 3
 batman_arkham_shadow - 3
-bills - 3
 black_desert_online - 3
 black_myth_wukong - 3
 blade_and_soul - 3
@@ -559,6 +566,7 @@ halo_reach - 3
 halo_wars - 3
 hard_corps_uprising - 3
 haunting_ground - 3
+hit - 3
 hitman_3 - 3
 homefront_the_revolution - 3
 hugo_strange - 3
@@ -569,7 +577,6 @@ inzoi - 3
 it_takes_two - 3
 jak_2_renegade - 3
 jesse - 3
-jiren - 3
 jueves - 3
 julio_28 - 3
 just_cause_1 - 3
@@ -679,7 +686,6 @@ noviembre_19 - 3
 noviembre_4 - 3
 noviembre_5 - 3
 noviembre_7 - 3
-numero_18 - 3
 octubre_10 - 3
 octubre_11 - 3
 octubre_18 - 3
@@ -789,7 +795,6 @@ triangle_strategy - 3
 troubleshooter_abandoned_children - 3
 true_crime_new_york_city - 3
 true_crime_streets_of_la - 3
-trunks_futuro - 3
 uncharted_2_among_thieves - 3
 uncharted_the_lost_legacy - 3
 unicorn_overlord - 3
@@ -1284,7 +1289,6 @@ helldivers_2 - 2
 henry_stauf - 2
 heros_adventure_road_to_passion - 2
 hexyz_force - 2
-hit - 2
 hitman_2_2018 - 2
 hitman_2_silent_assassin - 2
 hitman_2016 - 2
@@ -1427,7 +1431,6 @@ madden_nfl_98 - 2
 madden_nfl_99 - 2
 mag - 2
 magna_carta_tears_of_blood - 2
-majin_buu_bueno - 2
 man_of_medan - 2
 mario_kart_64 - 2
 mario_kart_7 - 2
@@ -1663,7 +1666,6 @@ noviembre_27 - 2
 noviembre_29 - 2
 noviembre_8 - 2
 nude_maker - 2
-numero_17 - 2
 obscure_1 - 2
 obscure_2 - 2
 octopath_traveler_1 - 2

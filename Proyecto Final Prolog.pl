@@ -4961,6 +4961,7 @@ es_rival_de(vegeta, son_goku).
 es_rival_de(jiren, son_goku).
 es_rival_de(jiren, vegeta).
 es_rival_de(hit, son_goku).
+es_rival_de(hit, jiren).
 es_rival_de(baldur, thor).
 es_rival_de(thor, jormungandr).
 es_rival_de(faye, thor).
@@ -5147,6 +5148,7 @@ es_enemigo_de(black_goku, trunks_futuro).
 es_enemigo_de(zamazu, son_goku).
 es_enemigo_de(zamazu, vegeta).
 es_enemigo_de(zamazu, trunks_futuro).
+es_enemigo_de(majin_buu_malo, majin_buu_bueno).
 
 es_enemigo_de(bowser, mario).
 es_enemigo_de(bowser, luigi).
@@ -6150,90 +6152,6 @@ es_dlc_de(X, _), aparece_en(cat_woman, X).
 es_dlc_de(X, _), aparece_en(nightwing, X).
 --------
 
-¿Protagonista de dragon ball sparking zero?
-protagonista_de(X, db_sparking_zero).
-
-¿Pareja de goku?
-es_pareja_de(X, son_goku).
-
-¿Rival de goku?
-es_rival_de(X, son_goku); es_rival_de(son_goku, X).
-
-¿Quien es el hijo de goku y milk?
-es_hijo_de(X, son_goku), es_hijo_de(X, milk).
-
-¿Hermano de gohan?
-es_hermano_de(X, gohan); es_hermano_de(gohan, X).
-
-¿MAestros de goku?
-es_maestro_de(X, son_goku).
-
-¿MAestors de vegeta?
-es_maestro_de(X, vegeta).
-
-¿Enemigos de vegeta en el juego db xenoverse 2?
-(es_enemigo_de(X, vegeta); es_enemigo_de(vegeta, X)), aparece_en(X, db_xenoverse_2).
-
-¿Quien es la pareja de krilin?
-es_pareja_de(X, krilin); es_pareja_de(krilin, X).
-
-¿HErmano de num 18?
-es_hermano_de(X, numero_18); es_hermano_de(numero_18, X).
-
-¿Amigo de goten?
-es_amigo_de(X, goten); es_amigo_de(goten, X).
-
-¿Amigos de goku que aparecen en dbz kakarot?
-(es_amigo_de(X, son_goku); es_amigo_de(son_goku, X)), aparece_en(X, dragon_ball_z_kakarot).
-
-¿Pareja de vegeta?
-es_pareja_de(X, vegeta); es_pareja_de(vegeta, X).
-
-¿Quien es el hhijo de vegeta y bulma?
-es_hijo_de(X, vegeta), es_hijo_de(X, bulma).
-
-¿Enemigos de gohan que salen en db sparking zero?
-(es_enemigo_de(X, gohan); es_enemigo_de(gohan, X)), aparece_en(X, db_sparking_zero).
-
-¿Amigo del hermano de gohan?
-(es_hermano_de(_Y, gohan); es_hermano_de(gohan, _Y)), (es_amigo_de(X, _Y); es_amigo_de(_Y, X)).
-
-¿Enemigo de trunks del futuro en sparking zero?
-(es_enemigo_de(X, trunks_futuro); es_enemigo_de(trunks_futuro, X)), aparece_en(X, db_sparking_zero).
-
-¿Maestro del hijo de goku que sale en dbz fighters?
-es_hijo_de(_Y, son_goku), es_maestro_de(X, _Y), aparece_en(X, db_fighterz).
-
-¿Amigo de son goku que tambien su maestro?
-(es_amigo_de(X, son_goku); es_amigo_de(son_goku, X)), es_maestro_de(X, son_goku).
-
-¿Pareja del amigo de goku, el cual comparte su mismo maestro?
-(es_amigo_de(_Y, son_goku); es_amigo_de(son_goku, _Y)), es_maestro_de(_Z, son_goku), es_maestro_de(_Z, _Y), (es_pareja_de(X, _Y); es_pareja_de(_Y, X)).
-
-¿Maestro de el maestro de vegeta?
-es_maestro_de(_Y, vegeta), es_maestro_de(X, _Y).
-
-¿Hijo del rival de goku?
-es_hijo_de(X, _Y), (es_rival_de(_Y, son_goku); es_rival_de(son_goku, _Y)).
-
-¿Rival del enemigo de freezer cuyo hijo tambien es su enemigo?
-(es_rival_de(X, _Y); es_rival_de(_Y, X)), (es_enemigo_de(_Y, freezer); es_enemigo_de(freezer, _Y)), es_hijo_de(_Z, _Y), (es_enemigo_de(_Z, freezer); es_enemigo_de(freezer, _Z)).
-
-¿Enemigo de cell cuyo hermano es amigo del hijo de vegeta?
-(es_enemigo_de(X, cell); es_enemigo_de(cell, X)), es_hijo_de(_Z, vegeta), (es_amigo_de(_Z, _Y); es_amigo_de(_Y, _Z)), (es_hermano_de(X, _Y); es_hermano_de(_Y, X)).
-
-¿Maestro de goku que tambien es amigo de la pareja de vegeta?
-es_maestro_de(X, son_goku), (es_pareja_de(_Y, vegeta); es_pareja_de(vegeta, _Y)), (es_amigo_de(X, _Y); es_amigo_de(_Y, X)).
-
-¿Quien es el rival en comun de goku y vegeta?
-(es_rival_de(X, son_goku); es_rival_de(son_goku, X)), (es_rival_de(X, vegeta); es_rival_de(vegeta, X)).
-
-¿Que amigo de goku aparece en dragon ball xenoverse 2?
-(es_amigo_de(X, son_goku); es_amigo_de(son_goku, X)), aparece_en(X, db_xenoverse_2).
-
-¿Quien es el hermano de la pareja del amigo de goku que tambien es enemigo de freezer?
-(es_amigo_de(_Y, son_goku); es_amigo_de(son_goku, _Y)), (es_enemigo_de(freezer, _Y); es_enemigo_de(_Y, freezer)), (es_pareja_de(_Z, _Y); es_pareja_de(_Y, _Z)), (es_hermano_de(X, _Z); es_hermano_de(_Z, X)).
-
 ¿Juego el cual es secuela de the last of us 1?
 es_secuela_de(X, the_last_of_us_1_remastered).
 
@@ -6460,11 +6378,168 @@ protagonista_de(miles_morales, _Y), (es_secuela_de(X, _Y); es_precuela_de(_Y, X)
 
 ¿Juego de spiderman que tiene dlc?
 saga_spiderman_lanzamiento_villano(X, _, _, _), cuenta_con_dlc(X, _).
+
+-- dragon ball --
+¿Protagonista de dragon ball sparking zero?
+protagonista_de(X, db_sparking_zero).
+
+¿Pareja de goku?
+es_pareja_de(X, son_goku).
+
+¿Rival de goku?
+es_rival_de(X, son_goku); es_rival_de(son_goku, X).
+
+¿Quien es el hijo de goku y milk?
+es_hijo_de(X, son_goku), es_hijo_de(X, milk).
+
+¿Hermano de gohan?
+es_hermano_de(X, gohan); es_hermano_de(gohan, X).
+
+¿MAestros de goku?
+es_maestro_de(X, son_goku).
+
+¿MAestors de vegeta?
+es_maestro_de(X, vegeta).
+
+¿Enemigos de vegeta en el juego db xenoverse 2?
+(es_enemigo_de(X, vegeta); es_enemigo_de(vegeta, X)), aparece_en(X, db_xenoverse_2).
+
+¿Quien es la pareja de krilin?
+es_pareja_de(X, krilin); es_pareja_de(krilin, X).
+
+¿HErmano de num 18?
+es_hermano_de(X, numero_18); es_hermano_de(numero_18, X).
+
+¿Amigo de goten?
+es_amigo_de(X, goten); es_amigo_de(goten, X).
+
+¿Amigos de goku que aparecen en dbz kakarot?
+(es_amigo_de(X, son_goku); es_amigo_de(son_goku, X)), aparece_en(X, dragon_ball_z_kakarot).
+
+¿Pareja de vegeta?
+es_pareja_de(X, vegeta); es_pareja_de(vegeta, X).
+
+¿Quien es el hhijo de vegeta y bulma?
+es_hijo_de(X, vegeta), es_hijo_de(X, bulma).
+
+¿Enemigos de gohan que salen en db sparking zero?
+(es_enemigo_de(X, gohan); es_enemigo_de(gohan, X)), aparece_en(X, db_sparking_zero).
+
+¿Amigo del hermano de gohan?
+(es_hermano_de(_Y, gohan); es_hermano_de(gohan, _Y)), (es_amigo_de(X, _Y); es_amigo_de(_Y, X)).
+
+¿Enemigo de trunks del futuro en sparking zero?
+(es_enemigo_de(X, trunks_futuro); es_enemigo_de(trunks_futuro, X)), aparece_en(X, db_sparking_zero).
+
+¿Maestro del hijo de goku que sale en dbz fighters?
+es_hijo_de(_Y, son_goku), es_maestro_de(X, _Y), aparece_en(X, db_fighterz).
+
+¿Amigo de son goku que tambien su maestro?
+(es_amigo_de(X, son_goku); es_amigo_de(son_goku, X)), es_maestro_de(X, son_goku).
+
+¿Pareja del amigo de goku, el cual comparte su mismo maestro?
+(es_amigo_de(_Y, son_goku); es_amigo_de(son_goku, _Y)), es_maestro_de(_Z, son_goku), es_maestro_de(_Z, _Y), (es_pareja_de(X, _Y); es_pareja_de(_Y, X)).
+
+¿Maestro de el maestro de vegeta?
+es_maestro_de(_Y, vegeta), es_maestro_de(X, _Y).
+
+¿Hijo del rival de goku?
+es_hijo_de(X, _Y), (es_rival_de(_Y, son_goku); es_rival_de(son_goku, _Y)).
+
+¿Rival del enemigo de freezer cuyo hijo tambien es su enemigo?
+(es_rival_de(X, _Y); es_rival_de(_Y, X)), (es_enemigo_de(_Y, freezer); es_enemigo_de(freezer, _Y)), es_hijo_de(_Z, _Y), (es_enemigo_de(_Z, freezer); es_enemigo_de(freezer, _Z)).
+
+¿Enemigo de cell cuyo hermano es amigo del hijo de vegeta?
+(es_enemigo_de(X, cell); es_enemigo_de(cell, X)), es_hijo_de(_Z, vegeta), (es_amigo_de(_Z, _Y); es_amigo_de(_Y, _Z)), (es_hermano_de(X, _Y); es_hermano_de(_Y, X)).
+
+¿Maestro de goku que tambien es amigo de la pareja de vegeta?
+es_maestro_de(X, son_goku), (es_pareja_de(_Y, vegeta); es_pareja_de(vegeta, _Y)), (es_amigo_de(X, _Y); es_amigo_de(_Y, X)).
+
+¿Quien es el rival en comun de goku y vegeta?
+(es_rival_de(X, son_goku); es_rival_de(son_goku, X)), (es_rival_de(X, vegeta); es_rival_de(vegeta, X)).
+
+¿Que amigo de goku aparece en dragon ball xenoverse 2?
+(es_amigo_de(X, son_goku); es_amigo_de(son_goku, X)), aparece_en(X, db_xenoverse_2).
+
+¿Quien es el hermano de la pareja del amigo de goku que tambien es enemigo de freezer?
+(es_amigo_de(_Y, son_goku); es_amigo_de(son_goku, _Y)), (es_enemigo_de(freezer, _Y); es_enemigo_de(_Y, freezer)), (es_pareja_de(_Z, _Y); es_pareja_de(_Y, _Z)), (es_hermano_de(X, _Z); es_hermano_de(_Z, X)).
+
+¿AMigo del hermano de gohan?
+(es_amigo_de(X, Y); es_amigo_de(Y, X)), (es_hermano_de(Y, gohan); es_hermano_de(gohan, Y)).
+
+¿Enemigo de majin buu bueno?
+es_enemigo_de(X, majin_buu_bueno); es_enemigo_de(majin_buu_bueno, X).
+
+¿Maestro de krilin?
+es_maestro_de(X, krilin).
+
+¿Rival de vegeta que no es protagonista?
+es_rival_de(X, vegeta); es_rival_de(vegeta, X), \+protagonista_de(X, _).
+
+¿Enemigo de trunks del futuro?
+es_enemigo_de(X, trunks_futuro); es_enemigo_de(trunks_futuro, X).
+
+¿Alumno de whis que no es protagonista?
+es_maestro_de(whis, X), \+protagonista_de(X, _).
+
+¿Alumno de bills?
+es_maestro_de(bills, X).
+
+¿Su pareja?
+es_maestro_de(bills, _Y), (es_pareja_de(_Y, X); es_pareja_de(X, _Y)).
+
+¿Hermano de goten?
+es_hermano_de(X, goten); es_hermano_de(goten, X).
+
+¿Alumno del maestro roshi cuya pareja es hermana de 17?
+es_maestro_de(maestro_roshi, X), (es_pareja_de(X, _Y); es_pareja_de(_Y, X)), (es_hermano_de(numero_17, _Y); es_hermano_de(_Y, numero_17)).
+
+¿Pareja de krilin?
+es_pareja_de(X, krilin); es_pareja_de(krilin, X).
+
+¿Enemigo de gohan que no es el enemigo de el majin buu bueno?
+(es_enemigo_de(X, gohan); es_enemigo_de(gohan, X)), \+(es_enemigo_de(X, majin_buu_bueno); es_enemigo_de(majin_buu_bueno, X)).
+
+¿Rival de jiren y no tiene pareja?
+(es_rival_de(X, jiren); es_rival_de(jiren, X)), \+(es_pareja_de(X, _); es_pareja_de(_, X)).
+
+¿Maestro de gohan?
+es_maestro_de(X, gohan).
+
+¿Amigos de la pareja de 18, sin pareja y no es su maestro?
+(es_pareja_de(numero_18, _Y); es_pareja_de(_Y, numero_18)), (es_amigo_de(_Y, X); es_amigo_de(X, _Y)), \+(es_pareja_de(X, _); es_pareja_de(_, X)), \+es_maestro_de(X, _Y).
+
+¿Enemigo de black goku y zamazu, sin pareja?
+(es_enemigo_de(X, black_goku); es_enemigo_de(black_goku, X)), (es_enemigo_de(X, zamazu); es_enemigo_de(zamazu, X)), \+(es_pareja_de(X, _); es_pareja_de(_, X)).
 */
 
 
 
 /* CLAUSULAS */
+/* personajes de los juegos de dragon ball */
+personajes_juegos_dragon_ball(X) :- protagonista_de(X, db_sparking_zero).
+personajes_juegos_dragon_ball(X) :- es_pareja_de(X, son_goku).
+personajes_juegos_dragon_ball(X) :- es_hermano_de(X, goten); es_hermano_de(goten, X).
+personajes_juegos_dragon_ball(X) :- es_hermano_de(X, gohan); es_hermano_de(gohan, X).
+personajes_juegos_dragon_ball(X) :- es_maestro_de(bills, X).
+personajes_juegos_dragon_ball(X) :- es_maestro_de(bills, Y), (es_pareja_de(Y, X); es_pareja_de(X, Y)).
+personajes_juegos_dragon_ball(X) :- (es_amigo_de(X, Y); es_amigo_de(Y, X)), (es_hermano_de(Y, gohan); es_hermano_de(gohan, Y)).
+personajes_juegos_dragon_ball(X) :- es_maestro_de(X, son_goku), (es_pareja_de(Y, vegeta); es_pareja_de(vegeta, Y)), (es_amigo_de(X, Y); es_amigo_de(Y, X)).
+personajes_juegos_dragon_ball(X) :- es_maestro_de(whis, X), \+protagonista_de(X, _).
+personajes_juegos_dragon_ball(X) :- es_maestro_de(maestro_roshi, X), (es_pareja_de(X, Y); es_pareja_de(Y, X)), (es_hermano_de(numero_17, Y); es_hermano_de(Y, numero_17)).
+personajes_juegos_dragon_ball(X) :- es_pareja_de(X, krilin); es_pareja_de(krilin, X).
+personajes_juegos_dragon_ball(X) :- (es_amigo_de(Y, son_goku); es_amigo_de(son_goku, Y)), (es_enemigo_de(freezer, Y); es_enemigo_de(Y, freezer)), (es_pareja_de(Z, Y); es_pareja_de(Y, Z)), (es_hermano_de(X, Z); es_hermano_de(Z, X)).
+personajes_juegos_dragon_ball(X) :- es_maestro_de(X, gohan).
+personajes_juegos_dragon_ball(X) :- es_maestro_de(X, krilin).
+personajes_juegos_dragon_ball(X) :- (es_pareja_de(numero_18, Y); es_pareja_de(Y, numero_18)), (es_amigo_de(Y, X); es_amigo_de(X, Y)), \+(es_pareja_de(X, _); es_pareja_de(_, X)), \+es_maestro_de(X, Y).
+personajes_juegos_dragon_ball(X) :- (es_amigo_de(X, son_goku); es_amigo_de(son_goku, X)), aparece_en(X, db_xenoverse_2).
+personajes_juegos_dragon_ball(X) :- (es_enemigo_de(X, black_goku); es_enemigo_de(black_goku, X)), (es_enemigo_de(X, zamazu); es_enemigo_de(zamazu, X)), \+(es_pareja_de(X, _); es_pareja_de(_, X)).
+personajes_juegos_dragon_ball(X) :- (es_enemigo_de(X, gohan); es_enemigo_de(gohan, X)), \+(es_enemigo_de(X, majin_buu_bueno); es_enemigo_de(majin_buu_bueno, X)).
+personajes_juegos_dragon_ball(X) :- es_enemigo_de(X, majin_buu_bueno); es_enemigo_de(majin_buu_bueno, X).
+personajes_juegos_dragon_ball(X) :- es_rival_de(X, vegeta); es_rival_de(vegeta, X), \+protagonista_de(X, _).
+personajes_juegos_dragon_ball(X) :- es_enemigo_de(X, trunks_futuro); es_enemigo_de(trunks_futuro, X).
+personajes_juegos_dragon_ball(X) :- (es_rival_de(X, jiren); es_rival_de(jiren, X)), \+(es_pareja_de(X, _); es_pareja_de(_, X)).
+
 /* personajes de los juegos de spiderman */
 personajes_juegos_spiderman(X) :- es_maestro_de(X, miles_morales).
 personajes_juegos_spiderman(X) :- (es_amigo_de(X, peter_parker); es_amigo_de(peter_parker, X)), es_secuela_de(marvels_spider_man_2, Y), protagonista_de(X, Y).
@@ -6538,7 +6613,7 @@ personajes_juegos_wolverine(X) :- (es_enemigo_de(X, sabretooth); es_enemigo_de(s
 personajes_juegos_wolverine(X) :- es_subordinado_de(X, trask).
 
 /* Personajes de los juegos de god of war */
-tema_god_of_war(X) :- protagonista_de(X, god_of_war_ragnarok).
+tema_god_of_war(X) :- protagonista_de(X, _Y), se_considera(X, villano_neutral).
 tema_god_of_war(X) :- es_arma_del_personaje(X, kratos).
 tema_god_of_war(X) :- es_rival_de(X, kratos); es_rival_de(kratos, X).
 tema_god_of_war(X) :- es_arma_del_personaje(X, thor).
