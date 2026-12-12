@@ -4844,6 +4844,17 @@ aparece_en(harley_quinn, batman_arkham_city).
 aparece_en(dr_freeze, batman_arkham_city).
 aparece_en(dr_freeze, batman_arkham_knight).
 aparece_en(jim_gordon, batman_arkham_asylum).
+aparece_en(batwoman, a_matter_of_family).
+aparece_en(robin, a_matter_of_family).
+aparece_en(sombrero_loco, season_of_infamy).
+aparece_en(dr_freeze, season_of_infamy).
+aparece_en(rasalgul, season_of_infamy).
+aparece_en(jason_tod, red_hood_story_pack).
+aparece_en(harley_quinn, harley_quinn_story_pack).
+aparece_en(cat_woman, catwomans_revenge).
+aparece_en(robin, a_flip_of_a_coin).
+aparece_en(dos_caras, a_flip_of_a_coin).
+aparece_en(nightwing, gcpd_lockdown).
 
 aparece_en(atreus, god_of_war_2018).
 aparece_en(caliope, god_of_war_chains_of_olympus).
@@ -6096,6 +6107,49 @@ saga_batman_arkham_lanzamiento_villano(batman_arkham_shadow, _, _, X).
 ¿Antagonista del juego de batman de 2015?
 saga_batman_arkham_lanzamiento_villano(_, _, 2015, X).
 
+¿Juego de batman que salio en 2015?
+saga_batman_arkham_lanzamiento_villano(X, _, 2015, _).
+
+¿Juegos donde el villano principal fue el rey rata?
+saga_batman_arkham_lanzamiento_villano(X, _, _, rey_rata).
+
+¿Juego en el que aparece talia algul?
+aparece_en(talia_algul, X).
+
+¿Juego de batman lanzado el 15 de octubre del 2013?
+saga_batman_arkham_lanzamiento_villano(X, octubre_25, 2013, _).
+
+¿Juego de batman en el que aparece killercroc?
+aparece_en(killercroc, X).
+
+¿DLC del juego donde aparece killercroc?
+es_dlc_de(X, _Y), aparece_en(killercroc, _Y).
+
+¿DLC en el que aparece harley quinn?
+es_dlc_de(X, _), aparece_en(harley_quinn, X).
+
+¿DLC en el que aparece red hood o jason tod?
+es_dlc_de(X, _), aparece_en(jason_tod, X).
+
+¿DLC en el que aparece dos cara?
+es_dlc_de(X, _), aparece_en(dos_caras, X).
+
+¿DLC en el que sale robin y batwoman?
+es_dlc_de(X, _), aparece_en(robin, X), aparece_en(batwoman, X).
+
+¿DLC en el que sale dr freeze?
+es_dlc_de(X, _), aparece_en(dr_freeze, X).
+
+¿DLC en de arkham city?
+es_dlc_de(X, batman_arkham_city).
+
+¿DLC en el que aparece catwoman?
+es_dlc_de(X, _), aparece_en(cat_woman, X).
+
+¿DLC en el que aparece nightwing?
+es_dlc_de(X, _), aparece_en(nightwing, X).
+--------
+
 ¿Protagonista de dragon ball sparking zero?
 protagonista_de(X, db_sparking_zero).
 
@@ -6451,7 +6505,22 @@ personajes_juegos_batman(X) :- es_enemigo_de(X, jim_gordon).
 personajes_juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(batman_arkham_shadow, _, _, X).
 personajes_juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(_, _, 2015, X).
 
-/* */
+/* juegos de batman */
+juegos_batman(X) :- aparece_en(killercroc, X).
+juegos_batman(X) :- aparece_en(talia_algul, X).
+juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(X, _, 2015, _).
+juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(X, octubre_25, 2013, _).
+juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(X, _, _, rey_rata).
+juegos_batman(X) :- es_dlc_de(X, batman_arkham_origins). 
+juegos_batman(X) :- es_dlc_de(X, Y), aparece_en(killercroc, Y).
+juegos_batman(X) :- es_dlc_de(X, batman_arkham_city).
+juegos_batman(X) :- es_dlc_de(X, _), aparece_en(jason_tod, X).
+juegos_batman(X) :- es_dlc_de(X, _), aparece_en(harley_quinn, X).
+juegos_batman(X) :- es_dlc_de(X, _), aparece_en(dos_caras, X).
+juegos_batman(X) :- es_dlc_de(X, _), aparece_en(robin, X), aparece_en(batwoman, X).
+juegos_batman(X) :- es_dlc_de(X, _), aparece_en(dr_freeze, X).
+juegos_batman(X) :- es_dlc_de(X, _), aparece_en(cat_woman, X).
+juegos_batman(X) :- es_dlc_de(X, _), aparece_en(nightwing, X).
 
 /* Clausulas juego wolverine */
 personajes_juegos_wolverine(X) :- protagonista_de(X, marvels_wolverine).
