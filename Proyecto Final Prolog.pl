@@ -4852,6 +4852,9 @@ aparece_en(zeus, god_of_war_3).
 aparece_en(baldur, god_of_war_2018).
 aparece_en(lysandra, god_of_war_chains_of_olympus).
 aparece_en(deimos, god_of_war_ghost_of_sparta).
+aparece_en(sindri, god_of_war_2018).
+aparece_en(brok, god_of_war_2018).
+aparece_en(sigrun_valkiria, god_of_war_2018).
 
 aparece_en(elie, the_last_of_us_2_remastered).
 aparece_en(dina, the_last_of_us_2_remastered).
@@ -4971,6 +4974,10 @@ es_amigo_de(freya, kratos).
 es_amigo_de(mimir, kratos).
 es_amigo_de(mimir, atreus).
 es_amigo_de(freya, atreus).
+es_amigo_de(jormungandr, atreus).
+es_amigo_de(sindri, atreus).
+es_amigo_de(brok, kratos).
+es_amigo_de(sigrun_valkiria, freya).
 es_amigo_de(jesse, elie).
 es_amigo_de(dina, jesse).
 es_amigo_de(lev, abby).
@@ -5090,6 +5097,7 @@ es_hermano_de(goten, gohan).
 es_hermano_de(numero_17, numero_18).
 es_hermano_de(joel, tommy).
 es_hermano_de(atreus, caliope).
+es_hermano_de(sindri, brok).
 es_hermano_de(luigi, mario).
 es_hermano_de(nathan_drake, sam_drake).
 es_hermano_de(aloy_nora, beta_clon).
@@ -5941,9 +5949,6 @@ aparece_en(X, marvels_wolverine).
 ¿Quien es el padre de gohan en el videojuego dragon ball sparking zero?
 es_hijo_de(gohan, P), aparece_en(P, db_sparking_zero).
 
-¿Quien es el enemigo de kratos en el juego god of war ragnarok?
-aparece_en(E, god_of_war_ragnarok), es_enemigo_de(E, kratos).
-
 ¿Cuales son los dlcs de marvels spiderman 1?
 es_dlc_de(X, marvels_spider_man).
 
@@ -6000,6 +6005,8 @@ protagonista_de(X, luigis_mansion_3).
 
 ¿Quien es el hermano de el protagonista de luigis mansion 3?
 protagonista_de(X, luigis_mansion_3), (es_hermano_de(X, Y); es_hermano_de(Y, X)).
+
+-- batman --
 
 ¿Quien es el protagonista de batman arkham knight?
 protagonista_de(X, batman_arkham_knight).
@@ -6069,66 +6076,6 @@ saga_batman_arkham_lanzamiento_villano(batman_arkham_shadow, _, _, X).
 
 ¿Antagonista del juego de batman de 2015?
 saga_batman_arkham_lanzamiento_villano(_, _, 2015, X).
-
-¿Quien es el protagonista de god of war ragnarok?
-protagonista_de(X, god_of_war_ragnarok).
-
-¿Quien es el hijo de kratos que aparece en gow ragnarok?
-es_hijo_de(X, kratos), aparece_en(X, god_of_war_ragnarok).
-
-¿Enemigo de kratos en god of war ragnarok?
-(es_enemigo_de(X, kratos); es_enemigo_de(kratos, X)), aparece_en(X, god_of_war_ragnarok).
-
-¿Enemigo de kratos que aparece en god of war 3?
-(es_enemigo_de(X, kratos); es_enemigo_de(kratos, X)), aparece_en(X, god_of_war_3).
-
-¿Quien es el hermano de kratos?
-es_hermano_de(X, kratos).
-
-¿Arma en comun entre kratos y faye?
-es_arma_del_personaje(X, kratos), es_arma_del_personaje(X, faye).
-
-¿Hijo de kratos que aparece en god of war chains of olimpus?
-es_hijo_de(X, kratos), aparece_en(X, god_of_war_chains_of_olympus).
-
-¿Hermana de atreus?
-es_hermano_de(X, atreus); es_hermano_de(atreus, X).
-
-¿Hijo de freya y odin?
-es_hijo_de(X, freya), es_hijo_de(X, odin).
-
-¿Hijo de faye y kratos?
-es_hijo_de(X, faye), es_hijo_de(X, kratos).
-
-¿Pareja de kratos en gow ragnarok?
-es_pareja_de(X, kratos), aparece_en(X, god_of_war_ragnarok).
-
-¿Pareja de kratos en gow chains of olimpus?
-es_pareja_de(X, kratos), aparece_en(X, god_of_war_chains_of_olympus).
-
-¿Hijo de kratos y su pareja en gow ragnarok?
-(es_pareja_de(_Y, kratos); es_pareja_de(kratos, _Y)), aparece_en(_Y, god_of_war_ragnarok), (es_hijo_de(X, kratos), es_hijo_de(X, _Y)).
-
-¿Hijo de kratos y su pareja en gow chains of olimpus?
-(es_pareja_de(_Y, kratos); es_pareja_de(kratos, _Y)), aparece_en(_Y, god_of_war_chains_of_olympus), (es_hijo_de(X, kratos), es_hijo_de(X, _Y)).
-
-¿Protagonista considerado villano neutral?
-protagonista_de(X, _Y), se_considera(X, villano_neutral).
-
-¿Amigo en comun de atreus y kratos?
-(es_amigo_de(X, kratos); es_amigo_de(kratos, X)), (es_amigo_de(X, atreus); es_amigo_de(atreus, X)).
-
-¿Cual es el arma de thor?
-es_arma_del_personaje(X, thor).
-
-¿Cual es el arma de atreus?
-es_arma_del_personaje(X, atreus).
-
-¿Arma de faye?
-es_arma_del_personaje(X, faye).
-
-¿Enemigo de kratos cuya madre es su amiga?
-(es_enemigo_de(X, kratos); es_enemigo_de(kratos, X)), (es_amigo_de(_Y, kratos); es_amigo_de(kratos, _Y)), es_hijo_de(X, _Y).
 
 ¿Protagonista de dragon ball sparking zero?
 protagonista_de(X, db_sparking_zero).
@@ -6253,6 +6200,8 @@ protagonista_de(_Y, the_last_of_us_1_remake), (es_hermano_de(X, _Y); es_hermano_
 ¿Que juegos de la saga the last of us se venden en videojuegos inc para playstation 5?
 saga_the_last_of_us_lanzamiento_villano(X, _, _, _), vendido_en_videojuegosinc(X, playstation_5, _).
 
+-- wolverine --
+
 ¿Protagonista de marvels wolverine?
 protagonista_de(X, marvels_wolverine).
 
@@ -6291,6 +6240,98 @@ es_subordinado_de(X, trask).
 
 ¿Enemigo de la mano y amigo de walter?
 (es_amigo_de(walter, X); es_amigo_de(X, walter)), (es_enemigo_de(X, la_mano); es_enemigo_de(la_mano, X)).
+
+-- god of war --
+
+¿Quien es el enemigo principal de kratos en el juego god of war ragnarok?
+saga_god_of_war_lanzamiento_villano(god_of_war_ragnarok, _, _, X).
+
+¿Quien es el protagonista de god of war ragnarok?
+protagonista_de(X, god_of_war_ragnarok).
+
+¿Quien es el hijo de kratos que aparece en gow ragnarok?
+es_hijo_de(X, kratos), aparece_en(X, god_of_war_ragnarok).
+
+¿Enemigo de kratos en god of war ragnarok?
+(es_enemigo_de(X, kratos); es_enemigo_de(kratos, X)), aparece_en(X, god_of_war_ragnarok).
+
+¿Enemigo de kratos que aparece en god of war 3?
+(es_enemigo_de(X, kratos); es_enemigo_de(kratos, X)), aparece_en(X, god_of_war_3).
+
+¿Quien es el hermano del protagonista de god of war ragnarok?
+protagonista_de(_Y, god_of_war_ragnarok), (es_hermano_de(_Y, X); es_hermano_de(X, _Y)).
+
+¿Arma en comun entre kratos y faye?
+es_arma_del_personaje(X, kratos), es_arma_del_personaje(X, faye).
+
+¿Hijo de kratos que aparece en god of war chains of olimpus?
+es_hijo_de(X, kratos), aparece_en(X, god_of_war_chains_of_olympus).
+
+¿Hermana de atreus?
+es_hermano_de(X, atreus); es_hermano_de(atreus, X).
+
+¿Hijo de freya y odin?
+es_hijo_de(X, freya), es_hijo_de(X, odin).
+
+¿Hijo de faye y kratos?
+es_hijo_de(X, faye), es_hijo_de(X, kratos).
+
+¿Pareja de kratos en gow ragnarok?
+es_pareja_de(X, kratos), aparece_en(X, god_of_war_ragnarok).
+
+¿Pareja de kratos en gow chains of olimpus?
+es_pareja_de(X, kratos), aparece_en(X, god_of_war_chains_of_olympus).
+
+¿Hijo de kratos y su pareja en gow ragnarok?
+(es_pareja_de(_Y, kratos); es_pareja_de(kratos, _Y)), aparece_en(_Y, god_of_war_ragnarok), (es_hijo_de(X, kratos), es_hijo_de(X, _Y)).
+
+¿Hijo de kratos y su pareja en gow chains of olimpus?
+(es_pareja_de(_Y, kratos); es_pareja_de(kratos, _Y)), aparece_en(_Y, god_of_war_chains_of_olympus), (es_hijo_de(X, kratos), es_hijo_de(X, _Y)).
+
+¿Protagonista considerado villano neutral?
+protagonista_de(X, _Y), se_considera(X, villano_neutral).
+
+¿Amigo en comun de atreus y kratos?
+(es_amigo_de(X, kratos); es_amigo_de(kratos, X)), (es_amigo_de(X, atreus); es_amigo_de(atreus, X)).
+
+¿Arma de kratos?
+es_arma_del_personaje(X, kratos).
+
+¿Cual es el arma de thor?
+es_arma_del_personaje(X, thor).
+
+¿Cual es el arma de atreus?
+es_arma_del_personaje(X, atreus).
+
+¿Arma de faye?
+es_arma_del_personaje(X, faye).
+
+¿Enemigo de kratos cuya madre es su amiga?
+(es_enemigo_de(X, kratos); es_enemigo_de(kratos, X)), (es_amigo_de(_Y, kratos); es_amigo_de(kratos, _Y)), es_hijo_de(X, _Y).
+
+¿Rival de kratos?
+es_rival_de(X, kratos); es_rival_de(kratos, X).
+
+¿Madre de atreus que es rival de thor y pareja del protagonista de gow ragnarok?
+es_hijo_de(atreus, X), (es_rival_de(X, thor); es_rival_de(thor, X)), protagonista_de(_Y, god_of_war_ragnarok), (es_pareja_de(X, _Y); es_pareja_de(_Y, X)).
+
+¿Hermano de sindri?
+es_hermano_de(X, sindri); es_hermano_de(sindri, X).
+
+¿Villano de chains of olimpus?
+saga_god_of_war_lanzamiento_villano(god_of_war_chains_of_olympus, _, _, X).
+
+¿Jefe dificil que aparece en gow 2018?
+jefe_dificil(X, _, _), aparece_en(X, god_of_war_2018).
+
+¿Villano principal de la entrega de god of war del 2005?
+saga_god_of_war_lanzamiento_villano(Y, _, 2005, X).
+
+¿Villano principal de la entrega de god of war del 2013?
+saga_god_of_war_lanzamiento_villano(Y, _, 2013, X).
+
+¿Villano principal de la saga de god of war gost of sparta?
+saga_god_of_war_lanzamiento_villano(god_of_war_ghost_of_sparta, _, _, X).
 */
 
 
@@ -6334,16 +6375,28 @@ personajes_juegos_wolverine(X) :- (es_enemigo_de(X, sabretooth); es_enemigo_de(s
 personajes_juegos_wolverine(X) :- es_subordinado_de(X, trask).
 
 /* Personajes de los juegos de god of war */
+tema_god_of_war(X) :- protagonista_de(X, god_of_war_ragnarok).
 tema_god_of_war(X) :- es_arma_del_personaje(X, kratos).
+tema_god_of_war(X) :- es_rival_de(X, kratos); es_rival_de(kratos, X).
 tema_god_of_war(X) :- es_arma_del_personaje(X, thor).
-tema_god_of_war(X) :- es_arma_del_personaje(X, faye).
-tema_god_of_war(X) :- es_arma_del_personaje(X, atreus).
-tema_god_of_war(X) :- es_amigo_de(X, atreus); es_amigo_de(atreus, X).
-tema_god_of_war(X) :- es_amigo_de(X, mimir); es_amigo_de(mimir, X).
-tema_god_of_war(X) :- es_hijo_de(X, kratos), es_hijo_de(X, lysandra).
 tema_god_of_war(X) :- es_hijo_de(X, kratos), es_hijo_de(X, faye).
+tema_god_of_war(X) :- es_arma_del_personaje(X, atreus).
+tema_god_of_war(X) :- es_hijo_de(atreus, X), (es_rival_de(X, thor); es_rival_de(thor, X)), protagonista_de(Y, god_of_war_ragnarok), (es_pareja_de(X, Y); es_pareja_de(Y, X)).
+tema_god_of_war(X) :- saga_god_of_war_lanzamiento_villano(god_of_war_ragnarok, _, _, X).
+tema_god_of_war(X) :- jefe_dificil(X, _, _), aparece_en(X, god_of_war_2018).
+tema_god_of_war(X) :- es_amigo_de(X, atreus); es_amigo_de(atreus, X).
+tema_god_of_war(X) :- es_hermano_de(X, sindri); es_hermano_de(sindri, X).
+tema_god_of_war(X) :- es_pareja_de(X, kratos), aparece_en(X, god_of_war_chains_of_olympus).
+tema_god_of_war(X) :- es_hijo_de(X, kratos), es_hijo_de(X, lysandra).
 tema_god_of_war(X) :- es_hijo_de(X, odin), es_hijo_de(X, freya).
 tema_god_of_war(X) :- es_enemigo_de(X, atreus); es_enemigo_de(atreus, X).
+tema_god_of_war(X) :- (es_enemigo_de(X, kratos); es_enemigo_de(kratos, X)), aparece_en(X, god_of_war_3).
+tema_god_of_war(X) :- protagonista_de(Y, god_of_war_ragnarok), (es_hermano_de(Y, X); es_hermano_de(X, Y)).
+tema_god_of_war(X) :- saga_god_of_war_lanzamiento_villano(god_of_war_chains_of_olympus, _, _, X).
+tema_god_of_war(X) :- saga_god_of_war_lanzamiento_villano(_, _, 2005, X).
+tema_god_of_war(X) :- saga_god_of_war_lanzamiento_villano(_, _, 2013, X).
+tema_god_of_war(X) :- saga_god_of_war_lanzamiento_villano(god_of_war_ghost_of_sparta, _, _, X).
+
 
 /* juegos de pelea por saga
 saga_street_fighter(nombre juego, fecha lanzamiento, cantidad peleadores, jefe o novedad)
