@@ -3994,7 +3994,7 @@ protagonista_de(ryu_hayabusa, ninja_gaiden_2_black).
 protagonista_de(rock_mega_man, mega_man_11).
 protagonista_de(dante_cazador, devil_may_cry_5).
 protagonista_de(vergil_sparda, devil_may_cry_3).
-protagonista_de(ellie_williams, the_last_of_us_2_remastered).
+protagonista_de(ellie, the_last_of_us_2_remastered).
 protagonista_de(lara_croft, shadow_of_the_tomb_raider).
 protagonista_de(agente_47, hitman_3).
 protagonista_de(sub_zero, mortal_kombat_11).
@@ -4157,10 +4157,10 @@ es_arma_del_personaje(katana_yamato, vergil_sparda).
 es_arma_del_personaje(espada_force_edge, vergil_sparda).
 es_arma_del_personaje(guanteletes_beowulf, vergil_sparda).
 es_arma_del_personaje(espadas_espectrales, vergil_sparda).
-es_arma_del_personaje(navaja_mariposa, ellie_williams).
-es_arma_del_personaje(arco_recurvo, ellie_williams).
-es_arma_del_personaje(escopeta_corredera, ellie_williams).
-es_arma_del_personaje(rifle_de_cerrojo, ellie_williams).
+es_arma_del_personaje(navaja_mariposa, ellie).
+es_arma_del_personaje(arco_recurvo, ellie).
+es_arma_del_personaje(escopeta_corredera, ellie).
+es_arma_del_personaje(rifle_de_cerrojo, ellie).
 es_arma_del_personaje(pistolas_gemelas, lara_croft).
 es_arma_del_personaje(arco_compuesto, lara_croft).
 es_arma_del_personaje(piolet_escalada, lara_croft).
@@ -4883,7 +4883,7 @@ aparece_en(sindri, god_of_war_2018).
 aparece_en(brok, god_of_war_2018).
 aparece_en(sigrun_valkiria, god_of_war_2018).
 
-aparece_en(elie, the_last_of_us_2_remastered).
+aparece_en(ellie, the_last_of_us_2_remastered).
 aparece_en(dina, the_last_of_us_2_remastered).
 aparece_en(jesse, the_last_of_us_2_remastered).
 aparece_en(joel, the_last_of_us_2_remastered).
@@ -4972,7 +4972,7 @@ es_rival_de(baldur, thor).
 es_rival_de(thor, jormungandr).
 es_rival_de(faye, thor).
 es_rival_de(kratos, thor).
-es_rival_de(elie, abby).
+es_rival_de(ellie, abby).
 es_rival_de(logan, sabretooth).
 es_rival_de(jean, mystique).
 es_rival_de(jack_krauser, leon_kennedy).
@@ -5009,7 +5009,7 @@ es_amigo_de(jormungandr, atreus).
 es_amigo_de(sindri, atreus).
 es_amigo_de(brok, kratos).
 es_amigo_de(sigrun_valkiria, freya).
-es_amigo_de(jesse, elie).
+es_amigo_de(jesse, ellie).
 es_amigo_de(dina, jesse).
 es_amigo_de(lev, abby).
 es_amigo_de(mystique, logan).
@@ -5060,7 +5060,7 @@ es_amigo_de(riddler, dos_caras).
 es_pareja_de(milk, son_goku).
 es_pareja_de(bulma, vegeta).
 es_pareja_de(numero_18, krilin).
-es_pareja_de(dina, elie).
+es_pareja_de(dina, ellie).
 es_pareja_de(faye, kratos).
 es_pareja_de(lysandra, kratos).
 es_pareja_de(mj, peter_parker).
@@ -5120,7 +5120,7 @@ es_hijo_de(batwoman, jim_gordon).
 es_hijo_de(nightwing, batman).
 es_hijo_de(nisa_algul, rasalgul).
 es_hijo_de(talia_algul, rasalgul).
-es_hijo_de(elie, joel).
+es_hijo_de(ellie, joel).
 es_hijo_de(harry_osborn, norman_osborn).
 
 /* relacion de hermandad 
@@ -6156,25 +6156,6 @@ es_dlc_de(X, _), aparece_en(cat_woman, X).
 
 ¿DLC en el que aparece nightwing?
 es_dlc_de(X, _), aparece_en(nightwing, X).
---------
-
-¿Juego el cual es secuela de the last of us 1?
-es_secuela_de(X, the_last_of_us_1_remastered).
-
-¿Padre de elie?
-es_hijo_de(elie, X).
-
-¿Hermano del padre de elie?
-es_hijo_de(elie, _Y), (es_hermano_de(_Y, X); es_hermano_de(X, _Y)).
-
-¿Amigo del rival de elie?
-(es_rival_de(_Y, elie); es_rival_de(elie, _Y)), (es_amigo_de(_Y, X); es_amigo_de(X, _Y)).
-
-¿Quien es el hermano del protagonista de the last of us 1 remake que aparece en the last of us 2 remastered?
-protagonista_de(_Y, the_last_of_us_1_remake), (es_hermano_de(X, _Y); es_hermano_de(_Y, X)), aparece_en(X, the_last_of_us_2_remastered).
-
-¿Que juegos de la saga the last of us se venden en videojuegos inc para playstation 5?
-saga_the_last_of_us_lanzamiento_villano(X, _, _, _), vendido_en_videojuegosinc(X, playstation_5, _).
 
 -- wolverine --
 
@@ -6554,11 +6535,59 @@ saga_dragon_ball(X, _, _Y, _Z), _Y >= 70, _Y =< 90, _Z =< 1000.
 
 ¿Juego de dragon ball que salio en junio 5 del 2008?
 saga_dragon_ball(X, junio_5_2008, _, _).
+
+-- the last of us --
+¿Protagonista de the last of us 2?
+
+
+¿Juego el cual es secuela de the last of us 1?
+es_secuela_de(X, the_last_of_us_1_remastered).
+
+¿Padre de ellie?
+es_hijo_de(ellie, X).
+
+¿Hermano del padre de ellie?
+es_hijo_de(ellie, _Y), (es_hermano_de(_Y, X); es_hermano_de(X, _Y)).
+
+¿Amigo del rival de ellie?
+(es_rival_de(_Y, ellie); es_rival_de(ellie, _Y)), (es_amigo_de(_Y, X); es_amigo_de(X, _Y)).
+
+¿Quien es el hermano del protagonista de the last of us 1 remake que aparece en the last of us 2 remastered?
+protagonista_de(_Y, the_last_of_us_1_remake), (es_hermano_de(X, _Y); es_hermano_de(_Y, X)), aparece_en(X, the_last_of_us_2_remastered).
+
+¿Que juegos de la saga the last of us se venden en videojuegos inc para playstation 5?
+saga_the_last_of_us_lanzamiento_villano(X, _, _, _), vendido_en_videojuegosinc(X, playstation_5, _).
+
+¿Rival de ellie?
+(es_rival_de(X, ellie); es_rival_de(ellie, X)).
+
+¿Amigos de la pareja de ellie?
+es_pareja_de(X, ellie); es_pareja_de(ellie, X).
+
+¿Amigos de dina?
+es_amigo_de(dina, X); es_amigo_de(X, dina).
+
+¿villano de the last of us 1?
+saga_the_last_of_us_lanzamiento_villano(the_last_of_us_1, _, _, X).
+
+¿villano de the last of us 2?
+saga_the_last_of_us_lanzamiento_villano(the_last_of_us_2, _, _, X).
 */
 
 
 
 /* CLAUSULAS */
+/* personajes de los juegos de the last of us*/
+personajes_juegos_the_last_of_us(X) :- protagonista_de(X, the_last_of_us_2_remastered).
+personajes_juegos_the_last_of_us(X) :- es_hijo_de(ellie, X).
+personajes_juegos_the_last_of_us(X) :- protagonista_de(Y, the_last_of_us_1_remake), (es_hermano_de(X, Y); es_hermano_de(Y, X)), aparece_en(X, the_last_of_us_2_remastered).
+personajes_juegos_the_last_of_us(X) :- (es_rival_de(X, ellie); es_rival_de(ellie, X)).
+personajes_juegos_the_last_of_us(X) :- es_pareja_de(X, ellie); es_pareja_de(ellie, X).
+personajes_juegos_the_last_of_us(X) :- es_amigo_de(dina, X); es_amigo_de(X, dina).
+personajes_juegos_the_last_of_us(X) :- (es_rival_de(Y, ellie); es_rival_de(ellie, Y)), (es_amigo_de(Y, X); es_amigo_de(X, Y)).
+personajes_juegos_the_last_of_us(X) :- saga_the_last_of_us_lanzamiento_villano(the_last_of_us_2, _, _, X).
+personajes_juegos_the_last_of_us(X) :- saga_the_last_of_us_lanzamiento_villano(the_last_of_us_1, _, _, X).
+
 /* personajes de los juegos de dragon ball */
 personajes_juegos_dragon_ball(X) :- protagonista_de(X, db_sparking_zero).
 personajes_juegos_dragon_ball(X) :- es_pareja_de(X, son_goku).

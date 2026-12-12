@@ -4,25 +4,25 @@ Total de hechos (todos): 4677 / 2300 (META CUMPLIDA)
   - Hechos de 1 argumento: 1939
   - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 1010 | 3 arg(s): 669 | 4 arg(s): 993 | 5 arg(s): 63 | 8 arg(s): 3
   - Hechos repetidos exactos: 0
-Total de cláusulas de Horn: 154 / 150 (META CUMPLIDA)
-  - Distribución por argumentos en cabeza: 1 arg(s): 154
+Total de cláusulas de Horn: 163 / 150 (META CUMPLIDA)
+  - Distribución por argumentos en cabeza: 1 arg(s): 163
   - Cláusulas repetidas exactas: 0
 Preguntas generales: 132 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
-Preguntas específicas: 187 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 1, fuentes: Proyecto Final Prolog.pl)
+Preguntas específicas: 193 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 1, fuentes: Proyecto Final Prolog.pl)
 Argumentos en umbral de riesgo (>= 40 repeticiones): 3
 
 ALERTAS (ELEMENTOS REPETIDOS O NO RECONOCIDOS)
 Preguntas específicas repetidas (1):
-  [x2] Proyecto Final Prolog.pl:6434, Proyecto Final Prolog.pl:6473: ¿Amigo del hermano de gohan?
+  [x2] Proyecto Final Prolog.pl:6415, Proyecto Final Prolog.pl:6454: ¿Amigo del hermano de gohan?
 Argumentos con >= 40 repeticiones (3):
-  X - 415
-  _ - 144
-  Y - 71
+  X - 439
+  _ - 148
+  Y - 78
 
-Argumentos repetidos (1984):
-X - 415
-_ - 144
-Y - 71
+Argumentos repetidos (1983):
+X - 439
+_ - 148
+Y - 78
 batman - 34
 batman_arkham_knight - 34
 kratos - 30
@@ -64,10 +64,12 @@ equipos_34 - 18
 peter_parker - 18
 2007 - 17
 2018 - 17
+ellie - 17
 god_of_war_ragnarok - 17
 playstation_4 - 17
 villano - 17
 gohan - 16
+the_last_of_us_2_remastered - 16
 2003 - 15
 2019 - 15
 2025 - 15
@@ -81,7 +83,6 @@ vegeta - 15
 consola_seminueva - 14
 essex - 14
 horizon_forbidden_west - 14
-the_last_of_us_2_remastered - 14
 1 - 13
 1996 - 13
 aloy_nora - 13
@@ -142,6 +143,7 @@ joy_con_2 - 8
 maestro_roshi - 8
 marvels_spider_man_miles_morales - 8
 reina_myrrah - 8
+the_last_of_us_1 - 8
 the_legend_of_zelda_breath_of_the_wild - 8
 walter - 8
 2 - 7
@@ -166,8 +168,9 @@ rasalgul - 7
 sabretooth - 7
 shiro - 7
 talia_algul - 7
-the_last_of_us_1 - 7
+the_last_of_us_1_remake - 7
 the_last_of_us_1_remastered - 7
+the_last_of_us_2 - 7
 tren_cole - 7
 victor_sullivan - 7
 xbox_one_s - 7
@@ -193,8 +196,6 @@ nintendo_switch - 6
 noviembre_15 - 6
 resident_evil_village - 6
 sam_drake - 6
-the_last_of_us_1_remake - 6
-the_last_of_us_2 - 6
 the_legend_of_zelda_tears_of_the_kingdom - 6
 the_witcher_3 - 6
 tilda_van_der_meer - 6
@@ -224,12 +225,11 @@ dark_souls_3 - 5
 db_fighterz - 5
 dbz_budokai_3 - 5
 del_walker - 5
+dina - 5
 doom_slayer - 5
 dualshock_2 - 5
 dualshock_4 - 5
 elena_fisher - 5
-elie - 5
-ellie_williams - 5
 equipos_32 - 5
 equipos_36 - 5
 espantapajaros - 5
@@ -495,7 +495,6 @@ devil_may_cry_5 - 3
 diablo_2 - 3
 diablo_4 - 3
 diciembre_17 - 3
-dina - 3
 dino_crisis_2 - 3
 dino_crisis_3 - 3
 doctor_octopus - 3
