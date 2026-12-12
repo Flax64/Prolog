@@ -4090,6 +4090,14 @@ es_arma_del_personaje(hacha_leviatan, faye).
 es_arma_del_personaje(arco_sonico, atreus).
 es_arma_del_personaje(arco_igneo, atreus).
 es_arma_del_personaje(miolnir, thor).
+es_arma_del_personaje(gungnir, odin).
+es_arma_del_personaje(thrungva, freya).
+es_arma_del_personaje(rayo_zeus, zeus).
+es_arma_del_personaje(hofud, heimdall).
+es_arma_del_personaje(brasos_de_esparta, deimos).
+es_arma_del_personaje(espada_de_ares, ares).
+es_arma_del_personaje(espada_de_tanatos, tanatos).
+es_arma_del_personaje(maza_de_persefone, persefone).
 es_arma_del_personaje(espada_maestra, link_heroe).
 es_arma_del_personaje(escudo_hyliano, link_heroe).
 es_arma_del_personaje(arco_de_luz, link_heroe).
@@ -4836,11 +4844,9 @@ aparece_en(dr_freeze, batman_arkham_city).
 aparece_en(dr_freeze, batman_arkham_knight).
 aparece_en(jim_gordon, batman_arkham_asylum).
 
-aparece_en(atreus, god_of_war_ragnarok).
 aparece_en(atreus, god_of_war_2018).
 aparece_en(caliope, god_of_war_chains_of_olympus).
 aparece_en(kratos, god_of_war_ragnarok).
-aparece_en(kratos, god_of_war_chains_of_olympus).
 aparece_en(freya, god_of_war_ragnarok).
 aparece_en(mimir, god_of_war_ragnarok).
 aparece_en(thor, god_of_war_ragnarok).
@@ -4849,6 +4855,9 @@ aparece_en(faye, god_of_war_ragnarok).
 aparece_en(odin, god_of_war_ragnarok).
 aparece_en(heimdall, god_of_war_ragnarok).
 aparece_en(zeus, god_of_war_3).
+aparece_en(ares, god_of_war_1).
+aparece_en(persefone, god_of_war_chains_of_olympus).
+aparece_en(tanatos, god_of_war_ghost_of_sparta).
 aparece_en(baldur, god_of_war_2018).
 aparece_en(lysandra, god_of_war_chains_of_olympus).
 aparece_en(deimos, god_of_war_ghost_of_sparta).
@@ -5938,6 +5947,9 @@ es_maestro_de(X, _Y).
 
 ¿Aparece en marvels wolverine?
 aparece_en(X, marvels_wolverine).
+
+¿Que personajes aparecen en la saga de god of war?
+saga_god_of_war_lanzamiento_villano(_Y, _, _, _), aparece_en(X, _Y).
 */
 
 
@@ -6332,6 +6344,30 @@ saga_god_of_war_lanzamiento_villano(Y, _, 2013, X).
 
 ¿Villano principal de la saga de god of war gost of sparta?
 saga_god_of_war_lanzamiento_villano(god_of_war_ghost_of_sparta, _, _, X).
+
+¿Arma de freya?
+es_arma_del_personaje(X, freya).
+
+¿Arma de odin?
+es_arma_del_personaje(X, odin).
+
+¿Arma de zeus?
+es_arma_del_personaje(X, zeus).
+
+¿Arma de heimdal?
+es_arma_del_personaje(X, heimdall).
+
+¿Arma de deimos?
+es_arma_del_personaje(X, deimos).
+
+¿Arma de persefone?
+es_arma_del_personaje(X, persefone).
+
+¿Arma de ares?
+es_arma_del_personaje(X, ares).
+
+¿Arma de tanatos?
+es_arma_del_personaje(X, tanatos).
 */
 
 
@@ -6383,19 +6419,26 @@ tema_god_of_war(X) :- es_hijo_de(X, kratos), es_hijo_de(X, faye).
 tema_god_of_war(X) :- es_arma_del_personaje(X, atreus).
 tema_god_of_war(X) :- es_hijo_de(atreus, X), (es_rival_de(X, thor); es_rival_de(thor, X)), protagonista_de(Y, god_of_war_ragnarok), (es_pareja_de(X, Y); es_pareja_de(Y, X)).
 tema_god_of_war(X) :- saga_god_of_war_lanzamiento_villano(god_of_war_ragnarok, _, _, X).
+tema_god_of_war(X) :- es_arma_del_personaje(X, odin).
 tema_god_of_war(X) :- jefe_dificil(X, _, _), aparece_en(X, god_of_war_2018).
 tema_god_of_war(X) :- es_amigo_de(X, atreus); es_amigo_de(atreus, X).
+tema_god_of_war(X) :- es_arma_del_personaje(X, freya).
 tema_god_of_war(X) :- es_hermano_de(X, sindri); es_hermano_de(sindri, X).
 tema_god_of_war(X) :- es_pareja_de(X, kratos), aparece_en(X, god_of_war_chains_of_olympus).
 tema_god_of_war(X) :- es_hijo_de(X, kratos), es_hijo_de(X, lysandra).
 tema_god_of_war(X) :- es_hijo_de(X, odin), es_hijo_de(X, freya).
 tema_god_of_war(X) :- es_enemigo_de(X, atreus); es_enemigo_de(atreus, X).
+tema_god_of_war(X) :- es_arma_del_personaje(X, heimdall).
 tema_god_of_war(X) :- (es_enemigo_de(X, kratos); es_enemigo_de(kratos, X)), aparece_en(X, god_of_war_3).
 tema_god_of_war(X) :- protagonista_de(Y, god_of_war_ragnarok), (es_hermano_de(Y, X); es_hermano_de(X, Y)).
+tema_god_of_war(X) :- es_arma_del_personaje(X, deimos).
 tema_god_of_war(X) :- saga_god_of_war_lanzamiento_villano(god_of_war_chains_of_olympus, _, _, X).
+tema_god_of_war(X) :- es_arma_del_personaje(X, persefone).
 tema_god_of_war(X) :- saga_god_of_war_lanzamiento_villano(_, _, 2005, X).
+tema_god_of_war(X) :- es_arma_del_personaje(X, ares).
 tema_god_of_war(X) :- saga_god_of_war_lanzamiento_villano(_, _, 2013, X).
 tema_god_of_war(X) :- saga_god_of_war_lanzamiento_villano(god_of_war_ghost_of_sparta, _, _, X).
+tema_god_of_war(X) :- es_arma_del_personaje(X, tanatos).
 
 
 /* juegos de pelea por saga

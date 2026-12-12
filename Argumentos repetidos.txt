@@ -1,27 +1,27 @@
 RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)
-Total de hechos (todos): 4642 / 2300 (META CUMPLIDA)
-  - Hechos de 2 o más argumentos: 2703 / 2300 (META CUMPLIDA)
+Total de hechos (todos): 4651 / 2300 (META CUMPLIDA)
+  - Hechos de 2 o más argumentos: 2712 / 2300 (META CUMPLIDA)
   - Hechos de 1 argumento: 1939
-  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 975 | 3 arg(s): 669 | 4 arg(s): 993 | 5 arg(s): 63 | 8 arg(s): 3
+  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 984 | 3 arg(s): 669 | 4 arg(s): 993 | 5 arg(s): 63 | 8 arg(s): 3
   - Hechos repetidos exactos: 0
-Total de cláusulas de Horn: 84 / 150 (faltan 66)
-  - Distribución por argumentos en cabeza: 1 arg(s): 84
+Total de cláusulas de Horn: 91 / 150 (faltan 59)
+  - Distribución por argumentos en cabeza: 1 arg(s): 91
   - Cláusulas repetidas exactas: 0
 Preguntas generales: 131 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
-Preguntas específicas: 127 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas específicas: 135 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Argumentos en umbral de riesgo (>= 40 repeticiones): 2
 
 ALERTAS (ELEMENTOS REPETIDOS O NO RECONOCIDOS)
 Argumentos con >= 40 repeticiones (2):
-  X - 215
+  X - 229
   _ - 96
 
-Argumentos repetidos (1965):
-X - 215
+Argumentos repetidos (1968):
+X - 229
 _ - 96
 batman - 34
 batman_arkham_knight - 34
-kratos - 31
+kratos - 30
 heroe - 28
 2004 - 27
 2023 - 27
@@ -48,16 +48,16 @@ logan - 21
 2005 - 20
 2020 - 20
 2024 - 20
-atreus - 20
 xbox_series_x - 20
 2016 - 19
+atreus - 19
 batman_arkham_city - 19
-god_of_war_ragnarok - 19
 marcus_fenix - 19
 2000 - 18
 2021 - 18
 dragon_ball_z_kakarot - 18
 equipos_34 - 18
+god_of_war_ragnarok - 18
 2007 - 17
 2018 - 17
 marvels_spider_man_2 - 17
@@ -109,12 +109,14 @@ xbox_series_s - 10
 1994 - 9
 batman_arkham_origins - 9
 dualsense - 9
+freya - 9
 god_of_war_3 - 9
 gohan - 9
 joker - 9
 krilin - 9
 la_mano - 9
 marvels_spider_man - 9
+odin - 9
 reina_reyna - 9
 videojuegos_inc_mirasierra - 9
 xbox_wireless_controller - 9
@@ -140,12 +142,11 @@ equipos_122 - 7
 equipos_20 - 7
 equipos_28 - 7
 faye - 7
-freya - 7
 gears_of_war_2 - 7
+god_of_war_1 - 7
 horizon_zero_dawn - 7
 kait_diaz - 7
 maestro_roshi - 7
-odin - 7
 osmund_saddler - 7
 playstation_2 - 7
 rafe_adler - 7
@@ -164,8 +165,9 @@ dr_freeze - 6
 elden_ring - 6
 equipos_120 - 6
 freezer - 6
-god_of_war_1 - 6
+god_of_war_ghost_of_sparta - 6
 halo_infinite - 6
+heimdall - 6
 jack_krauser - 6
 mario - 6
 marvels_spider_man_miles_morales - 6
@@ -223,7 +225,6 @@ gears_of_war_4 - 5
 gears_of_war_judgment - 5
 general_raam - 5
 god_of_war_2 - 5
-god_of_war_ghost_of_sparta - 5
 goten - 5
 gta_vice_city - 5
 hanzo_scorpion - 5
@@ -269,12 +270,14 @@ xbox_360_wireless_controller - 5
 xbox_one - 5
 xbox_one_s_wireless_controller - 5
 yancha - 5
+zeus - 5
 1024 - 4
 1986 - 4
 799 - 4
 999 - 4
 abril_28 - 4
 alan_wake_1 - 4
+ares - 4
 ashley_graham - 4
 assassins_creed_2 - 4
 assassins_creed_brotherhood - 4
@@ -293,6 +296,7 @@ dead_space_1 - 4
 dead_space_2 - 4
 dead_space_remake - 4
 deathstrike - 4
+deimos - 4
 devil_may_cry_3 - 4
 diciembre_13 - 4
 diciembre_8 - 4
@@ -329,7 +333,6 @@ gta_liberty_city_stories - 4
 gta_san_andreas - 4
 gta_vice_city_stories - 4
 halo_combat_evolved - 4
-heimdall - 4
 infamous_2 - 4
 infamous_second_son - 4
 jak_3 - 4
@@ -364,6 +367,7 @@ omega_red - 4
 pandoras_tower - 4
 parasite_eve_1 - 4
 parasite_eve_2 - 4
+persefone - 4
 piccolo - 4
 prototype_1 - 4
 prototype_2 - 4
@@ -378,6 +382,7 @@ sonic_frontiers - 4
 super_mario_bros_wonder - 4
 super_mario_world - 4
 system_shock_2 - 4
+tanatos - 4
 the_evil_within_2 - 4
 the_legend_of_zelda_echoes_of_wisdom - 4
 the_legend_of_zelda_majoras_mask - 4
@@ -391,7 +396,6 @@ whis - 4
 wolfenstein_2_new_colossus - 4
 wolfenstein_the_new_order - 4
 zamazu - 4
-zeus - 4
 1149 - 3
 1499 - 3
 1987 - 3
@@ -1063,7 +1067,6 @@ deadlock - 2
 deadstroke - 2
 deathloop - 2
 deep_fear - 2
-deimos - 2
 detroit_become_human - 2
 devil_may_cry_2 - 2
 devil_may_cry_4 - 2
