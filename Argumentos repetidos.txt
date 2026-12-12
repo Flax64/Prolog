@@ -1,39 +1,39 @@
 RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)
-Total de hechos (todos): 4671 / 2300 (META CUMPLIDA)
-  - Hechos de 2 o más argumentos: 2732 / 2300 (META CUMPLIDA)
+Total de hechos (todos): 4677 / 2300 (META CUMPLIDA)
+  - Hechos de 2 o más argumentos: 2738 / 2300 (META CUMPLIDA)
   - Hechos de 1 argumento: 1939
-  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 1004 | 3 arg(s): 669 | 4 arg(s): 993 | 5 arg(s): 63 | 8 arg(s): 3
+  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 1010 | 3 arg(s): 669 | 4 arg(s): 993 | 5 arg(s): 63 | 8 arg(s): 3
   - Hechos repetidos exactos: 0
-Total de cláusulas de Horn: 142 / 150 (faltan 8)
-  - Distribución por argumentos en cabeza: 1 arg(s): 142
+Total de cláusulas de Horn: 154 / 150 (META CUMPLIDA)
+  - Distribución por argumentos en cabeza: 1 arg(s): 154
   - Cláusulas repetidas exactas: 0
 Preguntas generales: 132 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
-Preguntas específicas: 175 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 1, fuentes: Proyecto Final Prolog.pl)
+Preguntas específicas: 187 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 1, fuentes: Proyecto Final Prolog.pl)
 Argumentos en umbral de riesgo (>= 40 repeticiones): 3
 
 ALERTAS (ELEMENTOS REPETIDOS O NO RECONOCIDOS)
 Preguntas específicas repetidas (1):
-  [x2] Proyecto Final Prolog.pl:6428, Proyecto Final Prolog.pl:6467: ¿Amigo del hermano de gohan?
+  [x2] Proyecto Final Prolog.pl:6434, Proyecto Final Prolog.pl:6473: ¿Amigo del hermano de gohan?
 Argumentos con >= 40 repeticiones (3):
-  X - 384
-  _ - 130
-  Y - 66
+  X - 415
+  _ - 144
+  Y - 71
 
-Argumentos repetidos (1980):
-X - 384
-_ - 130
-Y - 66
+Argumentos repetidos (1984):
+X - 415
+_ - 144
+Y - 71
 batman - 34
 batman_arkham_knight - 34
 kratos - 30
 son_goku - 29
+db_sparking_zero - 28
 heroe - 28
 2004 - 27
 2013 - 27
 2023 - 27
 2012 - 25
 2017 - 25
-db_sparking_zero - 25
 videojuegos_inc - 25
 2009 - 24
 marvels_wolverine - 24
@@ -92,13 +92,13 @@ miles_morales - 13
 nathan_drake - 13
 nightwing - 13
 videojuegos_inc_centro - 13
+Z - 13
 2026 - 12
 god_of_war_2018 - 12
 krilin - 12
 nintendo_switch_2 - 12
 videojuegos_inc_sendero_sur - 12
 villano_neutral - 12
-Z - 12
 gears_of_war_1 - 11
 jean - 11
 marvels_spider_man - 11
@@ -118,6 +118,7 @@ super_mario_galaxy - 10
 uncharted_4_a_thiefs_end - 10
 xbox_series_s - 10
 1994 - 9
+db_xenoverse_2 - 9
 dualsense - 9
 freya - 9
 god_of_war_3 - 9
@@ -174,7 +175,8 @@ xbox_one_s - 7
 1991 - 6
 assassins_creed_valhalla - 6
 black_goku - 6
-db_xenoverse_2 - 6
+dbz_budokai_2 - 6
+dbz_budokai_tenkaichi_3 - 6
 doom_eternal - 6
 elden_ring - 6
 equipos_120 - 6
@@ -220,6 +222,7 @@ damon_baird - 5
 dante_cazador - 5
 dark_souls_3 - 5
 db_fighterz - 5
+dbz_budokai_3 - 5
 del_walker - 5
 doom_slayer - 5
 dualshock_2 - 5
@@ -253,6 +256,7 @@ luigi - 5
 luis_sera - 5
 majin_buu_malo - 5
 metroid_dread - 5
+milk - 5
 noviembre_10 - 5
 noviembre_11 - 5
 noviembre_13 - 5
@@ -308,6 +312,7 @@ castlevania_symphony_of_the_night - 4
 cell - 4
 cortana - 4
 cuphead - 4
+dbz_budokai_tenkaichi_2 - 4
 dead_rising_3 - 4
 dead_space_1 - 4
 dead_space_2 - 4
@@ -370,7 +375,6 @@ metal_gear_solid_v_the_phantom_pain - 4
 metro_exodus - 4
 metroid_fusion - 4
 metroid_prime - 4
-milk - 4
 mirrors_edge_catalyst - 4
 monster_hunter_wilds - 4
 nadine_ross - 4
@@ -413,9 +417,11 @@ uncharted_golden_abyss - 4
 venom - 4
 wolfenstein_2_new_colossus - 4
 wolfenstein_the_new_order - 4
+10 - 3
 1149 - 3
 1499 - 3
 1987 - 3
+21 - 3
 500 - 3
 790 - 3
 855 - 3
@@ -472,6 +478,9 @@ darksiders_2 - 3
 darksiders_3 - 3
 dave_the_diver - 3
 days_gone - 3
+db_xenoverse_1 - 3
+dbz_budokai_1 - 3
+dbz_budokai_tenkaichi_1 - 3
 dead_cells - 3
 dead_island_1 - 3
 dead_island_2 - 3
@@ -836,7 +845,6 @@ wwe_smackdown_vs_raw_2011 - 3
 wwf_smackdown_1 - 3
 wwf_smackdown_2_know_your_role - 3
 wwf_smackdown_just_bring_it - 3
-10 - 2
 1015 - 2
 1029 - 2
 1030 - 2
@@ -856,15 +864,16 @@ wwf_smackdown_just_bring_it - 3
 1409 - 2
 1599 - 2
 1989 - 2
-21 - 2
 2199 - 2
 235 - 2
 287 - 2
 3 - 2
 32 - 2
 599 - 2
+64 - 2
 685 - 2
 699 - 2
+7 - 2
 760 - 2
 810 - 2
 825 - 2
@@ -1063,13 +1072,6 @@ dark_souls_1 - 2
 dark_souls_2 - 2
 dark_tales_from_mexico_prelude - 2
 db_final_bout - 2
-db_xenoverse_1 - 2
-dbz_budokai_1 - 2
-dbz_budokai_2 - 2
-dbz_budokai_3 - 2
-dbz_budokai_tenkaichi_1 - 2
-dbz_budokai_tenkaichi_2 - 2
-dbz_budokai_tenkaichi_3 - 2
 dbz_burst_limit - 2
 dbz_hyper_dimension - 2
 dbz_raging_blast - 2
@@ -1324,6 +1326,7 @@ julio_31 - 2
 junio_17 - 2
 junio_19 - 2
 junio_28 - 2
+junio_5_2008 - 2
 junio_6 - 2
 kane_and_lynch_2_dog_days - 2
 kane_and_lynch_dead_men - 2
@@ -1664,6 +1667,7 @@ noviembre_14 - 2
 noviembre_22 - 2
 noviembre_27 - 2
 noviembre_29 - 2
+noviembre_29_2002 - 2
 noviembre_8 - 2
 nude_maker - 2
 obscure_1 - 2

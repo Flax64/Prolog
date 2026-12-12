@@ -2976,25 +2976,25 @@ saga_marvel_vs_capcom(marvel_vs_capcom_fighting_collection, septiembre_12_2024, 
 
 /* Hechos (coleccion juegos de dragon ball con fecha, personajes jugables y precio)
     saga_dragon_ball(nombre juego, fecha lanzamiento, personajes, precio)*/
-saga_dragon_ball(dbz_super_butoden, marzo_20_1993, pers_db_13, 412).
-saga_dragon_ball(dbz_super_butoden_2, diciembre_17_1993, pers_db_10, 432).
-saga_dragon_ball(dbz_hyper_dimension, marzo_29_1996, pers_db_11, 512).
-saga_dragon_ball(dbz_ultimate_battle_22, julio_28_1995, pers_db_27, 542).
-saga_dragon_ball(db_final_bout, agosto_21_1997, pers_db_17, 592).
-saga_dragon_ball(dbz_budokai_1, noviembre_29_2002, pers_db_23, 742).
-saga_dragon_ball(dbz_budokai_2, noviembre_14_2003, pers_db_29, 772).
-saga_dragon_ball(dbz_budokai_3, noviembre_20_2004, pers_db_42, 802).
-saga_dragon_ball(dbz_budokai_tenkaichi_1, octubre_6_2005, pers_db_64, 822).
-saga_dragon_ball(dbz_budokai_tenkaichi_2, octubre_5_2006, pers_db_129, 842).
-saga_dragon_ball(dbz_budokai_tenkaichi_3, octubre_4_2007, pers_db_161, 862).
-saga_dragon_ball(dbz_burst_limit, junio_5_2008, pers_db_21, 892).
-saga_dragon_ball(dbz_raging_blast, noviembre_10_2009, pers_db_73, 922).
-saga_dragon_ball(dbz_raging_blast_2, noviembre_2_2010, pers_db_90, 942).
-saga_dragon_ball(dragon_ball_z_kakarot, enero_16_2020, pers_db_7, 514).
-saga_dragon_ball(db_xenoverse_1, febrero_5_2015, pers_db_47, 1072).
-saga_dragon_ball(db_xenoverse_2, octubre_25_2016, pers_db_87, 1112).
-saga_dragon_ball(db_fighterz, enero_26_2018, pers_db_44, 1212).
-saga_dragon_ball(db_sparking_zero, octubre_11_2024, pers_db_182, 1412).
+saga_dragon_ball(dbz_super_butoden, marzo_20_1993, 13, 412).
+saga_dragon_ball(dbz_super_butoden_2, diciembre_17_1993, 10, 432).
+saga_dragon_ball(dbz_hyper_dimension, marzo_29_1996, 11, 512).
+saga_dragon_ball(dbz_ultimate_battle_22, julio_28_1995, 27, 542).
+saga_dragon_ball(db_final_bout, agosto_21_1997, 17, 592).
+saga_dragon_ball(dbz_budokai_1, noviembre_29_2002, 23, 742).
+saga_dragon_ball(dbz_budokai_2, noviembre_14_2003, 29, 772).
+saga_dragon_ball(dbz_budokai_3, noviembre_20_2004, 42, 802).
+saga_dragon_ball(dbz_budokai_tenkaichi_1, octubre_6_2005, 64, 822).
+saga_dragon_ball(dbz_budokai_tenkaichi_2, octubre_5_2006, 129, 842).
+saga_dragon_ball(dbz_budokai_tenkaichi_3, octubre_4_2007, 161, 862).
+saga_dragon_ball(dbz_burst_limit, junio_5_2008, 21, 892).
+saga_dragon_ball(dbz_raging_blast, noviembre_10_2009, 73, 922).
+saga_dragon_ball(dbz_raging_blast_2, noviembre_2_2010, 90, 942).
+saga_dragon_ball(dragon_ball_z_kakarot, enero_16_2020, 7, 514).
+saga_dragon_ball(db_xenoverse_1, febrero_5_2015, 47, 1072).
+saga_dragon_ball(db_xenoverse_2, octubre_25_2016, 87, 1112).
+saga_dragon_ball(db_fighterz, enero_26_2018, 44, 1212).
+saga_dragon_ball(db_sparking_zero, octubre_11_2024, 182, 1412).
 
 /* Hechos (saga naruto ultimate ninja con fecha, personajes y precio)
     saga_naruto(nombre juego, fecha lanzamiento, personajes, precio)*/
@@ -4700,6 +4700,12 @@ es_secuela_de(final_fantasy_7_rebirth, final_fantasy_7_remake).
 es_secuela_de(final_fantasy_10_2, final_fantasy_10).
 es_secuela_de(castlevania_symphony_of_the_night, castlevania_rondo_of_blood).
 es_secuela_de(the_last_of_us_2_remastered, the_last_of_us_1_remastered).
+es_secuela_de(db_xenoverse_2, db_xenoverse_1).
+es_secuela_de(db_sparking_zero, dbz_budokai_tenkaichi_3).
+es_secuela_de(dbz_budokai_tenkaichi_3, dbz_budokai_tenkaichi_2).
+es_secuela_de(dbz_budokai_tenkaichi_2, dbz_budokai_tenkaichi_1).
+es_secuela_de(dbz_budokai_3, dbz_budokai_2).
+es_secuela_de(dbz_budokai_2, dbz_budokai_1).
 
 /* Hechos sobre expansiones o DLCs 
     cuenta_con_dlc(X, cantidad de DLCs)*/
@@ -6511,6 +6517,43 @@ es_maestro_de(X, gohan).
 
 ¿Enemigo de black goku y zamazu, sin pareja?
 (es_enemigo_de(X, black_goku); es_enemigo_de(black_goku, X)), (es_enemigo_de(X, zamazu); es_enemigo_de(zamazu, X)), \+(es_pareja_de(X, _); es_pareja_de(_, X)).
+
+¿Juego de dragon ball que cuesta menos de 500 pesos?
+saga_dragon_ball(X, _, _, _Y), _Y < 500.
+
+¿Juego de dragon ball que cuestan entre 500 y 600 pesos y no es el juego donde sale milk?
+saga_dragon_ball(X, _, _, _Y), _Y >= 500, _Y =< 600, \+aparece_en(milk, X).
+
+¿Juego de dragon ball en el que salen algun personaje de dragon ball?
+saga_dragon_ball(X, _, _, _), \+ \+ (personajes_juegos_dragon_ball(Y), aparece_en(Y, X)).
+'''' NOTA '''' ----> la doble negacion sirve para comprobar si se cumple la condicion sin generar resultados repetidos
+
+¿Precuela del sparking zero?
+es_secuela_de(db_sparking_zero, X); es_precuela_de(X, db_sparking_zero).
+
+¿Precuela del xenoverse 2?
+es_secuela_de(db_xenoverse_2, X); es_precuela_de(X, db_xenoverse_2).
+
+¿juego con 64 personajes jugables?
+saga_dragon_ball(X, _, 64, _).
+
+¿Precuela del budokai 3?
+es_secuela_de(dbz_budokai_3, X); es_precuela_de(X, dbz_budokai_3).
+
+¿Secuela del budokai 2?
+es_secuela_de(X, dbz_budokai_2); es_precuela_de(dbz_budokai_2, X).
+
+¿Juego de db que salio en noviembre 29 del 2002?
+saga_dragon_ball(X, noviembre_29_2002, _, _).
+
+¿Precuela del tancaichi 3?
+es_precuela_de(X, dbz_budokai_tenkaichi_3); es_secuela_de(dbz_budokai_tenkaichi_3, X).
+
+¿Juego con 70 a 90 jugadores y cuesta menos de 1000 pesos?
+saga_dragon_ball(X, _, _Y, _Z), _Y >= 70, _Y =< 90, _Z =< 1000.
+
+¿Juego de dragon ball que salio en junio 5 del 2008?
+saga_dragon_ball(X, junio_5_2008, _, _).
 */
 
 
@@ -6539,6 +6582,20 @@ personajes_juegos_dragon_ball(X) :- es_enemigo_de(X, majin_buu_bueno); es_enemig
 personajes_juegos_dragon_ball(X) :- es_rival_de(X, vegeta); es_rival_de(vegeta, X), \+protagonista_de(X, _).
 personajes_juegos_dragon_ball(X) :- es_enemigo_de(X, trunks_futuro); es_enemigo_de(trunks_futuro, X).
 personajes_juegos_dragon_ball(X) :- (es_rival_de(X, jiren); es_rival_de(jiren, X)), \+(es_pareja_de(X, _); es_pareja_de(_, X)).
+
+/* juegos de dragon ball y sus dlcs */
+juegos_dragon_ball(X) :- saga_dragon_ball(X, _, _, Y), Y < 500.
+juegos_dragon_ball(X) :- saga_dragon_ball(X, _, _, Y), Y >= 500, Y =< 600, \+aparece_en(milk, X).
+juegos_dragon_ball(X) :- saga_dragon_ball(X, _, _, _), \+ \+ (personajes_juegos_dragon_ball(Y), aparece_en(Y, X)).
+juegos_dragon_ball(X) :- es_secuela_de(db_xenoverse_2, X); es_precuela_de(X, db_xenoverse_2).
+juegos_dragon_ball(X) :- saga_dragon_ball(X, _, 64, _).
+juegos_dragon_ball(X) :- es_secuela_de(db_sparking_zero, X); es_precuela_de(X, db_sparking_zero).
+juegos_dragon_ball(X) :- es_precuela_de(X, dbz_budokai_tenkaichi_3); es_secuela_de(dbz_budokai_tenkaichi_3, X).
+juegos_dragon_ball(X) :- saga_dragon_ball(X, noviembre_29_2002, _, _).
+juegos_dragon_ball(X) :- es_secuela_de(dbz_budokai_3, X); es_precuela_de(X, dbz_budokai_3).
+juegos_dragon_ball(X) :- es_secuela_de(X, dbz_budokai_2); es_precuela_de(dbz_budokai_2, X).
+juegos_dragon_ball(X) :- saga_dragon_ball(X, _, Y, Z), Y >= 70, Y =< 90, Z =< 1000.
+juegos_dragon_ball(X) :- saga_dragon_ball(X, junio_5_2008, _, _).
 
 /* personajes de los juegos de spiderman */
 personajes_juegos_spiderman(X) :- es_maestro_de(X, miles_morales).
@@ -6683,4 +6740,3 @@ juegos_rpg(X) :- saga_bravely_default(X, _, _).
 juegos_rpg(X) :- saga_dragons_dogma(X, _, _, _).
 juegos_rpg(X) :- saga_ni_no_kuni(X, _, _).
 juegos_rpg(X) :- saga_dark_cloud(X, _, _).
-
