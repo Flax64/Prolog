@@ -2263,6 +2263,10 @@ saga_batman_arkham_lanzamiento_villano(batman_arkham_origins, octubre_25, 2013, 
 saga_batman_arkham_lanzamiento_villano(batman_arkham_knight, junio_23, 2015, espantapajaros).
 saga_batman_arkham_lanzamiento_villano(batman_arkham_shadow, octubre_21, 2024, rey_rata).
 
+/* Hecho (sobre la saga wolverine) 
+    saga_wolverine_lanzamiento_villano(Nombre jjuego, dia y mes, año, personaje antagonista principal)*/
+saga_wolverine_lanzamiento_villano(marvels_wolverine, septiembre_15, 2026, essex).
+
 /* Hechos (saga sonic con su fecha de lanzamiento y personaje antagonista principal)
     saga_sonic_lanzamiento_villano(Nombre juego, dia y mes, año, personaje antagonista principal)*/
 saga_sonic_lanzamiento_villano(sonic_the_hedgehog_1, junio_23, 1991, dr_eggman).
@@ -4870,6 +4874,8 @@ aparece_en(deathstrike, marvels_wolverine).
 aparece_en(la_mano, marvels_wolverine).
 aparece_en(reavers, marvels_wolverine).
 aparece_en(centinelas, marvels_wolverine).
+aparece_en(walter, marvels_wolverine).
+aparece_en(shiro, marvels_wolverine).
 
 aparece_en(peter_parker, marvels_spider_man_2).
 aparece_en(miles_morales, marvels_spider_man_2).
@@ -4973,6 +4979,12 @@ es_amigo_de(leech, logan).
 es_amigo_de(leech, jean).
 es_amigo_de(leech, calisto).
 es_amigo_de(calisto, jean).
+es_amigo_de(walter, essex).
+es_amigo_de(walter, mystique).
+es_amigo_de(walter, shiro).
+es_amigo_de(shiro, logan).
+es_amigo_de(shiro, jean).
+es_amigo_de(shiro, mystique).
 es_amigo_de(peter_parker, miles_morales).
 es_amigo_de(black_cat, peter_parker).
 es_amigo_de(harry_osborn, peter_parker).
@@ -5044,6 +5056,7 @@ es_maestro_de(marcus_fenix, jd_fenix).
 es_subordinado_de(la_mano, deathstrike).
 es_subordinado_de(reavers, trask).
 es_subordinado_de(centinelas, essex).
+es_subordinado_de(walter, essex).
 
 /* relacion de paternidad o maternidad 
     es_hijo_de(hijo, padre o madre)*/
@@ -5143,6 +5156,9 @@ es_enemigo_de(omega_red, mystique).
 es_enemigo_de(omega_red, sabretooth).
 es_enemigo_de(trask, logan).
 es_enemigo_de(trask, essex).
+es_enemigo_de(walter, la_mano).
+es_enemigo_de(shiro, la_mano).
+es_enemigo_de(shiro, essex).
 
 es_enemigo_de(venom, peter_parker).
 es_enemigo_de(sand_man, peter_parker).
@@ -5557,9 +5573,6 @@ se_considera(X, neutral); se_considera(X, villano_neutral).
 
 ¿Quienes son empleados de la tienda videojuegos inc?
 empleado_tienda(_, X, _).
-
-¿Quienes aparecene en marvels wolverine?
-aparece_en(X, marvels_wolverine).
 
 ¿Que personajes aparecene en marvels spiderman 2?
 aparece_en(X, marvels_spider_man_2).
@@ -6240,7 +6253,44 @@ protagonista_de(_Y, the_last_of_us_1_remake), (es_hermano_de(X, _Y); es_hermano_
 ¿Que juegos de la saga the last of us se venden en videojuegos inc para playstation 5?
 saga_the_last_of_us_lanzamiento_villano(X, _, _, _), vendido_en_videojuegosinc(X, playstation_5, _).
 
+¿Protagonista de marvels wolverine?
+protagonista_de(X, marvels_wolverine).
 
+¿Pareja de logan?
+(es_pareja_de(X, logan); es_pareja_de(logan, X)).
+
+¿Amigos de jean?
+(es_amigo_de(X, jean); es_amigo_de(jean, X)).
+
+¿Enemigo y rival de logan?
+(es_enemigo_de(X, logan); es_enemigo_de(logan, X)), (es_rival_de(X, logan); es_rival_de(logan, X)).
+
+¿Rival de la pareja del protagonista de marvels wolverine?
+protagonista_de(_Z, marvels_wolverine), (es_pareja_de(_Y, _Z); es_pareja_de(_Z, _Y)), (es_rival_de(X, _Y); es_rival_de(_Y, X)).
+
+¿Antagonista principal de marvels wolverine?
+saga_wolverine_lanzamiento_villano(marvels_wolverine, _, _, X).
+
+¿Subordinados de essex?
+es_subordinado_de(X, essex).
+
+¿Enemigo comun de essex y logan?
+(es_enemigo_de(X, essex); es_enemigo_de(essex, X)), (es_enemigo_de(X, logan); es_enemigo_de(logan, X)).
+
+¿Enemigo en comun del protagonista de wolverine y su pareja cuyo jefe es deathstike?
+protagonista_de(_Z, marvels_wolverine), (es_pareja_de(_Y, _Z); es_pareja_de(_Z, _Y)), (es_enemigo_de(X, _Z); es_enemigo_de(_Z, X)), (es_enemigo_de(X, _Y); es_enemigo_de(_Y, X)), es_subordinado_de(X, deathstrike).
+
+¿Jefe de la mano?
+es_subordinado_de(la_mano, X).
+
+¿Enemigo comun de sabretooth y mystique?
+(es_enemigo_de(X, sabretooth); es_enemigo_de(sabretooth, X)), (es_enemigo_de(X, mystique); es_enemigo_de(mystique, X)).
+
+¿Subordinados de trask?
+es_subordinado_de(X, trask).
+
+¿Enemigo de la mano y amigo de walter?
+(es_amigo_de(walter, X); es_amigo_de(X, walter)), (es_enemigo_de(X, la_mano); es_enemigo_de(la_mano, X)).
 */
 
 
@@ -6267,6 +6317,21 @@ personajes_juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(batman_ark
 personajes_juegos_batman(X) :- es_enemigo_de(X, jim_gordon).
 personajes_juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(batman_arkham_shadow, _, _, X).
 personajes_juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(_, _, 2015, X).
+
+/* Clausulas juego wolverine */
+personajes_juegos_wolverine(X) :- protagonista_de(X, marvels_wolverine).
+personajes_juegos_wolverine(X) :- (es_pareja_de(X, logan); es_pareja_de(logan, X)).
+personajes_juegos_wolverine(X) :- (es_enemigo_de(X, logan); es_enemigo_de(logan, X)), (es_rival_de(X, logan); es_rival_de(logan, X)).
+personajes_juegos_wolverine(X) :- (es_amigo_de(walter, X); es_amigo_de(X, walter)), (es_enemigo_de(X, la_mano); es_enemigo_de(la_mano, X)).
+personajes_juegos_wolverine(X) :- protagonista_de(Z, marvels_wolverine), (es_pareja_de(Y, Z); es_pareja_de(Z, Y)), (es_rival_de(X, Y); es_rival_de(Y, X)).
+personajes_juegos_wolverine(X) :- (es_amigo_de(X, jean); es_amigo_de(jean, X)).
+personajes_juegos_wolverine(X) :- saga_wolverine_lanzamiento_villano(marvels_wolverine, _, _, X).
+personajes_juegos_wolverine(X) :- es_subordinado_de(X, essex).
+personajes_juegos_wolverine(X) :- (es_enemigo_de(X, essex); es_enemigo_de(essex, X)), (es_enemigo_de(X, logan); es_enemigo_de(logan, X)).
+personajes_juegos_wolverine(X) :- protagonista_de(Z, marvels_wolverine), (es_pareja_de(Y, Z); es_pareja_de(Z, Y)), (es_enemigo_de(X, Z); es_enemigo_de(Z, X)), (es_enemigo_de(X, Y); es_enemigo_de(Y, X)), es_subordinado_de(X, deathstrike).
+personajes_juegos_wolverine(X) :- es_subordinado_de(la_mano, X).
+personajes_juegos_wolverine(X) :- (es_enemigo_de(X, sabretooth); es_enemigo_de(sabretooth, X)), (es_enemigo_de(X, mystique); es_enemigo_de(mystique, X)).
+personajes_juegos_wolverine(X) :- es_subordinado_de(X, trask).
 
 /* Personajes de los juegos de god of war */
 tema_god_of_war(X) :- es_arma_del_personaje(X, kratos).

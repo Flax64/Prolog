@@ -1,24 +1,24 @@
 RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)
-Total de hechos (todos): 4621 / 2300 (META CUMPLIDA)
-  - Hechos de 2 o más argumentos: 2682 / 2300 (META CUMPLIDA)
+Total de hechos (todos): 4634 / 2300 (META CUMPLIDA)
+  - Hechos de 2 o más argumentos: 2695 / 2300 (META CUMPLIDA)
   - Hechos de 1 argumento: 1939
-  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 955 | 3 arg(s): 669 | 4 arg(s): 992 | 5 arg(s): 63 | 8 arg(s): 3
+  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 967 | 3 arg(s): 669 | 4 arg(s): 993 | 5 arg(s): 63 | 8 arg(s): 3
   - Hechos repetidos exactos: 0
-Total de cláusulas de Horn: 60 / 150 (faltan 90)
-  - Distribución por argumentos en cabeza: 1 arg(s): 60
+Total de cláusulas de Horn: 73 / 150 (faltan 77)
+  - Distribución por argumentos en cabeza: 1 arg(s): 73
   - Cláusulas repetidas exactas: 0
-Preguntas generales: 132 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
-Preguntas específicas: 105 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas generales: 131 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas específicas: 118 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Argumentos en umbral de riesgo (>= 40 repeticiones): 2
 
 ALERTAS (ELEMENTOS REPETIDOS O NO RECONOCIDOS)
 Argumentos con >= 40 repeticiones (2):
-  X - 138
-  _ - 82
+  X - 183
+  _ - 84
 
-Argumentos repetidos (1958):
-X - 138
-_ - 82
+Argumentos repetidos (1962):
+X - 183
+_ - 84
 batman - 34
 batman_arkham_knight - 34
 heroe - 28
@@ -31,6 +31,7 @@ kratos - 25
 videojuegos_inc - 25
 2009 - 24
 db_sparking_zero - 24
+marvels_wolverine - 24
 2001 - 23
 2010 - 23
 playstation_5 - 23
@@ -42,9 +43,11 @@ son_goku - 23
 2014 - 21
 2015 - 21
 bowser - 21
+logan - 21
 2020 - 20
 2024 - 20
 xbox_series_x - 20
+Y - 20
 2005 - 19
 2016 - 19
 batman_arkham_city - 19
@@ -57,7 +60,6 @@ equipos_34 - 18
 2018 - 17
 atreus - 17
 marvels_spider_man_2 - 17
-marvels_wolverine - 17
 playstation_4 - 17
 villano - 17
 2003 - 15
@@ -71,6 +73,7 @@ god_of_war_ragnarok - 15
 1999 - 14
 2022 - 14
 consola_seminueva - 14
+essex - 14
 horizon_forbidden_west - 14
 the_last_of_us_2_remastered - 14
 1 - 13
@@ -81,12 +84,11 @@ control_seminuevo - 13
 leon_kennedy - 13
 nathan_drake - 13
 videojuegos_inc_centro - 13
-logan - 12
+2026 - 12
 nintendo_switch_2 - 12
 videojuegos_inc_sendero_sur - 12
-Y - 12
-2026 - 11
 gears_of_war_1 - 11
+jean - 11
 nightwing - 11
 peter_parker - 11
 resident_evil_4_remake - 11
@@ -96,6 +98,7 @@ villano_neutral - 11
 1995 - 10
 consola_nueva - 10
 gears_of_war_e_day - 10
+mystique - 10
 playstation_3 - 10
 super_mario_galaxy - 10
 uncharted_4_a_thiefs_end - 10
@@ -106,6 +109,7 @@ dualsense - 9
 gohan - 9
 joker - 9
 krilin - 9
+la_mano - 9
 marvels_spider_man - 9
 reina_reyna - 9
 thor - 9
@@ -123,19 +127,19 @@ god_of_war_2018 - 8
 god_of_war_3 - 8
 god_of_war_chains_of_olympus - 8
 jd_fenix - 8
-jean - 8
 jefe_maestro - 8
 joy_con_2 - 8
 miles_morales - 8
 reina_myrrah - 8
 robin - 8
 the_legend_of_zelda_breath_of_the_wild - 8
+walter - 8
+Z - 8
 2 - 7
 baldur - 7
 equipos_122 - 7
 equipos_20 - 7
 equipos_28 - 7
-essex - 7
 gears_of_war_2 - 7
 horizon_zero_dawn - 7
 kait_diaz - 7
@@ -144,6 +148,8 @@ odin - 7
 osmund_saddler - 7
 playstation_2 - 7
 rafe_adler - 7
+sabretooth - 7
+shiro - 7
 the_last_of_us_1 - 7
 the_last_of_us_1_remastered - 7
 tren_cole - 7
@@ -165,7 +171,6 @@ mario - 6
 marvels_spider_man_miles_morales - 6
 monster_hunter_rise - 6
 monster_hunter_world - 6
-mystique - 6
 neutral - 6
 nintendo_switch - 6
 noviembre_15 - 6
@@ -245,7 +250,6 @@ playstation_1 - 5
 playstation_controller_y_dualshock - 5
 rock_mega_man - 5
 ryu_hayabusa - 5
-sabretooth - 5
 samus_aran - 5
 sixaxis_y_dualshock_3 - 5
 skorge - 5
@@ -255,6 +259,7 @@ super_mario_galaxy_2 - 5
 tenshinhan - 5
 the_legend_of_zelda_ocarina_of_time - 5
 tifa_lockhart - 5
+trask - 5
 varl - 5
 vergil_sparda - 5
 watch_dogs_1 - 5
@@ -286,6 +291,7 @@ dead_rising_3 - 4
 dead_space_1 - 4
 dead_space_2 - 4
 dead_space_remake - 4
+deathstrike - 4
 devil_may_cry_3 - 4
 diciembre_13 - 4
 diciembre_8 - 4
@@ -333,7 +339,6 @@ julio_19 - 4
 junio_23 - 4
 kingdom_hearts_1 - 4
 kingdom_hearts_3 - 4
-la_mano - 4
 leech - 4
 lysandra - 4
 mafia_2 - 4
@@ -376,7 +381,6 @@ the_evil_within_2 - 4
 the_legend_of_zelda_echoes_of_wisdom - 4
 the_legend_of_zelda_majoras_mask - 4
 the_legend_of_zelda_skyward_sword - 4
-trask - 4
 trunks - 4
 uncharted_3_drakes_deception - 4
 uncharted_drakes_fortune - 4
@@ -454,7 +458,6 @@ dead_rising_1 - 3
 dead_rising_2 - 3
 dead_space_3 - 3
 deadshoot - 3
-deathstrike - 3
 destiny_2 - 3
 devil_may_cry_1 - 3
 devil_may_cry_5 - 3
@@ -1744,6 +1747,7 @@ sekiro_juego - 2
 septiembre_1 - 2
 septiembre_10 - 2
 septiembre_14 - 2
+septiembre_15 - 2
 septiembre_23 - 2
 septiembre_24 - 2
 septiembre_25 - 2
