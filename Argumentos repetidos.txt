@@ -1,80 +1,93 @@
 RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)
-Total de hechos (todos): 4677 / 2300 (META CUMPLIDA)
-  - Hechos de 2 o más argumentos: 2738 / 2300 (META CUMPLIDA)
+Total de hechos (todos): 4677 / 2300
+  - Hechos de 2 o más argumentos: 2738 / 2300
   - Hechos de 1 argumento: 1939
   - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 1010 | 3 arg(s): 669 | 4 arg(s): 993 | 5 arg(s): 63 | 8 arg(s): 3
   - Hechos repetidos exactos: 0
-Total de cláusulas de Horn: 163 / 150 (META CUMPLIDA)
-  - Distribución por argumentos en cabeza: 1 arg(s): 163
+Total de cláusulas de Horn: 163 / 150
   - Cláusulas repetidas exactas: 0
-Preguntas generales: 132 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 0, fuentes: Proyecto Final Prolog.pl)
-Preguntas específicas: 193 / 100 (META CUMPLIDA) (consultas ?-: 0, repetidas: 1, fuentes: Proyecto Final Prolog.pl)
-Argumentos en umbral de riesgo (>= 40 repeticiones): 3
+Preguntas generales: 132 / 100 (consultas Prolog: 132, repetidas: 0, consultas repetidas: 0, fuentes: Proyecto Final Prolog.pl)
+Preguntas específicas: 193 / 100 (consultas Prolog: 192, repetidas: 1, consultas repetidas: 2, fuentes: Proyecto Final Prolog.pl)
+Argumentos en umbral de riesgo (>= 40 repeticiones): 0
 
 ALERTAS (ELEMENTOS REPETIDOS O NO RECONOCIDOS)
 Preguntas específicas repetidas (1):
   [x2] Proyecto Final Prolog.pl:6415, Proyecto Final Prolog.pl:6454: ¿Amigo del hermano de gohan?
-Argumentos con >= 40 repeticiones (3):
-  X - 439
-  _ - 148
-  Y - 78
+Consultas Prolog específicas repetidas (2):
+  [x2] Proyecto Final Prolog.pl:6056, Proyecto Final Prolog.pl:6062: es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
+  [x2] Proyecto Final Prolog.pl:6395, Proyecto Final Prolog.pl:6485: es_pareja_de(X, krilin); es_pareja_de(krilin, X).
+Consultas Prolog repetidas entre generales y específicas (1):
+  [x2] Proyecto Final Prolog.pl:5963 (general), Proyecto Final Prolog.pl:6255 (específica): es_arma_del_personaje(X, kratos).
 
-Argumentos repetidos (1983):
-X - 439
-_ - 148
-Y - 78
+Argumentos repetidos (1979):
 batman - 34
 batman_arkham_knight - 34
+
 kratos - 30
+
 son_goku - 29
+
 db_sparking_zero - 28
 heroe - 28
+
 2004 - 27
 2013 - 27
 2023 - 27
+
 2012 - 25
 2017 - 25
 videojuegos_inc - 25
+
 2009 - 24
 marvels_wolverine - 24
+
 2001 - 23
 2010 - 23
 playstation_5 - 23
+
 2008 - 22
 2011 - 22
 2015 - 22
 marvels_spider_man_2 - 22
+
 2002 - 21
 2006 - 21
 2014 - 21
 bowser - 21
 logan - 21
+
 2005 - 20
 2020 - 20
 2024 - 20
 batman_arkham_city - 20
 xbox_series_x - 20
+
 2016 - 19
 atreus - 19
 marcus_fenix - 19
+
 2000 - 18
 2021 - 18
 dragon_ball_z_kakarot - 18
 equipos_34 - 18
 peter_parker - 18
+
 2007 - 17
 2018 - 17
 ellie - 17
 god_of_war_ragnarok - 17
 playstation_4 - 17
 villano - 17
+
 gohan - 16
 the_last_of_us_2_remastered - 16
+
 2003 - 15
 2019 - 15
 2025 - 15
 gears_5 - 15
 vegeta - 15
+
 1299 - 14
 1399 - 14
 1998 - 14
@@ -83,6 +96,7 @@ vegeta - 15
 consola_seminueva - 14
 essex - 14
 horizon_forbidden_west - 14
+
 1 - 13
 1996 - 13
 aloy_nora - 13
@@ -93,19 +107,21 @@ miles_morales - 13
 nathan_drake - 13
 nightwing - 13
 videojuegos_inc_centro - 13
-Z - 13
+
 2026 - 12
 god_of_war_2018 - 12
 krilin - 12
 nintendo_switch_2 - 12
 videojuegos_inc_sendero_sur - 12
 villano_neutral - 12
+
 gears_of_war_1 - 11
 jean - 11
 marvels_spider_man - 11
 resident_evil_4_remake - 11
 robin - 11
 thor - 11
+
 1199 - 10
 1995 - 10
 batman_arkham_origins - 10
@@ -118,6 +134,7 @@ playstation_3 - 10
 super_mario_galaxy - 10
 uncharted_4_a_thiefs_end - 10
 xbox_series_s - 10
+
 1994 - 9
 db_xenoverse_2 - 9
 dualsense - 9
@@ -129,6 +146,7 @@ odin - 9
 reina_reyna - 9
 videojuegos_inc_mirasierra - 9
 xbox_wireless_controller - 9
+
 1992 - 8
 1993 - 8
 1997 - 8
@@ -146,6 +164,7 @@ reina_myrrah - 8
 the_last_of_us_1 - 8
 the_legend_of_zelda_breath_of_the_wild - 8
 walter - 8
+
 2 - 7
 baldur - 7
 dos_caras - 7
@@ -174,6 +193,7 @@ the_last_of_us_2 - 7
 tren_cole - 7
 victor_sullivan - 7
 xbox_one_s - 7
+
 1099 - 6
 1991 - 6
 assassins_creed_valhalla - 6
@@ -201,6 +221,7 @@ the_witcher_3 - 6
 tilda_van_der_meer - 6
 xbox_360 - 6
 zamazu - 6
+
 1249 - 5
 1988 - 5
 1990 - 5
@@ -292,6 +313,7 @@ xbox_one - 5
 xbox_one_s_wireless_controller - 5
 yancha - 5
 zeus - 5
+
 1024 - 4
 1986 - 4
 799 - 4
@@ -417,6 +439,7 @@ uncharted_golden_abyss - 4
 venom - 4
 wolfenstein_2_new_colossus - 4
 wolfenstein_the_new_order - 4
+
 10 - 3
 1149 - 3
 1499 - 3
@@ -844,6 +867,7 @@ wwe_smackdown_vs_raw_2011 - 3
 wwf_smackdown_1 - 3
 wwf_smackdown_2_know_your_role - 3
 wwf_smackdown_just_bring_it - 3
+
 1015 - 2
 1029 - 2
 1030 - 2

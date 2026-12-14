@@ -154,8 +154,60 @@ function dividirNivelSuperior(texto, operador) {
 }
 
 /**
- * Extrae todos los argumentos de cualquier expresión Prolog (hechos, cabezas y cuerpos de reglas,
- * consultas, directivas y términos anidados).
+ * Determina si un término Prolog representa una variable (inicia con mayúscula o '_')
+ * o una cadena vacía, omitiendo átomos entrecomillados.
+ */
+function esVariableProlog(termino) {
+  const s = (termino || '').trim();
+  if (!s) return true;
+
+  if (
+    (s.startsWith("'") && s.endsWith("'") && s.length >= 2) ||
+    (s.startsWith('"') && s.endsWith('"') && s.length >= 2)
+  ) {
+    return false;
+  }
+
+  return /^[A-ZÁÉÍÓÚÜÑ_]/.test(s) || /^[A-ZÁÉÍÓÚÜÑ_]+$/.test(s);
+}
+
+/**
+ * Extrae los elementos de una expresión o lista omitiendo variables Prolog
+ * y descendiendo en términos compuestos o listas anidadas.
+ */
+function procesarArgumentoProlog(arg, argumentos) {
+  const limpio = arg.trim();
+  if (!limpio) return;
+
+  const entreComillas =
+    (limpio.startsWith("'") && limpio.endsWith("'") && limpio.length >= 2) ||
+    (limpio.startsWith('"') && limpio.endsWith('"') && limpio.length >= 2);
+
+  if (!entreComillas && limpio.startsWith('[') && limpio.endsWith(']')) {
+    const contenidoLista = limpio.slice(1, -1).trim();
+    if (!contenidoLista) return;
+    const partesCola = dividirNivelSuperior(contenidoLista, '|');
+    for (const parte of partesCola) {
+      for (const elem of dividirNivelSuperior(parte, ',').filter(Boolean)) {
+        procesarArgumentoProlog(elem, argumentos);
+      }
+    }
+    return;
+  }
+
+  if (!entreComillas && limpio.includes('(')) {
+    argumentos.push(...extraerArgumentosDeExpresion(limpio));
+    return;
+  }
+
+  if (!esVariableProlog(limpio)) {
+    argumentos.push(limpio);
+  }
+}
+
+/**
+ * Extrae todos los argumentos (átomos y constantes, omitiendo variables) de cualquier expresión Prolog
+ * (hechos, cabezas y cuerpos de reglas, consultas, directivas y términos anidados).
  */
 function extraerArgumentosDeExpresion(texto) {
   const argumentos = [];
@@ -201,10 +253,7 @@ function extraerArgumentosDeExpresion(texto) {
           const interior = texto.slice(j + 1, k - 1);
           const args = dividirNivelSuperior(interior, ',').filter(Boolean);
           for (const arg of args) {
-            argumentos.push(arg);
-            if (arg.includes('(')) {
-              argumentos.push(...extraerArgumentosDeExpresion(arg));
-            }
+            procesarArgumentoProlog(arg, argumentos);
           }
           i = k;
           continue;
@@ -403,6 +452,136 @@ function detectarSeccionPregunta(linea, esArchivoProlog) {
 }
 
 /**
+ * Verifica si una expresión (sin `?-` ni punto final) es una consulta Prolog válida.
+ */
+function esConsultaPrologValida(cuerpo) {
+  const s = (cuerpo || '').trim();
+  if (!s || s.includes('...')) return false;
+  if (dividirNivelSuperior(s, ':-').length > 1) return false;
+
+  const operadoresInfijos = ['=:=', '=\\=', '\\==', '=<', '>=', '==', '\\=', '<', '>', '='];
+  let tienePredicado = false;
+
+  const validarOperacionInfija = (expr) => {
+    for (const op of operadoresInfijos) {
+      const partes = dividirNivelSuperior(expr, op);
+      if (partes.length === 2 && partes[0] && partes[1]) {
+        return true;
+      }
+    }
+    const partesIs = dividirNivelSuperior(expr, ' is ');
+    if (partesIs.length === 2 && partesIs[0] && partesIs[1]) {
+      return true;
+    }
+    return false;
+  };
+
+  const tieneEnvolturaParentesis = (expr) => {
+    if (!expr.startsWith('(') || !expr.endsWith(')')) return false;
+    let prof = 0;
+    let comilla = null;
+    for (let i = 0; i < expr.length; i++) {
+      const c = expr[i];
+      if (comilla || c === "'" || c === '"') {
+        const res = consumirCaracterProlog(expr, i, comilla);
+        i = res.next - 1;
+        comilla = res.comilla;
+        continue;
+      }
+      if (c === '(' || c === '[' || c === '{') prof++;
+      else if (c === ')' || c === ']' || c === '}') prof--;
+      if (prof === 0 && i < expr.length - 1) return false;
+    }
+    return prof === 0;
+  };
+
+  const validarGrupo = (grupo) => {
+    const disyunciones = dividirNivelSuperior(grupo, ';');
+    if (disyunciones.some((d) => !d)) return false;
+
+    for (const disy of disyunciones) {
+      const conjunciones = dividirNivelSuperior(disy, ',');
+      if (conjunciones.some((c) => !c)) return false;
+
+      for (const conj of conjunciones) {
+        if (!validarMeta(conj)) return false;
+      }
+    }
+    return true;
+  };
+
+  const validarMeta = (metaRaw) => {
+    let m = metaRaw.trim();
+    if (!m) return false;
+    while (/^\\\+\s*/.test(m)) {
+      m = m.replace(/^\\\+\s*/, '').trim();
+    }
+    if (!m) return false;
+
+    if (tieneEnvolturaParentesis(m)) {
+      return validarGrupo(m.slice(1, -1));
+    }
+
+    if (parsearTermino(m)) {
+      tienePredicado = true;
+      return true;
+    }
+
+    return validarOperacionInfija(m);
+  };
+
+  return validarGrupo(s) && tienePredicado;
+}
+
+/**
+ * Analiza estado de comentario de bloque al recorrer un archivo `.pl` línea por línea.
+ */
+function estadoComentarioLineaPl(linea, enComentarioBloque) {
+  let enBloque = enComentarioBloque;
+  let tieneComentario = enComentarioBloque;
+  let comilla = null;
+  let i = 0;
+
+  while (i < linea.length) {
+    const c = linea[i];
+    const sig = linea[i + 1];
+
+    if (enBloque) {
+      if (c === '*' && sig === '/') {
+        enBloque = false;
+        i += 2;
+        continue;
+      }
+      i++;
+      continue;
+    }
+
+    if (comilla || c === "'" || c === '"') {
+      const res = consumirCaracterProlog(linea, i, comilla);
+      i = res.next;
+      comilla = res.comilla;
+      continue;
+    }
+
+    if (c === '/' && sig === '*') {
+      tieneComentario = true;
+      enBloque = true;
+      i += 2;
+      continue;
+    }
+
+    if (c === '%') {
+      tieneComentario = true;
+      break;
+    }
+
+    i++;
+  }
+
+  return { estabaEnComentario: tieneComentario, enComentarioBloque: enBloque };
+}
+
+/**
  * Detecta preguntas generales y específicas dentro de `Proyecto Final Prolog.pl` (comentadas o activas)
  * y en archivos dedicados `Preguntas*.*` o `Consultas*.*` de la raíz del proyecto.
  */
@@ -448,16 +627,27 @@ function contarPreguntas(contenidoPl, directorioRaiz, archivoPlNombre) {
   for (const fuente of fuentes) {
     const lineas = fuente.texto.split(/\r?\n/);
     let seccion = null;
+    let tipoUltimaPregunta = null;
+    let enComentarioBloque = false;
 
     lineas.forEach((lineaCruda, idx) => {
       const numLinea = idx + 1;
+      let estabaEnComentario = true;
+      if (fuente.esPl) {
+        const estado = estadoComentarioLineaPl(lineaCruda, enComentarioBloque);
+        estabaEnComentario = estado.estabaEnComentario;
+        enComentarioBloque = estado.enComentarioBloque;
+      }
+
       const nuevaSeccion = detectarSeccionPregunta(lineaCruda, fuente.esPl);
       if (nuevaSeccion === 'ninguna') {
         seccion = null;
+        tipoUltimaPregunta = null;
         return;
       }
       if (nuevaSeccion) {
         seccion = nuevaSeccion;
+        tipoUltimaPregunta = null;
         return;
       }
 
@@ -476,10 +666,9 @@ function contarPreguntas(contenidoPl, directorioRaiz, archivoPlNombre) {
         tipoEfectivo = 'especifica';
       }
 
-      if (!tipoEfectivo) return;
-
       // Preguntas que inician con `¿`
       if (limpia.startsWith('¿')) {
+        if (!tipoEfectivo) return;
         const textoSinSufijo = limpia.replace(/\?\s*[EG]\s*$/, '?').trim();
         registro[tipoEfectivo].conSigno.push({
           archivo: fuente.archivo,
@@ -488,8 +677,12 @@ function contarPreguntas(contenidoPl, directorioRaiz, archivoPlNombre) {
           texto: limpia,
         });
         registro[tipoEfectivo].fuentes.add(fuente.archivo);
+        tipoUltimaPregunta = tipoEfectivo;
         return;
       }
+
+      const tipoParaConsulta = tipoEfectivo || tipoUltimaPregunta;
+      if (!tipoParaConsulta) return;
 
       // Buscar consultas Prolog `?- ... .` (evitando placeholders como `?- ... .`)
       const regexConsultas = /\?-\s*([^`]+?)\.(?=\s|`|\*\/|%|$)/g;
@@ -499,13 +692,35 @@ function contarPreguntas(contenidoPl, directorioRaiz, archivoPlNombre) {
         const cuerpo = match[1].trim();
         if (!cuerpo || !/[a-zA-Z]/.test(cuerpo) || cuerpo.includes('...')) continue;
         encontroConsultaEnLinea = true;
-        registro[tipoEfectivo].consultas.push({
+        registro[tipoParaConsulta].consultas.push({
           archivo: fuente.archivo,
           linea: numLinea,
           norm: normalizarSentenciaProlog(cuerpo),
           texto: `?- ${cuerpo}.`,
         });
-        registro[tipoEfectivo].fuentes.add(fuente.archivo);
+        registro[tipoParaConsulta].fuentes.add(fuente.archivo);
+      }
+
+      // Consultas Prolog sin prefijo `?-` dentro de secciones comentadas de preguntas o archivos externos
+      if (
+        !encontroConsultaEnLinea &&
+        (!fuente.esPl || estabaEnComentario) &&
+        !limpia.startsWith('--') &&
+        !limpia.startsWith('#') &&
+        !limpia.startsWith("'") &&
+        limpia.endsWith('.')
+      ) {
+        const cuerpo = limpia.slice(0, -1).trim();
+        if (esConsultaPrologValida(cuerpo)) {
+          encontroConsultaEnLinea = true;
+          registro[tipoParaConsulta].consultas.push({
+            archivo: fuente.archivo,
+            linea: numLinea,
+            norm: normalizarSentenciaProlog(cuerpo),
+            texto: limpia,
+          });
+          registro[tipoParaConsulta].fuentes.add(fuente.archivo);
+        }
       }
 
       // Respaldo: ítems numerados si el usuario escribe preguntas en texto antes de poner el ?-
@@ -513,15 +728,40 @@ function contarPreguntas(contenidoPl, directorioRaiz, archivoPlNombre) {
         !encontroConsultaEnLinea &&
         /^(?:\*\*)?\d+[.)\-]+\s+/.test(limpia)
       ) {
-        registro[tipoEfectivo].numeradas.push({
+        registro[tipoParaConsulta].numeradas.push({
           archivo: fuente.archivo,
           linea: numLinea,
           texto: limpia,
         });
-        registro[tipoEfectivo].fuentes.add(fuente.archivo);
+        registro[tipoParaConsulta].fuentes.add(fuente.archivo);
       }
     });
   }
+
+  const agruparDuplicados = (items) => {
+    const mapa = new Map();
+    for (const item of items) {
+      if (!mapa.has(item.norm)) mapa.set(item.norm, []);
+      mapa.get(item.norm).push(item);
+    }
+    return [...mapa.values()].filter((lista) => lista.length > 1);
+  };
+
+  const agruparDuplicadosEntreSecciones = (itemsGeneral, itemsEspecifica) => {
+    const mapa = new Map();
+    for (const item of itemsGeneral) {
+      if (!mapa.has(item.norm)) mapa.set(item.norm, []);
+      mapa.get(item.norm).push({ ...item, tipo: 'general' });
+    }
+    for (const item of itemsEspecifica) {
+      if (!mapa.has(item.norm)) mapa.set(item.norm, []);
+      mapa.get(item.norm).push({ ...item, tipo: 'específica' });
+    }
+    return [...mapa.values()].filter((lista) => {
+      const tipos = new Set(lista.map((x) => x.tipo));
+      return lista.length > 1 && tipos.size > 1;
+    });
+  };
 
   const resumir = (reg) => {
     const totalConSigno = reg.conSigno.length;
@@ -535,19 +775,15 @@ function contarPreguntas(contenidoPl, directorioRaiz, archivoPlNombre) {
           ? totalConsultas
           : totalNumeradas;
 
-    const baseDuplicados = totalConSigno > 0 ? reg.conSigno : reg.consultas;
-    const mapaDup = new Map();
-    for (const q of baseDuplicados) {
-      if (!mapaDup.has(q.norm)) mapaDup.set(q.norm, []);
-      mapaDup.get(q.norm).push(q);
-    }
-    const repetidas = [...mapaDup.values()].filter((lista) => lista.length > 1);
+    const repetidas = agruparDuplicados(reg.conSigno);
+    const consultasRepetidas = agruparDuplicados(reg.consultas);
 
     return {
       total,
       totalConsultas,
       totalNumeradas,
       repetidas,
+      consultasRepetidas,
       fuentes: [...reg.fuentes],
     };
   };
@@ -555,6 +791,14 @@ function contarPreguntas(contenidoPl, directorioRaiz, archivoPlNombre) {
   return {
     general: resumir(registro.general),
     especifica: resumir(registro.especifica),
+    preguntasRepetidasEntreSecciones: agruparDuplicadosEntreSecciones(
+      registro.general.conSigno,
+      registro.especifica.conSigno
+    ),
+    consultasRepetidasEntreSecciones: agruparDuplicadosEntreSecciones(
+      registro.general.consultas,
+      registro.especifica.consultas
+    ),
   };
 }
 
@@ -679,23 +923,30 @@ function analizarProyecto(directorioRaiz = __dirname, opciones = {}) {
 
   const preguntas = contarPreguntas(contenido, directorioRaiz, nombrePl);
 
-  const formatoFaltan = (actual, meta) => {
-    const diff = meta - actual;
-    return diff > 0 ? `(faltan ${diff})` : '(META CUMPLIDA)';
+  const formatearArgumentosAgrupados = (lista) => {
+    const lineas = [];
+    let cantidadAnterior = null;
+    for (const [arg, cant] of lista) {
+      if (cantidadAnterior !== null && cant !== cantidadAnterior) {
+        lineas.push('');
+      }
+      lineas.push(`${arg} - ${cant}`);
+      cantidadAnterior = cant;
+    }
+    return lineas;
   };
 
   const bloquesSalida = [
     'RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)',
-    `Total de hechos (todos): ${totalHechos} / ${METAS.hechos} ${formatoFaltan(totalHechos, METAS.hechos)}`,
-    `  - Hechos de 2 o más argumentos: ${hechos2OMasArgs} / ${METAS.hechos} ${formatoFaltan(hechos2OMasArgs, METAS.hechos)}`,
+    `Total de hechos (todos): ${totalHechos} / ${METAS.hechos}`,
+    `  - Hechos de 2 o más argumentos: ${hechos2OMasArgs} / ${METAS.hechos}`,
     `  - Hechos de 1 argumento: ${hechos1Arg}${hechos0Args > 0 ? ` | De 0 argumentos: ${hechos0Args}` : ''}`,
     `  - Distribución por argumentos (hechos): ${ordenarPorAridad(hechosPorAridad) || 'ninguno'}`,
     `  - Hechos repetidos exactos: ${hechosRepetidos.length}`,
-    `Total de cláusulas de Horn: ${totalClausulasHorn} / ${METAS.clausulas} ${formatoFaltan(totalClausulasHorn, METAS.clausulas)}`,
-    `  - Distribución por argumentos en cabeza: ${ordenarPorAridad(clausulasPorAridad) || 'ninguna'}`,
+    `Total de cláusulas de Horn: ${totalClausulasHorn} / ${METAS.clausulas}`,
     `  - Cláusulas repetidas exactas: ${clausulasRepetidas.length}`,
-    `Preguntas generales: ${preguntas.general.total} / ${METAS.preguntasGenerales} ${formatoFaltan(preguntas.general.total, METAS.preguntasGenerales)} (consultas ?-: ${preguntas.general.totalConsultas}, repetidas: ${preguntas.general.repetidas.length}${preguntas.general.fuentes.length > 0 ? `, fuentes: ${preguntas.general.fuentes.join(', ')}` : ''})`,
-    `Preguntas específicas: ${preguntas.especifica.total} / ${METAS.preguntasEspecificas} ${formatoFaltan(preguntas.especifica.total, METAS.preguntasEspecificas)} (consultas ?-: ${preguntas.especifica.totalConsultas}, repetidas: ${preguntas.especifica.repetidas.length}${preguntas.especifica.fuentes.length > 0 ? `, fuentes: ${preguntas.especifica.fuentes.join(', ')}` : ''})`,
+    `Preguntas generales: ${preguntas.general.total} / ${METAS.preguntasGenerales} (consultas Prolog: ${preguntas.general.totalConsultas}, repetidas: ${preguntas.general.repetidas.length}, consultas repetidas: ${preguntas.general.consultasRepetidas.length}${preguntas.general.fuentes.length > 0 ? `, fuentes: ${preguntas.general.fuentes.join(', ')}` : ''})`,
+    `Preguntas específicas: ${preguntas.especifica.total} / ${METAS.preguntasEspecificas} (consultas Prolog: ${preguntas.especifica.totalConsultas}, repetidas: ${preguntas.especifica.repetidas.length}, consultas repetidas: ${preguntas.especifica.consultasRepetidas.length}${preguntas.especifica.fuentes.length > 0 ? `, fuentes: ${preguntas.especifica.fuentes.join(', ')}` : ''})`,
     `Argumentos en umbral de riesgo (>= ${METAS.limiteArgumentoRepetido} repeticiones): ${argumentosSobreLimite.length}`,
     ...(totalConsultasEnPl > 0 ? [`Consultas (?- ...) detectadas en código: ${totalConsultasEnPl}`] : []),
   ];
@@ -734,6 +985,46 @@ function analizarProyecto(directorioRaiz = __dirname, opciones = {}) {
       );
     }
   }
+  if (preguntas.preguntasRepetidasEntreSecciones.length > 0) {
+    alertas.push(
+      `Preguntas repetidas entre generales y específicas (${preguntas.preguntasRepetidasEntreSecciones.length}):`
+    );
+    for (const grupo of preguntas.preguntasRepetidasEntreSecciones) {
+      alertas.push(
+        `  [x${grupo.length}] ${grupo.map((g) => `${g.archivo}:${g.linea} (${g.tipo})`).join(', ')}: ${grupo[0].texto}`
+      );
+    }
+  }
+  if (preguntas.general.consultasRepetidas.length > 0) {
+    alertas.push(
+      `Consultas Prolog generales repetidas (${preguntas.general.consultasRepetidas.length}):`
+    );
+    for (const grupo of preguntas.general.consultasRepetidas) {
+      alertas.push(
+        `  [x${grupo.length}] ${grupo.map((g) => `${g.archivo}:${g.linea}`).join(', ')}: ${grupo[0].texto}`
+      );
+    }
+  }
+  if (preguntas.especifica.consultasRepetidas.length > 0) {
+    alertas.push(
+      `Consultas Prolog específicas repetidas (${preguntas.especifica.consultasRepetidas.length}):`
+    );
+    for (const grupo of preguntas.especifica.consultasRepetidas) {
+      alertas.push(
+        `  [x${grupo.length}] ${grupo.map((g) => `${g.archivo}:${g.linea}`).join(', ')}: ${grupo[0].texto}`
+      );
+    }
+  }
+  if (preguntas.consultasRepetidasEntreSecciones.length > 0) {
+    alertas.push(
+      `Consultas Prolog repetidas entre generales y específicas (${preguntas.consultasRepetidasEntreSecciones.length}):`
+    );
+    for (const grupo of preguntas.consultasRepetidasEntreSecciones) {
+      alertas.push(
+        `  [x${grupo.length}] ${grupo.map((g) => `${g.archivo}:${g.linea} (${g.tipo})`).join(', ')}: ${grupo[0].texto}`
+      );
+    }
+  }
   if (argumentosSobreLimite.length > 0) {
     alertas.push(
       `Argumentos con >= ${METAS.limiteArgumentoRepetido} repeticiones (${argumentosSobreLimite.length}):`
@@ -756,7 +1047,7 @@ function analizarProyecto(directorioRaiz = __dirname, opciones = {}) {
   bloquesSalida.push(
     '',
     `Argumentos repetidos (${argumentosRepetidos.length}):`,
-    ...argumentosRepetidos.map(([arg, cant]) => `${arg} - ${cant}`),
+    ...formatearArgumentosAgrupados(argumentosRepetidos),
     ''
   );
 
@@ -809,6 +1100,66 @@ if (require.main === module) {
       console.warn(`  Líneas ${grupo.map((g) => g.linea).join(', ')}: ${grupo[0].texto}`);
     }
   }
+  if (res.preguntas.general.repetidas.length > 0) {
+    console.warn(
+      `\nAdvertencia - Preguntas generales repetidas (${res.preguntas.general.repetidas.length}):`
+    );
+    for (const grupo of res.preguntas.general.repetidas) {
+      console.warn(
+        `  [x${grupo.length}] ${grupo.map((g) => `${g.archivo}:${g.linea}`).join(', ')}: ${grupo[0].texto}`
+      );
+    }
+  }
+  if (res.preguntas.especifica.repetidas.length > 0) {
+    console.warn(
+      `\nAdvertencia - Preguntas específicas repetidas (${res.preguntas.especifica.repetidas.length}):`
+    );
+    for (const grupo of res.preguntas.especifica.repetidas) {
+      console.warn(
+        `  [x${grupo.length}] ${grupo.map((g) => `${g.archivo}:${g.linea}`).join(', ')}: ${grupo[0].texto}`
+      );
+    }
+  }
+  if (res.preguntas.preguntasRepetidasEntreSecciones.length > 0) {
+    console.warn(
+      `\nAdvertencia - Preguntas repetidas entre generales y específicas (${res.preguntas.preguntasRepetidasEntreSecciones.length}):`
+    );
+    for (const grupo of res.preguntas.preguntasRepetidasEntreSecciones) {
+      console.warn(
+        `  [x${grupo.length}] ${grupo.map((g) => `${g.archivo}:${g.linea} (${g.tipo})`).join(', ')}: ${grupo[0].texto}`
+      );
+    }
+  }
+  if (res.preguntas.general.consultasRepetidas.length > 0) {
+    console.warn(
+      `\nAdvertencia - Consultas Prolog generales repetidas (${res.preguntas.general.consultasRepetidas.length}):`
+    );
+    for (const grupo of res.preguntas.general.consultasRepetidas) {
+      console.warn(
+        `  [x${grupo.length}] ${grupo.map((g) => `${g.archivo}:${g.linea}`).join(', ')}: ${grupo[0].texto}`
+      );
+    }
+  }
+  if (res.preguntas.especifica.consultasRepetidas.length > 0) {
+    console.warn(
+      `\nAdvertencia - Consultas Prolog específicas repetidas (${res.preguntas.especifica.consultasRepetidas.length}):`
+    );
+    for (const grupo of res.preguntas.especifica.consultasRepetidas) {
+      console.warn(
+        `  [x${grupo.length}] ${grupo.map((g) => `${g.archivo}:${g.linea}`).join(', ')}: ${grupo[0].texto}`
+      );
+    }
+  }
+  if (res.preguntas.consultasRepetidasEntreSecciones.length > 0) {
+    console.warn(
+      `\nAdvertencia - Consultas Prolog repetidas entre generales y específicas (${res.preguntas.consultasRepetidasEntreSecciones.length}):`
+    );
+    for (const grupo of res.preguntas.consultasRepetidasEntreSecciones) {
+      console.warn(
+        `  [x${grupo.length}] ${grupo.map((g) => `${g.archivo}:${g.linea} (${g.tipo})`).join(', ')}: ${grupo[0].texto}`
+      );
+    }
+  }
   if (res.argumentosSobreLimite.length > 0) {
     console.warn(
       `\nAdvertencia - Argumentos con >= ${METAS.limiteArgumentoRepetido} repeticiones:`
@@ -830,7 +1181,9 @@ module.exports = {
   eliminarComentariosPreservandoLineas,
   extraerSentenciasProlog,
   dividirNivelSuperior,
+  esVariableProlog,
   extraerArgumentosDeExpresion,
+  esConsultaPrologValida,
   parsearTermino,
   contarPreguntas,
   analizarProyecto,
