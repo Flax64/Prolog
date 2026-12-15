@@ -5068,6 +5068,7 @@ es_pareja_de(harley_quinn, joker).
 es_pareja_de(cat_woman, batman).
 es_pareja_de(talia_algul, batman).
 es_pareja_de(elena_fisher, nathan_drake).
+es_pareja_de(anya_stroud, marcus_fenix).
 
 /* Hechos sobre maestros 
     es_maestro_de(maestro, alumno)*/
@@ -5094,6 +5095,11 @@ es_subordinado_de(la_mano, deathstrike).
 es_subordinado_de(reavers, trask).
 es_subordinado_de(centinelas, essex).
 es_subordinado_de(walter, essex).
+
+es_subordinado_de(general_raam, reina_myrrah).
+es_subordinado_de(skorge, reina_myrrah).
+es_subordinado_de(ukkon, reina_myrrah).
+es_subordinado_de(krav_vraahk, reina_myrrah).
 
 /* relacion de paternidad o maternidad 
     es_hijo_de(hijo, padre o madre)*/
@@ -6635,3 +6641,13 @@ es_maestro_de(X, vegeta) :- var(X), aparece_en(Y, db_xenoverse_2).
 es_rival_de(hit, X) :- var(X), es_pareja_de(numero_18, Y).
 es_enemigo_de(black_goku, X) :- var(X), aparece_en(Y, db_fighterz).
 es_hermano_de(X, numero_18) :- aparece_en(Y, db_sparking_zero).
+
+/* personajes de gears of war y armas */
+saga_gears_of_war_lanzamiento_villano(gears_of_war_1, noviembre_7, 2006, X) :- var(X), protagonista_de(Y, gears_of_war_e_day).
+saga_gears_of_war_lanzamiento_villano(gears_of_war_2, noviembre_7, 2008, X) :- var(X), es_pareja_de(Y, marcus_fenix).
+saga_gears_of_war_lanzamiento_villano(gears_of_war_3, septiembre_20, 2011, X) :- var(X), es_hijo_de(Y, reina_myrrah).
+saga_gears_of_war_lanzamiento_villano(gears_of_war_judgment, marzo_19, 2013, X) :- var(X), es_amigo_de(Y, jd_fenix).
+saga_gears_of_war_lanzamiento_villano(gears_of_war_4, octubre_11, 2016, X) :- var(X), es_amigo_de(Y, marcus_fenix).
+saga_gears_of_war_lanzamiento_villano(gears_5, septiembre_10, 2019, X) :- var(X), es_hijo_de(Y, reina_reyna).
+saga_gears_of_war_lanzamiento_villano(gears_tactics, abril_28, 2020, X) :- var(X), es_subordinado_de(Y, reina_myrrah).
+saga_gears_of_war_lanzamiento_villano(gears_of_war_e_day, octubre_6, 2026, X) :- var(X), es_hijo_de(Y, marcus_fenix).
