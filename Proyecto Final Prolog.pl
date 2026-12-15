@@ -4921,6 +4921,15 @@ aparece_en(mj, marvels_spider_man_2).
 
 aparece_en(jefe_maestro, halo_infinite).
 aparece_en(cortana, halo_infinite).
+aparece_en(guilty_spark, halo_combat_evolved).
+aparece_en(tartarus, halo_2).
+aparece_en(profeta_de_la_verdad, halo_3).
+aparece_en(ripa_moramee, halo_wars).
+aparece_en(mariscal_zealot, halo_reach).
+aparece_en(el_didacta, halo_4).
+aparece_en(cortana, halo_5_guardians).
+aparece_en(atriox, halo_wars_2).
+aparece_en(escharum, halo_infinite).
 
 aparece_en(marcus_fenix, gears_of_war_e_day).
 aparece_en(dom_santiago, gears_of_war_e_day).
@@ -5029,6 +5038,9 @@ es_amigo_de(mj, harry_osborn).
 es_amigo_de(princesa_peach, mario).
 es_amigo_de(princesa_peach, luigi).
 es_amigo_de(cortana, jefe_maestro).
+es_amigo_de(escharum, atriox).
+
+
 es_amigo_de(dom_santiago, marcus_fenix).
 es_amigo_de(tren_cole, marcus_fenix).
 es_amigo_de(damon_baird, marcus_fenix).
@@ -5101,6 +5113,10 @@ es_subordinado_de(skorge, reina_myrrah).
 es_subordinado_de(ukkon, reina_myrrah).
 es_subordinado_de(krav_vraahk, reina_myrrah).
 
+es_subordinado_de(tartarus, profeta_de_la_verdad).
+es_subordinado_de(ripa_moramee, profeta_de_la_verdad).
+es_subordinado_de(mariscal_zealot, profeta_de_la_verdad).
+es_subordinado_de(escharum, atriox).
 /* relacion de paternidad o maternidad 
     es_hijo_de(hijo, padre o madre)*/
 es_hijo_de(gohan, son_goku).
@@ -5184,6 +5200,20 @@ es_enemigo_de(deadshoot, robin).
 es_enemigo_de(dos_caras, robin).
 es_enemigo_de(el_pinguino, nightwing).
 es_enemigo_de(riddler, nightwing).
+
+es_enemigo_de(guilty_spark, jefe_maestro).
+es_enemigo_de(tartarus, jefe_maestro).
+es_enemigo_de(profeta_de_la_verdad, jefe_maestro).
+es_enemigo_de(el_didacta, jefe_maestro).
+es_enemigo_de(atriox, jefe_maestro).
+es_enemigo_de(escharum, jefe_maestro).
+es_enemigo_de(guilty_spark, cortana).
+es_enemigo_de(profeta_de_la_verdad, cortana).
+es_enemigo_de(el_didacta, cortana).
+es_enemigo_de(atriox, cortana).
+es_enemigo_de(escharum, cortana).
+es_enemigo_de(atriox, profeta_de_la_verdad).
+es_enemigo_de(escharum, profeta_de_la_verdad).
 
 es_enemigo_de(zeus, kratos).
 es_enemigo_de(odin, kratos).
@@ -5310,6 +5340,14 @@ se_considera(erend, heroe).
 se_considera(sylens, neutral).
 se_considera(beta_clon, heroe).
 se_considera(tilda_van_der_meer, villano).
+se_considera(guilty_spark, villano_neutral).
+se_considera(tartarus, villano).
+se_considera(profeta_de_la_verdad, villano).
+se_considera(ripa_moramee, villano).
+se_considera(mariscal_zealot, villano).
+se_considera(el_didacta, villano).
+se_considera(atriox, villano).
+se_considera(escharum, villano).
 
 
 /* SERVICIOS DE SUSCRIPCION */
@@ -6656,10 +6694,14 @@ es_arma_del_personaje(X, marcus_fenix) :- var(X), es_amigo_de(del_walker, Y).
 /* personajes y armas de halo */
 saga_halo_lanzamiento_villano(halo_combat_evolved, noviembre_15, 2001, X) :- var(X), aparece_en(Y, halo_infinite).
 saga_halo_lanzamiento_villano(halo_2, noviembre_9, 2004, X) :- var(X), se_considera(Y, heroe), aparece_en(Y, halo_infinite).
-saga_halo_lanzamiento_villano(halo_3, septiembre_25, 2007, X) :- var(X), se_considera(Y, neutral), aparece_en(Y, halo_infinite)..
-saga_halo_lanzamiento_villano(halo_wars, febrero_26, 2009, ripa_moramee).
-saga_halo_lanzamiento_villano(halo_reach, septiembre_14, 2010, mariscal_zealot).
-saga_halo_lanzamiento_villano(halo_4, noviembre_6, 2012, el_didacta).
-saga_halo_lanzamiento_villano(halo_5_guardians, octubre_27, 2015, cortana).
-saga_halo_lanzamiento_villano(halo_wars_2, febrero_21, 2017, atriox).
-saga_halo_lanzamiento_villano(halo_infinite, diciembre_8, 2021, escharum).
+saga_halo_lanzamiento_villano(halo_3, septiembre_25, 2007, X) :- var(X), se_considera(Y, neutral), aparece_en(Y, halo_infinite).
+saga_halo_lanzamiento_villano(halo_wars, febrero_26, 2009, X) :- var(X), es_subordinado_de(Y, profeta_de_la_verdad), aparece_en(Y, halo_reach).
+saga_halo_lanzamiento_villano(halo_infinite, diciembre_8, 2021, X) :- var(X), aparece_en(Y, halo_4).
+aparece_en(X, halo_wars_2) :- var(X), es_arma_del_personaje(Y, jefe_maestro).
+
+/* personajes y armas the last of us*/
+saga_the_last_of_us_lanzamiento_villano(the_last_of_us_1, junio_14, 2013, X) :- var(X), protagonista_de(Y, the_last_of_us_1_remake).
+saga_the_last_of_us_lanzamiento_villano(the_last_of_us_2, junio_19, 2020, X) :- var(X), es_hijo_de(Y, joel).
+es_rival_de(ellie, X) :- var(X), es_amigo_de(Y, ellie).
+es_amigo_de(X, abby) :- var(X), es_hermano_de(joel, Y).
+es_arma_del_personaje(X, ellie) :- var(X), es_pareja_de(Y, ellie).

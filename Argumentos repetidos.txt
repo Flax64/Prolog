@@ -1,10 +1,10 @@
 RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)
-Total de hechos (todos): 4682 / 2300
-  - Hechos de 2 o más argumentos: 2743 / 2300
+Total de hechos (todos): 4717 / 2300
+  - Hechos de 2 o más argumentos: 2778 / 2300
   - Hechos de 1 argumento: 1939
-  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 1018 | 3 arg(s): 669 | 4 arg(s): 993 | 5 arg(s): 63
+  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 1053 | 3 arg(s): 669 | 4 arg(s): 993 | 5 arg(s): 63
   - Hechos repetidos exactos: 0
-Total de cláusulas de Horn: 62 / 150
+Total de cláusulas de Horn: 74 / 150
   - Cláusulas repetidas exactas: 0
 Preguntas generales: 132 / 100 (consultas Prolog: 132, repetidas: 0, consultas repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Preguntas específicas: 193 / 100 (consultas Prolog: 192, repetidas: 1, consultas repetidas: 2, fuentes: Proyecto Final Prolog.pl)
@@ -12,43 +12,44 @@ Argumentos en umbral de riesgo (>= 40 repeticiones): 0
 
 ALERTAS (ELEMENTOS REPETIDOS O NO RECONOCIDOS)
 Preguntas específicas repetidas (1):
-  [x2] Proyecto Final Prolog.pl:6420, Proyecto Final Prolog.pl:6459: ¿Amigo del hermano de gohan?
+  [x2] Proyecto Final Prolog.pl:6458, Proyecto Final Prolog.pl:6497: ¿Amigo del hermano de gohan?
 Consultas Prolog específicas repetidas (2):
-  [x2] Proyecto Final Prolog.pl:6061, Proyecto Final Prolog.pl:6067: es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
-  [x2] Proyecto Final Prolog.pl:6400, Proyecto Final Prolog.pl:6490: es_pareja_de(X, krilin); es_pareja_de(krilin, X).
+  [x2] Proyecto Final Prolog.pl:6099, Proyecto Final Prolog.pl:6105: es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
+  [x2] Proyecto Final Prolog.pl:6438, Proyecto Final Prolog.pl:6528: es_pareja_de(X, krilin); es_pareja_de(krilin, X).
 Consultas Prolog repetidas entre generales y específicas (1):
-  [x2] Proyecto Final Prolog.pl:5968 (general), Proyecto Final Prolog.pl:6260 (específica): es_arma_del_personaje(X, kratos).
+  [x2] Proyecto Final Prolog.pl:6006 (general), Proyecto Final Prolog.pl:6298 (específica): es_arma_del_personaje(X, kratos).
 
-Argumentos repetidos (1982):
+Argumentos repetidos (1991):
 batman - 33
 
 batman_arkham_knight - 29
+heroe - 29
 
+2004 - 28
+2013 - 28
 2023 - 28
-heroe - 28
 
-2004 - 27
-2013 - 27
 db_sparking_zero - 27
 
+2009 - 26
 kratos - 26
 
-2009 - 25
 2012 - 25
 2017 - 25
 son_goku - 25
 videojuegos_inc - 25
 
+2001 - 24
 2008 - 24
 2010 - 24
 2011 - 24
+marcus_fenix - 24
+villano - 24
 
-2001 - 23
-marcus_fenix - 23
+2020 - 23
 playstation_5 - 23
 
 2006 - 22
-2020 - 22
 marvels_wolverine - 22
 
 2002 - 21
@@ -62,18 +63,17 @@ bowser - 21
 marvels_spider_man_2 - 20
 xbox_series_x - 20
 
+2007 - 19
 2018 - 19
+2021 - 19
 
 2000 - 18
-2007 - 18
-2021 - 18
 atreus - 18
 dragon_ball_z_kakarot - 18
 equipos_34 - 18
 
 batman_arkham_city - 17
 playstation_4 - 17
-villano - 17
 
 2019 - 16
 gears_5 - 16
@@ -82,6 +82,7 @@ god_of_war_ragnarok - 16
 2003 - 15
 2022 - 15
 2025 - 15
+jefe_maestro - 15
 logan - 15
 
 1299 - 14
@@ -91,6 +92,7 @@ logan - 15
 2026 - 14
 batman_arkham_asylum - 14
 consola_seminueva - 14
+ellie - 14
 horizon_forbidden_west - 14
 peter_parker - 14
 reina_myrrah - 14
@@ -106,6 +108,7 @@ leon_kennedy - 13
 nathan_drake - 13
 vegeta - 13
 videojuegos_inc_centro - 13
+villano_neutral - 13
 
 gears_of_war_1 - 12
 gears_of_war_e_day - 12
@@ -113,17 +116,18 @@ krilin - 12
 marvels_spider_man - 12
 nintendo_switch_2 - 12
 videojuegos_inc_sendero_sur - 12
-villano_neutral - 12
 
 gohan - 11
+halo_infinite - 11
 jean - 11
 miles_morales - 11
+profeta_de_la_verdad - 11
 resident_evil_4_remake - 11
 
 1199 - 10
 1995 - 10
 consola_nueva - 10
-ellie - 10
+cortana - 10
 marvels_spider_man_miles_morales - 10
 nightwing - 10
 playstation_3 - 10
@@ -149,19 +153,21 @@ xbox_wireless_controller - 9
 1992 - 8
 1993 - 8
 1997 - 8
+atriox - 8
 baldur - 8
 control_nuevo - 8
 dom_santiago - 8
+escharum - 8
 faye - 8
 freya - 8
 gears_of_war_2 - 8
 god_of_war_1 - 8
 god_of_war_3 - 8
-jefe_maestro - 8
 joker - 8
 joy_con_2 - 8
 mystique - 8
 rasalgul - 8
+the_last_of_us_1 - 8
 the_legend_of_zelda_breath_of_the_wild - 8
 
 2 - 7
@@ -175,11 +181,15 @@ horizon_zero_dawn - 7
 kait_diaz - 7
 la_mano - 7
 maestro_roshi - 7
+neutral - 7
+noviembre_15 - 7
+noviembre_9 - 7
 osmund_saddler - 7
 playstation_2 - 7
 rafe_adler - 7
-the_last_of_us_1 - 7
+the_last_of_us_1_remake - 7
 the_last_of_us_1_remastered - 7
+the_last_of_us_2 - 7
 tren_cole - 7
 victor_sullivan - 7
 xbox_one_s - 7
@@ -189,6 +199,7 @@ xbox_one_s - 7
 assassins_creed_valhalla - 6
 caliope - 6
 db_fighterz - 6
+del_walker - 6
 doom_eternal - 6
 elden_ring - 6
 equipos_120 - 6
@@ -199,26 +210,22 @@ general_raam - 6
 god_of_war_2 - 6
 god_of_war_ghost_of_sparta - 6
 goten - 6
-halo_infinite - 6
+halo_combat_evolved - 6
 heimdall - 6
 jack_krauser - 6
 jason_tod - 6
+joel - 6
 krav_vraahk - 6
 majin_buu_malo - 6
 mario - 6
 mj - 6
 monster_hunter_rise - 6
 monster_hunter_world - 6
-neutral - 6
 nintendo_switch - 6
-noviembre_15 - 6
-noviembre_9 - 6
 resident_evil_village - 6
 sabretooth - 6
 sam_drake - 6
 skorge - 6
-the_last_of_us_1_remake - 6
-the_last_of_us_2 - 6
 the_legend_of_zelda_tears_of_the_kingdom - 6
 the_witcher_3 - 6
 tilda_van_der_meer - 6
@@ -248,10 +255,11 @@ cyberpunk_2077 - 5
 damon_baird - 5
 dante_cazador - 5
 dark_souls_3 - 5
-del_walker - 5
+diciembre_8 - 5
 doom_slayer - 5
 dualshock_2 - 5
 dualshock_4 - 5
+el_didacta - 5
 elena_fisher - 5
 equipos_32 - 5
 equipos_36 - 5
@@ -260,6 +268,11 @@ ezio_auditore - 5
 final_fantasy_7_rebirth - 5
 final_fantasy_7_remake - 5
 gta_vice_city - 5
+guilty_spark - 5
+halo_2 - 5
+halo_3 - 5
+halo_reach - 5
+halo_wars - 5
 hanzo_scorpion - 5
 harley_quinn - 5
 harry_osborn - 5
@@ -295,6 +308,7 @@ sora_kh - 5
 sub_zero - 5
 super_mario_galaxy_2 - 5
 talia_algul - 5
+tartarus - 5
 tenshinhan - 5
 the_legend_of_zelda_ocarina_of_time - 5
 tifa_lockhart - 5
@@ -312,6 +326,7 @@ yancha - 5
 1986 - 4
 799 - 4
 999 - 4
+abby - 4
 alan_wake_1 - 4
 ares - 4
 ashley_graham - 4
@@ -326,7 +341,6 @@ castlevania_symphony_of_the_night - 4
 cat_woman - 4
 catwomans_revenge - 4
 cell - 4
-cortana - 4
 cuphead - 4
 dbz_budokai_2 - 4
 dbz_budokai_tenkaichi_2 - 4
@@ -338,7 +352,6 @@ dead_space_remake - 4
 deimos - 4
 devil_may_cry_3 - 4
 diciembre_13 - 4
-diciembre_8 - 4
 doom_2016 - 4
 doom_the_dark_ages - 4
 doshin_the_giant - 4
@@ -373,14 +386,15 @@ gta_5 - 4
 gta_liberty_city_stories - 4
 gta_san_andreas - 4
 gta_vice_city_stories - 4
-halo_combat_evolved - 4
+halo_4 - 4
+halo_5_guardians - 4
+halo_wars_2 - 4
 hit - 4
 infamous_2 - 4
 infamous_second_son - 4
 jak_3 - 4
 jim_gordon - 4
 jiren - 4
-joel - 4
 jormungandr - 4
 julio_19 - 4
 kingdom_hearts_1 - 4
@@ -389,6 +403,7 @@ leech - 4
 mafia_2 - 4
 mafia_3 - 4
 mario_kart_8_deluxe - 4
+mariscal_zealot - 4
 marzo_12 - 4
 marzo_13 - 4
 marzo_22 - 4
@@ -418,6 +433,7 @@ persefone - 4
 piccolo - 4
 prototype_1 - 4
 prototype_2 - 4
+ripa_moramee - 4
 sable - 4
 season_of_infamy - 4
 sephiroth_soldado - 4
@@ -459,7 +475,6 @@ zamazu - 4
 955 - 3
 a_flip_of_a_coin - 3
 a_matter_of_family - 3
-abby - 3
 abril_20 - 3
 agosto_27 - 3
 albert_wesker - 3
@@ -578,6 +593,7 @@ fear_2_project_origin - 3
 fear_3 - 3
 febrero_11 - 3
 febrero_21 - 3
+febrero_26 - 3
 febrero_27 - 3
 final_fantasy_10_2 - 3
 final_fantasy_13 - 3
@@ -600,11 +616,6 @@ ghostwire_tokyo - 3
 golvellius_valley_of_doom - 3
 gravity_rush_1 - 3
 gta_chinatown_wars - 3
-halo_2 - 3
-halo_3 - 3
-halo_5_guardians - 3
-halo_reach - 3
-halo_wars - 3
 hard_corps_uprising - 3
 harley_quinn_story_pack - 3
 haunting_ground - 3
@@ -620,6 +631,7 @@ jak_2_renegade - 3
 jesse - 3
 jueves - 3
 julio_28 - 3
+junio_19 - 3
 just_cause_1 - 3
 just_cause_2 - 3
 just_cause_3 - 3
@@ -768,6 +780,7 @@ senuas_saga_hellblade_2 - 3
 septiembre_10 - 3
 septiembre_13 - 3
 septiembre_15 - 3
+septiembre_25 - 3
 septiembre_27 - 3
 septiembre_7 - 3
 shadow_of_mordor - 3
@@ -1213,7 +1226,6 @@ fear_effect_2_retro_helix - 2
 fear_effect_sedna - 2
 febrero_19 - 2
 febrero_23 - 2
-febrero_26 - 2
 febrero_28 - 2
 febrero_9 - 2
 fifa_06 - 2
@@ -1307,8 +1319,6 @@ gwent_card_game - 2
 hacha_leviatan - 2
 hades_juego - 2
 half_life_2 - 2
-halo_4 - 2
-halo_wars_2 - 2
 hapervil - 2
 hawken - 2
 hellblade_senuas_sacrifice - 2
@@ -1349,8 +1359,8 @@ julio_1 - 2
 julio_24 - 2
 julio_29 - 2
 julio_31 - 2
+junio_14 - 2
 junio_17 - 2
-junio_19 - 2
 junio_28 - 2
 junio_6 - 2
 kane_and_lynch_2_dog_days - 2
@@ -1801,7 +1811,6 @@ septiembre_14 - 2
 septiembre_20 - 2
 septiembre_23 - 2
 septiembre_24 - 2
-septiembre_25 - 2
 septiembre_26 - 2
 septiembre_30 - 2
 seven_knights - 2
