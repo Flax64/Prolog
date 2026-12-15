@@ -6706,3 +6706,95 @@ es_rival_de(ellie, X) :- var(X), es_amigo_de(Y, ellie).
 es_amigo_de(X, abby) :- var(X), es_hermano_de(joel, Y).
 es_arma_del_personaje(X, ellie) :- var(X), es_pareja_de(Y, ellie).
 
+/* personajes de juegos de terror survival */
+aparece_en(X, uncharted_4_a_thiefs_end) :- var(X), es_enemigo_de(Y, leon_kennedy).
+aparece_en(X, uncharted_4_a_thiefs_end) :- var(X), saga_resident_evil_lanzamiento_villano(resident_evil_1, marzo_22, 1996, Y).
+es_arma_del_personaje(X, nathan_drake) :- var(X), saga_resident_evil_lanzamiento_villano(resident_evil_2, enero_21, 1998, Y).
+saga_fnaf_lanzamiento_villano(five_nights_at_freddys_1, agosto_8, 2014, X) :- var(X), saga_resident_evil_lanzamiento_villano(resident_evil_3, septiembre_22, 1999, Y).
+saga_fnaf_lanzamiento_villano(five_nights_at_freddys_2, noviembre_10, 2014, X) :- var(X), saga_resident_evil_lanzamiento_villano(resident_evil_code_veronica, febrero_3, 2000, Y).
+saga_fnaf_lanzamiento_villano(five_nights_at_freddys_3, marzo_2, 2015, X) :- var(X), saga_resident_evil_lanzamiento_villano(resident_evil_1_remake, marzo_22, 2002, Y).
+saga_fnaf_lanzamiento_villano(five_nights_at_freddys_4, julio_23, 2015, X) :- var(X), saga_resident_evil_lanzamiento_villano(resident_evil_zero, noviembre_12, 2002, Y).
+saga_fnaf_lanzamiento_villano(fnaf_sister_location, octubre_7, 2016, X) :- var(X), saga_resident_evil_lanzamiento_villano(resident_evil_revelations, enero_26, 2012, Y).
+saga_fnaf_lanzamiento_villano(freddy_fazbears_pizzeria_simulator, diciembre_4, 2017, X) :- var(X), saga_resident_evil_lanzamiento_villano(resident_evil_6, octubre_2, 2012, Y).
+saga_fnaf_lanzamiento_villano(ultimate_custom_night, junio_27, 2018, X) :- var(X), saga_resident_evil_lanzamiento_villano(resident_evil_revelations_2, febrero_24, 2015, Y).
+saga_fnaf_lanzamiento_villano(fnaf_help_wanted, mayo_28, 2019, X) :- var(X), saga_resident_evil_lanzamiento_villano(resident_evil_7_biohazard, enero_24, 2017, Y).
+saga_fnaf_lanzamiento_villano(fnaf_security_breach, diciembre_16, 2021, X) :- var(X), saga_resident_evil_lanzamiento_villano(resident_evil_village, mayo_7, 2021, Y).
+saga_fnaf_lanzamiento_villano(fnaf_security_breach_ruin, julio_25, 2023, X) :- var(X), saga_resident_evil_lanzamiento_villano(resident_evil_4_remake, marzo_24, 2023, Y).
+saga_fnaf_lanzamiento_villano(fnaf_help_wanted_2, diciembre_14, 2023, X) :- var(X), saga_resident_evil_lanzamiento_villano(resident_evil_requiem, febrero_27, 2026, Y).
+saga_fnaf_lanzamiento_villano(fnaf_into_the_pit, agosto_7, 2024, X) :- var(X), saga_fnaf_lanzamiento_villano(fnaf_secret_of_the_mimic, junio_13, 2025, Y).
+saga_silent_hill_lanzamiento_villano(silent_hill_1, febrero_23, 1999, X) :- var(X), saga_darkpictanth_lanzamiento_villano(man_of_medan, agosto_30, 2019, Y).
+saga_silent_hill_lanzamiento_villano(silent_hill_2, septiembre_24, 2001, X) :- var(X), saga_darkpictanth_lanzamiento_villano(little_hope, octubre_30, 2020, Y).
+saga_silent_hill_lanzamiento_villano(silent_hill_3, mayo_23, 2003, X) :- var(X), saga_darkpictanth_lanzamiento_villano(house_of_ashes, octubre_22, 2021, Y).
+saga_silent_hill_lanzamiento_villano(silent_hill_4_the_room, junio_17, 2004, X) :- var(X), saga_darkpictanth_lanzamiento_villano(the_devil_in_me, noviembre_18, 2022, Y).
+saga_silent_hill_lanzamiento_villano(silent_hill_origins, noviembre_6, 2007, X) :- var(X), saga_darkpictanth_lanzamiento_villano(switchback_vr, marzo_16, 2023, Y).
+saga_silent_hill_lanzamiento_villano(silent_hill_homecoming, septiembre_30, 2008, X) :- var(X), saga_darkpictanth_lanzamiento_villano(directive_8020, mayo_12, 2026, Y).
+saga_silent_hill_lanzamiento_villano(silent_hill_shattered_memories, diciembre_8, 2009, X) :- var(X), saga_fatal_frame_lanzamiento_villano(fatal_frame_1, diciembre_13, 2001, Y).
+saga_silent_hill_lanzamiento_villano(silent_hill_downpour, marzo_13, 2012, X) :- var(X), saga_fatal_frame_lanzamiento_villano(fatal_frame_2_crimson_butterfly, noviembre_27, 2003, Y).
+saga_silent_hill_lanzamiento_villano(silent_hill_2_remake, octubre_8, 2024, X) :- var(X), saga_fatal_frame_lanzamiento_villano(fatal_frame_3_the_tormented, julio_28, 2005, Y).
+saga_silent_hill_lanzamiento_villano(silent_hill_book_of_memories, octubre_16, 2012, X) :- var(X), saga_fatal_frame_lanzamiento_villano(fatal_frame_mask_of_the_lunar_eclipse, julio_31, 2008, Y).
+saga_silent_hill_lanzamiento_villano(silent_hill_the_short_message, enero_31, 2024, X) :- var(X), saga_fatal_frame_lanzamiento_villano(fatal_frame_maiden_of_black_water, septiembre_27, 2014, Y).
+saga_silent_hill_lanzamiento_villano(silent_hill_f, septiembre_25, 2025, X) :- var(X), saga_resident_evil_lanzamiento_villano(resident_evil_4, enero_11, 2005, Y).
+saga_silent_hill_lanzamiento_villano(silent_hill_townfall, septiembre_24, 2026, X) :- var(X), saga_resident_evil_lanzamiento_villano(resident_evil_5, marzo_5, 2009, Y).
+saga_dead_space_lanzamiento_villano(dead_space_1, octubre_14, 2008, X) :- var(X), saga_clock_tower_lanzamiento_villano(clock_tower_1, septiembre_14, 1995, Y).
+saga_dead_space_lanzamiento_villano(dead_space_2, enero_25, 2011, X) :- var(X), saga_clock_tower_lanzamiento_villano(clock_tower_2, diciembre_13, 1996, Y).
+saga_dead_space_lanzamiento_villano(dead_space_3, febrero_5, 2013, X) :- var(X), saga_clock_tower_lanzamiento_villano(clock_tower_2_the_struggle_within, marzo_12, 1998, Y).
+saga_dead_space_lanzamiento_villano(dead_space_remake, enero_27, 2023, X) :- var(X), saga_clock_tower_lanzamiento_villano(clock_tower_3, diciembre_12, 2002, Y).
+saga_outlast_lanzamiento_villano(outlast_1, septiembre_4, 2013, X) :- var(X), saga_siren_lanzamiento_villano(siren_1, noviembre_6, 2003, Y).
+saga_outlast_lanzamiento_villano(outlast_2, abril_25, 2017, X) :- var(X), saga_siren_lanzamiento_villano(forbidden_siren_2, febrero_9, 2006, Y).
+saga_outlast_lanzamiento_villano(the_outlast_trials, marzo_5, 2024, X) :- var(X), saga_siren_lanzamiento_villano(siren_blood_curse, julio_24, 2008, Y).
+saga_amnesia_lanzamiento_villano(amnesia_the_dark_descent, septiembre_8, 2010, X) :- var(X), saga_alone_in_the_dark_lanzamiento_villano(alone_in_the_dark_1, julio_1, 1992, Y).
+saga_amnesia_lanzamiento_villano(amnesia_a_machine_for_pigs, septiembre_10, 2013, X) :- var(X), saga_alone_in_the_dark_lanzamiento_villano(alone_in_the_dark_2, diciembre_1, 1993, Y).
+saga_amnesia_lanzamiento_villano(amnesia_rebirth, octubre_20, 2020, X) :- var(X), saga_alone_in_the_dark_lanzamiento_villano(alone_in_the_dark_3, diciembre_31, 1994, Y).
+saga_amnesia_lanzamiento_villano(amnesia_the_bunker, junio_6, 2023, X) :- var(X), saga_alone_in_the_dark_lanzamiento_villano(alone_in_the_dark_the_new_nightmare, mayo_18, 2001, Y).
+saga_the_evil_within_lanzamiento_villano(the_evil_within_1, octubre_14, 2014, X) :- var(X), saga_alone_in_the_dark_lanzamiento_villano(alone_in_the_dark_2008, junio_20, 2008, Y).
+saga_the_evil_within_lanzamiento_villano(the_evil_within_2, octubre_13, 2017, X) :- var(X), saga_alone_in_the_dark_lanzamiento_villano(alone_in_the_dark_2024, marzo_20, 2024, Y).
+saga_little_nightmares_lanzamiento_villano(little_nightmares_1, abril_28, 2017, X) :- var(X), saga_dino_crisis_lanzamiento_villano(dino_crisis_1, julio_1, 1999, Y).
+saga_little_nightmares_lanzamiento_villano(very_little_nightmares, mayo_30, 2019, X) :- var(X), saga_dino_crisis_lanzamiento_villano(dino_crisis_2, septiembre_13, 2000, Y).
+saga_little_nightmares_lanzamiento_villano(little_nightmares_2, febrero_11, 2021, X) :- var(X), saga_dino_crisis_lanzamiento_villano(dino_crisis_3, junio_26, 2003, Y).
+saga_little_nightmares_lanzamiento_villano(little_nightmares_3, octubre_10, 2025, X) :- var(X), saga_alan_wake_lanzamiento_villano(alan_wake_1, mayo_14, 2010, Y).
+saga_alan_wake_lanzamiento_villano(alan_wakes_american_nightmare, febrero_22, 2012, X) :- var(X), saga_obscure_lanzamiento_villano(obscure_1, octubre_1, 2004, Y).
+saga_alan_wake_lanzamiento_villano(alan_wake_2, octubre_27, 2023, X) :- var(X), saga_obscure_lanzamiento_villano(obscure_2, septiembre_7, 2007, Y).
+saga_parasite_eve_lanzamiento_villano(parasite_eve_1, marzo_29, 1998, X) :- var(X), saga_fear_effect_lanzamiento_villano(fear_effect_1, enero_31, 2000, Y).
+saga_parasite_eve_lanzamiento_villano(parasite_eve_2, diciembre_16, 1999, X) :- var(X), saga_fear_effect_lanzamiento_villano(fear_effect_2_retro_helix, febrero_21, 2001, Y).
+saga_parasite_eve_lanzamiento_villano(the_3rd_birthday, diciembre_22, 2010, X) :- var(X), saga_fear_effect_lanzamiento_villano(fear_effect_sedna, marzo_6, 2018, Y).
+saga_the_suffering_lanzamiento_villano(the_suffering_1, marzo_9, 2004, X) :- var(X), saga_condemned_lanzamiento_villano(condemned_criminal_origins, noviembre_22, 2005, Y).
+saga_the_suffering_lanzamiento_villano(the_suffering_ties_that_bind, septiembre_26, 2005, X) :- var(X), saga_condemned_lanzamiento_villano(condemned_2_bloodshot, marzo_11, 2008, Y).
+saga_echo_night_lanzamiento_villano(echo_night_1, agosto_13, 1998, X) :- var(X), saga_twilight_syndrome_lanzamiento_villano(twilight_syndrome_tansaku_hen, marzo_1, 1996, Y).
+saga_echo_night_lanzamiento_villano(echo_night_2_the_lord_of_nightmares, agosto_5, 1999, X) :- var(X), saga_twilight_syndrome_lanzamiento_villano(twilight_syndrome_kyumei_hen, julio_19, 1996, Y).
+saga_echo_night_lanzamiento_villano(echo_night_beyond, enero_22, 2004, X) :- var(X), saga_twilight_syndrome_lanzamiento_villano(twilight_syndrome_saikai, julio_27, 2000, Y).
+saga_deep_fear_blue_stinger_lanzamiento_villano(deep_fear, julio_16, 1998, X) :- var(X), saga_phantasmagoria_lanzamiento_villano(phantasmagoria_1, julio_31, 1995, Y).
+saga_deep_fear_blue_stinger_lanzamiento_villano(blue_stinger, marzo_25, 1999, X) :- var(X), saga_phantasmagoria_lanzamiento_villano(phantasmagoria_a_puzzle_of_flesh, noviembre_30, 1996, Y).
+saga_nanashi_no_game_lanzamiento_villano(nanashi_no_game_1, julio_3, 2008, X) :- var(X), saga_system_shock_lanzamiento_villano(system_shock_1, septiembre_23, 1994, Y).
+saga_nanashi_no_game_lanzamiento_villano(nanashi_no_game_me, agosto_27, 2009, X) :- var(X), saga_system_shock_lanzamiento_villano(system_shock_2, agosto_11, 1999, Y).
+saga_corpse_party_lanzamiento_villano(corpse_party_1, abril_22, 1996, X) :- var(X), saga_evil_dead_lanzamiento_villano(evil_dead_hail_to_the_king, diciembre_5, 2000, Y).
+saga_corpse_party_lanzamiento_villano(corpse_party_blood_covered, agosto_12, 2010, X) :- var(X), saga_evil_dead_lanzamiento_villano(evil_dead_a_fistful_of_boomstick, junio_17, 2003, Y).
+saga_corpse_party_lanzamiento_villano(corpse_party_book_of_shadows, septiembre_1, 2011, X) :- var(X), saga_evil_dead_lanzamiento_villano(evil_dead_regeneration, septiembre_13, 2005, Y).
+saga_corpse_party_lanzamiento_villano(corpse_party_blood_drive, julio_24, 2014, X) :- var(X), saga_the_7th_guest_lanzamiento_villano(the_7th_guest, abril_28, 1993, Y).
+saga_metro(metro_2033, marzo_17_2010, X, 916) :- var(X), saga_fear(fear_1, octubre_17_2005, Y).
+saga_metro(metro_last_light, mayo_14_2013, X, 1026) :- var(X), saga_fear(fear_2_project_origin, febrero_10_2009, Y).
+saga_metro(metro_exodus, febrero_15_2019, X, 1226) :- var(X), saga_fear(fear_3, junio_21_2011, Y).
+saga_dead_island(dead_island_1, septiembre_7_2011, X, 976) :- var(X), saga_dying_light(dying_light_1, enero_27_2015, Y, 1084).
+saga_dead_island(dead_island_riptide, abril_23_2013, X, 1014) :- var(X), saga_dying_light(dying_light_2_stay_human, febrero_4_2022, Y, 1314).
+saga_dead_island(dead_island_2, abril_21_2023, X, 1334) :- var(X), saga_dying_light(dying_light_the_beast, agosto_22_2025, Y, 1384).
+saga_dead_rising(dead_rising_1, agosto_8_2006, X, 820) :- var(X), saga_the_last_of_us_lanzamiento_villano(the_last_of_us_1_remastered, julio_29, 2014, Y).
+saga_dead_rising(dead_rising_2, septiembre_24_2010, X, 945) :- var(X), saga_the_last_of_us_lanzamiento_villano(the_last_of_us_1_remake, septiembre_2, 2022, Y).
+saga_dead_rising(dead_rising_3, noviembre_23_2013, X, 1074) :- var(X), saga_the_last_of_us_lanzamiento_villano(the_last_of_us_2_remastered, enero_19, 2024, Y).
+saga_left_4_dead(left_4_dead_1, noviembre_17_2008, X) :- var(X), saga_manhunt(manhunt_1, noviembre_18_2003, Y).
+saga_left_4_dead(left_4_dead_2, noviembre_18_2009, X) :- var(X), saga_manhunt(manhunt_2, octubre_29_2007, Y).
+terror_survival_japones_desarrolladora_personaje(sweet_home, capcom, X) :- var(X), saga_the_7th_guest_lanzamiento_villano(the_11th_hour, diciembre_13, 1995, Y).
+terror_survival_japones_desarrolladora_personaje(carrier, jaleco, X) :- var(X), terror_survival_mexicano_desarrolladora_personaje(dark_tales_from_mexico_prelude, bitall_force, Y).
+terror_survival_japones_desarrolladora_personaje(illbleed, crazy_games, X) :- var(X), terror_survival_mexicano_desarrolladora_personaje(the_overlap, octavio_romo, Y).
+terror_survival_japones_desarrolladora_personaje(kuon, fromsoftware, X) :- var(X), terror_survival_mexicano_desarrolladora_personaje(hapervil, brian_camacho, Y).
+terror_survival_japones_desarrolladora_personaje(haunting_ground, capcom, X) :- var(X), terror_survival_mexicano_desarrolladora_personaje(blacknoise, yamir_rogriguez, Y).
+terror_survival_japones_desarrolladora_personaje(rule_of_rose, punchline, X) :- var(X), terror_survival_coreano_desarrolladora_personaje(mystic_nights, n_log_soft, Y).
+terror_survival_japones_desarrolladora_personaje(calling, hudson_soft, X) :- var(X), terror_survival_coreano_desarrolladora_personaje(kwaidan, gudako_team, Y).
+terror_survival_japones_desarrolladora_personaje(nightcry, nude_maker, X) :- var(X), terror_survival_coreano_desarrolladora_personaje(the_bridge_curse_road_to_salvation, malformation_games, Y).
+terror_survival_japones_desarrolladora_personaje(hollow_cocoon, nayuta_studio, X) :- var(X), terror_survival_colomb_desarrolladora_personaje(vultures_scavangers_of_death, team_vultures, Y).
+terror_survival_colomb_desarrolladora_personaje(the_dinner, goat_studios, X) :- var(X), terror_survival_eu_desarrolladora_personaje(sanitarium, dreamforge_intertainment, Y).
+terror_survival_colomb_desarrolladora_personaje(dreamers_a_dark_tale, darkest_dream_studio, X) :- var(X), terror_survival_eu_desarrolladora_personaje(extermination, deep_space, Y).
+terror_survival_colomb_desarrolladora_personaje(crying_is_not_enough, storyline_team, X) :- var(X), terror_survival_eu_desarrolladora_personaje(faith_the_unholy_trinity, airdorf_games, Y).
+terror_survival_chino_desarrolladora_personaje(sevendays_salvation, dingoo_games, X) :- var(X), rpg_japones_desarrolladora_personaje(koudelka, sacnoth, Y).
+terror_survival_chino_desarrolladora_personaje(fireworks, shiying_studio, X) :- var(X), mundo_abierto_japones_desarrollado_personaje(ghostwire_tokyo, tango_gameworks, Y).
+terror_survival_chino_desarrolladora_personaje(the_killing_antidote, metalhead_games, X) :- var(X), mundo_abierto_eu_desarrollado_personaje(days_gone, bend_studio, Y).
+terror_survival_chino_desarrolladora_personaje(karma_the_dark_world, pollard_studio, X) :- var(X), protagonista_de(Y, bloodborne).
+juego_indie(inscryption, daniel_mullins, unity_terror, X) :- var(X), juego_indie(inside_juego, playdead, unity_sombras, Y).

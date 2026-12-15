@@ -14,11 +14,85 @@ findall(1, (current_predicate(F/A), functor(H, F, A), \+ predicate_property(H, b
 Veces que se repite N argumento ignorando reglas
 findall(1, (current_predicate(F/A), functor(H, F, A), \+ predicate_property(H, built_in), \+ predicate_property(H, imported_from(_)), predicate_property(H, interpreted), clause(H, true), H =.. [_|Args], flatten(Args, Planos), member(kratos, Planos)), L), length(L, Total).
 
+ver hechos en los que se repite un argumento
+findall(H, (current_predicate(F/A), functor(H, F, A), \+ predicate_property(H, built_in), \+ predicate_property(H, imported_from(_)), predicate_property(H, interpreted), clause(H, true), H =.. [_|Args], flatten(Args, Planos), memberchk(kratos, Planos)), Hechos).
+
 predicado que mas se repite
 aggregate_all(max(N, F/A), (current_predicate(F/A), functor(H, F, A), \+ predicate_property(H, built_in), \+ predicate_property(H, imported_from(_)), predicate_property(H, number_of_clauses(N))), max(Maximo, Predicado)).
 
 Veces que se repite N predicado sabiendo aridad
-predicate_property(predicado_x_del_proyecto(_), number_of_clauses(Total)).
+predicate_property(aparece_en(_, _), number_of_clauses(Total)).
 
 Veces que se repite N predicado sin saber su aridad
 current_predicate(aparece_en/A), functor(H, aparece_en, A), predicate_property(H, number_of_clauses(Total)).
+
+Argumentos ordenados de mayor  a menor
+findall(Arg, (current_predicate(F/A), functor(H, F, A), \+ predicate_property(H, built_in), \+ predicate_property(H, imported_from(_)), predicate_property(H, interpreted), clause(H, true), H =.. [_|Args], flatten(Args, Planos), member(Arg, Planos), atomic(Arg)), Todos), msort(Todos, Ordenados), clumped(Ordenados, Conteos), findall(N-Arg, member(Arg-N, Conteos), Invertidos), msort(Invertidos, MenorAMayor), reverse(MenorAMayor, Ranking). 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+EXPLICACION GENERAL DE LAS CONSULTAS
+
+--- FILTRO BASE (para revisar solo tu archivo y no lo interno de Prolog) ---
+current_predicate(F/A): Recorre uno por uno todos los predicados cargados en memoria, guardando su nombre en F y cuántos datos recibe (su aridad) en A.
+functor(H, F, A): Arma un "molde" vacío en H usando ese nombre y esa cantidad de espacios (por ejemplo, aparece_en(_, _)), necesario para poder pedirle información a Prolog sobre él.
+\+ predicate_property(H, built_in): El símbolo \+ significa "NO". Esto le dice a Prolog: "ignora tus propios comandos internos" (como write o length).
+\+ predicate_property(H, imported_from(_)): Ignora también los comandos que vienen de librerías externas. Así te quedas solo con lo que tú escribiste.
+predicate_property(H, interpreted): Verifica que el predicado se pueda abrir para leer lo que tiene adentro sin que Prolog marque error.
+
+--- LECTURA DE HECHOS, REGLAS Y CONTEO DE CLAUSULAS ---
+clause(H, true): Lee los datos del predicado y se queda solo con los hechos (las reglas tienen condiciones en lugar de true).
+clause(H, Cuerpo): Lee tanto hechos como reglas. Guarda el encabezado en H y las condiciones de la regla en Cuerpo (si es un hecho, Cuerpo vale true).
+predicate_property(H, number_of_clauses(N)): Le pregunta directo a Prolog cuántas líneas (entre hechos y reglas) tiene ese predicado y guarda la cantidad en N.
+
+--- EXTRACCION Y BUSQUEDA DE ARGUMENTOS ---
+sub_term(Sub, (H :- Cuerpo)): Revisa pieza por pieza todo lo que hay dentro de un hecho o regla completa, sacando cada dato o parte en Sub.
+Sub == kratos: Comprueba que la pieza encontrada sea exactamente igual a kratos (el == compara de forma estricta, sin rellenar variables vacías).
+H =.. [_|Args]: Convierte un hecho en una lista (ej. [aparece_en, kratos, gow]) y descarta el primer elemento (el nombre del predicado) usando _, dejando solo los argumentos en Args.
+flatten(Args, Planos): Si alguno de tus hechos tenía listas adentro, las "aplana" para dejar todos los datos sueltos en una sola lista simple.
+member(X, Lista): Revisa si X está dentro de la lista o va sacando los elementos uno por uno. Si un dato se repite dentro del mismo hecho, lo cuenta cada vez.
+memberchk(X, Lista): Igual que member, pero se detiene en cuanto encuentra la primera coincidencia (evita que un mismo hecho salga repetido si menciona dos veces a kratos).
+atomic(Arg): Filtra para quedarse solo con datos simples (palabras o números) y descartar variables o estructuras complejas.
+
+--- RECOLECCION, CONTEO Y ORDENAMIENTO ---
+findall(Que, Condicion, Lista): Ejecuta una búsqueda y junta todos los resultados en Lista. Si en "Que" pones un 1, guarda un 1 por cada coincidencia para contarlas; si pones H o Arg, guarda los hechos o argumentos reales.
+length(L, Total): Cuenta cuántos elementos tiene la lista L y guarda el número en Total.
+aggregate_all(max(N, F/A), Condicion, max(Maximo, Predicado)): Revisa todas las opciones que cumplen la condición y te devuelve únicamente el número más alto (Maximo) y a qué predicado pertenece.
+msort(Lista, Ordenada): Ordena una lista de menor a mayor (o alfabéticamente) sin eliminar repetidos, dejando los elementos iguales juntos.
+clumped(Ordenados, Conteos): Cuenta cuántas veces seguidas se repite cada elemento ya ordenado y crea parejas con el formato dato-cantidad (ej. kratos-12).
+N-Arg / Arg-N: El guion une dos datos en pareja. En la última consulta se voltean de Arg-N a N-Arg para que el número quede primero y msort ordene por cantidad en vez de alfabéticamente.
+reverse(MenorAMayor, Ranking): Le da la vuelta a la lista para que quede ordenada de mayor a menor.
+
+--- SIMBOLOS BASICOS ---
+_ (guion bajo): Comodín o variable anónima; significa "aquí va un dato, pero no importa cuál sea".
+, (coma): Significa "Y" (se tienen que cumplir todas las condiciones separadas por coma).
