@@ -7,8 +7,11 @@ var(X) es un predicado predefinido de Prolog que comprueba si X es una variable 
 Si X está libre, var(X) tiene éxito (true); si ya está unificada con un átomo, número o término compuesto, falla (false).
 
 Consultas
-
 Veces que se repite N argumento
+findall(1, (current_predicate(F/A), functor(H, F, A), \+ predicate_property(H, built_in), \+ predicate_property(H, imported_from(_)), predicate_property(H, interpreted), clause(H, Cuerpo), sub_term(Sub, (H :- Cuerpo)), Sub == kratos), L), length(L, Total).
+
+
+Veces que se repite N argumento ignorando reglas
 findall(1, (current_predicate(F/A), functor(H, F, A), \+ predicate_property(H, built_in), \+ predicate_property(H, imported_from(_)), predicate_property(H, interpreted), clause(H, true), H =.. [_|Args], flatten(Args, Planos), member(kratos, Planos)), L), length(L, Total).
 
 predicado que mas se repite

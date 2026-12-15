@@ -6623,3 +6623,15 @@ es_arma_del_personaje(X, kratos) :- var(X), es_arma_del_personaje(Y, odin).
 es_arma_del_personaje(X, deimos) :- var(X), aparece_en(Y, god_of_war_2018).
 
 /* personajes de dragon ball */
+protagonista_de(X, db_sparking_zero) :- var(X), es_pareja_de(Y, son_goku).
+es_hijo_de(X, milk) :- var(X), es_maestro_de(Y, gohan).
+es_enemigo_de(X, trunks_futuro) :- var(X), es_rival_de(Y, son_goku).
+es_pareja_de(X, vegeta) :- var(X), es_hijo_de(Y, bulma).
+es_amigo_de(goten, X) :- var(X), es_enemigo_de(Y, gohan).
+es_enemigo_de(majin_buu_malo, X) :- var(X), es_pareja_de(Y, krilin).
+es_hermano_de(numero_17, X) :- var(X), es_amigo_de(Y, krilin).
+es_maestro_de(X, bills) :- var(X), es_maestro_de(Y, krilin).
+es_maestro_de(X, vegeta) :- var(X), aparece_en(Y, db_xenoverse_2).
+es_rival_de(hit, X) :- var(X), es_pareja_de(numero_18, Y).
+es_enemigo_de(black_goku, X) :- var(X), aparece_en(Y, db_fighterz).
+es_hermano_de(X, numero_18) :- aparece_en(Y, db_sparking_zero).
