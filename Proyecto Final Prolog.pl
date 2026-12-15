@@ -1,4 +1,3 @@
-% Proyecto Final Prolog
 % 2300 Hechos sobre vieojuegos inc
 
 /* CATEGORIAS DE VIDEOJUEGOS (10 PREDICADOS DE UN ARGUMENTO) */
@@ -5342,9 +5341,9 @@ tiene_horario_de(videojuegos_inc_mirasierra, 10, 21).
 /*Los domingos*/
 tiene_horario_de(videojuegos_inc_centro, 9, 18).
 
-esta_abierto_los_dias(videojuegos_inc_centro, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
-esta_abierto_los_dias(videojuegos_inc_sendero_sur, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
-esta_abierto_los_dias(videojuegos_inc_mirasierra, lunes, martes, miercoles, jueves, viernes, sabado, domingo).
+esta_abierto_los_dias(videojuegos_inc_centro, [lunes, martes, miercoles, jueves, viernes, sabado, domingo]).
+esta_abierto_los_dias(videojuegos_inc_sendero_sur, [lunes, martes, miercoles, jueves, viernes, sabado, domingo]).
+esta_abierto_los_dias(videojuegos_inc_mirasierra, [lunes, martes, miercoles, jueves, viernes, sabado, domingo]).
 
 
 /* HECHOS SOBRE INVENTARIO */
@@ -6299,7 +6298,7 @@ es_arma_del_personaje(X, odin).
 ¿Arma de zeus?
 es_arma_del_personaje(X, zeus).
 
-¿Arma de heimdal?
+¿Arma de heimdall?
 es_arma_del_personaje(X, heimdall).
 
 ¿Arma de deimos?
@@ -6577,195 +6576,21 @@ saga_the_last_of_us_lanzamiento_villano(the_last_of_us_2, _, _, X).
 
 
 /* CLAUSULAS */
-/* personajes de los juegos de the last of us*/
-personajes_juegos_the_last_of_us(X) :- protagonista_de(X, the_last_of_us_2_remastered).
-personajes_juegos_the_last_of_us(X) :- es_hijo_de(ellie, X).
-personajes_juegos_the_last_of_us(X) :- protagonista_de(Y, the_last_of_us_1_remake), (es_hermano_de(X, Y); es_hermano_de(Y, X)), aparece_en(X, the_last_of_us_2_remastered).
-personajes_juegos_the_last_of_us(X) :- (es_rival_de(X, ellie); es_rival_de(ellie, X)).
-personajes_juegos_the_last_of_us(X) :- es_pareja_de(X, ellie); es_pareja_de(ellie, X).
-personajes_juegos_the_last_of_us(X) :- es_amigo_de(dina, X); es_amigo_de(X, dina).
-personajes_juegos_the_last_of_us(X) :- (es_rival_de(Y, ellie); es_rival_de(ellie, Y)), (es_amigo_de(Y, X); es_amigo_de(X, Y)).
-personajes_juegos_the_last_of_us(X) :- saga_the_last_of_us_lanzamiento_villano(the_last_of_us_2, _, _, X).
-personajes_juegos_the_last_of_us(X) :- saga_the_last_of_us_lanzamiento_villano(the_last_of_us_1, _, _, X).
-
-/* personajes de los juegos de dragon ball */
-personajes_juegos_dragon_ball(X) :- protagonista_de(X, db_sparking_zero).
-personajes_juegos_dragon_ball(X) :- es_pareja_de(X, son_goku).
-personajes_juegos_dragon_ball(X) :- es_hermano_de(X, goten); es_hermano_de(goten, X).
-personajes_juegos_dragon_ball(X) :- es_hermano_de(X, gohan); es_hermano_de(gohan, X).
-personajes_juegos_dragon_ball(X) :- es_maestro_de(bills, X).
-personajes_juegos_dragon_ball(X) :- es_maestro_de(bills, Y), (es_pareja_de(Y, X); es_pareja_de(X, Y)).
-personajes_juegos_dragon_ball(X) :- (es_amigo_de(X, Y); es_amigo_de(Y, X)), (es_hermano_de(Y, gohan); es_hermano_de(gohan, Y)).
-personajes_juegos_dragon_ball(X) :- es_maestro_de(X, son_goku), (es_pareja_de(Y, vegeta); es_pareja_de(vegeta, Y)), (es_amigo_de(X, Y); es_amigo_de(Y, X)).
-personajes_juegos_dragon_ball(X) :- es_maestro_de(whis, X), \+protagonista_de(X, _).
-personajes_juegos_dragon_ball(X) :- es_maestro_de(maestro_roshi, X), (es_pareja_de(X, Y); es_pareja_de(Y, X)), (es_hermano_de(numero_17, Y); es_hermano_de(Y, numero_17)).
-personajes_juegos_dragon_ball(X) :- es_pareja_de(X, krilin); es_pareja_de(krilin, X).
-personajes_juegos_dragon_ball(X) :- (es_amigo_de(Y, son_goku); es_amigo_de(son_goku, Y)), (es_enemigo_de(freezer, Y); es_enemigo_de(Y, freezer)), (es_pareja_de(Z, Y); es_pareja_de(Y, Z)), (es_hermano_de(X, Z); es_hermano_de(Z, X)).
-personajes_juegos_dragon_ball(X) :- es_maestro_de(X, gohan).
-personajes_juegos_dragon_ball(X) :- es_maestro_de(X, krilin).
-personajes_juegos_dragon_ball(X) :- (es_pareja_de(numero_18, Y); es_pareja_de(Y, numero_18)), (es_amigo_de(Y, X); es_amigo_de(X, Y)), \+(es_pareja_de(X, _); es_pareja_de(_, X)), \+es_maestro_de(X, Y).
-personajes_juegos_dragon_ball(X) :- (es_amigo_de(X, son_goku); es_amigo_de(son_goku, X)), aparece_en(X, db_xenoverse_2).
-personajes_juegos_dragon_ball(X) :- (es_enemigo_de(X, black_goku); es_enemigo_de(black_goku, X)), (es_enemigo_de(X, zamazu); es_enemigo_de(zamazu, X)), \+(es_pareja_de(X, _); es_pareja_de(_, X)).
-personajes_juegos_dragon_ball(X) :- (es_enemigo_de(X, gohan); es_enemigo_de(gohan, X)), \+(es_enemigo_de(X, majin_buu_bueno); es_enemigo_de(majin_buu_bueno, X)).
-personajes_juegos_dragon_ball(X) :- es_enemigo_de(X, majin_buu_bueno); es_enemigo_de(majin_buu_bueno, X).
-personajes_juegos_dragon_ball(X) :- es_rival_de(X, vegeta); es_rival_de(vegeta, X), \+protagonista_de(X, _).
-personajes_juegos_dragon_ball(X) :- es_enemigo_de(X, trunks_futuro); es_enemigo_de(trunks_futuro, X).
-personajes_juegos_dragon_ball(X) :- (es_rival_de(X, jiren); es_rival_de(jiren, X)), \+(es_pareja_de(X, _); es_pareja_de(_, X)).
-
-/* juegos de dragon ball y sus dlcs */
-juegos_dragon_ball(X) :- saga_dragon_ball(X, _, _, Y), Y < 500.
-juegos_dragon_ball(X) :- saga_dragon_ball(X, _, _, Y), Y >= 500, Y =< 600, \+aparece_en(milk, X).
-juegos_dragon_ball(X) :- saga_dragon_ball(X, _, _, _), \+ \+ (personajes_juegos_dragon_ball(Y), aparece_en(Y, X)).
-juegos_dragon_ball(X) :- es_secuela_de(db_xenoverse_2, X); es_precuela_de(X, db_xenoverse_2).
-juegos_dragon_ball(X) :- saga_dragon_ball(X, _, 64, _).
-juegos_dragon_ball(X) :- es_secuela_de(db_sparking_zero, X); es_precuela_de(X, db_sparking_zero).
-juegos_dragon_ball(X) :- es_precuela_de(X, dbz_budokai_tenkaichi_3); es_secuela_de(dbz_budokai_tenkaichi_3, X).
-juegos_dragon_ball(X) :- saga_dragon_ball(X, noviembre_29_2002, _, _).
-juegos_dragon_ball(X) :- es_secuela_de(dbz_budokai_3, X); es_precuela_de(X, dbz_budokai_3).
-juegos_dragon_ball(X) :- es_secuela_de(X, dbz_budokai_2); es_precuela_de(dbz_budokai_2, X).
-juegos_dragon_ball(X) :- saga_dragon_ball(X, _, Y, Z), Y >= 70, Y =< 90, Z =< 1000.
-juegos_dragon_ball(X) :- saga_dragon_ball(X, junio_5_2008, _, _).
-
-/* personajes de los juegos de spiderman */
-personajes_juegos_spiderman(X) :- es_maestro_de(X, miles_morales).
-personajes_juegos_spiderman(X) :- (es_amigo_de(X, peter_parker); es_amigo_de(peter_parker, X)), es_secuela_de(marvels_spider_man_2, Y), protagonista_de(X, Y).
-personajes_juegos_spiderman(X) :- es_pareja_de(X, peter_parker); es_pareja_de(peter_parker, X).
-personajes_juegos_spiderman(X) :- es_amigo_de(mj, X); es_amigo_de(X, mj).
-personajes_juegos_spiderman(X) :- es_hijo_de(harry_osborn, X).
-personajes_juegos_spiderman(X) :- saga_spiderman_lanzamiento_villano(marvels_spider_man_2, _, _, X).
-personajes_juegos_spiderman(X) :- cuenta_con_dlc(Y, 3), saga_spiderman_lanzamiento_villano(Y, _, _, X).
-personajes_juegos_spiderman(X) :- (es_enemigo_de(miles_morales, X); es_enemigo_de(X, miles_morales)), \+(es_enemigo_de(peter_parker, X); es_enemigo_de(X, peter_parker)).
-personajes_juegos_spiderman(X) :- protagonista_de(Y, marvels_spider_man_2), (es_enemigo_de(X, Y); es_enemigo_de(Y, X)), \+saga_spiderman_lanzamiento_villano(_, _, _, X).
-personajes_juegos_spiderman(X) :- es_rival_de(mj, X).
-
-/* juegos de spiderman y sus dlc */
-juegos_spiderman(X) :- saga_spiderman_lanzamiento_villano(X, _, _, _), cuenta_con_dlc(X, _).
-juegos_spiderman(X) :- es_precuela_de(X, marvels_spider_man_2); es_secuela_de(marvels_spider_man_2, X).
-juegos_spiderman(X) :- protagonista_de(miles_morales, Y), (es_secuela_de(X, Y); es_precuela_de(Y, X)).
-juegos_spiderman(X) :- es_dlc_de(X, Y), saga_spiderman_lanzamiento_villano(Y, _, _, _).
-
-/* personajes de los videojuegos de batman */
-personajes_juegos_batman(X) :- protagonista_de(X, batman_arkham_knight).
-personajes_juegos_batman(X) :- es_hijo_de(batwoman, X).
-personajes_juegos_batman(X) :- protagonista_de(Y, batman_arkham_knight), es_maestro_de(Y, X).
-personajes_juegos_batman(X) :- es_amigo_de(X, batman), es_maestro_de(X, batman).
-personajes_juegos_batman(X) :- protagonista_de(Y, batman_arkham_knight), (es_pareja_de(X, Y); es_pareja_de(Y, X)), aparece_en(X, batman_arkham_city).
-personajes_juegos_batman(X) :- protagonista_de(Y, batman_arkham_knight), (es_pareja_de(X, Y); es_pareja_de(Y, X)), aparece_en(X, batman_arkham_knight).
-personajes_juegos_batman(X) :- protagonista_de(Y, batman_arkham_knight), (es_enemigo_de(X, Y), aparece_en(X, batman_arkham_asylum)).
-personajes_juegos_batman(X) :- es_enemigo_de(X, robin).
-personajes_juegos_batman(X) :- es_enemigo_de(X, nightwing).
-personajes_juegos_batman(X) :- es_enemigo_de(X, batman), es_maestro_de(X, batman).
-personajes_juegos_batman(X) :- es_enemigo_de(X, batman), aparece_en(X, batman_arkham_origins).
-personajes_juegos_batman(X) :- (es_hermano_de(X, talia_algul); es_hermano_de(talia_algul, X)).
-personajes_juegos_batman(X) :- protagonista_de(Y, batman_arkham_knight), (es_enemigo_de(X, Y), se_considera(X, villano_neutral), aparece_en(X, batman_arkham_city)).
-personajes_juegos_batman(X) :- es_rival_de(X, nightwing); es_rival_de(nightwing, X).
-personajes_juegos_batman(X) :- es_pareja_de(X, joker).
-personajes_juegos_batman(X) :- es_amigo_de(X, joker).
-personajes_juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(batman_arkham_city, _, _, X).
-personajes_juegos_batman(X) :- es_enemigo_de(X, jim_gordon).
-personajes_juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(batman_arkham_shadow, _, _, X).
-personajes_juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(_, _, 2015, X).
-
-/* juegos de batman */
-juegos_batman(X) :- aparece_en(killercroc, X).
-juegos_batman(X) :- aparece_en(talia_algul, X).
-juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(X, _, 2015, _).
-juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(X, octubre_25, 2013, _).
-juegos_batman(X) :- saga_batman_arkham_lanzamiento_villano(X, _, _, rey_rata).
-juegos_batman(X) :- es_dlc_de(X, batman_arkham_origins). 
-juegos_batman(X) :- es_dlc_de(X, Y), aparece_en(killercroc, Y).
-juegos_batman(X) :- es_dlc_de(X, batman_arkham_city).
-juegos_batman(X) :- es_dlc_de(X, _), aparece_en(jason_tod, X).
-juegos_batman(X) :- es_dlc_de(X, _), aparece_en(harley_quinn, X).
-juegos_batman(X) :- es_dlc_de(X, _), aparece_en(dos_caras, X).
-juegos_batman(X) :- es_dlc_de(X, _), aparece_en(robin, X), aparece_en(batwoman, X).
-juegos_batman(X) :- es_dlc_de(X, _), aparece_en(dr_freeze, X).
-juegos_batman(X) :- es_dlc_de(X, _), aparece_en(cat_woman, X).
-juegos_batman(X) :- es_dlc_de(X, _), aparece_en(nightwing, X).
-
-/* Clausulas juego wolverine */
-personajes_juegos_wolverine(X) :- protagonista_de(X, marvels_wolverine).
-personajes_juegos_wolverine(X) :- (es_pareja_de(X, logan); es_pareja_de(logan, X)).
-personajes_juegos_wolverine(X) :- (es_enemigo_de(X, logan); es_enemigo_de(logan, X)), (es_rival_de(X, logan); es_rival_de(logan, X)).
-personajes_juegos_wolverine(X) :- (es_amigo_de(walter, X); es_amigo_de(X, walter)), (es_enemigo_de(X, la_mano); es_enemigo_de(la_mano, X)).
-personajes_juegos_wolverine(X) :- protagonista_de(Z, marvels_wolverine), (es_pareja_de(Y, Z); es_pareja_de(Z, Y)), (es_rival_de(X, Y); es_rival_de(Y, X)).
-personajes_juegos_wolverine(X) :- (es_amigo_de(X, jean); es_amigo_de(jean, X)).
-personajes_juegos_wolverine(X) :- saga_wolverine_lanzamiento_villano(marvels_wolverine, _, _, X).
-personajes_juegos_wolverine(X) :- es_subordinado_de(X, essex).
-personajes_juegos_wolverine(X) :- (es_enemigo_de(X, essex); es_enemigo_de(essex, X)), (es_enemigo_de(X, logan); es_enemigo_de(logan, X)).
-personajes_juegos_wolverine(X) :- protagonista_de(Z, marvels_wolverine), (es_pareja_de(Y, Z); es_pareja_de(Z, Y)), (es_enemigo_de(X, Z); es_enemigo_de(Z, X)), (es_enemigo_de(X, Y); es_enemigo_de(Y, X)), es_subordinado_de(X, deathstrike).
-personajes_juegos_wolverine(X) :- es_subordinado_de(la_mano, X).
-personajes_juegos_wolverine(X) :- (es_enemigo_de(X, sabretooth); es_enemigo_de(sabretooth, X)), (es_enemigo_de(X, mystique); es_enemigo_de(mystique, X)).
-personajes_juegos_wolverine(X) :- es_subordinado_de(X, trask).
-
-/* Personajes de los juegos de god of war */
-tema_god_of_war(X) :- protagonista_de(X, _Y), se_considera(X, villano_neutral).
-tema_god_of_war(X) :- es_arma_del_personaje(X, kratos).
-tema_god_of_war(X) :- es_rival_de(X, kratos); es_rival_de(kratos, X).
-tema_god_of_war(X) :- es_arma_del_personaje(X, thor).
-tema_god_of_war(X) :- es_hijo_de(X, kratos), es_hijo_de(X, faye).
-tema_god_of_war(X) :- es_arma_del_personaje(X, atreus).
-tema_god_of_war(X) :- es_hijo_de(atreus, X), (es_rival_de(X, thor); es_rival_de(thor, X)), protagonista_de(Y, god_of_war_ragnarok), (es_pareja_de(X, Y); es_pareja_de(Y, X)).
-tema_god_of_war(X) :- saga_god_of_war_lanzamiento_villano(god_of_war_ragnarok, _, _, X).
-tema_god_of_war(X) :- es_arma_del_personaje(X, odin).
-tema_god_of_war(X) :- jefe_dificil(X, _, _), aparece_en(X, god_of_war_2018).
-tema_god_of_war(X) :- es_amigo_de(X, atreus); es_amigo_de(atreus, X).
-tema_god_of_war(X) :- es_arma_del_personaje(X, freya).
-tema_god_of_war(X) :- es_hermano_de(X, sindri); es_hermano_de(sindri, X).
-tema_god_of_war(X) :- es_pareja_de(X, kratos), aparece_en(X, god_of_war_chains_of_olympus).
-tema_god_of_war(X) :- es_hijo_de(X, kratos), es_hijo_de(X, lysandra).
-tema_god_of_war(X) :- es_hijo_de(X, odin), es_hijo_de(X, freya).
-tema_god_of_war(X) :- es_enemigo_de(X, atreus); es_enemigo_de(atreus, X).
-tema_god_of_war(X) :- es_arma_del_personaje(X, heimdall).
-tema_god_of_war(X) :- (es_enemigo_de(X, kratos); es_enemigo_de(kratos, X)), aparece_en(X, god_of_war_3).
-tema_god_of_war(X) :- protagonista_de(Y, god_of_war_ragnarok), (es_hermano_de(Y, X); es_hermano_de(X, Y)).
-tema_god_of_war(X) :- es_arma_del_personaje(X, deimos).
-tema_god_of_war(X) :- saga_god_of_war_lanzamiento_villano(god_of_war_chains_of_olympus, _, _, X).
-tema_god_of_war(X) :- es_arma_del_personaje(X, persefone).
-tema_god_of_war(X) :- saga_god_of_war_lanzamiento_villano(_, _, 2005, X).
-tema_god_of_war(X) :- es_arma_del_personaje(X, ares).
-tema_god_of_war(X) :- saga_god_of_war_lanzamiento_villano(_, _, 2013, X).
-tema_god_of_war(X) :- saga_god_of_war_lanzamiento_villano(god_of_war_ghost_of_sparta, _, _, X).
-tema_god_of_war(X) :- es_arma_del_personaje(X, tanatos).
-
-
-/* juegos de pelea por saga
-saga_street_fighter(nombre juego, fecha lanzamiento, cantidad peleadores, jefe o novedad)
-saga_tekken, saga_king_of_fighters, saga_marvel_vs_capcom, saga_naruto, saga_dragon_ball, saga_injustice */
-
-juegos_pelea(X) :- saga_street_fighter(X, _, _, _).
-juegos_pelea(X) :- saga_tekken(X, _, _, _).
-juegos_pelea(X) :- saga_king_of_fighters(X, _, _, _).
-juegos_pelea(X) :- saga_marvel_vs_capcom(X, _, _).
-juegos_pelea(X) :- saga_naruto(X, _, _, _).
-juegos_pelea(X) :- saga_dragon_ball(X, _, _, _).
-juegos_pelea(X) :- saga_injustice(X, _, _, _).
-
-/* juegos de carreras por saga saga_need_for_speed(nombre juego, fecha lanzamiento, cantidad autos, precio) */
-
-juegos_carrera(X) :- saga_need_for_speed(X, _, _, _).
-juegos_carrera(X) :- saga_gran_turismo(X, _, _, _).
-juegos_carrera(X) :- saga_mario_kart(X, _, _, _).
-juegos_carrera(X) :- saga_burnout(X, _, _, _).
-juegos_carrera(X) :- saga_twisted_metal(X, _, _).
-juegos_carrera(X) :- saga_f_zero(X, _, _).
-juegos_carrera(X) :- saga_motorstorm(X, _, _).
-juegos_carrera(X) :- saga_midnight_club(X, _, _).
-juegos_carrera(X) :- saga_driver(X, _, _).
-juegos_carrera(X) :- saga_the_crew(X, _, _, _).
-
-/* juegos RPG tema 9 */
-
-juegos_rpg(X) :- saga_dark_souls(X, _, _, _).
-juegos_rpg(X) :- saga_golden_sun(X, _, _).
-juegos_rpg(X) :- saga_mother(X, _, _).
-juegos_rpg(X) :- saga_remnant(X, _, _, _).
-juegos_rpg(X) :- saga_nioh(X, _, _, _).
-juegos_rpg(X) :- saga_kotor(X, _, _).
-juegos_rpg(X) :- saga_mount_and_blade(X, _, _).
-juegos_rpg(X) :- saga_darkest_dungeon(X, _, _).
-juegos_rpg(X) :- saga_octopath_traveler(X, _, _, _).
-juegos_rpg(X) :- saga_bravely_default(X, _, _).
-juegos_rpg(X) :- saga_dragons_dogma(X, _, _, _).
-juegos_rpg(X) :- saga_ni_no_kuni(X, _, _).
-juegos_rpg(X) :- saga_dark_cloud(X, _, _).
+/* superheroes y villanos*/
+protagonista_de(X, batman_arkham_knight) :- protagonista_de(Y, marvels_wolverine).
+es_maestro_de(batman, X) :- es_pareja_de(Y, logan).
+saga_batman_arkham_lanzamiento_villano(batman_arkham_asylum, agosto_25, 2009, X) :- saga_wolverine_lanzamiento_villano(marvels_wolverine, septiembre_15, 2026, Y).
+saga_batman_arkham_lanzamiento_villano(batman_arkham_city, octubre_18, 2011, X) :- es_enemigo_de(shiro, Y).
+saga_batman_arkham_lanzamiento_villano(batman_arkham_knight, junio_23, 2015, X) :- es_enemigo_de(Y, essex).
+saga_batman_arkham_lanzamiento_villano(batman_arkham_shadow, octubre_21, 2024, X) :- es_rival_de(jean, Y).
+saga_spiderman_lanzamiento_villano(marvels_spider_man, septiembre_7, 2018, X) :- es_rival_de(logan, Y).
+saga_spiderman_lanzamiento_villano(marvels_spider_man_miles_morales, noviembre_12, 2020, tinkerer) :- es_subordinado_de(la_mano, Y).
+saga_spiderman_lanzamiento_villano(marvels_spider_man_2, octubre_20, 2023, venom) :- es_subordinado_de(Y, trask).
+protagonista_de(X, marvels_spider_man_miles_morales) :- es_amigo_de(Y, jean).
+aparece_en(X, harley_quinn_story_pack) :- aparece_en(Y, catwomans_revenge).
+aparece_en(X, red_hood_story_pack) :- es_pareja_de(harley_quinn, Y).
+es_maestro_de(X, batman) :- es_amigo_de(Y, joker).
+es_amigo_de(X, dos_caras) :- es_enemigo_de(Y, nightwing).
+es_hermano_de(talia_algul, X) :- es_amigo_de(riddler, Y).
+es_hijo_de(X, rasalgul) :- es_enemigo_de(Y, batman), se_considera(Y, villano_neutral). 
+es_subordinado_de(X, essex) :- es_amigo_de(mj, Y).

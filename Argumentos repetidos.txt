@@ -2,9 +2,9 @@ RESUMEN DEL PROYECTO PROLOG (UNIDAD 4)
 Total de hechos (todos): 4677 / 2300
   - Hechos de 2 o más argumentos: 2738 / 2300
   - Hechos de 1 argumento: 1939
-  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 1010 | 3 arg(s): 669 | 4 arg(s): 993 | 5 arg(s): 63 | 8 arg(s): 3
+  - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 1013 | 3 arg(s): 669 | 4 arg(s): 993 | 5 arg(s): 63
   - Hechos repetidos exactos: 0
-Total de cláusulas de Horn: 163 / 150
+Total de cláusulas de Horn: 17 / 150
   - Cláusulas repetidas exactas: 0
 Preguntas generales: 132 / 100 (consultas Prolog: 132, repetidas: 0, consultas repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Preguntas específicas: 193 / 100 (consultas Prolog: 192, repetidas: 1, consultas repetidas: 2, fuentes: Proyecto Final Prolog.pl)
@@ -12,81 +12,71 @@ Argumentos en umbral de riesgo (>= 40 repeticiones): 0
 
 ALERTAS (ELEMENTOS REPETIDOS O NO RECONOCIDOS)
 Preguntas específicas repetidas (1):
-  [x2] Proyecto Final Prolog.pl:6415, Proyecto Final Prolog.pl:6454: ¿Amigo del hermano de gohan?
+  [x2] Proyecto Final Prolog.pl:6414, Proyecto Final Prolog.pl:6453: ¿Amigo del hermano de gohan?
 Consultas Prolog específicas repetidas (2):
-  [x2] Proyecto Final Prolog.pl:6056, Proyecto Final Prolog.pl:6062: es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
-  [x2] Proyecto Final Prolog.pl:6395, Proyecto Final Prolog.pl:6485: es_pareja_de(X, krilin); es_pareja_de(krilin, X).
+  [x2] Proyecto Final Prolog.pl:6055, Proyecto Final Prolog.pl:6061: es_enemigo_de(X, batman), aparece_en(X, batman_arkham_asylum).
+  [x2] Proyecto Final Prolog.pl:6394, Proyecto Final Prolog.pl:6484: es_pareja_de(X, krilin); es_pareja_de(krilin, X).
 Consultas Prolog repetidas entre generales y específicas (1):
-  [x2] Proyecto Final Prolog.pl:5963 (general), Proyecto Final Prolog.pl:6255 (específica): es_arma_del_personaje(X, kratos).
+  [x2] Proyecto Final Prolog.pl:5962 (general), Proyecto Final Prolog.pl:6254 (específica): es_arma_del_personaje(X, kratos).
 
-Argumentos repetidos (1979):
-batman - 34
-batman_arkham_knight - 34
+Argumentos repetidos (1975):
+batman - 32
 
-kratos - 30
+batman_arkham_knight - 29
 
-son_goku - 29
-
-db_sparking_zero - 28
+2023 - 28
 heroe - 28
 
 2004 - 27
-2013 - 27
-2023 - 27
 
+2009 - 25
 2012 - 25
+2013 - 25
 2017 - 25
+db_sparking_zero - 25
 videojuegos_inc - 25
-
-2009 - 24
-marvels_wolverine - 24
 
 2001 - 23
 2010 - 23
+2011 - 23
 playstation_5 - 23
+son_goku - 23
 
 2008 - 22
-2011 - 22
-2015 - 22
-marvels_spider_man_2 - 22
+kratos - 22
+marvels_wolverine - 22
 
 2002 - 21
 2006 - 21
 2014 - 21
+2015 - 21
+2020 - 21
+2024 - 21
 bowser - 21
-logan - 21
 
-2005 - 20
-2020 - 20
-2024 - 20
-batman_arkham_city - 20
 xbox_series_x - 20
 
+2005 - 19
 2016 - 19
-atreus - 19
 marcus_fenix - 19
 
 2000 - 18
+2018 - 18
 2021 - 18
 dragon_ball_z_kakarot - 18
 equipos_34 - 18
-peter_parker - 18
+marvels_spider_man_2 - 18
 
 2007 - 17
-2018 - 17
-ellie - 17
-god_of_war_ragnarok - 17
+batman_arkham_city - 17
 playstation_4 - 17
 villano - 17
-
-gohan - 16
-the_last_of_us_2_remastered - 16
 
 2003 - 15
 2019 - 15
 2025 - 15
 gears_5 - 15
-vegeta - 15
+logan - 15
 
 1299 - 14
 1399 - 14
@@ -94,102 +84,97 @@ vegeta - 15
 1999 - 14
 2022 - 14
 consola_seminueva - 14
-essex - 14
+god_of_war_ragnarok - 14
 horizon_forbidden_west - 14
+the_last_of_us_2_remastered - 14
 
 1 - 13
 1996 - 13
+2026 - 13
 aloy_nora - 13
+atreus - 13
 batman_arkham_asylum - 13
 control_seminuevo - 13
+essex - 13
 leon_kennedy - 13
-miles_morales - 13
 nathan_drake - 13
-nightwing - 13
 videojuegos_inc_centro - 13
 
-2026 - 12
-god_of_war_2018 - 12
-krilin - 12
+marvels_spider_man - 12
 nintendo_switch_2 - 12
+peter_parker - 12
 videojuegos_inc_sendero_sur - 12
-villano_neutral - 12
 
 gears_of_war_1 - 11
+god_of_war_2018 - 11
 jean - 11
-marvels_spider_man - 11
 resident_evil_4_remake - 11
-robin - 11
-thor - 11
+vegeta - 11
+villano_neutral - 11
 
 1199 - 10
 1995 - 10
-batman_arkham_origins - 10
-batwoman - 10
 consola_nueva - 10
+ellie - 10
 gears_of_war_e_day - 10
-god_of_war_chains_of_olympus - 10
-mystique - 10
+marvels_spider_man_miles_morales - 10
+nightwing - 10
 playstation_3 - 10
 super_mario_galaxy - 10
 uncharted_4_a_thiefs_end - 10
 xbox_series_s - 10
 
 1994 - 9
-db_xenoverse_2 - 9
 dualsense - 9
-freya - 9
-god_of_war_3 - 9
-joker - 9
-la_mano - 9
-odin - 9
+gohan - 9
+krilin - 9
+miles_morales - 9
 reina_reyna - 9
+robin - 9
 videojuegos_inc_mirasierra - 9
 xbox_wireless_controller - 9
 
 1992 - 8
 1993 - 8
 1997 - 8
+batman_arkham_origins - 8
+batwoman - 8
 control_nuevo - 8
 dom_santiago - 8
-dr_freeze - 8
-freezer - 8
 gears_of_war_3 - 8
+god_of_war_3 - 8
+god_of_war_chains_of_olympus - 8
 jd_fenix - 8
 jefe_maestro - 8
+joker - 8
 joy_con_2 - 8
-maestro_roshi - 8
-marvels_spider_man_miles_morales - 8
+mystique - 8
+rasalgul - 8
 reina_myrrah - 8
-the_last_of_us_1 - 8
+shiro - 8
 the_legend_of_zelda_breath_of_the_wild - 8
-walter - 8
+thor - 8
 
 2 - 7
 baldur - 7
 dos_caras - 7
+dr_freeze - 7
 equipos_122 - 7
 equipos_20 - 7
 equipos_28 - 7
-faye - 7
+freya - 7
 gears_of_war_2 - 7
 god_of_war_1 - 7
-goten - 7
 horizon_zero_dawn - 7
-jason_tod - 7
 kait_diaz - 7
-majin_buu_bueno - 7
-mj - 7
+la_mano - 7
+maestro_roshi - 7
+odin - 7
 osmund_saddler - 7
 playstation_2 - 7
 rafe_adler - 7
-rasalgul - 7
-sabretooth - 7
-shiro - 7
-talia_algul - 7
-the_last_of_us_1_remake - 7
+the_last_of_us_1 - 7
 the_last_of_us_1_remastered - 7
-the_last_of_us_2 - 7
 tren_cole - 7
 victor_sullivan - 7
 xbox_one_s - 7
@@ -197,17 +182,15 @@ xbox_one_s - 7
 1099 - 6
 1991 - 6
 assassins_creed_valhalla - 6
-black_goku - 6
-dbz_budokai_2 - 6
-dbz_budokai_tenkaichi_3 - 6
+db_xenoverse_2 - 6
 doom_eternal - 6
 elden_ring - 6
 equipos_120 - 6
-god_of_war_ghost_of_sparta - 6
+faye - 6
+freezer - 6
 halo_infinite - 6
-heimdall - 6
 jack_krauser - 6
-jiren - 6
+jason_tod - 6
 mario - 6
 monster_hunter_rise - 6
 monster_hunter_world - 6
@@ -216,11 +199,13 @@ nintendo_switch - 6
 noviembre_15 - 6
 resident_evil_village - 6
 sam_drake - 6
+the_last_of_us_1_remake - 6
+the_last_of_us_2 - 6
 the_legend_of_zelda_tears_of_the_kingdom - 6
 the_witcher_3 - 6
 tilda_van_der_meer - 6
+walter - 6
 xbox_360 - 6
-zamazu - 6
 
 1249 - 5
 1988 - 5
@@ -234,9 +219,7 @@ assassins_creed_odyssey - 5
 assassins_creed_origins - 5
 barret_wallace - 5
 beta_clon - 5
-bills - 5
 bloodborne - 5
-cat_woman - 5
 consola_reacondicionada - 5
 control_reacondicionado - 5
 cyberpunk_2077 - 5
@@ -244,9 +227,7 @@ damon_baird - 5
 dante_cazador - 5
 dark_souls_3 - 5
 db_fighterz - 5
-dbz_budokai_3 - 5
 del_walker - 5
-dina - 5
 doom_slayer - 5
 dualshock_2 - 5
 dualshock_4 - 5
@@ -261,12 +242,15 @@ gears_of_war_4 - 5
 gears_of_war_judgment - 5
 general_raam - 5
 god_of_war_2 - 5
+god_of_war_ghost_of_sparta - 5
+goten - 5
 gta_vice_city - 5
 hanzo_scorpion - 5
 harley_quinn - 5
-harry_osborn - 5
+heimdall - 5
 isaac_clarke - 5
 joy_con - 5
+junio_23 - 5
 kitana_edenia - 5
 krav_vraahk - 5
 lara_croft - 5
@@ -277,37 +261,36 @@ luigi - 5
 luis_sera - 5
 majin_buu_malo - 5
 metroid_dread - 5
-milk - 5
+mj - 5
 noviembre_10 - 5
 noviembre_11 - 5
 noviembre_13 - 5
 noviembre_18 - 5
 noviembre_21 - 5
 noviembre_9 - 5
-numero_18 - 5
-octubre_25 - 5
 outer_wilds - 5
 playstation_1 - 5
 playstation_controller_y_dualshock - 5
+riddler - 5
 rock_mega_man - 5
 ryu_hayabusa - 5
+sabretooth - 5
 samus_aran - 5
-sindri - 5
 sixaxis_y_dualshock_3 - 5
 skorge - 5
 sora_kh - 5
 sub_zero - 5
 super_mario_galaxy_2 - 5
+talia_algul - 5
 tenshinhan - 5
 the_legend_of_zelda_ocarina_of_time - 5
 tifa_lockhart - 5
 trask - 5
-trunks_futuro - 5
 varl - 5
+venom - 5
 vergil_sparda - 5
 watch_dogs_1 - 5
 watch_dogs_2 - 5
-whis - 5
 xbox_360_wireless_controller - 5
 xbox_one - 5
 xbox_one_s_wireless_controller - 5
@@ -320,27 +303,28 @@ zeus - 5
 999 - 4
 abril_28 - 4
 alan_wake_1 - 4
-ares - 4
 ashley_graham - 4
 assassins_creed_2 - 4
 assassins_creed_brotherhood - 4
 assassins_creed_revelations - 4
 assassins_creed_shadows - 4
 black_cat - 4
+black_goku - 4
 bulma - 4
 caliope - 4
 castlevania_1 - 4
 castlevania_symphony_of_the_night - 4
+cat_woman - 4
 cell - 4
 cortana - 4
 cuphead - 4
+dbz_budokai_2 - 4
 dbz_budokai_tenkaichi_2 - 4
+dbz_budokai_tenkaichi_3 - 4
 dead_rising_3 - 4
 dead_space_1 - 4
 dead_space_2 - 4
 dead_space_remake - 4
-deathstrike - 4
-deimos - 4
 devil_may_cry_3 - 4
 diciembre_13 - 4
 diciembre_8 - 4
@@ -377,19 +361,17 @@ gta_liberty_city_stories - 4
 gta_san_andreas - 4
 gta_vice_city_stories - 4
 halo_combat_evolved - 4
+harry_osborn - 4
 infamous_2 - 4
 infamous_second_son - 4
 jak_3 - 4
-jim_gordon - 4
+jiren - 4
 joel - 4
 jormungandr - 4
 julio_19 - 4
-junio_23 - 4
-killercroc - 4
 kingdom_hearts_1 - 4
 kingdom_hearts_3 - 4
 leech - 4
-lysandra - 4
 mafia_2 - 4
 mafia_3 - 4
 mario_kart_8_deluxe - 4
@@ -397,24 +379,27 @@ metal_gear_solid_v_the_phantom_pain - 4
 metro_exodus - 4
 metroid_fusion - 4
 metroid_prime - 4
+milk - 4
 mirrors_edge_catalyst - 4
 monster_hunter_wilds - 4
 nadine_ross - 4
 noviembre_1 - 4
+noviembre_12 - 4
 noviembre_17 - 4
 noviembre_6 - 4
-numero_17 - 4
+octubre_18 - 4
+octubre_20 - 4
+octubre_21 - 4
+octubre_25 - 4
 octubre_27 - 4
 octubre_29 - 4
 omega_red - 4
 pandoras_tower - 4
 parasite_eve_1 - 4
 parasite_eve_2 - 4
-persefone - 4
 piccolo - 4
 prototype_1 - 4
 prototype_2 - 4
-riddler - 4
 sable - 4
 season_of_infamy - 4
 sephiroth_soldado - 4
@@ -427,18 +412,19 @@ sonic_frontiers - 4
 super_mario_bros_wonder - 4
 super_mario_world - 4
 system_shock_2 - 4
-tanatos - 4
 the_evil_within_2 - 4
 the_legend_of_zelda_echoes_of_wisdom - 4
 the_legend_of_zelda_majoras_mask - 4
 the_legend_of_zelda_skyward_sword - 4
+tinkerer - 4
 trunks - 4
 uncharted_3_drakes_deception - 4
 uncharted_drakes_fortune - 4
 uncharted_golden_abyss - 4
-venom - 4
+whis - 4
 wolfenstein_2_new_colossus - 4
 wolfenstein_the_new_order - 4
+zamazu - 4
 
 10 - 3
 1149 - 3
@@ -457,6 +443,7 @@ agosto_27 - 3
 albert_wesker - 3
 alfred - 3
 archeage - 3
+ares - 3
 assassins_creed_1 - 3
 assassins_creed_3 - 3
 assassins_creed_4_black_flag - 3
@@ -467,6 +454,7 @@ aztech_forgotten_gods - 3
 bane - 3
 basica - 3
 batman_arkham_shadow - 3
+bills - 3
 black_desert_online - 3
 black_myth_wukong - 3
 blade_and_soul - 3
@@ -479,6 +467,7 @@ calisto - 3
 capcom - 3
 castlevania_lament_of_innocence - 3
 castlevania_rondo_of_blood - 3
+catwomans_revenge - 3
 chilangazo - 3
 chrono_odyssey - 3
 completa - 3
@@ -503,6 +492,7 @@ dave_the_diver - 3
 days_gone - 3
 db_xenoverse_1 - 3
 dbz_budokai_1 - 3
+dbz_budokai_3 - 3
 dbz_budokai_tenkaichi_1 - 3
 dead_cells - 3
 dead_island_1 - 3
@@ -512,12 +502,15 @@ dead_rising_1 - 3
 dead_rising_2 - 3
 dead_space_3 - 3
 deadshoot - 3
+deathstrike - 3
+deimos - 3
 destiny_2 - 3
 devil_may_cry_1 - 3
 devil_may_cry_5 - 3
 diablo_2 - 3
 diablo_4 - 3
 diciembre_17 - 3
+dina - 3
 dino_crisis_2 - 3
 dino_crisis_3 - 3
 doctor_octopus - 3
@@ -596,6 +589,7 @@ halo_5_guardians - 3
 halo_reach - 3
 halo_wars - 3
 hard_corps_uprising - 3
+harley_quinn_story_pack - 3
 haunting_ground - 3
 hit - 3
 hitman_3 - 3
@@ -608,6 +602,7 @@ inzoi - 3
 it_takes_two - 3
 jak_2_renegade - 3
 jesse - 3
+jim_gordon - 3
 jueves - 3
 julio_28 - 3
 just_cause_1 - 3
@@ -632,8 +627,10 @@ lost_odyssey - 3
 lost_soul_aside - 3
 luigis_mansion_3 - 3
 lunes - 3
+lysandra - 3
 mabinogi - 3
 mafia_1 - 3
+majin_buu_bueno - 3
 manhunt_1 - 3
 manhunt_2 - 3
 marlen - 3
@@ -711,17 +708,14 @@ night_crows - 3
 nioh_1 - 3
 nioh_2 - 3
 nisa_algul - 3
-noviembre_12 - 3
 noviembre_16 - 3
 noviembre_19 - 3
 noviembre_4 - 3
 noviembre_5 - 3
 noviembre_7 - 3
+numero_18 - 3
 octubre_10 - 3
 octubre_11 - 3
-octubre_18 - 3
-octubre_20 - 3
-octubre_21 - 3
 octubre_22 - 3
 octubre_23 - 3
 octubre_8 - 3
@@ -729,6 +723,7 @@ odin_valhalla_rising - 3
 okage_shadow_king - 3
 one_piece_world_seeker - 3
 operation_c - 3
+persefone - 3
 phantom_blade_zero - 3
 pokemon_escarlata - 3
 princesa_peach - 3
@@ -738,6 +733,7 @@ radiant_historia - 3
 rage_2 - 3
 rayman_legends - 3
 red_dead_redemption_2 - 3
+red_hood_story_pack - 3
 remnant_2 - 3
 remnant_from_the_ashes - 3
 resident_evil_1 - 3
@@ -760,7 +756,9 @@ scorpion - 3
 sea_of_thieves - 3
 senuas_saga_hellblade_2 - 3
 septiembre_13 - 3
+septiembre_15 - 3
 septiembre_27 - 3
+septiembre_7 - 3
 shadow_of_mordor - 3
 shao_kahn - 3
 shenmue_1 - 3
@@ -770,6 +768,7 @@ sifu - 3
 sigrun_valkiria - 3
 silent_hill_2_remake - 3
 silent_hill_origins - 3
+sindri - 3
 siren_1 - 3
 sly_3_honor_among_thieves - 3
 sonic_x_shadow_generations - 3
@@ -801,6 +800,7 @@ syphon_filter_1 - 3
 syphon_filter_2 - 3
 syphon_filter_3 - 3
 system_shock_1 - 3
+tanatos - 3
 tera - 3
 the_3rd_birthday - 3
 the_crew_1 - 3
@@ -820,12 +820,12 @@ the_saboteur - 3
 the_scroll_of_taiwu - 3
 the_seven_deadly_sins_origin - 3
 throne_and_liberty - 3
-tinkerer - 3
 tower_of_fantasy - 3
 triangle_strategy - 3
 troubleshooter_abandoned_children - 3
 true_crime_new_york_city - 3
 true_crime_streets_of_la - 3
+trunks_futuro - 3
 uncharted_2_among_thieves - 3
 uncharted_the_lost_legacy - 3
 unicorn_overlord - 3
@@ -890,10 +890,8 @@ wwf_smackdown_just_bring_it - 3
 2199 - 2
 235 - 2
 287 - 2
-3 - 2
 32 - 2
 599 - 2
-64 - 2
 685 - 2
 699 - 2
 7 - 2
@@ -924,6 +922,7 @@ age_of_empires_4 - 2
 age_of_empires_online - 2
 age_of_empires_rise_of_rome - 2
 age_of_mythology - 2
+agosto_25 - 2
 agosto_5 - 2
 al_grito_de_guerra - 2
 alan_wakes_american_nightmare - 2
@@ -1037,7 +1036,6 @@ castlevania_lords_of_shadow_1 - 2
 castlevania_lords_of_shadow_2 - 2
 castlevania_order_of_ecclesia - 2
 castlevania_portrait_of_ruin - 2
-catwomans_revenge - 2
 celeste - 2
 centinelas - 2
 chivalry_2 - 2
@@ -1306,7 +1304,6 @@ half_life_2 - 2
 halo_4 - 2
 halo_wars_2 - 2
 hapervil - 2
-harley_quinn_story_pack - 2
 hawken - 2
 hellblade_senuas_sacrifice - 2
 helldivers_1 - 2
@@ -1349,12 +1346,12 @@ julio_31 - 2
 junio_17 - 2
 junio_19 - 2
 junio_28 - 2
-junio_5_2008 - 2
 junio_6 - 2
 kane_and_lynch_2_dog_days - 2
 kane_and_lynch_dead_men - 2
 karma_the_dark_world - 2
 katana_zero - 2
+killercroc - 2
 killzone_1 - 2
 killzone_2 - 2
 killzone_3 - 2
@@ -1690,9 +1687,9 @@ noviembre_14 - 2
 noviembre_22 - 2
 noviembre_27 - 2
 noviembre_29 - 2
-noviembre_29_2002 - 2
 noviembre_8 - 2
 nude_maker - 2
+numero_17 - 2
 obscure_1 - 2
 obscure_2 - 2
 octopath_traveler_1 - 2
@@ -1761,7 +1758,6 @@ rayman_origins - 2
 rayman_raving_rabbids - 2
 rayman_raving_rabbids_2 - 2
 reavers - 2
-red_hood_story_pack - 2
 resident_evil_1_remake - 2
 resident_evil_2 - 2
 resident_evil_4 - 2
@@ -1777,7 +1773,6 @@ resogun - 2
 resonance_of_fate - 2
 return_to_castle_wolfenstein - 2
 returnal - 2
-rey_rata - 2
 ring_of_elysium - 2
 riot_games - 2
 risk_of_rain_2 - 2
@@ -1795,13 +1790,11 @@ sekiro_juego - 2
 septiembre_1 - 2
 septiembre_10 - 2
 septiembre_14 - 2
-septiembre_15 - 2
 septiembre_23 - 2
 septiembre_24 - 2
 septiembre_25 - 2
 septiembre_26 - 2
 septiembre_30 - 2
-septiembre_7 - 2
 seven_knights - 2
 sevendays_salvation - 2
 shadow_hearts_1 - 2
