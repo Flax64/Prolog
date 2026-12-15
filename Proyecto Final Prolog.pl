@@ -6640,7 +6640,7 @@ es_maestro_de(X, bills) :- var(X), es_maestro_de(Y, krilin).
 es_maestro_de(X, vegeta) :- var(X), aparece_en(Y, db_xenoverse_2).
 es_rival_de(hit, X) :- var(X), es_pareja_de(numero_18, Y).
 es_enemigo_de(black_goku, X) :- var(X), aparece_en(Y, db_fighterz).
-es_hermano_de(X, numero_18) :- aparece_en(Y, db_sparking_zero).
+es_hermano_de(X, numero_18) :- var(X), aparece_en(Y, db_sparking_zero).
 
 /* personajes de gears of war y armas */
 saga_gears_of_war_lanzamiento_villano(gears_of_war_1, noviembre_7, 2006, X) :- var(X), protagonista_de(Y, gears_of_war_e_day).
