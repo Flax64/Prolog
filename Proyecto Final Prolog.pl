@@ -6705,3 +6705,4 @@ saga_the_last_of_us_lanzamiento_villano(the_last_of_us_2, junio_19, 2020, X) :- 
 es_rival_de(ellie, X) :- var(X), es_amigo_de(Y, ellie).
 es_amigo_de(X, abby) :- var(X), es_hermano_de(joel, Y).
 es_arma_del_personaje(X, ellie) :- var(X), es_pareja_de(Y, ellie).
+
