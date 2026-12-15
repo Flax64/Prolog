@@ -6634,8 +6634,8 @@ protagonista_de(X, marvels_spider_man_miles_morales) :- var(X), es_amigo_de(Y, j
 aparece_en(X, harley_quinn_story_pack) :- var(X), aparece_en(Y, catwomans_revenge).
 aparece_en(X, red_hood_story_pack) :- var(X), es_pareja_de(harley_quinn, Y).
 es_maestro_de(X, batman) :- var(X), es_amigo_de(Y, joker).
-es_amigo_de(X, dos_caras) :- var(X), es_enemigo_de(Y, nightwing).
-es_hermano_de(talia_algul, X) :- var(X), es_amigo_de(riddler, Y).
+es_hermano_de(talia_algul, X) :- var(X), es_enemigo_de(Y, nightwing).
+es_amigo_de(X, dos_caras) :- var(X), es_amigo_de(riddler, Y).
 es_hijo_de(X, rasalgul) :- var(X), es_enemigo_de(Y, batman), se_considera(Y, villano_neutral).
 es_subordinado_de(X, essex) :- var(X), es_amigo_de(mj, Y).
 es_pareja_de(mj, X) :- var(X), es_pareja_de(Y, batman), aparece_en(Y, catwomans_revenge).
@@ -6686,8 +6686,8 @@ saga_gears_of_war_lanzamiento_villano(gears_of_war_2, noviembre_7, 2008, X) :- v
 saga_gears_of_war_lanzamiento_villano(gears_of_war_3, septiembre_20, 2011, X) :- var(X), es_hijo_de(Y, reina_myrrah).
 saga_gears_of_war_lanzamiento_villano(gears_of_war_judgment, marzo_19, 2013, X) :- var(X), es_amigo_de(Y, jd_fenix).
 saga_gears_of_war_lanzamiento_villano(gears_of_war_4, octubre_11, 2016, X) :- var(X), es_amigo_de(Y, marcus_fenix).
-saga_gears_of_war_lanzamiento_villano(gears_5, septiembre_10, 2019, X) :- var(X), es_hijo_de(Y, reina_reyna).
-saga_gears_of_war_lanzamiento_villano(gears_tactics, abril_28, 2020, X) :- var(X), es_subordinado_de(Y, reina_myrrah).
+saga_gears_of_war_lanzamiento_villano(gears_5, septiembre_10, 2019, X) :-  var(X), es_subordinado_de(Y, reina_myrrah).
+saga_gears_of_war_lanzamiento_villano(gears_tactics, abril_28, 2020, X) :- var(X), es_hijo_de(Y, reina_reyna).
 saga_gears_of_war_lanzamiento_villano(gears_of_war_e_day, octubre_6, 2026, X) :- var(X), es_hijo_de(Y, marcus_fenix).
 es_arma_del_personaje(X, marcus_fenix) :- var(X), es_amigo_de(del_walker, Y).
 
