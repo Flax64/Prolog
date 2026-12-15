@@ -1,0 +1,21 @@
+var(X) le pregunta a Prolog si X es en ese momento una variable vacía (sin ningún valor asignado todavía).   
+Funciona como un filtro de paso muy simple:
+Si X está libre (sin valor): responde true y deja que la regla continúe.
+Si X ya tiene un valor concreto (como batman, mj o un número): responde false y frena la regla de inmediato. 
+
+var(X) es un predicado predefinido de Prolog que comprueba si X es una variable no instanciada, es decir, si en ese momento todavía no tiene ningún valor concreto asignado. 
+Si X está libre, var(X) tiene éxito (true); si ya está unificada con un átomo, número o término compuesto, falla (false).
+
+Consultas
+
+Veces que se repite N predicado
+findall(1, (current_predicate(F/A), functor(H, F, A), \+ predicate_property(H, built_in), \+ predicate_property(H, imported_from(_)), predicate_property(H, interpreted), clause(H, true), H =.. [_|Args], flatten(Args, Planos), member(argumento_a_buscar, Planos)), L), length(L, Total).
+
+predicado que mas se repite
+aggregate_all(max(N, F/A), (current_predicate(F/A), functor(H, F, A), \+ predicate_property(H, built_in), \+ predicate_property(H, imported_from(_)), predicate_property(H, number_of_clauses(N))), max(Maximo, Predicado)).
+
+Veces que se repite N predicado sabiendo aridad
+predicate_property(predicado_x_del_proyecto(_), number_of_clauses(Total)).
+
+Veces que se repite N predicado sin saber su aridad
+current_predicate(aparece_en/A), functor(H, aparece_en, A), predicate_property(H, number_of_clauses(Total)).

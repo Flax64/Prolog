@@ -6577,20 +6577,41 @@ saga_the_last_of_us_lanzamiento_villano(the_last_of_us_2, _, _, X).
 
 /* CLAUSULAS */
 /* superheroes y villanos*/
-protagonista_de(X, batman_arkham_knight) :- protagonista_de(Y, marvels_wolverine).
-es_maestro_de(batman, X) :- es_pareja_de(Y, logan).
-saga_batman_arkham_lanzamiento_villano(batman_arkham_asylum, agosto_25, 2009, X) :- saga_wolverine_lanzamiento_villano(marvels_wolverine, septiembre_15, 2026, Y).
-saga_batman_arkham_lanzamiento_villano(batman_arkham_city, octubre_18, 2011, X) :- es_enemigo_de(shiro, Y).
-saga_batman_arkham_lanzamiento_villano(batman_arkham_knight, junio_23, 2015, X) :- es_enemigo_de(Y, essex).
-saga_batman_arkham_lanzamiento_villano(batman_arkham_shadow, octubre_21, 2024, X) :- es_rival_de(jean, Y).
-saga_spiderman_lanzamiento_villano(marvels_spider_man, septiembre_7, 2018, X) :- es_rival_de(logan, Y).
-saga_spiderman_lanzamiento_villano(marvels_spider_man_miles_morales, noviembre_12, 2020, tinkerer) :- es_subordinado_de(la_mano, Y).
-saga_spiderman_lanzamiento_villano(marvels_spider_man_2, octubre_20, 2023, venom) :- es_subordinado_de(Y, trask).
-protagonista_de(X, marvels_spider_man_miles_morales) :- es_amigo_de(Y, jean).
-aparece_en(X, harley_quinn_story_pack) :- aparece_en(Y, catwomans_revenge).
-aparece_en(X, red_hood_story_pack) :- es_pareja_de(harley_quinn, Y).
-es_maestro_de(X, batman) :- es_amigo_de(Y, joker).
-es_amigo_de(X, dos_caras) :- es_enemigo_de(Y, nightwing).
-es_hermano_de(talia_algul, X) :- es_amigo_de(riddler, Y).
-es_hijo_de(X, rasalgul) :- es_enemigo_de(Y, batman), se_considera(Y, villano_neutral). 
-es_subordinado_de(X, essex) :- es_amigo_de(mj, Y).
+protagonista_de(X, batman_arkham_knight) :- var(X), protagonista_de(Y, marvels_wolverine).
+es_maestro_de(batman, X) :- var(X), es_pareja_de(Y, logan).
+saga_batman_arkham_lanzamiento_villano(batman_arkham_asylum, agosto_25, 2009, X) :- var(X), saga_wolverine_lanzamiento_villano(marvels_wolverine, septiembre_15, 2026, Y).
+saga_batman_arkham_lanzamiento_villano(batman_arkham_city, octubre_18, 2011, X) :- var(X), es_enemigo_de(shiro, Y).
+saga_batman_arkham_lanzamiento_villano(batman_arkham_knight, junio_23, 2015, X) :- var(X), es_enemigo_de(Y, essex).
+saga_batman_arkham_lanzamiento_villano(batman_arkham_shadow, octubre_21, 2024, X) :- var(X), es_rival_de(jean, Y).
+saga_spiderman_lanzamiento_villano(marvels_spider_man, septiembre_7, 2018, X) :- var(X), es_rival_de(logan, Y).
+saga_spiderman_lanzamiento_villano(marvels_spider_man_miles_morales, noviembre_12, 2020, X) :- var(X), es_subordinado_de(la_mano, Y).
+saga_spiderman_lanzamiento_villano(marvels_spider_man_2, octubre_20, 2023, X) :- var(X), es_subordinado_de(Y, trask).
+protagonista_de(X, marvels_spider_man_miles_morales) :- var(X), es_amigo_de(Y, jean).
+aparece_en(X, harley_quinn_story_pack) :- var(X), aparece_en(Y, catwomans_revenge).
+aparece_en(X, red_hood_story_pack) :- var(X), es_pareja_de(harley_quinn, Y).
+es_maestro_de(X, batman) :- var(X), es_amigo_de(Y, joker).
+es_amigo_de(X, dos_caras) :- var(X), es_enemigo_de(Y, nightwing).
+es_hermano_de(talia_algul, X) :- var(X), es_amigo_de(riddler, Y).
+es_hijo_de(X, rasalgul) :- var(X), es_enemigo_de(Y, batman), se_considera(Y, villano_neutral).
+es_subordinado_de(X, essex) :- var(X), es_amigo_de(mj, Y).
+es_pareja_de(mj, X) :- var(X), es_pareja_de(Y, batman), aparece_en(Y, catwomans_revenge).
+es_maestro_de(X, miles_morales) :- var(X), se_considera(Y, villano_neutral), aparece_en(Y, marvels_spider_man_2).
+es_amigo_de(X, shiro) :- var(X), aparece_en(Y, marvels_spider_man_2), es_enemigo_de(Y, peter_parker), es_enemigo_de(Y, miles_morales).
+es_hijo_de(harry_osborn, X) :- var(X), es_enemigo_de(Y, sabretooth).
+es_pareja_de(X, peter_parker) :- var(X), aparece_en(Y, batman_arkham_origins).
+es_hijo_de(batwoman, X) :- var(X), es_enemigo_de(Y, robin).
+es_enemigo_de(X, jim_gordon) :- var(X), aparece_en(Y, batman_arkham_asylum).
+
+/* personajes y armas god of war */
+saga_god_of_war_lanzamiento_villano(god_of_war_1, marzo_22, 2005, X) :- var(X), es_arma_del_personaje(Y, ares).
+saga_god_of_war_lanzamiento_villano(god_of_war_2, marzo_13, 2007, X) :- var(X), es_arma_del_personaje(Y, zeus).
+saga_god_of_war_lanzamiento_villano(god_of_war_chains_of_olympus, marzo_4, 2008, X) :- var(X), es_arma_del_personaje(Y, persefone).
+saga_god_of_war_lanzamiento_villano(god_of_war_ghost_of_sparta, noviembre_2, 2010, X) :- var(X), es_arma_del_personaje(Y, tanatos).
+saga_god_of_war_lanzamiento_villano(god_of_war_ascension, marzo_12, 2013, X) :- var(X), es_arma_del_personaje(Y, faye).
+saga_god_of_war_lanzamiento_villano(god_of_war_2018, abril_20, 2018, X) :- var(X), es_hijo_de(baldur, Y).
+saga_god_of_war_lanzamiento_villano(god_of_war_ragnarok, noviembre_9, 2022, X) :- var(X), es_hijo_de(Y, odin).
+protagonista_de(X, god_of_war_ragnarok) :- var(X), es_pareja_de(Y, kratos), es_hijo_de(atreus, Y).
+es_hijo_de(X, kratos) :- var(X), es_arma_del_personaje(Y, atreus).
+es_rival_de(faye, X) :- var(X) , es_arma_del_personaje(Y, thor).
+es_hermano_de(sindri, X) :- var(X), es_amigo_de(sigrun_valkiria, Y).
+jefe_dificil(X, salto_valhalla, lanzar_hacha_al_aire) :- var(X), es_amigo_de(sigrun_valkiria, Y).
