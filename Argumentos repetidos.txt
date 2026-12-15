@@ -4,7 +4,7 @@ Total de hechos (todos): 4677 / 2300
   - Hechos de 1 argumento: 1939
   - Distribución por argumentos (hechos): 1 arg(s): 1939 | 2 arg(s): 1013 | 3 arg(s): 669 | 4 arg(s): 993 | 5 arg(s): 63
   - Hechos repetidos exactos: 0
-Total de cláusulas de Horn: 33 / 150
+Total de cláusulas de Horn: 42 / 150
   - Cláusulas repetidas exactas: 0
 Preguntas generales: 132 / 100 (consultas Prolog: 132, repetidas: 0, consultas repetidas: 0, fuentes: Proyecto Final Prolog.pl)
 Preguntas específicas: 193 / 100 (consultas Prolog: 192, repetidas: 1, consultas repetidas: 2, fuentes: Proyecto Final Prolog.pl)
@@ -19,7 +19,7 @@ Consultas Prolog específicas repetidas (2):
 Consultas Prolog repetidas entre generales y específicas (1):
   [x2] Proyecto Final Prolog.pl:5962 (general), Proyecto Final Prolog.pl:6254 (específica): es_arma_del_personaje(X, kratos).
 
-Argumentos repetidos (1977):
+Argumentos repetidos (1979):
 batman - 33
 
 batman_arkham_knight - 29
@@ -30,6 +30,7 @@ heroe - 28
 2004 - 27
 
 2013 - 26
+kratos - 26
 
 2009 - 25
 2012 - 25
@@ -38,7 +39,6 @@ db_sparking_zero - 25
 videojuegos_inc - 25
 
 2010 - 24
-kratos - 24
 
 2001 - 23
 2008 - 23
@@ -67,6 +67,7 @@ marcus_fenix - 19
 2000 - 18
 2007 - 18
 2021 - 18
+atreus - 18
 dragon_ball_z_kakarot - 18
 equipos_34 - 18
 
@@ -80,7 +81,6 @@ god_of_war_ragnarok - 16
 2019 - 15
 2022 - 15
 2025 - 15
-atreus - 15
 gears_5 - 15
 logan - 15
 
@@ -100,11 +100,11 @@ the_last_of_us_2_remastered - 14
 aloy_nora - 13
 control_seminuevo - 13
 essex - 13
+god_of_war_2018 - 13
 leon_kennedy - 13
 nathan_drake - 13
 videojuegos_inc_centro - 13
 
-god_of_war_2018 - 12
 marvels_spider_man - 12
 nintendo_switch_2 - 12
 videojuegos_inc_sendero_sur - 12
@@ -136,8 +136,10 @@ dualsense - 9
 god_of_war_chains_of_olympus - 9
 gohan - 9
 krilin - 9
+odin - 9
 reina_reyna - 9
 shiro - 9
+thor - 9
 videojuegos_inc_mirasierra - 9
 xbox_wireless_controller - 9
 
@@ -147,6 +149,8 @@ xbox_wireless_controller - 9
 baldur - 8
 control_nuevo - 8
 dom_santiago - 8
+faye - 8
+freya - 8
 gears_of_war_3 - 8
 god_of_war_1 - 8
 god_of_war_3 - 8
@@ -155,11 +159,9 @@ jefe_maestro - 8
 joker - 8
 joy_con_2 - 8
 mystique - 8
-odin - 8
 rasalgul - 8
 reina_myrrah - 8
 the_legend_of_zelda_breath_of_the_wild - 8
-thor - 8
 
 2 - 7
 dos_caras - 7
@@ -167,8 +169,6 @@ dr_freeze - 7
 equipos_122 - 7
 equipos_20 - 7
 equipos_28 - 7
-faye - 7
-freya - 7
 gears_of_war_2 - 7
 horizon_zero_dawn - 7
 kait_diaz - 7
@@ -186,6 +186,7 @@ xbox_one_s - 7
 1099 - 6
 1991 - 6
 assassins_creed_valhalla - 6
+caliope - 6
 db_xenoverse_2 - 6
 doom_eternal - 6
 elden_ring - 6
@@ -194,6 +195,7 @@ freezer - 6
 god_of_war_2 - 6
 god_of_war_ghost_of_sparta - 6
 halo_infinite - 6
+heimdall - 6
 jack_krauser - 6
 jason_tod - 6
 mario - 6
@@ -255,7 +257,6 @@ gta_vice_city - 5
 hanzo_scorpion - 5
 harley_quinn - 5
 harry_osborn - 5
-heimdall - 5
 isaac_clarke - 5
 joy_con - 5
 junio_23 - 5
@@ -281,6 +282,7 @@ riddler - 5
 rock_mega_man - 5
 ryu_hayabusa - 5
 samus_aran - 5
+sigrun_valkiria - 5
 sixaxis_y_dualshock_3 - 5
 skorge - 5
 sora_kh - 5
@@ -315,7 +317,6 @@ assassins_creed_shadows - 4
 black_cat - 4
 black_goku - 4
 bulma - 4
-caliope - 4
 castlevania_1 - 4
 castlevania_symphony_of_the_night - 4
 cat_woman - 4
@@ -330,6 +331,7 @@ dead_rising_3 - 4
 dead_space_1 - 4
 dead_space_2 - 4
 dead_space_remake - 4
+deimos - 4
 devil_may_cry_3 - 4
 diciembre_13 - 4
 diciembre_8 - 4
@@ -417,6 +419,7 @@ shadow_of_the_colossus - 4
 shadow_of_war - 4
 silent_hill_1 - 4
 silent_hill_3 - 4
+sindri - 4
 sombrero_loco - 4
 sonic_frontiers - 4
 super_mario_bros_wonder - 4
@@ -513,7 +516,6 @@ dead_rising_2 - 3
 dead_space_3 - 3
 deadshoot - 3
 deathstrike - 3
-deimos - 3
 destiny_2 - 3
 devil_may_cry_1 - 3
 devil_may_cry_5 - 3
@@ -769,10 +771,8 @@ shenmue_1 - 3
 shenmue_2 - 3
 shenmue_3 - 3
 sifu - 3
-sigrun_valkiria - 3
 silent_hill_2_remake - 3
 silent_hill_origins - 3
-sindri - 3
 siren_1 - 3
 sly_3_honor_among_thieves - 3
 sonic_x_shadow_generations - 3
@@ -1400,6 +1400,7 @@ kotor_2_sith_lords - 2
 kuon - 2
 kwaidan - 2
 la_efigie_roja - 2
+lanzar_hacha_al_aire - 2
 lawbreakers - 2
 league_of_legends - 2
 legacy_of_kain_defiance - 2
@@ -1788,6 +1789,7 @@ rollercoaster_tycoon_2 - 2
 rollercoaster_tycoon_3 - 2
 ryu_ga_gotoku_studio - 2
 s4_league - 2
+salto_valhalla - 2
 sanitarium - 2
 sea_of_stars - 2
 secret_of_monkey_island - 2

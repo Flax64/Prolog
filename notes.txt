@@ -8,8 +8,8 @@ Si X está libre, var(X) tiene éxito (true); si ya está unificada con un átom
 
 Consultas
 
-Veces que se repite N predicado
-findall(1, (current_predicate(F/A), functor(H, F, A), \+ predicate_property(H, built_in), \+ predicate_property(H, imported_from(_)), predicate_property(H, interpreted), clause(H, true), H =.. [_|Args], flatten(Args, Planos), member(argumento_a_buscar, Planos)), L), length(L, Total).
+Veces que se repite N argumento
+findall(1, (current_predicate(F/A), functor(H, F, A), \+ predicate_property(H, built_in), \+ predicate_property(H, imported_from(_)), predicate_property(H, interpreted), clause(H, true), H =.. [_|Args], flatten(Args, Planos), member(kratos, Planos)), L), length(L, Total).
 
 predicado que mas se repite
 aggregate_all(max(N, F/A), (current_predicate(F/A), functor(H, F, A), \+ predicate_property(H, built_in), \+ predicate_property(H, imported_from(_)), predicate_property(H, number_of_clauses(N))), max(Maximo, Predicado)).

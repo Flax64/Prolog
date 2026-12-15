@@ -6615,3 +6615,11 @@ es_hijo_de(X, kratos) :- var(X), es_arma_del_personaje(Y, atreus).
 es_rival_de(faye, X) :- var(X) , es_arma_del_personaje(Y, thor).
 es_hermano_de(sindri, X) :- var(X), es_amigo_de(sigrun_valkiria, Y).
 jefe_dificil(X, salto_valhalla, lanzar_hacha_al_aire) :- var(X), es_amigo_de(sigrun_valkiria, Y).
+es_hijo_de(caliope, X) :- var(X), es_hermano_de(Y, caliope).
+es_hermano_de(atreus, X) :- var(X), es_amigo_de(Y, atreus).
+es_arma_del_personaje(X, freya) :- var(X), es_hermano_de(Y, kratos).
+es_enemigo_de(X, atreus) :- var(X), es_arma_del_personaje(Y, heimdall).
+es_arma_del_personaje(X, kratos) :- var(X), es_arma_del_personaje(Y, odin).
+es_arma_del_personaje(X, deimos) :- var(X), aparece_en(Y, god_of_war_2018).
+
+/* personajes de dragon ball */
