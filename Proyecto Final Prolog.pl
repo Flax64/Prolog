@@ -6651,3 +6651,15 @@ saga_gears_of_war_lanzamiento_villano(gears_of_war_4, octubre_11, 2016, X) :- va
 saga_gears_of_war_lanzamiento_villano(gears_5, septiembre_10, 2019, X) :- var(X), es_hijo_de(Y, reina_reyna).
 saga_gears_of_war_lanzamiento_villano(gears_tactics, abril_28, 2020, X) :- var(X), es_subordinado_de(Y, reina_myrrah).
 saga_gears_of_war_lanzamiento_villano(gears_of_war_e_day, octubre_6, 2026, X) :- var(X), es_hijo_de(Y, marcus_fenix).
+es_arma_del_personaje(X, marcus_fenix) :- var(X), es_amigo_de(del_walker, Y).
+
+/* personajes y armas de halo */
+saga_halo_lanzamiento_villano(halo_combat_evolved, noviembre_15, 2001, X) :- var(X), aparece_en(Y, halo_infinite).
+saga_halo_lanzamiento_villano(halo_2, noviembre_9, 2004, X) :- var(X), se_considera(Y, heroe), aparece_en(Y, halo_infinite).
+saga_halo_lanzamiento_villano(halo_3, septiembre_25, 2007, X) :- var(X), se_considera(Y, neutral), aparece_en(Y, halo_infinite)..
+saga_halo_lanzamiento_villano(halo_wars, febrero_26, 2009, ripa_moramee).
+saga_halo_lanzamiento_villano(halo_reach, septiembre_14, 2010, mariscal_zealot).
+saga_halo_lanzamiento_villano(halo_4, noviembre_6, 2012, el_didacta).
+saga_halo_lanzamiento_villano(halo_5_guardians, octubre_27, 2015, cortana).
+saga_halo_lanzamiento_villano(halo_wars_2, febrero_21, 2017, atriox).
+saga_halo_lanzamiento_villano(halo_infinite, diciembre_8, 2021, escharum).
